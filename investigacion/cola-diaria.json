@@ -225,9 +225,10 @@
         "https://administracion.gob.es/pag_Home/es/Tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/derechos/dominios-es"
       ],
       "enlaces_previstos": [
-        "guias/que-debe-tener-la-web-de-un-negocio-local",
         "guias/informe-rendimiento-search-console-consultas-y-paginas",
-        "guias/tutorial-sitemap-y-solicitar-indexacion-search-console"
+        "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
+        "guias/search-console-herramienta-gratuita-para-tu-web",
+        "PENDIENTE: guias/que-debe-tener-la-web-de-un-negocio-local (no existe aún en guias/; no enlazar hasta que se publique)"
       ],
       "investigacion": "investigacion/demanda/2026-11-28.md"
     }
