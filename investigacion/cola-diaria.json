@@ -208,7 +208,7 @@
       "area": "SEO",
       "keyword_principal": "comprar dominio .es",
       "tema": "Cómo comprar un dominio .es paso a paso para tu negocio de Valencia: elegir nombre, comprobar disponibilidad, registrarlo a tu nombre, privacidad de datos, renovación y errores que cuestan caro",
-      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 28-nov): la familia «comprar dominio .es» suma 11 impresiones en 6 consultas («comprar dominios es» 4, «comprar dominio .es» 2, «comprar dominio es» 2, «como comprar un dominio .es» 1, «comprar dominio.es» 1, «comprar dominios .es» 1), 0 clics, posiciones 57-83, y no hay pieza propia en guias/. Trends: consulta fallida hoy (Supermetrics pide una consulta por término), sin dato. Competencia (solo titulares SERP 28-nov, por confirmar al leerlas): Arsys, IONOS, Shopify, Kinsta, Hostinger, GoDaddy, EuroDNS, the.hosting; son tiendas de dominios, ninguna independiente ni con ejemplo local de Valencia.",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 28-nov, 19:48 Madrid; confirmado en investigacion/demanda/2026-11-28.md. Es la única familia con demanda y sin pieza propia; serie diaria SC hasta 26-nov: 230 impresiones/día): la familia «comprar dominio .es» suma 11 impresiones en 6 consultas («comprar dominios es» 4, «comprar dominio .es» 2, «comprar dominio es» 2, «como comprar un dominio .es» 1, «comprar dominio.es» 1, «comprar dominios .es» 1), 0 clics, posiciones 57-83, y no hay pieza propia en guias/. Trends: consulta fallida hoy (Supermetrics pide una consulta por término), sin dato. Competencia (solo titulares SERP 28-nov, por confirmar al leerlas): Arsys, IONOS, Shopify, Kinsta, Hostinger, GoDaddy, EuroDNS, the.hosting; son tiendas de dominios, ninguna independiente ni con ejemplo local de Valencia.",
       "huecos_a_cubrir": [
         "guía independiente sin vender un registrador concreto",
         "qué es el .es y quién puede registrarlo (verificar en dominios.es / Red.es)",
@@ -221,12 +221,15 @@
       "fuentes": [
         "https://www.dominios.es/",
         "https://www.arsys.es/blog/como-comprar-un-dominio-web-paso-a-paso",
-        "https://www.hostinger.com/es/tutoriales/como-comprar-nombre-de-dominio/"
+        "https://www.hostinger.com/es/tutoriales/como-comprar-nombre-de-dominio/",
+        "https://administracion.gob.es/pag_Home/es/Tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/derechos/dominios-es"
       ],
       "enlaces_previstos": [
-        "guias/que-debe-tener-la-web-de-un-negocio-local"
+        "guias/que-debe-tener-la-web-de-un-negocio-local",
+        "guias/informe-rendimiento-search-console-consultas-y-paginas",
+        "guias/tutorial-sitemap-y-solicitar-indexacion-search-console"
       ],
-      "investigacion": "investigacion/keywords/2026-11-28.md"
+      "investigacion": "investigacion/demanda/2026-11-28.md"
     }
   ]
 }

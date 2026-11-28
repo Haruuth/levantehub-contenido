@@ -1,0 +1,24 @@
+{
+  "ops": [
+    {
+      "op": "set",
+      "path": "tareas/2026-11-28_seo_demanda",
+      "data": {
+        "fecha": "2026-11-28",
+        "hora": "19:55",
+        "depto": "seo",
+        "agente": "marta",
+        "web": "levantehub",
+        "tipo": "informe",
+        "estado": "hecho",
+        "tarea": "Investigación SEO (Romu): tema de mañana",
+        "resumen": "Mañana 29-nov: tutorial comprar dominio .es. Search Console: 11 impresiones en 6 consultas (pos. 57-83), 0 clics, sin pieza propia; es la única familia sin página.",
+        "enlaces": [
+          {"t": "Informe de demanda", "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/demanda/2026-11-28.md"},
+          {"t": "Cola diaria", "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/cola-diaria.json"}
+        ]
+      }
+    }
+  ],
+  "motivo": "db_write no disponible en esta ejecución; el artefacto e329682e-9a42-4a74-8d51-b71a934fbac9 debe recibir esta tarjeta."
+}
