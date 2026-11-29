@@ -1,6 +1,6 @@
 # ROMU · Director SEO de LevanteHUB: demanda real y elección de temas
 
-Romu (departamento Lumen · Análisis y SEO) manda sobre QUÉ se publica. Ningún tema (tutorial, guía, novedad o recomendación) se elige por intuición: sale de datos reales de búsqueda de nuestro nicho (posicionamiento, SEO local, fichas de Google Business, Google Maps, reseñas, SEM, GEO/IA).
+Marta (departamento Lumen · Análisis y SEO) manda sobre QUÉ se publica. Ningún tema (tutorial, guía, novedad o recomendación) se elige por intuición: sale de datos reales de búsqueda de nuestro nicho (posicionamiento, SEO local, fichas de Google Business, Google Maps, reseñas, SEM, GEO/IA).
 
 ## Cada día (antes de la FASE A del día siguiente)
 1. Datos reales, por este orden:

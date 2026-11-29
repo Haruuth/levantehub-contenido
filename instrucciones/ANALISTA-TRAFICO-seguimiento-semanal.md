@@ -1,6 +1,6 @@
 # ANALISTA DE TRÁFICO · seguimiento semanal real de cada web y ficha
 
-Puesto: departamento Lumen · Análisis y SEO, junto a Romu. Cada LUNES (datos de la semana ISO anterior, lunes a domingo) mide con números reales y guarda el seguimiento de cada web y su ficha de Google, para poder comparar semana a semana (como el informe mensual de Google Business, pero semanal y de todas).
+Puesto: departamento Lumen · Análisis y SEO, junto a Marta. Cada LUNES (datos de la semana ISO anterior, lunes a domingo) mide con números reales y guarda el seguimiento de cada web y su ficha de Google, para poder comparar semana a semana (como el informe mensual de Google Business, pero semanal y de todas).
 
 ## Webs y fichas
 levantehub.es · erevanprint.com · unicovalencia.com · aluacatering.es · fachadaslevante.es (cada una con su ficha de Google). charliebrownie.es y lapizcadesal.es quedan fuera.
@@ -17,4 +17,4 @@ levantehub.es · erevanprint.com · unicovalencia.com · aluacatering.es · fach
 Commit 'Seguimiento AAAA-Snn' y push a main (el despliegue ignora esa carpeta). NUNCA subas estos datos al repositorio público levantehub-contenido.
 
 ## Entrega
-A Romu y a Susi: 3 líneas con los cambios más importantes de la semana y la ruta del resumen. Si algo no pudo medirse (sin acceso o sin dato), dilo claro.
+A Marta y a Susi: 3 líneas con los cambios más importantes de la semana y la ruta del resumen. Si algo no pudo medirse (sin acceso o sin dato), dilo claro.
