@@ -26,6 +26,8 @@ SCENE = r"""
     </symbol>
   </defs></svg>
   <div class="xmas-moon"></div>
+  <div class="xmas-stars"><i style="left:1%;top:4%;animation-delay:0.00s"></i><i style="left:38%;top:27%;animation-delay:0.53s"></i><i style="left:75%;top:5%;animation-delay:1.06s"></i><i style="left:15%;top:28%;animation-delay:1.59s"></i><i style="left:52%;top:6%;animation-delay:2.12s"></i><i style="left:89%;top:29%;animation-delay:2.65s"></i><i style="left:29%;top:7%;animation-delay:0.18s"></i><i style="left:66%;top:30%;animation-delay:0.71s"></i><i style="left:6%;top:8%;animation-delay:1.24s"></i><i style="left:43%;top:31%;animation-delay:1.77s"></i><i style="left:80%;top:9%;animation-delay:2.30s"></i><i style="left:20%;top:32%;animation-delay:2.83s"></i><i style="left:57%;top:10%;animation-delay:0.36s"></i><i style="left:94%;top:33%;animation-delay:0.89s"></i><i style="left:34%;top:11%;animation-delay:1.42s"></i><i style="left:71%;top:34%;animation-delay:1.95s"></i><i style="left:11%;top:12%;animation-delay:2.48s"></i><i style="left:48%;top:35%;animation-delay:0.01s"></i><i style="left:85%;top:13%;animation-delay:0.54s"></i><i style="left:25%;top:36%;animation-delay:1.07s"></i><i style="left:62%;top:14%;animation-delay:1.60s"></i><i style="left:2%;top:37%;animation-delay:2.13s"></i><i style="left:39%;top:15%;animation-delay:2.66s"></i><i style="left:76%;top:38%;animation-delay:0.19s"></i><i style="left:16%;top:16%;animation-delay:0.72s"></i><i style="left:53%;top:39%;animation-delay:1.25s"></i></div>
+  <svg class="xmas-garland" viewBox="0 0 1200 50" preserveAspectRatio="none"><path d="M0 8 Q24 36 48 16 T96 16 T144 16 T192 16 T240 16 T288 16 T336 16 T384 16 T432 16 T480 16 T528 16 T576 16 T624 16 T672 16 T720 16 T768 16 T816 16 T864 16 T912 16 T960 16 T1008 16 T1056 16 T1104 16 T1152 16 T1200 8" stroke="#1d2b1d" stroke-width="2.5" fill="none"/><circle cx="20" cy="20.0" r="6.5" fill="#ff3b3b" class="xb" style="animation-delay:0.00s"/><circle cx="68" cy="32.0" r="6.5" fill="#ffd23f" class="xb" style="animation-delay:0.37s"/><circle cx="116" cy="20.0" r="6.5" fill="#3bd16f" class="xb" style="animation-delay:0.74s"/><circle cx="164" cy="32.0" r="6.5" fill="#3ba7ff" class="xb" style="animation-delay:1.11s"/><circle cx="212" cy="20.0" r="6.5" fill="#ff7ad9" class="xb" style="animation-delay:1.48s"/><circle cx="260" cy="32.0" r="6.5" fill="#ff3b3b" class="xb" style="animation-delay:1.85s"/><circle cx="308" cy="20.0" r="6.5" fill="#ffd23f" class="xb" style="animation-delay:0.22s"/><circle cx="356" cy="32.0" r="6.5" fill="#3bd16f" class="xb" style="animation-delay:0.59s"/><circle cx="404" cy="20.0" r="6.5" fill="#3ba7ff" class="xb" style="animation-delay:0.96s"/><circle cx="452" cy="32.0" r="6.5" fill="#ff7ad9" class="xb" style="animation-delay:1.33s"/><circle cx="500" cy="20.0" r="6.5" fill="#ff3b3b" class="xb" style="animation-delay:1.70s"/><circle cx="548" cy="32.0" r="6.5" fill="#ffd23f" class="xb" style="animation-delay:0.07s"/><circle cx="596" cy="20.0" r="6.5" fill="#3bd16f" class="xb" style="animation-delay:0.44s"/><circle cx="644" cy="32.0" r="6.5" fill="#3ba7ff" class="xb" style="animation-delay:0.81s"/><circle cx="692" cy="20.0" r="6.5" fill="#ff7ad9" class="xb" style="animation-delay:1.18s"/><circle cx="740" cy="32.0" r="6.5" fill="#ff3b3b" class="xb" style="animation-delay:1.55s"/><circle cx="788" cy="20.0" r="6.5" fill="#ffd23f" class="xb" style="animation-delay:1.92s"/><circle cx="836" cy="32.0" r="6.5" fill="#3bd16f" class="xb" style="animation-delay:0.29s"/><circle cx="884" cy="20.0" r="6.5" fill="#3ba7ff" class="xb" style="animation-delay:0.66s"/><circle cx="932" cy="32.0" r="6.5" fill="#ff7ad9" class="xb" style="animation-delay:1.03s"/><circle cx="980" cy="20.0" r="6.5" fill="#ff3b3b" class="xb" style="animation-delay:1.40s"/><circle cx="1028" cy="32.0" r="6.5" fill="#ffd23f" class="xb" style="animation-delay:1.77s"/><circle cx="1076" cy="20.0" r="6.5" fill="#3bd16f" class="xb" style="animation-delay:0.14s"/><circle cx="1124" cy="32.0" r="6.5" fill="#3ba7ff" class="xb" style="animation-delay:0.51s"/><circle cx="1172" cy="20.0" r="6.5" fill="#ff7ad9" class="xb" style="animation-delay:0.88s"/></svg>
   <svg class="xmas-sleigh" viewBox="0 0 560 110" preserveAspectRatio="xMidYMid meet">
     <g fill="currentColor" color="currentColor">
       <use href="#xmas-deer-run" class="xr" x="250" y="10" width="78" height="72"/>
@@ -47,7 +49,7 @@ SCENE = r"""
   </svg>
   <svg class="xmas-deers" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax meet">
     <g fill="#0b1022" color="#0b1022"><use href="#xmas-deer" x="800" y="70" width="130" height="118"/><use href="#xmas-deer" x="930" y="92" width="96" height="88" transform="translate(1930 0) scale(-1 1)"/></g>
-    <g fill="#0f3a22"><path d="M60 175l26-80 26 80z"/><path d="M92 175l18-56 18 56z"/><path d="M1090 168l28-86 28 86z"/><path d="M1140 172l18-54 18 54z"/></g>
+    <g class="xmas-tree" transform="translate(150 40)"><path d="M40 0l34 52H58l26 40H64l30 46H-14l30-46H-4l26-40H6z" fill="#14532d"/><rect x="33" y="138" width="14" height="18" fill="#5b3a1e"/><path d="M40 -14l4.5 9 10 1.4-7.2 7 1.7 10-9-4.7-9 4.7 1.7-10-7.2-7 10-1.4z" fill="#ffd23f" class="xs"/><circle cx="30" cy="30" r="3.6" fill="#ff3b3b" class="xb" style="animation-delay:0.00s"/><circle cx="52" cy="40" r="3.6" fill="#ffd23f" class="xb" style="animation-delay:0.41s"/><circle cx="22" cy="66" r="3.6" fill="#3bd16f" class="xb" style="animation-delay:0.82s"/><circle cx="48" cy="74" r="3.6" fill="#3ba7ff" class="xb" style="animation-delay:1.23s"/><circle cx="64" cy="60" r="3.6" fill="#ff7ad9" class="xb" style="animation-delay:1.64s"/><circle cx="10" cy="100" r="3.6" fill="#ff3b3b" class="xb" style="animation-delay:0.05s"/><circle cx="36" cy="108" r="3.6" fill="#ffd23f" class="xb" style="animation-delay:0.46s"/><circle cx="62" cy="104" r="3.6" fill="#3bd16f" class="xb" style="animation-delay:0.87s"/><circle cx="80" cy="118" r="3.6" fill="#3ba7ff" class="xb" style="animation-delay:1.28s"/><circle cx="0" cy="128" r="3.6" fill="#ff7ad9" class="xb" style="animation-delay:1.69s"/><circle cx="26" cy="128" r="3.6" fill="#ff3b3b" class="xb" style="animation-delay:0.10s"/></g><g class="xmas-gifts" transform="translate(255 150)"><rect x="0" y="0" width="34" height="28" rx="3" fill="#e1151b"/><rect x="14" y="0" width="6" height="28" fill="#ffd23f"/><path d="M17 0c-8-10-18-4-10 0M17 0c8-10 18-4 10 0" stroke="#ffd23f" stroke-width="3" fill="none"/><rect x="38" y="8" width="26" height="20" rx="3" fill="#2563eb"/><rect x="48" y="8" width="5" height="20" fill="#fff"/><rect x="-30" y="12" width="24" height="16" rx="3" fill="#16a34a"/><rect x="-21" y="12" width="5" height="16" fill="#ffd23f"/></g><g fill="#0f3a22"><path d="M60 175l26-80 26 80z"/><path d="M92 175l18-56 18 56z"/><path d="M1090 168l28-86 28 86z"/><path d="M1140 172l18-54 18 54z"/></g>
   </svg>
   <canvas class="xmas-snow"></canvas>
 </div>
@@ -65,7 +67,7 @@ CSS = r"""
 @keyframes xmas-gallop{from{transform:translateY(0)}to{transform:translateY(-4px)}}
 .xmas-hills,.xmas-deers{position:absolute;left:0;right:0;bottom:0;width:100%;height:clamp(110px,18vw,210px)}
 .xmas-snow{position:absolute;inset:0;width:100%;height:100%}
-.xmas-in{position:relative;z-index:1;padding:clamp(28px,6vw,72px) clamp(20px,5vw,64px) clamp(150px,22vw,250px)}
+.xmas-in{position:relative;z-index:1;padding:clamp(48px,7vw,84px) clamp(20px,5vw,64px) clamp(150px,22vw,250px)}
 .xmas-kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:.4em .9em;border-radius:99px;backdrop-filter:blur(4px)}
 .xmas-h{position:relative;display:inline-block;margin:.5em 0 .35em;font-size:clamp(2.1rem,5.4vw,4.4rem);line-height:1.04;font-weight:800;letter-spacing:-.01em;text-shadow:0 4px 24px rgba(0,0,0,.45)}
 .xmas-h .xw{position:relative;display:inline-block}
@@ -85,7 +87,16 @@ CSS = r"""
 .xmas-cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--a);color:#fff!important;text-decoration:none!important;font-weight:700;padding:14px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .15s}
 .xmas-cta:hover{transform:translateY(-2px)}
 .xmas-note{font-size:.88rem;opacity:.8;margin-top:14px}
-@media (max-width:640px){.xmas{border-radius:0}.xmas-moon{width:46px;height:46px;top:14px;right:14px}.xmas-sleigh{width:72vw;top:1%}.xmas-in{padding-top:64px}}
+.xmas-garland{position:absolute;top:0;left:0;width:100%;height:46px;z-index:2}
+.xmas .xb{animation:xmas-tw 1.6s ease-in-out infinite alternate;filter:drop-shadow(0 0 5px currentColor)}
+@keyframes xmas-tw{from{opacity:.35}to{opacity:1}}
+.xmas .xs{animation:xmas-tw 1.2s ease-in-out infinite alternate;filter:drop-shadow(0 0 8px #ffd23f)}
+.xmas-stars i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 6px 1px #fff;animation:xmas-tw 2.4s ease-in-out infinite alternate}
+.xmas-card{transition:transform .2s,box-shadow .2s}.xmas-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.xmas-cta{animation:xmas-pulse 2.4s ease-in-out infinite}
+@keyframes xmas-pulse{0%,100%{box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 0 var(--a)}50%{box-shadow:0 10px 30px rgba(0,0,0,.35),0 0 0 10px transparent}}
+@media (prefers-reduced-motion:reduce){.xmas .xb,.xmas .xs,.xmas-stars i,.xmas-cta{animation:none}}
+@media (max-width:640px){.xmas-garland{height:30px}.xmas{border-radius:0}.xmas-moon{width:46px;height:46px;top:14px;right:14px}.xmas-sleigh{width:72vw;top:1%}.xmas-in{padding-top:64px}}
 @media (prefers-reduced-motion:reduce){.xmas-sleigh,.xmas-sleigh .xr{animation:none;left:8%}}
 """
 
@@ -161,3 +172,50 @@ unico = block(
     extra_css=".xmas{font-family:Archivo,system-ui,sans-serif}")
 (OUT / "unico.html").write_text(unico)
 print("unico", len(unico))
+
+# ───────── EREVAN PRINT (hy / ru / en) ─────────
+import urllib.parse as _u
+EV_CSS = ".xmas-h .xw::before,.xmas-h .xw::after{display:none}.xmas-h .xw{background:linear-gradient(180deg,#fff 0,#fff .38em,var(--wc,#ffd36e) .44em);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 10px rgba(0,0,0,.45))}.xmas-h .acc .xw{--wc:#0085FF}.xmas-h{text-shadow:none}.xmas{background:radial-gradient(120% 90% at 70% 0%,#1b3566 0%,#0F1A2F 50%,#070c18 100%)}.xmas-list li{margin:.25em 0}"
+def ev(lang):
+    T = {
+     "ru": dict(k="Новый год 2027 · Ереван", h="Новогодняя <span class='acc'>полиграфия</span> для компаний в Ереване",
+        lead="Новый год — лучший повод поблагодарить клиентов и партнёров. Erevan Print печатает календари, открытки, кружки и подарочную упаковку с логотипом вашей компании.",
+        c1="Что мы печатаем к Новому году", l1=["Настенные и настольные календари на 2027 год","Новогодние открытки и конверты с логотипом","Кружки, футболки и сумки с логотипом","Подарочные коробки, этикетки и наклейки","Новогодние плакаты и винил для витрин"],
+        c2="Сроки", p2="Сроки зависят от тиража и отделки — уточняйте в WhatsApp. Чем раньше пришлёте макет, тем спокойнее успеем до праздников.",
+        c3="Как заказать", l3=["Напишите в WhatsApp: что нужно, тираж и к какой дате.","Пришлите макет или логотип.","Получите расчёт и подтвердите заказ."],
+        cta="Получить расчёт в WhatsApp", note="Печатаем в Ереване для компаний и частных клиентов.",
+        wa="Здравствуйте! Нужна новогодняя полиграфия: __, тираж __, к __ декабря."),
+     "en": dict(k="New Year 2027 · Yerevan", h="New Year <span class='acc'>printing</span> for companies in Yerevan",
+        lead="New Year is the best moment to thank your clients and partners. Erevan Print prints calendars, greeting cards, mugs and gift packaging with your company logo.",
+        c1="What we print for New Year", l1=["Wall and desk calendars for 2027","New Year greeting cards and envelopes with your logo","Mugs, T-shirts and bags with your logo","Gift boxes, labels and stickers","New Year posters and window vinyl"],
+        c2="Deadlines", p2="Deadlines depend on quantity and finishing — ask us on WhatsApp. The sooner you send your design, the more relaxed we are before the holidays.",
+        c3="How to order", l3=["Message us on WhatsApp: what you need, quantity and date.","Send your design or logo.","Get a quote and confirm your order."],
+        cta="Get a quote on WhatsApp", note="We print in Yerevan for companies and individuals.",
+        wa="Hello! I need New Year printing: __, quantity __, by __ December."),
+     "hy": dict(k="Ամանոր 2027 · Երևան", h="Ամանորյա <span class='acc'>տպագրություն</span> ընկերությունների համար Երևանում",
+        lead="Ամանորը լավագույն առիթն է շնորհակալություն հայտնելու հաճախորդներին և գործընկերներին։ Erevan Print-ը տպում է օրացույցներ, բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր ընկերության լոգոյով։",
+        c1="Ինչ ենք տպում Ամանորի համար", l1=["2027 թվականի պատի և սեղանի օրացույցներ","Շնորհավորական բացիկներ և ծրարներ՝ լոգոյով","Գավաթներ, շապիկներ և պայուսակներ՝ լոգոյով","Նվերի տուփեր, պիտակներ և սթիքերներ","Ամանորյա պաստառներ և վինիլ ցուցափեղկերի համար"],
+        c2="Ժամկետներ", p2="Ժամկետները կախված են տպաքանակից և մշակումից․ ճշտեք WhatsApp-ով։ Որքան շուտ ուղարկեք դիզայնը, այնքան հանգիստ կհասցնենք մինչև տոները։",
+        c3="Ինչպես պատվիրել", l3=["Գրեք մեզ WhatsApp-ով՝ ինչ է պետք, տպաքանակը և ժամկետը։","Ուղարկեք դիզայնը կամ լոգոն։","Ստացեք գնահատումը և հաստատեք պատվերը։"],
+        cta="Ստանալ գնահատում WhatsApp-ով", note="Տպում ենք Երևանում՝ ընկերությունների և անհատների համար։",
+        wa="Բարև Ձեզ։ Անհրաժեշտ է ամանորյա տպագրություն՝ __, տպաքանակ __, մինչև դեկտեմբերի __։"),
+    }[lang]
+    ul = lambda L, tag="ul": f'<{tag} class="xmas-list">' + "".join(f"<li>{x}</li>" for x in L) + f"</{tag}>"
+    cards = (f'<div class="xmas-card"><h3>🎁 {T["c1"]}</h3>{ul(T["l1"])}</div>'
+             f'<div class="xmas-card"><h3>⏰ {T["c2"]}</h3><p>{T["p2"]}</p></div>'
+             f'<div class="xmas-card"><h3>💬 {T["c3"]}</h3>{ul(T["l3"],"ol")}</div>')
+    wa = "https://wa.me/37441620002?text=" + _u.quote(T["wa"])
+    return block("#0085FF", T["k"], T["h"], T["lead"], cards, wa, T["cta"], T["note"], extra_css=EV_CSS)
+for lg in ("hy", "ru", "en"):
+    (OUT / f"erevan_{lg}.html").write_text(ev(lg)); print("erevan", lg)
+
+# ───────── ALÚA (cabecera navideña del menú a domicilio) ─────────
+wa_alua = "https://wa.me/34653058456?text=" + _u.quote("Hola ALÚA, quiero el menú de Navidad a domicilio para __ personas el día __ en __.")
+alua_cards = ('<div class="xmas-card"><h3>🎄 35 € por persona</h3><p>IVA y transporte incluidos. Desde 4 personas.</p></div>'
+              '<div class="xmas-card"><h3>🏠 En casa o en la oficina</h3><p>Lo llevamos listo para servir en Valencia y área metropolitana. Cada persona elige su segundo.</p></div>'
+              '<div class="xmas-card"><h3>💬 Pide tu fecha</h3><p>Escríbenos por WhatsApp con el día, la dirección y cuántos sois. Plazos: consúltanos por WhatsApp.</p></div>')
+alua = block("#c8102e", "Navidad 2026 · Valencia", "Tu menú de <span class='acc'>Navidad</span>, en casa o en la oficina",
+             "Celebra sin cocinar: el menú de Navidad de ALÚA llega a tu mesa listo para servir, para la familia o para todo el equipo.",
+             alua_cards, wa_alua, "Pedir por WhatsApp", "Más abajo tienes el menú completo y el PDF.",
+             extra_css=".xmas{margin-bottom:28px}").replace('<h1 class="xmas-h">', '<h2 class="xmas-h">').replace('</h1><p class="xmas-lead">', '</h2><p class="xmas-lead">')
+(OUT / "alua.html").write_text(alua); print("alua")
