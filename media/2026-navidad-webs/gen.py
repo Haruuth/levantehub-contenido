@@ -222,3 +222,33 @@ alua = block("#c8102e", "Navidad 2026 · Valencia", "Tu menú de <span class='ac
              alua_cards, wa_alua, "Pedir por WhatsApp", "Más abajo tienes el menú completo y el PDF.",
              extra_css=".xmas{margin-bottom:28px}").replace('<h1 class="xmas-h">', '<h2 class="xmas-h">').replace('</h1><p class="xmas-lead">', '</h2><p class="xmas-lead">')
 (OUT / "alua.html").write_text(alua); print("alua")
+
+# ───────── ALÚA: artículo completo en modo navideño ─────────
+PAGE_CSS = r"""
+.alua-fiestas.xmas{width:100vw;max-width:none;margin:0 calc(50% - 50vw) 0;padding:clamp(56px,7vw,90px) max(16px,calc(50vw - 590px)) clamp(170px,22vw,260px);border-radius:0}
+.alua-fiestas.xmas>.wp-block-group{position:relative;z-index:1;margin-left:0!important;margin-right:0!important}
+.alua-fiestas.xmas>.wp-block-group+.wp-block-group{margin-top:28px!important}
+.alua-fiestas.xmas .nav-hero{background:linear-gradient(135deg,rgba(18,72,44,.82),rgba(10,40,26,.82))!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.alua-fiestas.xmas .nav-menu{box-shadow:0 24px 60px rgba(0,0,0,.45);position:relative}
+.alua-fiestas.xmas .nav-menu::before{content:"🎄";position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:40px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
+.alua-fiestas.xmas .nav-order{background:rgba(255,255,255,.08)!important;border-color:rgba(255,211,110,.55)!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:18px;color:#f6f2ec}
+.alua-fiestas.xmas .nav-order h2,.alua-fiestas.xmas .nav-order h3{color:#ffd36e!important}
+.alua-fiestas.xmas .nav-order p,.alua-fiestas.xmas .nav-order li,.alua-fiestas.xmas .nav-order strong{color:#f6f2ec!important}
+.alua-fiestas.xmas .nav-order a:not(.wp-block-button__link){color:#ffd36e!important}
+.alua-fiestas.xmas .nav-order .wp-block-button__link{background:#c8102e!important;color:#fff!important;border-color:#c8102e!important}
+.xmas-h2 .xw{background:linear-gradient(180deg,#fff 0,#fff .38em,#ffd36e .44em);-webkit-background-clip:text;background-clip:text;color:transparent}
+.xmas-h2 .acc .xw{--x:1}
+@media (max-width:640px){.alua-fiestas.xmas{padding-left:12px;padding-right:12px}}
+"""
+PAGE_JS = r"""
+(function(){
+  var g=document.querySelector('.alua-fiestas'), tpl=document.getElementById('xmas-scene');
+  if(!g||!tpl||g.classList.contains('xmas')) return;
+  g.classList.add('xmas'); g.style.setProperty('--a','#c8102e');
+  g.insertBefore(tpl.content.cloneNode(true), g.firstChild);
+  var h=g.querySelector('.nav-hero h1'); if(h){h.classList.add('xmas-h2')}
+})();
+"""
+alua_page = (f'<style>{CSS}{PAGE_CSS}</style>\n<template id="xmas-scene">{SCENE}</template>\n'
+             f'<script>document.addEventListener("DOMContentLoaded",function(){{{PAGE_JS}{JS.replace(".xmas-h\x27", ".xmas-h, .xmas-h2\x27")}}});</script>')
+(OUT / "alua_page.html").write_text(alua_page); print("alua_page", len(alua_page))
