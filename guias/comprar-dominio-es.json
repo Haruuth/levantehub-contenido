@@ -1,0 +1,217 @@
+{
+  "slug": "comprar-dominio-es",
+  "tipo": "tutorial",
+  "title": "Tutorial: cómo comprar un dominio .es para tu negocio",
+  "description": "Cómo comprar un dominio .es paso a paso: elegir nombre, registrarlo a nombre de tu negocio, renovación automática y los errores que más cuestan.",
+  "intro": "Comprar un dominio .es parece sencillo hasta que descubres que está a nombre de otra persona o que caducó sin avisar. Este tutorial gratuito te guía paso a paso, con lo que verás en cada pantalla y los errores típicos de los negocios locales de Valencia. Las condiciones oficiales del .es (quién puede registrarlo, plazos, renovación) no las damos por cerradas: te indicamos dónde confirmarlas en dominios.es.",
+  "department": "servicios-web",
+  "date": "2026-11-29",
+  "tags": [
+    "tutorial",
+    "comprar dominio .es",
+    "dominio",
+    "registrador",
+    "titular del dominio",
+    "web negocio local",
+    "valencia"
+  ],
+  "body": [
+    {
+      "type": "answer",
+      "question": "¿Cómo se compra un dominio .es?",
+      "text": "Eliges el nombre, compruebas que está libre en un registrador, lo registras con los datos de TU negocio como titular, pagas el periodo que prefieras y activas la renovación automática. Lo que más dinero y disgustos cuesta no es el precio: es que el dominio quede a nombre de otra persona o caduque sin que te enteres."
+    },
+    {
+      "type": "h2",
+      "text": "Qué vas a conseguir con este tutorial"
+    },
+    {
+      "type": "p",
+      "text": "Vas a registrar el dominio de tu negocio (por ejemplo, tupeluqueria.es) de forma que sea realmente tuyo, sin depender de quien te haga la web. Te explicamos qué es cada pieza (registrador, titular, DNS), qué verás en pantalla en un proceso de compra típico y los errores que más se repiten en negocios locales de Valencia. Aviso de transparencia: las condiciones concretas del .es (quién puede registrarlo, plazos, normas de renovación) las fija el registro oficial; no las damos por cerradas aquí y te indicamos dónde confirmarlas en la fuente oficial (dominios.es). Todo lo demás son pasos generales y nuestro criterio, marcados como tal."
+    },
+    {
+      "type": "h2",
+      "text": "Antes de empezar: tres palabras que debes entender"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Registrador: la empresa donde compras y gestionas el dominio (hosting, tiendas de dominios, etc.). Varios ofrecen el .es; las condiciones y precios cambian de uno a otro.",
+        "Titular: la persona o empresa a cuyo nombre queda registrado el dominio. Es quien manda de verdad sobre él.",
+        "DNS: los «apuntes» que dicen a qué servidor va tu dominio (web, correo). Cambiarlos es lo que se hace cuando alguien monta tu web."
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Lo que casi nadie comprueba",
+      "text": "El dominio es tuyo si TÚ eres el titular y tienes el acceso al panel del registrador. Si la agencia o el freelance lo registra con sus datos «para ir más rápido», el día que os peléis el dominio es suyo. Nuestro consejo: titular = tu negocio o tú, y el correo de contacto, uno tuyo que leas."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 1. Elige el nombre"
+    },
+    {
+      "type": "p",
+      "text": "Un buen dominio se dicta por teléfono sin deletrear. Reglas prácticas (son criterio nuestro, no normas del registro): corto, sin guiones ni números si es posible, fácil de escribir sin tildes y reconocible. Para un negocio local suele funcionar el nombre del negocio; añadir la ciudad solo si el nombre es genérico (por ejemplo, clinicadentalvalencia.es frente a sonrisaluz.es)."
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Escribe en un papel 3-5 opciones con el nombre del negocio.",
+        "Léelas en voz alta a alguien: ¿las escribe bien a la primera?",
+        "Descarta las que se confundan con otro negocio o marca conocida: puede traerte problemas y nadie te garantiza que sea tuyo si hay una marca registrada.",
+        "Pregúntate si el nombre seguirá valiendo si cambias de servicios."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso 2. Comprueba si está libre"
+    },
+    {
+      "type": "p",
+      "text": "Entra en la web de un registrador y busca el nombre en el buscador de dominios de su página principal. Verás una lista con la extensión .es y otras (.com, .eu…) marcadas como «disponible» o «no disponible». Si el .es está ocupado, no compres otro parecido «a ciegas»: busca primero si ese dominio ocupado es una web activa de otro negocio con nombre parecido, porque tus clientes podrían confundirse."
+    },
+    {
+      "type": "tip",
+      "title": "Compara antes de pagar",
+      "text": "El mismo .es puede costar distinto en cada registrador, y el precio del primer año a veces no es el de la renovación. Antes de pagar, busca en la ficha del producto la línea que indica el precio de renovación. No damos cifras aquí porque cambian."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 3. Elige registrador y crea tu cuenta"
+    },
+    {
+      "type": "p",
+      "text": "Crea la cuenta con un correo del negocio al que tengas acceso en el futuro (no el de la agencia ni uno personal que vayas a abandonar). Guarda la contraseña en un gestor de contraseñas y activa la verificación en dos pasos si el registrador la ofrece. Esta cuenta es la llave de tu dominio."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 4. Rellena los datos del titular"
+    },
+    {
+      "type": "p",
+      "text": "Durante la compra verás un formulario con los datos de contacto del titular: nombre o razón social, dirección, correo y teléfono. Rellénalos con los datos reales de tu negocio; son los que sirven para demostrar que el dominio es tuyo y para avisarte de renovaciones. Si eres autónomo, usa tu nombre y NIF; si eres sociedad, la razón social. Consulta con tu gestor si dudas sobre qué datos corresponden, porque es un tema legal y fiscal que no podemos resolver aquí."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Datos reales y actuales, no los de la agencia.",
+        "Un correo que leas todos los días: ahí llegarán los avisos de caducidad.",
+        "Un teléfono de contacto vigente."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso 5. Elige el periodo y la privacidad"
+    },
+    {
+      "type": "p",
+      "text": "El carrito te preguntará por cuántos años registras el dominio y si quieres servicios adicionales (correo, hosting, protección de datos del titular, etc.). Para empezar, solo necesitas el dominio. Los extras puedes contratarlos después si los necesitas; muchos registradores los marcan por defecto, así que revisa el carrito casilla a casilla antes de pagar. Qué datos del titular se muestran públicamente en el .es lo regula el registro oficial: míralo en dominios.es y en las condiciones de tu registrador, en lugar de fiarte de lo que diga un tutorial."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 6. Paga y guarda el justificante"
+    },
+    {
+      "type": "p",
+      "text": "Cuando termines el pago recibirás un correo de confirmación y verás el dominio en tu panel, normalmente con el estado «activo». Guarda el correo y haz una captura del panel donde se vea el titular y la fecha de caducidad. Si el dominio queda «pendiente», suele faltar verificar el correo del titular: revisa la bandeja de entrada y la carpeta de spam."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 7. Activa la renovación automática"
+    },
+    {
+      "type": "p",
+      "text": "En el panel del dominio busca una opción llamada «renovación automática» (el nombre exacto depende del registrador). Actívala y comprueba que la tarjeta asociada no caduca pronto. Un dominio que caduca puede dejar sin web y sin correo a tu negocio y, según las normas del registro, acabar liberado para que otro lo registre: revisa las condiciones de renovación y los plazos de gracia en dominios.es y en tu registrador."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 8. Conecta tu web y tu correo"
+    },
+    {
+      "type": "p",
+      "text": "Comprar el dominio no crea una web. Tu hosting o la persona que monta la web te pedirá, normalmente, cambiar los DNS (servidores de nombres) o añadir registros en el panel del registrador. Hazlo tú mismo o da acceso temporal, y cambia la contraseña después. Anota quién tocó qué y cuándo. Cuando la web esté en marcha, verifica el dominio en Search Console para medir cómo te encuentra Google."
+    },
+    {
+      "type": "h2",
+      "text": "Errores típicos y cómo arreglarlos"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Dominio a nombre de la agencia o del freelance: pídele por escrito el cambio de titularidad al registrador y que te dé acceso; el proceso exacto depende del registrador.",
+        "Correo de contacto antiguo: entra en el panel y actualízalo hoy; si no, no recibirás los avisos de caducidad.",
+        "No renovar a tiempo: pon un recordatorio en tu calendario dos meses antes de la fecha de caducidad.",
+        "Comprar extras sin querer: revisa el carrito y desmarca lo que no necesites.",
+        "Registrar varias extensiones «por si acaso»: empieza por una (.es) y compra otras solo si hay riesgo claro de confusión.",
+        "Perder la contraseña: usa un gestor de contraseñas y deja una copia en un lugar seguro para tu socio o gestor."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ejemplo local: una peluquería de Valencia"
+    },
+    {
+      "type": "p",
+      "text": "Marta abre una peluquería en Ruzafa. Su sobrino le dice que «ya le registra él» el dominio. Marta, en cambio, compra ella misma peluqueriamarta.es con su correo del negocio, pone su nombre y NIF como titular, activa la renovación automática y, cuando contrata a alguien para la web, le da acceso para tocar los DNS. Dos años después cambia de web y no tiene que pedir permiso a nadie. Es un ejemplo ilustrativo, no un caso real."
+    },
+    {
+      "type": "h2",
+      "text": "Checklist final"
+    },
+    {
+      "type": "checklist",
+      "title": "Antes de dar el dominio por bueno",
+      "items": [
+        "El titular soy yo o mi negocio, con datos reales.",
+        "El correo de contacto es mío y lo leo.",
+        "Tengo usuario y contraseña del registrador guardados.",
+        "La renovación automática está activada y la tarjeta no caduca pronto.",
+        "He leído las condiciones del .es en dominios.es y las de mi registrador.",
+        "He guardado la confirmación y una captura del panel.",
+        "Anoté quién gestiona los DNS y el correo."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Siguiente lección gratuita"
+    },
+    {
+      "type": "p",
+      "text": "Con el dominio comprado, el siguiente paso es que Google conozca tu web: sigue con el tutorial de sitemap e indexación en Search Console. Si prefieres delegarlo, en LevanteHUB también ofrecemos SEO local y gestión de la ficha de Google; todo este contenido es gratuito y no necesitas contratar nada."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Cuánto cuesta un dominio .es?",
+      "a": "Depende del registrador y cambia con el tiempo, y el precio del primer año puede no ser el de la renovación. No damos una cifra: compara la línea de renovación en la ficha del producto antes de pagar."
+    },
+    {
+      "q": "¿Quién debe figurar como titular?",
+      "a": "Tu negocio o tú. Si lo registra una agencia o un freelance con sus datos, el dominio queda bajo su control. Es un consejo práctico nuestro; para dudas legales consulta con tu gestor."
+    },
+    {
+      "q": "¿Qué pasa si no renuevo el dominio?",
+      "a": "Tu web y el correo asociado pueden dejar de funcionar y, pasado el plazo que fije el registro y tu registrador, el dominio puede quedar libre. Revisa las condiciones en dominios.es y en tu registrador y activa la renovación automática."
+    },
+    {
+      "q": "¿Comprar el dominio me da una web?",
+      "a": "No. El dominio es la dirección; necesitas además hosting o un servicio de web y apuntar los DNS hacia él."
+    },
+    {
+      "q": "¿Puedo cambiar de registrador más adelante?",
+      "a": "Normalmente sí, mediante una transferencia; los requisitos y plazos los fija el registro y cada registrador. Compruébalo en dominios.es y en las condiciones del registrador antes de comprar."
+    },
+    {
+      "q": "¿Necesito registrar también el .com?",
+      "a": "No es obligatorio. Para un negocio local en España suele bastar el .es; valora otras extensiones solo si hay riesgo claro de confusión."
+    }
+  ],
+  "related": [
+    "tutorial-sitemap-y-solicitar-indexacion-search-console",
+    "search-console-herramienta-gratuita-para-tu-web",
+    "informe-rendimiento-search-console-consultas-y-paginas",
+    "pagespeed-insights-comprobar-velocidad-web"
+  ]
+}
