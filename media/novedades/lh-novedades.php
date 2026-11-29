@@ -62,8 +62,8 @@ LHJS;
 function lhnov_css() {
     return <<<'LHCSS'
 
-#lhnov{position:fixed;left:16px;bottom:96px;z-index:99990;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#0f172a}
-#lhnov .b{width:min(320px,calc(100vw - 32px));background:#fff;border-radius:16px;box-shadow:0 16px 40px rgba(15,23,42,.28);border-top:4px solid var(--a);padding:12px 14px 12px;transform-origin:bottom left;animation:lhnov-in .35s cubic-bezier(.2,.9,.3,1.2)}
+#lhnov{position:fixed;right:16px;bottom:96px;display:flex;flex-direction:column;align-items:flex-end;z-index:99990;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#0f172a}
+#lhnov .b{width:min(320px,calc(100vw - 32px));background:#fff;border-radius:16px;box-shadow:0 16px 40px rgba(15,23,42,.28);border-top:4px solid var(--a);padding:12px 14px 12px;transform-origin:bottom right;animation:lhnov-in .35s cubic-bezier(.2,.9,.3,1.2)}
 #lhnov .h{display:flex;align-items:center;gap:8px;font-weight:800;font-size:13px;letter-spacing:.02em;text-transform:uppercase;color:var(--a);margin:0 0 6px}
 #lhnov .h span{flex:1}
 #lhnov .x{all:unset;cursor:pointer;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:18px;color:#475569}
@@ -76,7 +76,7 @@ function lhnov_css() {
 #lhnov .bell{all:unset;cursor:pointer;width:46px;height:46px;border-radius:50%;background:var(--a);color:#fff;display:grid;place-items:center;font-size:22px;box-shadow:0 8px 22px rgba(15,23,42,.3);position:relative}
 #lhnov .bell em{position:absolute;top:-2px;right:-2px;min-width:18px;height:18px;border-radius:9px;background:#fff;color:var(--a);font:800 11px/18px system-ui;text-align:center;font-style:normal;box-shadow:0 0 0 2px var(--a)}
 @keyframes lhnov-in{from{opacity:0;transform:translateY(10px) scale(.92)}to{opacity:1;transform:none}}
-@media (max-width:640px){#lhnov{left:12px;bottom:88px}}
+@media (max-width:640px){#lhnov{right:12px;bottom:88px}}
 @media print{#lhnov{display:none}}
 
 LHCSS;
