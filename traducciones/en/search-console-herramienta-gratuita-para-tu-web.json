@@ -1,0 +1,70 @@
+{
+ "slug": "search-console-free-tool",
+ "slug_es": "search-console-herramienta-gratuita-para-tu-web",
+ "es_path": "/radar/search-console-herramienta-gratuita-para-tu-web",
+ "tipo": "recomendacion",
+ "title": "Google Search Console: the Free Tool Every Business With a Website Should Use",
+ "description": "What Google Search Console is, what it shows you and the three things you can check in five minutes to see how Google finds your website and your business.",
+ "date": "2026-11-21",
+ "character": "nuri",
+ "tags": [
+  "Search Console",
+  "measurement",
+  "tools"
+ ],
+ "answer": {
+  "question": "What is Google Search Console and why should you use it?",
+  "text": "Search Console is a free Google service that tells you whether your website can be crawled and indexed and which searches it appears for."
+ },
+ "intro": "Search Console is a free Google service that helps you monitor and fix how your website appears in Google Search. It is not required to show up in the results, but without it you are working blind.",
+ "body": [
+  {
+   "type": "p",
+   "text": "Search Console is a free Google service that helps you monitor and fix how your website appears in Google Search. It is not required to show up in the results, but without it you are working blind."
+  },
+  {
+   "type": "p",
+   "text": "With it you can check that Google finds and crawls your website, fix indexing problems and ask for new or updated content to be indexed, see how often your site appears, for which queries and how many times people click, and receive alerts about technical or security problems."
+  },
+  {
+   "type": "p",
+   "text": "Three things to look at in five minutes: first, the queries you already appear for (sometimes they are a surprise: they can differ from the ones you imagined); second, the pages that get impressions but almost no clicks, because a better title or description may help there; and third, the indexing alerts, in case an important page is not getting into Google."
+  },
+  {
+   "type": "p",
+   "text": "A new business will see few numbers at first: lots of impressions with zero clicks and low positions is normal in the first weeks. What matters is the trend, not a single day's figure."
+  },
+  {
+   "type": "p",
+   "text": "Why we recommend it: it comes from Google, it is free and it shows real data about your website, not estimates. At LevanteHUB we use it every week to decide what content to publish."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Check the queries you already appear for.",
+    "Look for pages with impressions but almost no clicks.",
+    "Review the indexing alerts."
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is Search Console free?",
+   "a": "Yes. It is a free Google service for monitoring and fixing how your website appears in Google Search."
+  },
+  {
+   "q": "Do I need it to appear on Google?",
+   "a": "No, it is not required to show up in the results, but without it you cannot see how Google finds your website."
+  },
+  {
+   "q": "Why do I see impressions but no clicks?",
+   "a": "It is normal for a new business in the first weeks. What matters is the trend over time, not the number on a single day."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Search Console Help (Google)",
+   "url": "https://support.google.com/webmasters/answer/9128668?hl=en"
+  }
+ ]
+}

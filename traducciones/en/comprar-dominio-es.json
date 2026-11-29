@@ -1,0 +1,223 @@
+{
+ "slug": "buy-es-domain",
+ "slug_es": "comprar-dominio-es",
+ "es_path": "/servicios-web/guias/comprar-dominio-es",
+ "tipo": "tutorial",
+ "title": "How to Buy a .es Domain for Your Business: Step-by-Step Tutorial",
+ "description": "How to buy a .es domain step by step: choose a name, register it in your business's name, turn on auto-renewal and avoid the mistakes that cost the most.",
+ "date": "2026-11-29",
+ "character": "nuri",
+ "tags": [
+  "tutorial",
+  "buy .es domain",
+  "domain name",
+  "registrar",
+  "domain owner",
+  "local business website",
+  "Valencia"
+ ],
+ "answer": {
+  "question": "How do you buy a .es domain?",
+  "text": "You choose the name, check it is free at a registrar, register it with YOUR business's details as the owner, pay for the period you prefer and turn on auto-renewal. What costs the most money and trouble is not the price: it is the domain ending up in someone else's name or expiring without you noticing."
+ },
+ "intro": "Buying a .es domain seems simple until you find out it is registered in someone else's name or that it expired without warning. This free tutorial walks you through it step by step, with what you will see on each screen and the typical mistakes of local businesses in Valencia. We do not treat the official .es conditions (who can register it, deadlines, renewal) as settled: we point you to where to confirm them at dominios.es.",
+ "body": [
+  {
+   "type": "answer",
+   "question": "How do you buy a .es domain?",
+   "text": "You choose the name, check it is free at a registrar, register it with YOUR business's details as the owner, pay for the period you prefer and turn on auto-renewal. What costs the most money and trouble is not the price: it is the domain ending up in someone else's name or expiring without you noticing."
+  },
+  {
+   "type": "h2",
+   "text": "What you will get from this tutorial"
+  },
+  {
+   "type": "p",
+   "text": "You will register your business's domain (for example, yourhairsalon.es) so that it is really yours, without depending on whoever builds your website. We explain what each piece is (registrar, owner, DNS), what you will see on screen in a typical purchase process and the mistakes that come up most often at local businesses in Valencia. A note on transparency: the specific conditions of .es (who can register it, deadlines, renewal rules) are set by the official registry; we do not treat them as settled here and we point you to where to confirm them at the official source (dominios.es). Everything else is general steps and our own judgement, marked as such."
+  },
+  {
+   "type": "h2",
+   "text": "Before you start: three words you need to understand"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Registrar: the company where you buy and manage the domain (hosting providers, domain shops, etc.). Several offer .es; conditions and prices vary from one to another.",
+    "Owner (registrant): the person or company in whose name the domain is registered. They are the one who really controls it.",
+    "DNS: the settings that tell the internet which server your domain points to (website, email). They are what gets changed when someone builds your website."
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "What almost nobody checks",
+   "text": "The domain is yours if YOU are the owner and you have access to the registrar's control panel. If the agency or freelancer registers it with their own details \"to go faster\", the day you fall out the domain is theirs. Our advice: owner = your business or you, and a contact email of your own that you actually read."
+  },
+  {
+   "type": "h2",
+   "text": "Step 1. Choose the name"
+  },
+  {
+   "type": "p",
+   "text": "A good domain can be read out over the phone without spelling it. Practical rules (our own judgement, not registry rules): short, no hyphens or numbers if possible, easy to type without accents and recognisable. For a local business the business name usually works; add the city only if the name is generic (for example, clinicadentalvalencia.es versus sonrisaluz.es)."
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Write down 3-5 options based on your business name on a piece of paper.",
+    "Read them aloud to someone: do they type them correctly the first time?",
+    "Rule out any that could be confused with another business or a well-known brand: it can bring you problems, and nobody guarantees it will be yours if there is a registered trademark.",
+    "Ask yourself whether the name will still work if your services change."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Step 2. Check whether it is free"
+  },
+  {
+   "type": "p",
+   "text": "Go to a registrar's website and search for the name in the domain search box on its home page. You will see a list with the .es extension and others (.com, .eu...) marked \"available\" or \"unavailable\". If the .es is taken, do not buy a similar one \"blindly\": first check whether the taken domain is an active website of another business with a similar name, because your customers could get confused."
+  },
+  {
+   "type": "tip",
+   "title": "Compare before you pay",
+   "text": "The same .es can cost different amounts at each registrar, and the first-year price is sometimes not the renewal price. Before paying, look on the product page for the line that shows the renewal price. We give no figures here because they change."
+  },
+  {
+   "type": "h2",
+   "text": "Step 3. Choose a registrar and create your account"
+  },
+  {
+   "type": "p",
+   "text": "Create the account with a business email you will still have access to in the future (not the agency's, and not a personal one you are going to abandon). Keep the password in a password manager and turn on two-step verification if the registrar offers it. This account is the key to your domain."
+  },
+  {
+   "type": "h2",
+   "text": "Step 4. Fill in the owner's details"
+  },
+  {
+   "type": "p",
+   "text": "During the purchase you will see a form with the owner's contact details: name or company name, address, email and phone. Fill them in with your business's real details; they are used to show that the domain is yours and to warn you about renewals. If you are self-employed, use your name and tax ID (NIF); if you are a company, the registered company name. Check with your accountant if you are unsure which details apply, because it is a legal and tax matter we cannot settle here."
+  },
+  {
+   "type": "list",
+   "items": [
+    "Real, current details, not the agency's.",
+    "An email you read every day: that is where the expiry notices will arrive.",
+    "A valid contact phone number."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Step 5. Choose the period and privacy"
+  },
+  {
+   "type": "p",
+   "text": "The basket will ask how many years you want to register the domain for and whether you want additional services (email, hosting, protection of the owner's data, etc.). To start with, you only need the domain. You can add the extras later if you need them; many registrars tick them by default, so go through the basket box by box before paying. Which owner details are shown publicly for .es is regulated by the official registry: check it at dominios.es and in your registrar's conditions rather than trusting what a tutorial says."
+  },
+  {
+   "type": "h2",
+   "text": "Step 6. Pay and keep the receipt"
+  },
+  {
+   "type": "p",
+   "text": "When the payment is done you will receive a confirmation email and see the domain in your panel, normally with the status \"active\". Keep the email and take a screenshot of the panel showing the owner and the expiry date. If the domain stays \"pending\", the owner's email usually still needs to be verified: check your inbox and the spam folder."
+  },
+  {
+   "type": "h2",
+   "text": "Step 7. Turn on auto-renewal"
+  },
+  {
+   "type": "p",
+   "text": "In the domain's panel look for an option called \"auto-renewal\" (the exact name depends on the registrar). Turn it on and check that the card linked to it does not expire soon. An expired domain can leave your business without a website and without email and, under the registry's rules, end up released for someone else to register: check the renewal conditions and grace periods at dominios.es and with your registrar."
+  },
+  {
+   "type": "h2",
+   "text": "Step 8. Connect your website and your email"
+  },
+  {
+   "type": "p",
+   "text": "Buying the domain does not create a website. Your hosting provider or the person building your website will normally ask you to change the DNS (name servers) or add records in the registrar's panel. Do it yourself or give temporary access, and change the password afterwards. Write down who changed what and when. Once the website is up, verify the domain in Search Console to measure how Google finds you."
+  },
+  {
+   "type": "h2",
+   "text": "Typical mistakes and how to fix them"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Domain in the name of the agency or freelancer: ask the registrar in writing for a change of ownership and for access to be given to you; the exact process depends on the registrar.",
+    "Old contact email: log in to the panel and update it today; otherwise you will not receive the expiry notices.",
+    "Not renewing on time: put a reminder in your calendar two months before the expiry date.",
+    "Buying extras by accident: check the basket and untick whatever you do not need.",
+    "Registering several extensions \"just in case\": start with one (.es) and buy others only if there is a clear risk of confusion.",
+    "Losing the password: use a password manager and leave a copy somewhere safe for your partner or accountant."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Local example: a hair salon in Valencia"
+  },
+  {
+   "type": "p",
+   "text": "Marta opens a hair salon in Ruzafa. Her nephew tells her he will \"register the domain for her\". Marta, instead, buys peluqueriamarta.es herself with her business email, puts her own name and tax ID as owner, turns on auto-renewal and, when she hires someone for the website, gives them access to edit the DNS. Two years later she changes website and does not have to ask anyone's permission. This is an illustrative example, not a real case."
+  },
+  {
+   "type": "h2",
+   "text": "Final checklist"
+  },
+  {
+   "type": "checklist",
+   "title": "Before you consider the domain done",
+   "items": [
+    "The owner is me or my business, with real details.",
+    "The contact email is mine and I read it.",
+    "I have the registrar's username and password saved.",
+    "Auto-renewal is on and the card does not expire soon.",
+    "I have read the .es conditions at dominios.es and those of my registrar.",
+    "I have saved the confirmation and a screenshot of the panel.",
+    "I have noted who manages the DNS and the email."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Next free lesson"
+  },
+  {
+   "type": "p",
+   "text": "With the domain bought, the next step is getting Google to know your website: continue with the tutorial on sitemaps and indexing in Search Console. If you would rather hand it over, LevanteHUB also offers local SEO and Google profile management; all this content is free and you do not need to hire anything."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much does a .es domain cost?",
+   "a": "It depends on the registrar and changes over time, and the first-year price may not be the renewal price. We give no figure: compare the renewal line on the product page before paying."
+  },
+  {
+   "q": "Who should be listed as the owner?",
+   "a": "Your business or you. If an agency or freelancer registers it with their own details, the domain ends up under their control. This is our practical advice; for legal questions, check with your accountant."
+  },
+  {
+   "q": "What happens if I do not renew the domain?",
+   "a": "Your website and the email linked to it can stop working and, after the period set by the registry and your registrar, the domain can become free. Check the conditions at dominios.es and with your registrar and turn on auto-renewal."
+  },
+  {
+   "q": "Does buying the domain give me a website?",
+   "a": "No. The domain is the address; you also need hosting or a website service and to point the DNS to it."
+  },
+  {
+   "q": "Can I change registrar later?",
+   "a": "Normally yes, through a transfer; the requirements and deadlines are set by the registry and by each registrar. Check at dominios.es and in the registrar's conditions before buying."
+  },
+  {
+   "q": "Do I also need to register the .com?",
+   "a": "It is not compulsory. For a local business in Spain the .es is usually enough; consider other extensions only if there is a clear risk of confusion."
+  }
+ ],
+ "sources": [
+  {
+   "name": "dominios.es (Red.es)",
+   "url": "https://www.dominios.es/"
+  }
+ ]
+}
