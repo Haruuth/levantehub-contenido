@@ -230,7 +230,7 @@ PAGE_CSS = r"""
 .alua-fiestas.xmas>.wp-block-group+.wp-block-group{margin-top:28px!important}
 .alua-fiestas.xmas .nav-hero{background:linear-gradient(135deg,rgba(18,72,44,.82),rgba(10,40,26,.82))!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16);box-shadow:0 20px 50px rgba(0,0,0,.4)}
 .alua-fiestas.xmas .nav-menu{box-shadow:0 24px 60px rgba(0,0,0,.45);position:relative}
-.alua-fiestas.xmas .nav-menu::before{content:"🎄";position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:40px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
+.alua-fiestas.xmas .nav-menu::before{content:"\\1F384";position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:40px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
 .alua-fiestas.xmas .nav-order{background:rgba(255,255,255,.08)!important;border-color:rgba(255,211,110,.55)!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:18px;color:#f6f2ec}
 .alua-fiestas.xmas .nav-order h2,.alua-fiestas.xmas .nav-order h3{color:#ffd36e!important}
 .alua-fiestas.xmas .nav-order p,.alua-fiestas.xmas .nav-order li,.alua-fiestas.xmas .nav-order strong{color:#f6f2ec!important}
