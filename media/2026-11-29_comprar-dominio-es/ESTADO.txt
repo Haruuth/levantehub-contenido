@@ -1,0 +1,5 @@
+29-nov-2026 · comprar-dominio-es
+Reel: hecho (50 s, voz Lumen/Ernesto, audio -13,8 dB). Short: hecho (18,5 s, -13,6 dB). Carrusel 7 + 3 stories: hechos. Portada: hecha (fotograma del gancho a 1,6 s).
+Aviso: el generador marca el botón final del reel y el gancho como «fuera de zona segura» (AVISO normal en el motor); revisados los fotogramas y se leen bien.
+No hecho: la subida a mano a Instagram/YouTube y las historias destacadas (las hace el dueño/Leo).
+Voz: 16 frases, 1.209 caracteres de ElevenLabs.
