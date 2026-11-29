@@ -232,6 +232,35 @@
       ],
       "investigacion": "investigacion/demanda/2026-11-28.md",
       "hecho": "2026-11-29"
+    },
+    {
+      "fecha_objetivo": "2026-11-30",
+      "tipo": "guia",
+      "department": "academia",
+      "slug": "seo-gratis",
+      "area": "SEO",
+      "keyword_principal": "posicionamiento en google gratis",
+      "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
+      "huecos_a_cubrir": [
+        "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
+        "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
+        "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
+        "ejemplo local: peluquería, clínica o taller de Valencia",
+        "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
+        "enlaces a las piezas de Search Console, PageSpeed y ficha"
+      ],
+      "fuentes": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://support.google.com/webmasters/answer/9128668?hl=es"
+      ],
+      "enlaces_previstos": [
+        "guias/search-console-herramienta-gratuita-para-tu-web",
+        "guias/pagespeed-insights-comprobar-velocidad-web",
+        "guias/verificar-ficha-google",
+        "guias/comprar-dominio-es"
+      ],
+      "investigacion": "investigacion/keywords/2026-11-29.md"
     }
   ]
 }
