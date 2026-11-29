@@ -17,6 +17,7 @@
 .xmas-h .xw::before{content:"";position:absolute;left:-.04em;right:-.04em;top:.165em;height:.09em;border-radius:.12em .12em .04em .04em;background:linear-gradient(#fff,#eef3ff);box-shadow:0 .03em .04em rgba(0,0,0,.25);pointer-events:none}
 .xmas-h .xw::after{content:"";position:absolute;left:22%;width:.07em;height:.1em;top:.24em;border-radius:0 0 .1em .1em;background:#fff;box-shadow:.45em .01em 0 -.01em #fff,.9em -.01em 0 0 #fff;pointer-events:none}
 .xmas-h .acc,.xmas-h .acc .xw{color:var(--a)}
+.xmas-h .xw::before,.xmas-h .xw::after{display:none}.xmas-h .xw{background:linear-gradient(180deg,#fff 0,#fff .38em,var(--wc,#ffd36e) .44em);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 10px rgba(0,0,0,.45))}.xmas-h .acc .xw{--wc:var(--a);color:transparent}.xmas-h{text-shadow:none}
 .xmas-lead{max-width:62ch;font-size:clamp(1rem,1.5vw,1.18rem);line-height:1.6;opacity:.95}
 .xmas-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:28px}
 .xmas-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:20px 22px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
@@ -41,7 +42,7 @@
 @media (prefers-reduced-motion:reduce){.xmas .xb,.xmas .xs,.xmas-stars i,.xmas-cta{animation:none}}
 @media (max-width:640px){.xmas-garland{height:30px}.xmas{border-radius:0}.xmas-moon{width:46px;height:46px;top:14px;right:14px}.xmas-sleigh{width:72vw;top:1%}.xmas-in{padding-top:64px}}
 @media (prefers-reduced-motion:reduce){.xmas-sleigh,.xmas-sleigh .xr{animation:none;left:8%}}
-.xmas-h .xw::before,.xmas-h .xw::after{display:none}.xmas-h .xw{background:linear-gradient(180deg,#fff 0,#fff .38em,var(--wc,#ffd36e) .44em);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 10px rgba(0,0,0,.45))}.xmas-h .acc .xw{--wc:#0085FF}.xmas-h{text-shadow:none}.xmas{background:radial-gradient(120% 90% at 70% 0%,#1b3566 0%,#0F1A2F 50%,#070c18 100%)}.xmas-list li{margin:.25em 0}</style>
+.xmas{background:radial-gradient(120% 90% at 70% 0%,#1b3566 0%,#0F1A2F 50%,#070c18 100%)}.xmas-list li{margin:.25em 0}</style>
 <section class="xmas" style="--a:#0085FF">
 <div class="xmas-sky" aria-hidden="true">
   <svg width="0" height="0" style="position:absolute"><defs>
