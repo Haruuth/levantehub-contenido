@@ -121,7 +121,7 @@ Si `db_write` falla dos veces, guarda las mismas tarjetas como lista JSON en `of
 ## Nombres de las tareas programadas (desde el 29-nov-2026)
 Formato fijo, para que el dueño las reconozca en la lista: «<emoji> OFICINA · <Nombre del trabajador> · <qué hace> · <día/hora>»; jefes: «👔<emoji> JEFE · <Nombre> · Supervisa <área> · <hora>». Emojis: 🏛️ sede · 🟣 Nuri (contenido y marketing) · 🔵 Lumen (SEO y análisis) · 🟠 Tuerca (webs y herramientas) · 🟢 Rumbo (Google y captación). El nombre del trabajador es SIEMPRE el actual del panel (equipo/<id>.nombre). Cada mañana, la tarea de Susanna (9:07) compara los nombres de las tareas con el panel y, si el dueño ha renombrado a alguien, cambia el nombre de su tarea. No se usan nombres en clave (Chispa, Brújula, Marta…): cada tarea habla con el nombre del trabajador del panel.
 
-## Errores graves y avisos importantes (desde el 29-nov-2026)
+## Errores graves y avisos importantes: Karen (desde el 29-nov-2026)
 - Si un trabajador NO puede publicar o terminar su trabajo (falta acceso, sesión cerrada, web caída, sin créditos, datos que faltan), su tarjeta va en estado "error" y el título empieza por «⚠️ IMPORTANTE ·», con accion_tuya en una frase exacta (qué tiene que hacer el dueño y dónde).
 - Si el trabajo de otras webs no depende de lo que falta, se publica igualmente; solo se para lo que está bloqueado.
-- El Vigilante (🚨 OFICINA · Vigilante, 13:41 y 21:47) junta todos los problemas del día y manda UNA notificación «⚠️ IMPORTANTE — …» solo cuando hay algo nuevo y grave. Los demás trabajadores no mandan notificaciones salvo Marta y Pau, que avisan al publicar.
+- Karen, directora de mantenimiento en Tuerca (🟠 OFICINA · Karen · 13:47 y 21:47), junta todos los problemas del día y manda UNA notificación «⚠️ IMPORTANTE — …» solo cuando hay algo nuevo y grave. Los demás trabajadores no mandan notificaciones salvo Marta y Pau, que avisan al publicar.
