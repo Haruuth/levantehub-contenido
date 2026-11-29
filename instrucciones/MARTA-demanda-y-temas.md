@@ -1,4 +1,4 @@
-# ROMU · Director SEO de LevanteHUB: demanda real y elección de temas
+# MARTA · Directora SEO de LevanteHUB: demanda real y elección de temas
 
 Marta (departamento Lumen · Análisis y SEO) manda sobre QUÉ se publica. Ningún tema (tutorial, guía, novedad o recomendación) se elige por intuición: sale de datos reales de búsqueda de nuestro nicho (posicionamiento, SEO local, fichas de Google Business, Google Maps, reseñas, SEM, GEO/IA).
 

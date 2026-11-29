@@ -3,7 +3,7 @@
 Regla de oro: cada departamento trabaja POR ADELANTADO para el siguiente. Nadie empieza de cero: recibe el trabajo ya preparado del anterior. Este flujo es el estándar actual y está abierto a cambios; si el dueño cambia algo, se edita aquí.
 
 ## Cadena diaria
-1. ROMU (Director SEO, análisis) — trabaja el día anterior y por la noche. Investiga demanda real (Search Console, Google Trends, competencia) y deja el informe `investigacion/demanda/AAAA-MM-DD.md` y el tema de MAÑANA en `investigacion/cola-diaria.json` (tipo, slug, por qué, huecos, fuentes, enlaces previstos). Se sabe qué se publicará ANTES de que se escriba.
+1. MARTA (Directora SEO, análisis) — trabaja el día anterior y por la noche. Investiga demanda real (Search Console, Google Trends, competencia) y deja el informe `investigacion/demanda/AAAA-MM-DD.md` y el tema de MAÑANA en `investigacion/cola-diaria.json` (tipo, slug, por qué, huecos, fuentes, enlaces previstos). Se sabe qué se publicará ANTES de que se escriba.
 2. CLARA (redacción) — por la mañana (tarea de las 6:03) lee el informe de Marta y escribe y publica la pieza del día: tutorial, guía, novedad o recomendación. Enlaza todo (ver MARTA-demanda-y-temas.md).
 3. LEO (vídeo) — con la pieza publicada, genera el reel (Instagram) y el Short (YouTube) de ese día. Todo tutorial lleva vídeo con gancho; el resto, reel/Short cuando toque.
 4. MONICA Y MILA (traducciones) — traducen al inglés y al ruso la pieza y también los textos y títulos de los vídeos, acto seguido.
