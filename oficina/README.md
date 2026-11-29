@@ -42,7 +42,7 @@ Cada jefe revisa a diario que su departamento no tenga fallos y, si algo no se h
 | Nuri | Contenido y Marketing (clara, monica-y-mila, dr-joan, leo, sara) | 9:23 y 16:23 | «Nuri · Supervisión de Contenido y Marketing» |
 | Rumbo | Google Business y Captación (lucia, elena, raul) | 12:23 | «Rumbo · Supervisión de Google Business y Captación» |
 | Tuerca | Webs, SEO técnico y Herramientas (nico, jordi, pau) + salud de las 5 webs | 11:53 | «Tuerca · Supervisión de Webs y Herramientas» |
-| Lumen | SEO, Análisis y Oportunidades (marta, alex, bea) | 21:13 | «Lumen · Supervisión de SEO, Análisis y Oportunidades» |
+| Lumen | SEO, Análisis y Oportunidades (romu, alex, bea) | 21:13 | «Lumen · Supervisión de SEO, Análisis y Oportunidades» |
 
 ## Reglas de toda la oficina
 
