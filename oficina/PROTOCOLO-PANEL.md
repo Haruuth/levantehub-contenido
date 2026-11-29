@@ -117,3 +117,6 @@ Su respuesta queda en la colección `revisiones/<id de la tarjeta>` (`{"estado":
 ## Si el panel no responde
 
 Si `db_write` falla dos veces, guarda las mismas tarjetas como lista JSON en `oficina/estado/<AAAA-MM-DD>/<depto>.json` de este repo (commit y push). Dirección las sube al panel a las 9:07.
+
+## Nombres de las tareas programadas (desde el 29-nov-2026)
+Formato fijo, para que el dueño las reconozca en la lista: «<emoji> OFICINA · <Nombre del trabajador> · <qué hace> · <día/hora>»; jefes: «👔<emoji> JEFE · <Nombre> · Supervisa <área> · <hora>». Emojis: 🏛️ sede · 🟣 Nuri (contenido y marketing) · 🔵 Lumen (SEO y análisis) · 🟠 Tuerca (webs y herramientas) · 🟢 Rumbo (Google y captación). El nombre del trabajador es SIEMPRE el actual del panel (equipo/<id>.nombre). Cada mañana, la tarea de Susanna (9:07) compara los nombres de las tareas con el panel y, si el dueño ha renombrado a alguien, cambia el nombre de su tarea. No se usan nombres en clave (Chispa, Brújula, Romu…): cada tarea habla con el nombre del trabajador del panel.
