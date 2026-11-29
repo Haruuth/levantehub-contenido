@@ -30,73 +30,63 @@
  ],
  "linea": [
   {
-   "hora": "06:05",
-   "tarea": "Tutorial publicado: Verificar tu ficha de Google",
+   "hora": "06:10",
+   "tarea": "Tutorial publicado: cómo comprar un dominio .es",
    "dept": "web",
    "estado": "hecho",
-   "nota": "Slug verificar-ficha-google. Sin rutas de menú: la ayuda oficial de Google sigue bloqueada para las herramientas y no se inventó nada."
-  },
-  {
-   "hora": "06:12",
-   "tarea": "Traducciones EN y RU",
-   "dept": "web",
-   "estado": "hecho",
-   "nota": "Solo la pieza de hoy; siguen pendientes 5 antiguas por idioma."
+   "nota": "Slug comprar-dominio-es. Fuentes oficiales del .es no legibles: texto prudente."
   },
   {
    "hora": "06:25",
+   "tarea": "Traducciones EN y RU (hoy + 3 atrasadas)",
+   "dept": "web",
+   "estado": "hecho",
+   "nota": "6 archivos subidos y abiertos en la web."
+  },
+  {
+   "hora": "06:55",
    "tarea": "Reel y Short con voz de Lumen",
    "dept": "marketing",
    "estado": "hecho",
-   "nota": "Reel 54 s (audio -13,7 dB) y Short 23 s (-13,0 dB). El Short reutiliza voces del reel por falta de créditos."
+   "nota": "Reel 50 s, Short 18 s; portada incluida."
   },
   {
-   "hora": "06:20",
+   "hora": "06:55",
    "tarea": "Carrusel de 7 y 3 stories",
    "dept": "marketing",
    "estado": "hecho",
-   "nota": "Imágenes en media/2026-11-27_verificar-ficha-google."
+   "nota": "En la carpeta del día de GitHub."
   },
   {
-   "hora": "06:15",
+   "hora": "07:00",
    "tarea": "Investigación del tema de mañana",
    "dept": "web",
    "estado": "hecho",
-   "nota": "Mañana: plantillas para reseñas negativas (≈45 impresiones, 15 consultas)."
+   "nota": "Mañana: guía «SEO gratis» (~10 impresiones)."
   },
   {
-   "hora": "06:30",
+   "hora": "07:10",
    "tarea": "Revisión de calidad (Susi)",
    "dept": "calidad",
    "estado": "hecho",
    "nota": "Ver Problemas."
+  },
+  {
+   "hora": "13:00",
+   "tarea": "Subir reel a Instagram (a mano)",
+   "dept": "marketing",
+   "estado": "manual",
+   "nota": ""
+  },
+  {
+   "hora": "13:30",
+   "tarea": "Subir Short a YouTube (a mano)",
+   "dept": "marketing",
+   "estado": "manual",
+   "nota": ""
   }
  ],
  "proximas": [
-  {
-   "dept": "Calidad",
-   "tarea": "Nuri · Supervisión de Contenido y Marketing",
-   "cuando": "Hoy 09:23",
-   "fin": "≈ 09:30"
-  },
-  {
-   "dept": "Web",
-   "tarea": "Oficina · Dirección (resumen)",
-   "cuando": "Hoy 09:07",
-   "fin": "≈ 09:30"
-  },
-  {
-   "dept": "Marketing",
-   "tarea": "Lucía · Novedades en fichas de Google",
-   "cuando": "Hoy 10:37",
-   "fin": "≈ 11:00"
-  },
-  {
-   "dept": "Calidad",
-   "tarea": "Tuerca · Supervisión de webs",
-   "cuando": "Hoy 11:53",
-   "fin": "≈ 12:00"
-  },
   {
    "dept": "Marketing",
    "tarea": "Subir reel a Instagram (a mano)",
@@ -110,16 +100,16 @@
    "fin": "—"
   },
   {
-   "dept": "Marketing",
-   "tarea": "Leo · Reel de herramienta en Instagram",
-   "cuando": "Hoy 19:03",
-   "fin": "≈ 19:15"
+   "dept": "Web",
+   "tarea": "Pedir indexación en Search Console",
+   "cuando": "Hoy",
+   "fin": "—"
   },
   {
    "dept": "Web",
-   "tarea": "Romu · Demanda y temas",
-   "cuando": "Hoy 19:47",
-   "fin": "≈ 20:15"
+   "tarea": "Curso gratis semanal (lunes)",
+   "cuando": "Mañana 04:37",
+   "fin": "≈ 05:30"
   },
   {
    "dept": "Web",
@@ -181,12 +171,12 @@
    "kpis": []
   },
   "calidad": {
-   "resumen": "Páginas clave ES/EN/RU en 200; pieza de hoy en ES, EN y RU con su título; ES con index,follow, canonical, Article y FAQPage. Vídeos con audio.",
+   "resumen": "Páginas clave ES/EN/RU en 200; pieza de hoy y 6 traducciones abren con su título; index,follow, canonical, Article y FAQPage en ES. Vídeos con audio (-13,8 y -13,6 dB). hreflang ES a corregir en la próxima compilación.",
    "mejoras": [],
    "kpis": [
     {
      "nombre": "Páginas clave",
-     "valor": "10 de 10 en 200"
+     "valor": "12 de 12 en 200"
     }
    ]
   }
@@ -319,6 +309,12 @@
      "hora": "06:20",
      "titulo": "Supervisión y panel del 28-nov",
      "nota": "Páginas clave en 200; EN/RU compilando"
+    },
+    {
+     "estado": "hecho",
+     "hora": "07:10",
+     "titulo": "Supervisión y panel del 29-nov",
+     "nota": "Páginas clave en 200; traducciones abiertas"
     }
    ],
    "habito_diario": "Cada mañana tras la publicación: revisa enlaces, botones, traducciones y vídeos, y actualiza este panel."
@@ -331,6 +327,25 @@
    "que_hace": "Mide la web y la ficha de cada negocio, vigila el Radar de novedades y es la cara de los vídeos esta semana (23-29 nov).",
    "horario": "Investigación del tema de mañana: cada día ≈ 07:00",
    "trabajos": [
+    {
+     "estado": "hecho",
+     "hora": "06:55",
+     "titulo": "Reel y Short: comprar un dominio .es",
+     "enlaces": [
+      {
+       "t": "Reel",
+       "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-29_comprar-dominio-es/reel-short.mp4"
+      },
+      {
+       "t": "Short",
+       "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-29_comprar-dominio-es/short-youtube.mp4"
+      },
+      {
+       "t": "Textos",
+       "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-11-29_comprar-dominio-es/LEEME-DEL-DIA.md"
+      }
+     ]
+    },
     {
      "estado": "hecho",
      "hora": "27-nov 06:25",
