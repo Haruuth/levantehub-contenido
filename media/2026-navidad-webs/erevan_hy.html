@@ -1,5 +1,7 @@
 <style>
-.xmas{--a:#e1151b;--ink:#f6f2ec;position:relative;overflow:hidden;border-radius:22px;color:var(--ink);background:radial-gradient(120% 90% at 70% 0%,#24305a 0%,#0e1430 45%,#070a18 100%);isolation:isolate;font-family:inherit;margin:0 auto;max-width:1180px}
+.xmas{--a:#e1151b;--ink:#f6f2ec;position:relative;overflow:hidden;border-radius:0;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);color:var(--ink);background:radial-gradient(120% 90% at 70% 0%,#24305a 0%,#0e1430 45%,#070a18 100%);isolation:isolate;font-family:inherit}
+html,body{overflow-x:clip}
+.xmas-in{max-width:1240px;margin:0 auto}
 .xmas *{box-sizing:border-box}
 .xmas-sky{position:absolute;inset:0;z-index:0;pointer-events:none}
 .xmas-moon{position:absolute;top:8%;right:9%;width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffbe8,#f2e6b8 60%,#d8c98f);box-shadow:0 0 60px 18px rgba(255,244,200,.25)}
