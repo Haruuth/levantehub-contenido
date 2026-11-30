@@ -124,4 +124,4 @@ Formato fijo, para que el dueño las reconozca en la lista: «<emoji> OFICINA ·
 ## Errores graves y avisos importantes: Karen (desde el 29-nov-2026)
 - Si un trabajador NO puede publicar o terminar su trabajo (falta acceso, sesión cerrada, web caída, sin créditos, datos que faltan), su tarjeta va en estado "error" y el título empieza por «⚠️ IMPORTANTE ·», con accion_tuya en una frase exacta (qué tiene que hacer el dueño y dónde).
 - Si el trabajo de otras webs no depende de lo que falta, se publica igualmente; solo se para lo que está bloqueado.
-- Karen, directora de mantenimiento en Tuerca (🟠 OFICINA · Karen · 13:47 y 21:47), junta todos los problemas del día y manda UNA notificación «⚠️ IMPORTANTE — …» solo cuando hay algo nuevo y grave. Los demás trabajadores no mandan notificaciones salvo Marta y Pau, que avisan al publicar.
+- Karen, director de mantenimiento en Tuerca (🟠 OFICINA · Karen · 13:47 y 21:47), junta todos los problemas del día y manda UNA notificación «⚠️ IMPORTANTE — …» solo cuando hay algo nuevo y grave. Los demás trabajadores no mandan notificaciones salvo Marta y Pau, que avisan al publicar.
