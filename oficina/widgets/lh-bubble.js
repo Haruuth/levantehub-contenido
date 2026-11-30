@@ -1,4 +1,5 @@
 /* LevanteHUB · burbuja saltarina reutilizable. Sin dependencias.
+   NÚMERO: siempre el WhatsApp de LevanteHUB (34661299230), nunca el del cliente.
    Uso: <script>window.LHBubble={urls:{hy:"…",ru:"…",en:"…",es:"…"},wa:"37441620002"}</script>
         <script src="https://levantehub.es/widgets/lh-bubble.js" defer></script>
    Idioma: se toma de <html lang>. Al cerrar el mensaje el botón queda fijo, sin saltar. */
