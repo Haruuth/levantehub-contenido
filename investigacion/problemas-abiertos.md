@@ -17,3 +17,4 @@
 - Ayuda oficial de Google (inspección de URL, FAQ de rastreo) no legible desde la nube (curl 403 del proxy; WebFetch PROVENANCE_REQUIRED). El tutorial «comprobar-indexacion-web» usa solo pasos ya verificados en el tutorial de sitemap (22-nov) y lo dice. Revisar contra support.google.com/webmasters/answer/9012289.
 - hreflang (alternate) sin aparecer en el HTML de la pieza de hoy en ES, EN y RU (levantehub-web). Persiste desde el 27-nov.
 - Herramientas db_write/upload_asset de la Oficina no disponibles en la tarea de las 6:03: tarjetas en oficina/estado/2026-11-30/pendientes.json.
+- Panel: el script de panel.html quedaba roto al insertar los datos (el marcador aparecía dos veces). Arreglado el 30-nov: ahora usa /*"+"DATOS*/. Si el panel salió en blanco el 29-nov, era por esto.
