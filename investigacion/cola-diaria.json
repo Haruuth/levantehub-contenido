@@ -180,58 +180,6 @@
    "hecho": "2026-11-28"
   },
   {
-   "fecha_objetivo": "2026-12-02",
-   "tipo": "novedad",
-   "department": "radar",
-   "slug": "google-business-profile-controla-enlaces-de-reserva",
-   "area": "SEO",
-   "keyword_principal": "google business profile reservas citas enlaces",
-   "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
-   "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
-   "huecos_a_cubrir": [
-    "distinguir lo que dice Google de consejo nuestro",
-    "no prometer disponibilidad en España",
-    "qué revisar: socios de reserva activos, enlaces correctos",
-    "ejemplo local: peluquería, clínica, restaurante"
-   ],
-   "fuentes": [
-    "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
-   ],
-   "investigacion": "investigacion/demanda/2026-11-25.md",
-   "condicion": "Aplazada el 26-nov: una sola fuente (SER 23-nov). Publicar como novedad solo si otro medio o la ayuda oficial de Google lo confirma; si no, descartar."
-  },
-  {
-   "tipo": "guia",
-   "department": "academia",
-   "slug": "seo-gratis",
-   "area": "SEO",
-   "keyword_principal": "posicionamiento en google gratis",
-   "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
-   "huecos_a_cubrir": [
-    "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
-    "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
-    "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
-    "ejemplo local: peluquería, clínica o taller de Valencia",
-    "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
-    "enlaces a las piezas de Search Console, PageSpeed y ficha"
-   ],
-   "fuentes": [
-    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
-    "https://support.google.com/webmasters/answer/9128668?hl=es"
-   ],
-   "enlaces_previstos": [
-    "guias/search-console-herramienta-gratuita-para-tu-web",
-    "guias/pagespeed-insights-comprobar-velocidad-web",
-    "guias/verificar-ficha-google",
-    "guias/comprar-dominio-es"
-   ],
-   "investigacion": "investigacion/keywords/2026-11-29.md",
-   "fecha_objetivo": "2026-12-03",
-   "retrasada_desde": "2026-11-30",
-   "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato."
-  },
-  {
    "fecha_objetivo": "2026-11-29",
    "tipo": "tutorial",
    "department": "servicios-web",
@@ -300,6 +248,90 @@
    "hecho": "2026-11-30",
    "slug_publicado": "comprobar-indexacion-web",
    "personaje": "tuerca"
+  },
+  {
+   "fecha_objetivo": "2026-12-01",
+   "tipo": "tutorial",
+   "department": "google-business",
+   "slug": "alta-negocio-google-maps-valencia-comprobar-si-ya-existe",
+   "area": "SEO local",
+   "keyword_principal": "alta en google maps valencia",
+   "tema": "Dar de alta tu negocio en Google Maps (Valencia): comprobar si ya existe, reclamar la ficha o crear una nueva, y verificarla; paso a paso en móvil y ordenador con errores típicos (duplicados, dirección, categoría)",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 d a 27-nov, recolector 30-nov): «alta en google maps valencia» 49 impr. (pos. 66,7) + «alta en google my business valencia» 35 impr. (pos. 59,7) = 84 impr., 0 clics; sin tutorial específico (hay guías generales, páginas con 72 y 36 impr.). SERP 30-nov: GoDaddy, Ionos, Tiendanube, Kommo, Malavida y ayuda oficial de Google, todo genérico y ninguno centrado en Valencia ni en buscar duplicados antes de crear. Trends: sin dato. Potencial medio (posición lejana).",
+   "huecos_a_cubrir": [
+    "paso previo: buscar si el negocio ya existe en Maps y reclamarlo en vez de crear un duplicado",
+    "rutas de menú verificadas en ayuda oficial (solo escribir las que se comprueben)",
+    "dirección, área de servicio y categoría correctas para un negocio de Valencia",
+    "verificación: enlazar al tutorial del 27-nov",
+    "qué hacer con una ficha duplicada o suspendida",
+    "FAQ de 5-6 dudas reales"
+   ],
+   "fuentes": [
+    "https://support.google.com/business/answer/7039811?hl=es",
+    "https://www.godaddy.com/resources/es/marketing/haz-que-tu-negocio-aparezca-facilmente-en-google-maps",
+    "https://www.ionos.com/es-us/digitalguide/online-marketing/vender-en-internet/como-aparecer-en-google-maps/"
+   ],
+   "enlaces_previstos": [
+    "https://levantehub.es/google-business/guias/crear-y-verificar-ficha-google-business",
+    "https://levantehub.es/google-business/guias/como-aparecer-en-google-maps-valencia",
+    "guias/verificar-ficha-google",
+    "guias/apelar-ficha-suspendida",
+    "guias/categorias-ficha-google-business-como-elegir"
+   ],
+   "investigacion": "investigacion/demanda/2026-11-30.md",
+   "condicion": "Leer antes 3 competidores (GoDaddy, Ionos, ayuda oficial). Si no se logra un ángulo mejor, cambiar a actualizar PageSpeed (51 impr., pos. 21,2)."
+  },
+  {
+   "fecha_objetivo": "2026-12-02",
+   "tipo": "novedad",
+   "department": "radar",
+   "slug": "google-business-profile-controla-enlaces-de-reserva",
+   "area": "SEO",
+   "keyword_principal": "google business profile reservas citas enlaces",
+   "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
+   "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
+   "huecos_a_cubrir": [
+    "distinguir lo que dice Google de consejo nuestro",
+    "no prometer disponibilidad en España",
+    "qué revisar: socios de reserva activos, enlaces correctos",
+    "ejemplo local: peluquería, clínica, restaurante"
+   ],
+   "fuentes": [
+    "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
+   ],
+   "investigacion": "investigacion/demanda/2026-11-25.md",
+   "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar."
+  },
+  {
+   "tipo": "guia",
+   "department": "academia",
+   "slug": "seo-gratis",
+   "area": "SEO",
+   "keyword_principal": "posicionamiento en google gratis",
+   "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
+   "huecos_a_cubrir": [
+    "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
+    "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
+    "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
+    "ejemplo local: peluquería, clínica o taller de Valencia",
+    "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
+    "enlaces a las piezas de Search Console, PageSpeed y ficha"
+   ],
+   "fuentes": [
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "https://support.google.com/webmasters/answer/9128668?hl=es"
+   ],
+   "enlaces_previstos": [
+    "guias/search-console-herramienta-gratuita-para-tu-web",
+    "guias/pagespeed-insights-comprobar-velocidad-web",
+    "guias/verificar-ficha-google",
+    "guias/comprar-dominio-es"
+   ],
+   "investigacion": "investigacion/keywords/2026-11-29.md",
+   "fecha_objetivo": "2026-12-03",
+   "retrasada_desde": "2026-11-30",
+   "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato."
   }
  ]
 }

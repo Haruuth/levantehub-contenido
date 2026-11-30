@@ -149,5 +149,27 @@
    }
   ],
   "_path": "tareas/2026-11-30_marketing_post"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "19:10",
+  "depto": "seo",
+  "agente": "marta",
+  "web": "levantehub",
+  "tipo": "informe",
+  "estado": "hecho",
+  "tarea": "Investigación SEO: tema de mañana",
+  "resumen": "Tema 1-dic: tutorial alta del negocio en Google Maps Valencia. Search Console: 84 impresiones en 28 días (49+35), posición 60-67, 0 clics. Sin dato de Trends.",
+  "enlaces": [
+   {
+    "t": "Informe de demanda",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/demanda/2026-11-30.md"
+   },
+   {
+    "t": "Cola diaria",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/cola-diaria.json"
+   }
+  ],
+  "_path": "tareas/2026-11-30_seo_demanda"
  }
 ]
