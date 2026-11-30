@@ -1,0 +1,11 @@
+Fecha: 2026-11-30 (hora Madrid 05:11)
+Título: Mide tu web y tu ficha de Google gratis: Search Console, PageSpeed y estadísticas del perfil
+URL: https://levantehub.es/cursos/mide-tu-web-y-tu-ficha-de-google-gratis (curl: 200)
+Tema: el de Marta (informe S48); los datos de hoy (Search Console propio) no lo contradicen.
+Temario: 1 Qué medir y con qué herramienta · 2 Search Console: añade y verifica tu web · 3 Informe de Rendimiento · 4 PageSpeed Insights · 5 Rendimiento de tu ficha de Google · 6 Rutina de 15 minutos y decisiones.
+Ejercicios: 6 (uno por lección) · FAQ: 6 · Fuentes: 7 (https)
+Vídeos: 6 lecciones con voz de Tuerca (media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/leccion-N.mp4) + reel y short.
+Reel: https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/reel-curso.mp4
+Short: https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/short-curso.mp4
+Textos para copiar: https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/LEEME-DEL-DIA.md
+Faltan: nada. Notas: el estudio no pudo extraer «la gente también pregunta» ni autocompletado (WebSearch solo devuelve títulos); preguntas derivadas de SERP y Search Console. Voz: una sola generación ElevenLabs (3.687 créditos) partida en 27 escenas. El generador avisa de personaje grande en el gancho fuera de zona segura (diseño propio de r-hook, igual que otros reels).
