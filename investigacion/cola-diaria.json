@@ -1,302 +1,305 @@
 {
-  "descripcion": "Cola de investigación DIARIA: cada día la tarea de las 6:00 publica la pieza de hoy y deja aquí, investigado con datos reales, el tema de mañana. Tiene prioridad sobre temas-prioritarios.json (que reescribe el domingo la tarea semanal). Interés de Google Trends = relativo (0-100), no volumen absoluto.",
-  "temas": [
-    {
-      "fecha_objetivo": "2026-11-23",
-      "tipo": "tutorial",
-      "department": "google-business",
-      "slug": "pedir-resenas-google-enlace-qr-oficial-sin-incentivos",
-      "keyword_principal": "reseñas google",
-      "tema": "Cómo pedir reseñas en Google con el enlace y el QR oficial de tu ficha, sin incentivos prohibidos: paso a paso en móvil y ordenador, plantillas de mensaje (WhatsApp, mostrador) y ejemplos de negocios de Valencia",
-      "por_que": "Google Trends ES (12 meses, relativo): «reseñas google» = 100 frente a 21-35 de «google my business» y 10-23 de «seo local». Relacionadas: reseñas google maps (31), cómo poner reseñas en google (2), tarjeta nfc reseñas google (1-2). Competencia (Metricool 2021, Arsys 2024, EmbedSocial 2025): sin enlace/QR oficial, sin rutas de menú verificadas; Arsys aconseja descuentos por reseña, lo que Google prohíbe.",
-      "huecos_a_cubrir": [
-        "rutas de menú verificadas y fechadas, móvil y ordenador",
-        "enlace y QR oficial (support.google.com/business/answer/16816815)",
-        "bloque «qué NO hacer»: incentivos y reseñas condicionadas (support.google.com/business/answer/3474122)",
-        "errores típicos y qué hacer si la reseña no aparece (answer/10313341)",
-        "plantillas de mensaje y ejemplos locales",
-        "FAQ real de 6 dudas"
-      ],
-      "fuentes": [
-        "https://support.google.com/business/answer/3474122?hl=es",
-        "https://support.google.com/business/answer/16816815",
-        "https://support.google.com/business/answer/10313341"
-      ],
-      "investigacion": "investigacion/keywords/2026-11-22.md",
-      "hecho": "2026-11-23"
-    },
-    {
-      "fecha_objetivo": "2026-11-24",
-      "tipo": "novedad",
-      "department": "radar",
-      "slug": "google-maps-boton-mensaje-junto-a-llamar",
-      "area": "SEO",
-      "keyword_principal": "google maps botón mensaje negocio",
-      "tema": "Google Maps muestra un botón «Mensaje» junto a «Llamar» en las fichas de negocio (WhatsApp o SMS) en Android e iOS, según el boletín de pequeños negocios de noviembre de 2026; qué puede hacer un negocio local de Valencia para estar preparado",
-      "por_que": "Search Engine Roundtable (6-nov-2026) y Relevant Audience (7-nov-2026) citan el boletín mensual de Google para pequeños negocios publicado en el foro oficial de Google Business Profile (support.google.com/business/thread/476642299). Barra de acciones: botón Mensaje junto a Llamar en Android e iOS; destinos WhatsApp y SMS. Ninguna fuente dice si ya está disponible en España y Relevant Audience indica que Google no dio lista de países. Verificado hoy 23-nov (lectura de ambos artículos); el boletín original no se pudo abrir (WebFetch bloqueado para support.google.com).",
-      "huecos_a_cubrir": [
-        "distinguir lo que dice Google (boletín) de lo que es consejo nuestro",
-        "avisar con claridad de que no consta disponibilidad en España y no prometer que el botón vaya a aparecer",
-        "qué revisar en la ficha: canal de mensajería vinculado, teléfono, horario y tiempos de respuesta",
-        "ejemplo local: peluquería, clínica, taller de Valencia",
-        "ayuda oficial del chat: support.google.com/business/answer/15013580 (leerla antes de publicar si está accesible)"
-      ],
-      "fuentes": [
-        "https://support.google.com/business/thread/476642299?hl=en",
-        "https://www.seroundtable.com/google-maps-messaging-android-ios-42472.html",
-        "https://www.relevantaudience.com/seo/google-maps-message-button-business-profile-bulletin-november-2026/",
-        "https://support.google.com/business/answer/15013580?hl=en"
-      ],
-      "investigacion": "investigacion/keywords/2026-11-23.md",
-      "condicion": "Novedad solo si el redactor puede confirmar la fuente en 2 medios; si el 24-nov no se puede verificar, cambiar a guía de reserva (google-my-business-o-google-business-profile-que-es-y-como-entrar).",
-      "hecho": "2026-11-24",
-      "slug_publicado": "boton-mensaje-google-maps"
-    },
-    {
-      "fecha_objetivo": "2026-11-25",
-      "tipo": "guia",
-      "department": "academia",
-      "slug": "google-ads-negocio-local",
-      "area": "SEM",
-      "keyword_principal": "google ads negocio local",
-      "tema": "Primera campaña de Google Ads para un negocio local de Valencia: qué es SEM, cómo funciona la subasta, presupuesto prudente, palabras clave negativas y los errores que más dinero cuestan (lección SEM nº1 del temario gratuito)",
-      "por_que": "REVISADO 24-nov (con datos). Search Console (sc-domain:levantehub.es, 28 días, Windsor): 66 filas, 0 clics, posiciones medias 12-99; las impresiones se concentran en ficha de Google (verificar, reseñas negativas, alta en Maps Valencia, horarios) y 'mi web no aparece en google'; no hay ninguna consulta SEM. Google Trends ES (relativo 0-100, 90 días, 'google ads'/'seo local'/'reseñas google'): 'google ads' pico 100 en sep-2026 y ~22 en oct-nov; 'reseñas google' ~16-22; 'seo local' 6-14. Las consultas relacionadas en ascenso de 'google ads' son ruido (cupones, apuestas, VPN), así que el término es ambiguo y no mide demanda de negocios locales. Competencia en español ya cubre el tema: Negociario, Marketegic, Publiup, venderporinternet.org, StubGroup, Karma Studio, Roger Montero, Atalaya SEO (titulares de SERP; no leídas en detalle). El hueco NO es el tema general sino un ángulo concreto. Conclusión honesta: se mantiene como pieza SEM de temario, pero con prioridad media; la demanda real de la web hoy es ficha de Google.",
-      "huecos_a_cubrir": [
-        "ÁNGULO propio obligatorio (el tema general ya está cubierto por 8+ webs): p. ej. «cuándo NO pagar anuncios y mejorar antes la ficha de Google» con checklist de decisión, o errores de la primera campaña verificados en ayuda oficial",
-        "explicar SEM vs SEO en una frase",
-        "ejemplos locales (cerrajero, clínica dental, taller) y presupuesto prudente sin prometer resultados",
-        "palabras clave negativas y concordancia",
-        "ubicación y radio (Valencia)",
-        "errores típicos: Performance Max sin control, no medir llamadas",
-        "rutas de menú SOLO si se verifican en ayuda oficial; si no, no escribirlas",
-        "FAQ de 4-6 dudas; cierre con siguiente lección SEM"
-      ],
-      "fuentes": [
-        "https://business.google.com/es/resources/articles/how-to-setup-google-ads-a-checklist/",
-        "https://business.google.com/es/google-ads/how-ads-work/",
-        "https://support.google.com/google-ads/supporthub?hl=es-419"
-      ],
-      "investigacion": "investigacion/keywords/2026-11-24.md",
-      "condicion": "Antes de redactar: leer 3 competidores (Negociario, Publiup, Marketegic) y confirmar el ángulo. Alternativa con demanda real en Search Console: tutorial ficha de Google (verificar/alta en Maps Valencia, 6-8 impresiones/mes en pos. 70-80) con ángulo nuevo.",
-      "hecho": "2026-11-25"
-    },
-    {
-      "fecha_objetivo": "2026-11-26",
-      "tipo": "tutorial",
-      "department": "google-business",
-      "slug": "apelar-ficha-google-suspendida-formulario-paso-a-paso",
-      "area": "SEO",
-      "keyword_principal": "ficha de google suspendida apelar",
-      "tema": "Cómo apelar una ficha de Google Business Profile suspendida, paso a paso: qué pruebas preparar, cómo usar el formulario de apelación y qué esperar después, con ejemplos de negocios de Valencia",
-      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 25-nov; datos hasta 23-nov): 78 filas, 0 clics en filas de consulta (1 clic diario el 18-nov sin consulta visible), ~257 impresiones en 7 días de datos. La familia «ficha suspendida» suma 7 impresiones en 3 consultas (2+4+1); «recuperar una ficha suspendida» está en posición 12, la mejor de toda la web (el resto 50-95). Noticia: Search Engine Roundtable (24-nov-2026) dice que el formulario de apelación pasa a ser único con ID de caso; fuente = post de LinkedIn de un tercero, no de Google. Hay además un artículo previo de SER sobre subida de pruebas en las apelaciones (seroundtable.com/google-business-profile-appeal-evidence-uploads-41641.html, solo titular). Competencia (solo titulares de SERP): ayuda oficial de Google (answer/4569145 y 13597551), Search Engine Land, BrightLocal, Merchynt, Sterling Sky y Search Atlas en inglés; en español EmbedSocial («suspendido: solución en 6 pasos») y Ranktracker, genéricos y sin ejemplos locales. Trends: sin dato hoy (herramienta no disponible); último relativo conocido en keywords/2026-11-24.md. Complementa la guía del 18-nov (causas y pruebas) con el paso a paso.",
-      "huecos_a_cubrir": [
-        "paso a paso del formulario SOLO con rutas confirmadas en la ayuda oficial; si algún paso no se puede confirmar, no escribirlo",
-        "checklist de pruebas por tipo de negocio (local con rótulo, servicio a domicilio, sin local) con ejemplos de Valencia",
-        "cuándo apelar y cuándo corregir primero (nombre, categoría, dirección, duplicadas)",
-        "qué esperar: ID de caso, plazos sin prometer cifras que Google no dé, qué hacer si rechazan",
-        "nota prudente: el formulario único lo cuenta Search Engine Roundtable con fuente de tercero; indicar fecha y que Google no lo ha confirmado en la ayuda leída",
-        "errores típicos: apelar varias veces, crear ficha nueva, pagar a intermediarios",
-        "vídeo gancho: «Tu ficha desapareció: haz esto antes de apelar»",
-        "FAQ de 5-6 dudas reales"
-      ],
-      "fuentes": [
-        "https://support.google.com/business/answer/4569145?hl=es",
-        "https://support.google.com/business/answer/13597551",
-        "https://support.google.com/business/?p=manage_appeals",
-        "https://www.seroundtable.com/google-business-profiles-appeals-form-simplified-42593.html",
-        "https://searchengineland.com/google-business-profile-suspension-reappeal-440524",
-        "https://support.google.com/business/contact/local_appeals",
-        "https://www.seroundtable.com/google-business-profile-appeal-evidence-uploads-41641.html"
-      ],
-      "enlaces_previstos": [
-        "guias/ficha-google-suspendida-que-hacer (guía madre; añadir enlace de vuelta al tutorial)",
-        "guias/crear-y-verificar-ficha-google-business",
-        "guias/responder-resenas-negativas-google-y-denunciar-falsas"
-      ],
-      "investigacion": "investigacion/demanda/2026-11-25.md",
-      "condicion": "WebFetch suele bloquear support.google.com: si no se puede leer la ayuda oficial, escribir solo el proceso general sin rutas de menú ni capturas de botones y decirlo. No afirmar el formulario único como hecho de Google.",
-      "informe": "investigacion/demanda/2026-11-25.md",
-      "hecho": "2026-11-26",
-      "slug_publicado": "apelar-ficha-suspendida"
-    },
-    {
-      "fecha_objetivo": "2026-11-27",
-      "tipo": "tutorial",
-      "department": "google-business",
-      "slug": "verificar-ficha-google",
-      "area": "SEO",
-      "keyword_principal": "cómo verificar google my business",
-      "tema": "Verificar tu ficha de Google: métodos disponibles y qué hacer cuando la verificación falla",
-      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, consultado 26-nov, Windsor): 16 impresiones en 9 consultas de verificación en español (p. ej. «como verificar mi negocio en google» 4, «verificar negocio google» 3, «como verificar google my business» 2), 0 clics, posiciones 53-83; más 9 impresiones en 4 consultas en inglés en /en/guides/how-to-verify-your-business-on-google. Serie diaria en alza (24-nov: 150 impresiones frente a 12 el 18-nov, base pequeña). Competencia (titulares SERP): Google, SER, Search Engine Land, Whitespark, Sterling Sky en inglés; en español solo Metricool genérico; sin pieza que diagnostique fallos con ejemplos de Valencia. Trends: sin dato hoy. Ya existe la guía crear-y-verificar-ficha-google-business: el ángulo nuevo es el diagnóstico de fallos.",
-      "huecos_a_cubrir": [
-        "rutas verificadas en ayuda oficial (si no se puede leer, escribir solo proceso general y decirlo, como en apelar-ficha-suspendida)",
-        "qué hacer si falla la verificación (vídeo, teléfono, correo)",
-        "sin prometer plazos que Google no dé",
-        "enlace a tutorial apelar-ficha-suspendida y a la guía madre",
-        "vídeo gancho"
-      ],
-      "fuentes": [
-        "https://support.google.com/business/answer/7107242",
-        "https://support.google.com/business/answer/14271705"
-      ],
-      "investigacion": "investigacion/demanda/2026-11-26.md",
-      "enlaces_previstos": [
-        "guias/crear-y-verificar-ficha-google-business",
-        "guias/apelar-ficha-suspendida",
-        "guias/ficha-google-suspendida-que-hacer"
-      ],
-      "informe": "investigacion/demanda/2026-11-26.md",
-      "hecho": "2026-11-27"
-    },
-    {
-      "fecha_objetivo": "2026-11-28",
-      "tipo": "guia",
-      "department": "google-business",
-      "slug": "plantillas-resenas-negativas",
-      "keyword_principal": "responder reseñas negativas google",
-      "tema": "Plantillas para responder reseñas negativas en Google según el sector (peluquería, clínica, taller, restaurante) con ejemplos de Valencia; complementa la guía de responder y denunciar reseñas falsas",
-      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 27-nov; datos hasta 25-nov): familia «responder reseñas negativas» = 47 impresiones en 14 consultas (p. ej. «como responder a las reseñas negativas de google» 12, «reseñas negativas en google my business» 10, «responder reseñas negativas google» 5), 0 clics, posiciones 46-95; es la familia con más impresiones propias sin pieza de plantillas (alta en Maps 67 ya tiene guía y curso). Serie diaria al alza: 25-nov 241 impresiones frente a 12 el 18-nov (base pequeña). Competencia (solo titulares de SERP 27-nov): Trengo, Smash Balloon, Tagembed, EmbedSocial, thestacc, Growave, Mailchimp, Ionos, HubSpot, Pipedrive, Publer, Cyberclick, emprendedores.es; sectoriales solo Treatwell y Zenoti (peluquería/salones); ninguna con clínica, taller o restaurante ni ejemplos de Valencia (por confirmar al leerlas). Trends: sin dato hoy.",
-      "huecos_a_cubrir": [
-        "plantillas por sector (peluquería, clínica, taller, restaurante) y por tipo de queja, con ejemplos de Valencia",
-        "qué NO decir y errores típicos",
-        "cuándo responder y cuándo denunciar según la política de Google (answer/3474122)",
-        "antes de escribir: leer 3 competidores (Treatwell, EmbedSocial, Cyberclick) y confirmar el ángulo",
-        "FAQ de 5-6 dudas reales"
-      ],
-      "fuentes": [
-        "https://support.google.com/business/answer/3474122?hl=es",
-        "https://www.treatwell.es/partners/recursos/blog/como-responder-resenas-negativas-peluqueria-salon/",
-        "https://embedsocial.com/es/blog/plantillas-respuesta-resenas-negativas/",
-        "https://www.cyberclick.es/numerical-blog/como-responder-a-las-resenas-de-google-de-la-mejor-forma"
-      ],
-      "area": "SEO",
-      "enlaces_previstos": [
-        "guias/responder-resenas-negativas-google-y-denunciar-falsas",
-        "guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos"
-      ],
-      "informe": "investigacion/demanda/2026-11-27.md",
-      "sin_fecha_anterior": "2026-12-01",
-      "investigacion": "investigacion/demanda/2026-11-27.md",
-      "hecho": "2026-11-28"
-    },
-    {
-      "fecha_objetivo": "2026-12-02",
-      "tipo": "novedad",
-      "department": "radar",
-      "slug": "google-business-profile-controla-enlaces-de-reserva",
-      "area": "SEO",
-      "keyword_principal": "google business profile reservas citas enlaces",
-      "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
-      "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
-      "huecos_a_cubrir": [
-        "distinguir lo que dice Google de consejo nuestro",
-        "no prometer disponibilidad en España",
-        "qué revisar: socios de reserva activos, enlaces correctos",
-        "ejemplo local: peluquería, clínica, restaurante"
-      ],
-      "fuentes": [
-        "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
-      ],
-      "investigacion": "investigacion/demanda/2026-11-25.md",
-      "condicion": "Aplazada el 26-nov: una sola fuente (SER 23-nov). Publicar como novedad solo si otro medio o la ayuda oficial de Google lo confirma; si no, descartar."
-    },
-    {
-      "tipo": "guia",
-      "department": "academia",
-      "slug": "seo-gratis",
-      "area": "SEO",
-      "keyword_principal": "posicionamiento en google gratis",
-      "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
-      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
-      "huecos_a_cubrir": [
-        "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
-        "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
-        "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
-        "ejemplo local: peluquería, clínica o taller de Valencia",
-        "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
-        "enlaces a las piezas de Search Console, PageSpeed y ficha"
-      ],
-      "fuentes": [
-        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
-        "https://support.google.com/webmasters/answer/9128668?hl=es"
-      ],
-      "enlaces_previstos": [
-        "guias/search-console-herramienta-gratuita-para-tu-web",
-        "guias/pagespeed-insights-comprobar-velocidad-web",
-        "guias/verificar-ficha-google",
-        "guias/comprar-dominio-es"
-      ],
-      "investigacion": "investigacion/keywords/2026-11-29.md",
-      "fecha_objetivo": "2026-12-03",
-      "retrasada_desde": "2026-11-30",
-      "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato."
-    },
-    {
-      "fecha_objetivo": "2026-11-29",
-      "tipo": "tutorial",
-      "department": "servicios-web",
-      "slug": "comprar-dominio-es",
-      "area": "SEO",
-      "keyword_principal": "comprar dominio .es",
-      "tema": "Cómo comprar un dominio .es paso a paso para tu negocio de Valencia: elegir nombre, comprobar disponibilidad, registrarlo a tu nombre, privacidad de datos, renovación y errores que cuestan caro",
-      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 28-nov, 19:48 Madrid; confirmado en investigacion/demanda/2026-11-28.md. Es la única familia con demanda y sin pieza propia; serie diaria SC hasta 26-nov: 230 impresiones/día): la familia «comprar dominio .es» suma 11 impresiones en 6 consultas («comprar dominios es» 4, «comprar dominio .es» 2, «comprar dominio es» 2, «como comprar un dominio .es» 1, «comprar dominio.es» 1, «comprar dominios .es» 1), 0 clics, posiciones 57-83, y no hay pieza propia en guias/. Trends: consulta fallida hoy (Supermetrics pide una consulta por término), sin dato. Competencia (solo titulares SERP 28-nov, por confirmar al leerlas): Arsys, IONOS, Shopify, Kinsta, Hostinger, GoDaddy, EuroDNS, the.hosting; son tiendas de dominios, ninguna independiente ni con ejemplo local de Valencia.",
-      "huecos_a_cubrir": [
-        "guía independiente sin vender un registrador concreto",
-        "qué es el .es y quién puede registrarlo (verificar en dominios.es / Red.es)",
-        "registrar el dominio a nombre del negocio, no de la agencia ni del freelance",
-        "datos de contacto y privacidad, renovación y caducidad",
-        "errores típicos: dominio a nombre de otro, no renovar, comprar de más",
-        "ejemplo local: peluquería, clínica o taller de Valencia",
-        "FAQ 5-6 dudas reales; sin precios inventados"
-      ],
-      "fuentes": [
-        "https://www.dominios.es/",
-        "https://www.arsys.es/blog/como-comprar-un-dominio-web-paso-a-paso",
-        "https://www.hostinger.com/es/tutoriales/como-comprar-nombre-de-dominio/",
-        "https://administracion.gob.es/pag_Home/es/Tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/derechos/dominios-es"
-      ],
-      "enlaces_previstos": [
-        "guias/informe-rendimiento-search-console-consultas-y-paginas",
-        "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
-        "guias/search-console-herramienta-gratuita-para-tu-web",
-        "PENDIENTE: guias/que-debe-tener-la-web-de-un-negocio-local (no existe aún en guias/; no enlazar hasta que se publique)"
-      ],
-      "investigacion": "investigacion/demanda/2026-11-28.md",
-      "hecho": "2026-11-29"
-    },
-    {
-      "fecha_objetivo": "2026-11-30",
-      "tipo": "tutorial",
-      "department": "servicios-web",
-      "slug": "comprobar-si-google-indexa-tu-web-inspeccion-url",
-      "area": "SEO",
-      "keyword_principal": "mi web no aparece en google",
-      "tema": "Cómo comprobar si Google ha indexado tu web con la inspección de URL de Search Console y qué hacer si no aparece, paso a paso, con ejemplos de negocios de Valencia",
-      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov; datos hasta 27-nov): la familia «mi web no aparece en google» suma 58 impresiones en 4 consultas («mi web no aparece en google» 34, «por qué tu web no aparece en google» 14, «por qué mi página web no aparece en google» 6, «mi web no sale en google» 4), posiciones 82-85, 0 clics. Es la mayor demanda propia sin tutorial práctico: la guía /academia/guias/por-que-mi-web-no-aparece-en-google (59 impr., pos. 83) da las causas, falta el paso a paso de comprobación. Sustituye a «seo-gratis» (~11 impr., SERP dominada por Semrush, Ahrefs, IEB y la guía oficial de Google), que se retrasa al 3-dic. Competencia (solo titulares SERP 29-nov): ayuda oficial de Google (answer/9012289), Semrush, Ahrefs, AIOSEO, GoDaddy, Crehana, Wix; ninguna con ejemplo local de Valencia (por confirmar al leerlas). Trends: sin dato.",
-      "huecos_a_cubrir": [
-        "paso a paso de la inspección de URL SOLO con rutas confirmadas en la ayuda oficial; si no se puede leer, escribir solo el proceso general y decirlo",
-        "cómo distinguir «no está indexada», «rastreada pero no indexada» y «bloqueada» sin prometer plazos",
-        "comprobación rápida sin herramientas (buscar tu dominio en Google) y con Search Console",
-        "qué hacer si no está: sitemap, solicitar indexación, contenido y enlaces internos; sin garantías",
-        "errores típicos: web nueva sin sitemap, bloqueo en robots o noindex, dominio duplicado con y sin www",
-        "ejemplo local: peluquería, clínica o taller de Valencia",
-        "vídeo gancho: «¿Tu web existe pero Google no la ve? Compruébalo en 1 minuto»",
-        "FAQ de 5-6 dudas reales"
-      ],
-      "fuentes": [
-        "https://support.google.com/webmasters/answer/9012289?hl=es",
-        "https://developers.google.com/search/help/crawling-index-faq?hl=es",
-        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
-      ],
-      "enlaces_previstos": [
-        "academia/guias/por-que-mi-web-no-aparece-en-google (guía madre; añadir enlace de vuelta al tutorial)",
-        "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
-        "guias/search-console-herramienta-gratuita-para-tu-web",
-        "servicios-web/que-debe-tener-la-web-de-un-negocio-local (YA PUBLICADA, pos. 4,3: enlace activo, ya no pendiente)"
-      ],
-      "investigacion": "investigacion/demanda/2026-11-29.md",
-      "informe": "investigacion/demanda/2026-11-29.md",
-      "condicion": "Leer la ayuda oficial de inspección de URL si es accesible; si no, solo proceso general, sin rutas de menú. Si el redactor ve que solapa con el tutorial de sitemap, centrar el ángulo en diagnosticar (indexada o no), no en enviar el sitemap."
-    }
-  ]
+ "descripcion": "Cola de investigación DIARIA: cada día la tarea de las 6:00 publica la pieza de hoy y deja aquí, investigado con datos reales, el tema de mañana. Tiene prioridad sobre temas-prioritarios.json (que reescribe el domingo la tarea semanal). Interés de Google Trends = relativo (0-100), no volumen absoluto.",
+ "temas": [
+  {
+   "fecha_objetivo": "2026-11-23",
+   "tipo": "tutorial",
+   "department": "google-business",
+   "slug": "pedir-resenas-google-enlace-qr-oficial-sin-incentivos",
+   "keyword_principal": "reseñas google",
+   "tema": "Cómo pedir reseñas en Google con el enlace y el QR oficial de tu ficha, sin incentivos prohibidos: paso a paso en móvil y ordenador, plantillas de mensaje (WhatsApp, mostrador) y ejemplos de negocios de Valencia",
+   "por_que": "Google Trends ES (12 meses, relativo): «reseñas google» = 100 frente a 21-35 de «google my business» y 10-23 de «seo local». Relacionadas: reseñas google maps (31), cómo poner reseñas en google (2), tarjeta nfc reseñas google (1-2). Competencia (Metricool 2021, Arsys 2024, EmbedSocial 2025): sin enlace/QR oficial, sin rutas de menú verificadas; Arsys aconseja descuentos por reseña, lo que Google prohíbe.",
+   "huecos_a_cubrir": [
+    "rutas de menú verificadas y fechadas, móvil y ordenador",
+    "enlace y QR oficial (support.google.com/business/answer/16816815)",
+    "bloque «qué NO hacer»: incentivos y reseñas condicionadas (support.google.com/business/answer/3474122)",
+    "errores típicos y qué hacer si la reseña no aparece (answer/10313341)",
+    "plantillas de mensaje y ejemplos locales",
+    "FAQ real de 6 dudas"
+   ],
+   "fuentes": [
+    "https://support.google.com/business/answer/3474122?hl=es",
+    "https://support.google.com/business/answer/16816815",
+    "https://support.google.com/business/answer/10313341"
+   ],
+   "investigacion": "investigacion/keywords/2026-11-22.md",
+   "hecho": "2026-11-23"
+  },
+  {
+   "fecha_objetivo": "2026-11-24",
+   "tipo": "novedad",
+   "department": "radar",
+   "slug": "google-maps-boton-mensaje-junto-a-llamar",
+   "area": "SEO",
+   "keyword_principal": "google maps botón mensaje negocio",
+   "tema": "Google Maps muestra un botón «Mensaje» junto a «Llamar» en las fichas de negocio (WhatsApp o SMS) en Android e iOS, según el boletín de pequeños negocios de noviembre de 2026; qué puede hacer un negocio local de Valencia para estar preparado",
+   "por_que": "Search Engine Roundtable (6-nov-2026) y Relevant Audience (7-nov-2026) citan el boletín mensual de Google para pequeños negocios publicado en el foro oficial de Google Business Profile (support.google.com/business/thread/476642299). Barra de acciones: botón Mensaje junto a Llamar en Android e iOS; destinos WhatsApp y SMS. Ninguna fuente dice si ya está disponible en España y Relevant Audience indica que Google no dio lista de países. Verificado hoy 23-nov (lectura de ambos artículos); el boletín original no se pudo abrir (WebFetch bloqueado para support.google.com).",
+   "huecos_a_cubrir": [
+    "distinguir lo que dice Google (boletín) de lo que es consejo nuestro",
+    "avisar con claridad de que no consta disponibilidad en España y no prometer que el botón vaya a aparecer",
+    "qué revisar en la ficha: canal de mensajería vinculado, teléfono, horario y tiempos de respuesta",
+    "ejemplo local: peluquería, clínica, taller de Valencia",
+    "ayuda oficial del chat: support.google.com/business/answer/15013580 (leerla antes de publicar si está accesible)"
+   ],
+   "fuentes": [
+    "https://support.google.com/business/thread/476642299?hl=en",
+    "https://www.seroundtable.com/google-maps-messaging-android-ios-42472.html",
+    "https://www.relevantaudience.com/seo/google-maps-message-button-business-profile-bulletin-november-2026/",
+    "https://support.google.com/business/answer/15013580?hl=en"
+   ],
+   "investigacion": "investigacion/keywords/2026-11-23.md",
+   "condicion": "Novedad solo si el redactor puede confirmar la fuente en 2 medios; si el 24-nov no se puede verificar, cambiar a guía de reserva (google-my-business-o-google-business-profile-que-es-y-como-entrar).",
+   "hecho": "2026-11-24",
+   "slug_publicado": "boton-mensaje-google-maps"
+  },
+  {
+   "fecha_objetivo": "2026-11-25",
+   "tipo": "guia",
+   "department": "academia",
+   "slug": "google-ads-negocio-local",
+   "area": "SEM",
+   "keyword_principal": "google ads negocio local",
+   "tema": "Primera campaña de Google Ads para un negocio local de Valencia: qué es SEM, cómo funciona la subasta, presupuesto prudente, palabras clave negativas y los errores que más dinero cuestan (lección SEM nº1 del temario gratuito)",
+   "por_que": "REVISADO 24-nov (con datos). Search Console (sc-domain:levantehub.es, 28 días, Windsor): 66 filas, 0 clics, posiciones medias 12-99; las impresiones se concentran en ficha de Google (verificar, reseñas negativas, alta en Maps Valencia, horarios) y 'mi web no aparece en google'; no hay ninguna consulta SEM. Google Trends ES (relativo 0-100, 90 días, 'google ads'/'seo local'/'reseñas google'): 'google ads' pico 100 en sep-2026 y ~22 en oct-nov; 'reseñas google' ~16-22; 'seo local' 6-14. Las consultas relacionadas en ascenso de 'google ads' son ruido (cupones, apuestas, VPN), así que el término es ambiguo y no mide demanda de negocios locales. Competencia en español ya cubre el tema: Negociario, Marketegic, Publiup, venderporinternet.org, StubGroup, Karma Studio, Roger Montero, Atalaya SEO (titulares de SERP; no leídas en detalle). El hueco NO es el tema general sino un ángulo concreto. Conclusión honesta: se mantiene como pieza SEM de temario, pero con prioridad media; la demanda real de la web hoy es ficha de Google.",
+   "huecos_a_cubrir": [
+    "ÁNGULO propio obligatorio (el tema general ya está cubierto por 8+ webs): p. ej. «cuándo NO pagar anuncios y mejorar antes la ficha de Google» con checklist de decisión, o errores de la primera campaña verificados en ayuda oficial",
+    "explicar SEM vs SEO en una frase",
+    "ejemplos locales (cerrajero, clínica dental, taller) y presupuesto prudente sin prometer resultados",
+    "palabras clave negativas y concordancia",
+    "ubicación y radio (Valencia)",
+    "errores típicos: Performance Max sin control, no medir llamadas",
+    "rutas de menú SOLO si se verifican en ayuda oficial; si no, no escribirlas",
+    "FAQ de 4-6 dudas; cierre con siguiente lección SEM"
+   ],
+   "fuentes": [
+    "https://business.google.com/es/resources/articles/how-to-setup-google-ads-a-checklist/",
+    "https://business.google.com/es/google-ads/how-ads-work/",
+    "https://support.google.com/google-ads/supporthub?hl=es-419"
+   ],
+   "investigacion": "investigacion/keywords/2026-11-24.md",
+   "condicion": "Antes de redactar: leer 3 competidores (Negociario, Publiup, Marketegic) y confirmar el ángulo. Alternativa con demanda real en Search Console: tutorial ficha de Google (verificar/alta en Maps Valencia, 6-8 impresiones/mes en pos. 70-80) con ángulo nuevo.",
+   "hecho": "2026-11-25"
+  },
+  {
+   "fecha_objetivo": "2026-11-26",
+   "tipo": "tutorial",
+   "department": "google-business",
+   "slug": "apelar-ficha-google-suspendida-formulario-paso-a-paso",
+   "area": "SEO",
+   "keyword_principal": "ficha de google suspendida apelar",
+   "tema": "Cómo apelar una ficha de Google Business Profile suspendida, paso a paso: qué pruebas preparar, cómo usar el formulario de apelación y qué esperar después, con ejemplos de negocios de Valencia",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 25-nov; datos hasta 23-nov): 78 filas, 0 clics en filas de consulta (1 clic diario el 18-nov sin consulta visible), ~257 impresiones en 7 días de datos. La familia «ficha suspendida» suma 7 impresiones en 3 consultas (2+4+1); «recuperar una ficha suspendida» está en posición 12, la mejor de toda la web (el resto 50-95). Noticia: Search Engine Roundtable (24-nov-2026) dice que el formulario de apelación pasa a ser único con ID de caso; fuente = post de LinkedIn de un tercero, no de Google. Hay además un artículo previo de SER sobre subida de pruebas en las apelaciones (seroundtable.com/google-business-profile-appeal-evidence-uploads-41641.html, solo titular). Competencia (solo titulares de SERP): ayuda oficial de Google (answer/4569145 y 13597551), Search Engine Land, BrightLocal, Merchynt, Sterling Sky y Search Atlas en inglés; en español EmbedSocial («suspendido: solución en 6 pasos») y Ranktracker, genéricos y sin ejemplos locales. Trends: sin dato hoy (herramienta no disponible); último relativo conocido en keywords/2026-11-24.md. Complementa la guía del 18-nov (causas y pruebas) con el paso a paso.",
+   "huecos_a_cubrir": [
+    "paso a paso del formulario SOLO con rutas confirmadas en la ayuda oficial; si algún paso no se puede confirmar, no escribirlo",
+    "checklist de pruebas por tipo de negocio (local con rótulo, servicio a domicilio, sin local) con ejemplos de Valencia",
+    "cuándo apelar y cuándo corregir primero (nombre, categoría, dirección, duplicadas)",
+    "qué esperar: ID de caso, plazos sin prometer cifras que Google no dé, qué hacer si rechazan",
+    "nota prudente: el formulario único lo cuenta Search Engine Roundtable con fuente de tercero; indicar fecha y que Google no lo ha confirmado en la ayuda leída",
+    "errores típicos: apelar varias veces, crear ficha nueva, pagar a intermediarios",
+    "vídeo gancho: «Tu ficha desapareció: haz esto antes de apelar»",
+    "FAQ de 5-6 dudas reales"
+   ],
+   "fuentes": [
+    "https://support.google.com/business/answer/4569145?hl=es",
+    "https://support.google.com/business/answer/13597551",
+    "https://support.google.com/business/?p=manage_appeals",
+    "https://www.seroundtable.com/google-business-profiles-appeals-form-simplified-42593.html",
+    "https://searchengineland.com/google-business-profile-suspension-reappeal-440524",
+    "https://support.google.com/business/contact/local_appeals",
+    "https://www.seroundtable.com/google-business-profile-appeal-evidence-uploads-41641.html"
+   ],
+   "enlaces_previstos": [
+    "guias/ficha-google-suspendida-que-hacer (guía madre; añadir enlace de vuelta al tutorial)",
+    "guias/crear-y-verificar-ficha-google-business",
+    "guias/responder-resenas-negativas-google-y-denunciar-falsas"
+   ],
+   "investigacion": "investigacion/demanda/2026-11-25.md",
+   "condicion": "WebFetch suele bloquear support.google.com: si no se puede leer la ayuda oficial, escribir solo el proceso general sin rutas de menú ni capturas de botones y decirlo. No afirmar el formulario único como hecho de Google.",
+   "informe": "investigacion/demanda/2026-11-25.md",
+   "hecho": "2026-11-26",
+   "slug_publicado": "apelar-ficha-suspendida"
+  },
+  {
+   "fecha_objetivo": "2026-11-27",
+   "tipo": "tutorial",
+   "department": "google-business",
+   "slug": "verificar-ficha-google",
+   "area": "SEO",
+   "keyword_principal": "cómo verificar google my business",
+   "tema": "Verificar tu ficha de Google: métodos disponibles y qué hacer cuando la verificación falla",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, consultado 26-nov, Windsor): 16 impresiones en 9 consultas de verificación en español (p. ej. «como verificar mi negocio en google» 4, «verificar negocio google» 3, «como verificar google my business» 2), 0 clics, posiciones 53-83; más 9 impresiones en 4 consultas en inglés en /en/guides/how-to-verify-your-business-on-google. Serie diaria en alza (24-nov: 150 impresiones frente a 12 el 18-nov, base pequeña). Competencia (titulares SERP): Google, SER, Search Engine Land, Whitespark, Sterling Sky en inglés; en español solo Metricool genérico; sin pieza que diagnostique fallos con ejemplos de Valencia. Trends: sin dato hoy. Ya existe la guía crear-y-verificar-ficha-google-business: el ángulo nuevo es el diagnóstico de fallos.",
+   "huecos_a_cubrir": [
+    "rutas verificadas en ayuda oficial (si no se puede leer, escribir solo proceso general y decirlo, como en apelar-ficha-suspendida)",
+    "qué hacer si falla la verificación (vídeo, teléfono, correo)",
+    "sin prometer plazos que Google no dé",
+    "enlace a tutorial apelar-ficha-suspendida y a la guía madre",
+    "vídeo gancho"
+   ],
+   "fuentes": [
+    "https://support.google.com/business/answer/7107242",
+    "https://support.google.com/business/answer/14271705"
+   ],
+   "investigacion": "investigacion/demanda/2026-11-26.md",
+   "enlaces_previstos": [
+    "guias/crear-y-verificar-ficha-google-business",
+    "guias/apelar-ficha-suspendida",
+    "guias/ficha-google-suspendida-que-hacer"
+   ],
+   "informe": "investigacion/demanda/2026-11-26.md",
+   "hecho": "2026-11-27"
+  },
+  {
+   "fecha_objetivo": "2026-11-28",
+   "tipo": "guia",
+   "department": "google-business",
+   "slug": "plantillas-resenas-negativas",
+   "keyword_principal": "responder reseñas negativas google",
+   "tema": "Plantillas para responder reseñas negativas en Google según el sector (peluquería, clínica, taller, restaurante) con ejemplos de Valencia; complementa la guía de responder y denunciar reseñas falsas",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 27-nov; datos hasta 25-nov): familia «responder reseñas negativas» = 47 impresiones en 14 consultas (p. ej. «como responder a las reseñas negativas de google» 12, «reseñas negativas en google my business» 10, «responder reseñas negativas google» 5), 0 clics, posiciones 46-95; es la familia con más impresiones propias sin pieza de plantillas (alta en Maps 67 ya tiene guía y curso). Serie diaria al alza: 25-nov 241 impresiones frente a 12 el 18-nov (base pequeña). Competencia (solo titulares de SERP 27-nov): Trengo, Smash Balloon, Tagembed, EmbedSocial, thestacc, Growave, Mailchimp, Ionos, HubSpot, Pipedrive, Publer, Cyberclick, emprendedores.es; sectoriales solo Treatwell y Zenoti (peluquería/salones); ninguna con clínica, taller o restaurante ni ejemplos de Valencia (por confirmar al leerlas). Trends: sin dato hoy.",
+   "huecos_a_cubrir": [
+    "plantillas por sector (peluquería, clínica, taller, restaurante) y por tipo de queja, con ejemplos de Valencia",
+    "qué NO decir y errores típicos",
+    "cuándo responder y cuándo denunciar según la política de Google (answer/3474122)",
+    "antes de escribir: leer 3 competidores (Treatwell, EmbedSocial, Cyberclick) y confirmar el ángulo",
+    "FAQ de 5-6 dudas reales"
+   ],
+   "fuentes": [
+    "https://support.google.com/business/answer/3474122?hl=es",
+    "https://www.treatwell.es/partners/recursos/blog/como-responder-resenas-negativas-peluqueria-salon/",
+    "https://embedsocial.com/es/blog/plantillas-respuesta-resenas-negativas/",
+    "https://www.cyberclick.es/numerical-blog/como-responder-a-las-resenas-de-google-de-la-mejor-forma"
+   ],
+   "area": "SEO",
+   "enlaces_previstos": [
+    "guias/responder-resenas-negativas-google-y-denunciar-falsas",
+    "guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos"
+   ],
+   "informe": "investigacion/demanda/2026-11-27.md",
+   "sin_fecha_anterior": "2026-12-01",
+   "investigacion": "investigacion/demanda/2026-11-27.md",
+   "hecho": "2026-11-28"
+  },
+  {
+   "fecha_objetivo": "2026-12-02",
+   "tipo": "novedad",
+   "department": "radar",
+   "slug": "google-business-profile-controla-enlaces-de-reserva",
+   "area": "SEO",
+   "keyword_principal": "google business profile reservas citas enlaces",
+   "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
+   "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
+   "huecos_a_cubrir": [
+    "distinguir lo que dice Google de consejo nuestro",
+    "no prometer disponibilidad en España",
+    "qué revisar: socios de reserva activos, enlaces correctos",
+    "ejemplo local: peluquería, clínica, restaurante"
+   ],
+   "fuentes": [
+    "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
+   ],
+   "investigacion": "investigacion/demanda/2026-11-25.md",
+   "condicion": "Aplazada el 26-nov: una sola fuente (SER 23-nov). Publicar como novedad solo si otro medio o la ayuda oficial de Google lo confirma; si no, descartar."
+  },
+  {
+   "tipo": "guia",
+   "department": "academia",
+   "slug": "seo-gratis",
+   "area": "SEO",
+   "keyword_principal": "posicionamiento en google gratis",
+   "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
+   "huecos_a_cubrir": [
+    "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
+    "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
+    "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
+    "ejemplo local: peluquería, clínica o taller de Valencia",
+    "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
+    "enlaces a las piezas de Search Console, PageSpeed y ficha"
+   ],
+   "fuentes": [
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+    "https://support.google.com/webmasters/answer/9128668?hl=es"
+   ],
+   "enlaces_previstos": [
+    "guias/search-console-herramienta-gratuita-para-tu-web",
+    "guias/pagespeed-insights-comprobar-velocidad-web",
+    "guias/verificar-ficha-google",
+    "guias/comprar-dominio-es"
+   ],
+   "investigacion": "investigacion/keywords/2026-11-29.md",
+   "fecha_objetivo": "2026-12-03",
+   "retrasada_desde": "2026-11-30",
+   "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato."
+  },
+  {
+   "fecha_objetivo": "2026-11-29",
+   "tipo": "tutorial",
+   "department": "servicios-web",
+   "slug": "comprar-dominio-es",
+   "area": "SEO",
+   "keyword_principal": "comprar dominio .es",
+   "tema": "Cómo comprar un dominio .es paso a paso para tu negocio de Valencia: elegir nombre, comprobar disponibilidad, registrarlo a tu nombre, privacidad de datos, renovación y errores que cuestan caro",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 28-nov, 19:48 Madrid; confirmado en investigacion/demanda/2026-11-28.md. Es la única familia con demanda y sin pieza propia; serie diaria SC hasta 26-nov: 230 impresiones/día): la familia «comprar dominio .es» suma 11 impresiones en 6 consultas («comprar dominios es» 4, «comprar dominio .es» 2, «comprar dominio es» 2, «como comprar un dominio .es» 1, «comprar dominio.es» 1, «comprar dominios .es» 1), 0 clics, posiciones 57-83, y no hay pieza propia en guias/. Trends: consulta fallida hoy (Supermetrics pide una consulta por término), sin dato. Competencia (solo titulares SERP 28-nov, por confirmar al leerlas): Arsys, IONOS, Shopify, Kinsta, Hostinger, GoDaddy, EuroDNS, the.hosting; son tiendas de dominios, ninguna independiente ni con ejemplo local de Valencia.",
+   "huecos_a_cubrir": [
+    "guía independiente sin vender un registrador concreto",
+    "qué es el .es y quién puede registrarlo (verificar en dominios.es / Red.es)",
+    "registrar el dominio a nombre del negocio, no de la agencia ni del freelance",
+    "datos de contacto y privacidad, renovación y caducidad",
+    "errores típicos: dominio a nombre de otro, no renovar, comprar de más",
+    "ejemplo local: peluquería, clínica o taller de Valencia",
+    "FAQ 5-6 dudas reales; sin precios inventados"
+   ],
+   "fuentes": [
+    "https://www.dominios.es/",
+    "https://www.arsys.es/blog/como-comprar-un-dominio-web-paso-a-paso",
+    "https://www.hostinger.com/es/tutoriales/como-comprar-nombre-de-dominio/",
+    "https://administracion.gob.es/pag_Home/es/Tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/derechos/dominios-es"
+   ],
+   "enlaces_previstos": [
+    "guias/informe-rendimiento-search-console-consultas-y-paginas",
+    "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
+    "guias/search-console-herramienta-gratuita-para-tu-web",
+    "PENDIENTE: guias/que-debe-tener-la-web-de-un-negocio-local (no existe aún en guias/; no enlazar hasta que se publique)"
+   ],
+   "investigacion": "investigacion/demanda/2026-11-28.md",
+   "hecho": "2026-11-29"
+  },
+  {
+   "fecha_objetivo": "2026-11-30",
+   "tipo": "tutorial",
+   "department": "servicios-web",
+   "slug": "comprobar-si-google-indexa-tu-web-inspeccion-url",
+   "area": "SEO",
+   "keyword_principal": "mi web no aparece en google",
+   "tema": "Cómo comprobar si Google ha indexado tu web con la inspección de URL de Search Console y qué hacer si no aparece, paso a paso, con ejemplos de negocios de Valencia",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov; datos hasta 27-nov): la familia «mi web no aparece en google» suma 58 impresiones en 4 consultas («mi web no aparece en google» 34, «por qué tu web no aparece en google» 14, «por qué mi página web no aparece en google» 6, «mi web no sale en google» 4), posiciones 82-85, 0 clics. Es la mayor demanda propia sin tutorial práctico: la guía /academia/guias/por-que-mi-web-no-aparece-en-google (59 impr., pos. 83) da las causas, falta el paso a paso de comprobación. Sustituye a «seo-gratis» (~11 impr., SERP dominada por Semrush, Ahrefs, IEB y la guía oficial de Google), que se retrasa al 3-dic. Competencia (solo titulares SERP 29-nov): ayuda oficial de Google (answer/9012289), Semrush, Ahrefs, AIOSEO, GoDaddy, Crehana, Wix; ninguna con ejemplo local de Valencia (por confirmar al leerlas). Trends: sin dato.",
+   "huecos_a_cubrir": [
+    "paso a paso de la inspección de URL SOLO con rutas confirmadas en la ayuda oficial; si no se puede leer, escribir solo el proceso general y decirlo",
+    "cómo distinguir «no está indexada», «rastreada pero no indexada» y «bloqueada» sin prometer plazos",
+    "comprobación rápida sin herramientas (buscar tu dominio en Google) y con Search Console",
+    "qué hacer si no está: sitemap, solicitar indexación, contenido y enlaces internos; sin garantías",
+    "errores típicos: web nueva sin sitemap, bloqueo en robots o noindex, dominio duplicado con y sin www",
+    "ejemplo local: peluquería, clínica o taller de Valencia",
+    "vídeo gancho: «¿Tu web existe pero Google no la ve? Compruébalo en 1 minuto»",
+    "FAQ de 5-6 dudas reales"
+   ],
+   "fuentes": [
+    "https://support.google.com/webmasters/answer/9012289?hl=es",
+    "https://developers.google.com/search/help/crawling-index-faq?hl=es",
+    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+   ],
+   "enlaces_previstos": [
+    "academia/guias/por-que-mi-web-no-aparece-en-google (guía madre; añadir enlace de vuelta al tutorial)",
+    "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
+    "guias/search-console-herramienta-gratuita-para-tu-web",
+    "servicios-web/que-debe-tener-la-web-de-un-negocio-local (YA PUBLICADA, pos. 4,3: enlace activo, ya no pendiente)"
+   ],
+   "investigacion": "investigacion/demanda/2026-11-29.md",
+   "informe": "investigacion/demanda/2026-11-29.md",
+   "condicion": "Leer la ayuda oficial de inspección de URL si es accesible; si no, solo proceso general, sin rutas de menú. Si el redactor ve que solapa con el tutorial de sitemap, centrar el ángulo en diagnosticar (indexada o no), no en enviar el sitemap.",
+   "hecho": "2026-11-30",
+   "slug_publicado": "comprobar-indexacion-web",
+   "personaje": "tuerca"
+  }
+ ]
 }

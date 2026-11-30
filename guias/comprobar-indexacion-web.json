@@ -1,0 +1,218 @@
+{
+  "slug": "comprobar-indexacion-web",
+  "tipo": "tutorial",
+  "title": "Tutorial: comprueba si Google ve tu web (inspección de URL)",
+  "description": "Comprueba en 1 minuto si Google tiene tu web indexada con la inspección de URL de Search Console, entiende cada estado y qué hacer si no aparece.",
+  "intro": "Tu web existe, pero no sales en Google y no sabes si es que Google no la ve o si la ve y no la muestra. Son dos problemas distintos y se arreglan de forma distinta. Este tutorial gratuito te enseña a comprobarlo en un minuto con Search Console, a leer cada estado y a decidir qué hacer, con ejemplos de negocios de Valencia. Aviso de transparencia: hoy no hemos podido releer la ayuda oficial de Google desde nuestro entorno, así que usamos solo los pasos y estados que ya verificamos en nuestro tutorial de sitemap e indexación y te indicamos dónde confirmarlos; los nombres de menús pueden variar con el idioma de tu cuenta.",
+  "department": "servicios-web",
+  "date": "2026-11-30",
+  "tags": [
+    "tutorial",
+    "indexación",
+    "inspección de URL",
+    "search console",
+    "mi web no aparece en google",
+    "seo local valencia",
+    "web negocio local"
+  ],
+  "body": [
+    {
+      "type": "answer",
+      "question": "¿Cómo sé si Google ha indexado mi web?",
+      "text": "Abre Search Console, pega la dirección de tu página en la barra de inspección de la parte superior y mira el estado: «La URL está en Google» significa que está indexada; «La URL no está en Google» significa que no puede aparecer y la herramienta te dice el motivo. Estar indexada no garantiza salir en los resultados, pero sin indexar es imposible."
+    },
+    {
+      "type": "h2",
+      "text": "Qué vas a conseguir"
+    },
+    {
+      "type": "p",
+      "text": "Vas a saber en unos minutos si el problema de tu web es de indexación (Google no la tiene) o de posicionamiento (Google la tiene, pero no la muestra arriba). Es la primera pregunta que hay que responder antes de tocar nada: una peluquería de Ruzafa que busca su nombre y no sale necesita una respuesta distinta a una clínica de Benimaclet que sale en la página 8."
+    },
+    {
+      "type": "tip",
+      "title": "Lo que casi nadie sabe",
+      "text": "La inspección de URL tiene dos caras: lo que Google TIENE guardado de tu página (la última vez que la visitó) y lo que ve HOY si pulsas «Probar URL publicada». Si cambiaste algo ayer, el primer resultado puede ser antiguo. Compara siempre las dos."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 0: la comprobación rápida, sin herramientas"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Abre Google y escribe el nombre exacto de tu negocio entre comillas, por ejemplo «Peluquería Lola Ruzafa».",
+        "Escribe también la dirección de tu web tal cual (https://tudominio.es) y mira si aparece algún resultado de tu dominio.",
+        "Si no ves nada, no saques conclusiones todavía: esta prueba no es fiable para decidir. Pasa a Search Console, que es la fuente oficial."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Qué verás en pantalla: una lista de resultados. Que tu web salga aquí es buena señal, pero que no salga no prueba que no esté indexada: puede estar y aparecer muy abajo. Por eso el siguiente paso es el que manda."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 1: entra en Search Console y elige tu propiedad"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Entra en search.google.com/search-console con la cuenta con la que verificaste tu web.",
+        "Elige tu propiedad arriba a la izquierda. Si no tienes ninguna, primero tienes que añadir y verificar tu web (mira nuestra guía de Search Console, enlazada abajo).",
+        "Comprueba que es la versión correcta de tu dirección: la herramienta solo inspecciona direcciones de la propiedad abierta."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso 2: inspecciona la página"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "Copia la dirección completa de la página que quieres comprobar, empezando por https://.",
+        "Pégala en la barra de inspección que aparece en la parte superior de Search Console y pulsa Intro.",
+        "Espera unos segundos mientras Google consulta lo que tiene guardado."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Qué verás en pantalla: uno de estos estados, según la documentación oficial de la herramienta."
+    },
+    {
+      "type": "list",
+      "items": [
+        "«La URL está en Google» («URL is on Google»): la página puede aparecer en los resultados, aunque Google no garantiza que lo haga.",
+        "«La URL está en Google, pero tiene problemas» («URL is on Google, but has issues»): está indexada, pero hay avisos o errores que conviene leer y corregir.",
+        "«La URL no está en Google» («URL is not on Google»): no puede aparecer en los resultados. Mira el motivo que indica la herramienta."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso 3: entiende por qué no está"
+    },
+    {
+      "type": "p",
+      "text": "Cuando sale «La URL no está en Google», abre en el menú lateral «Indexación de páginas» («Page indexing»). Allí verás la tabla «Por qué las páginas no están indexadas». Dos motivos se confunden mucho:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "«Descubierta: actualmente sin indexar»: Google conoce la dirección pero todavía no la ha rastreado. Suele ser cuestión de tiempo y de que la página esté enlazada desde tu menú o desde otras páginas.",
+        "«Rastreada: actualmente sin indexar»: Google sí la visitó y, de momento, decidió no incluirla. Aquí toca revisar si el contenido es útil, único y no repite lo de otra página tuya."
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "No todo «no indexado» es un problema",
+      "text": "Es normal que no estén indexadas páginas de «gracias», de administración o duplicadas. Mira solo las que importan a tu negocio: servicios, contacto, ubicación, carta o precios."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 4: prueba en vivo"
+    },
+    {
+      "type": "list",
+      "ordered": true,
+      "items": [
+        "En el resultado de la inspección pulsa «Probar URL publicada» («Test live URL»).",
+        "Espera a que Google visite la página en ese momento.",
+        "Si está disponible para Google, lo verás indicado; si no, la herramienta señala el problema."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Un resultado correcto solo dice que hoy Google puede acceder a la página; no garantiza que se indexe. Hay un límite diario de pruebas por propiedad, así que úsala con cabeza."
+    },
+    {
+      "type": "h2",
+      "text": "Paso 5: si no está, pide indexación una sola vez"
+    },
+    {
+      "type": "p",
+      "text": "Con la inspección abierta, pulsa «Solicitar indexación» («Request indexing»). La ayuda oficial indica que no garantiza que la página entre en el índice, que hay un límite diario y que puede tardar desde aproximadamente un día hasta una o dos semanas. Pulsarlo varias veces no acelera nada. Si el sitemap no está enviado, hazlo con nuestro tutorial de sitemap e indexación."
+    },
+    {
+      "type": "h2",
+      "text": "Errores típicos y cómo arreglarlos"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Web nueva sin sitemap: envía el sitemap en Search Console y enlaza las páginas importantes desde tu menú.",
+        "Etiqueta noindex o bloqueo por error: si la herramienta lo señala, pide a quien hizo tu web que lo quite; es un fallo muy habitual tras una migración o con un modo «no mostrar a buscadores» activado.",
+        "Propiedad equivocada: inspeccionar una dirección con otro dominio o con/sin www distinto de la propiedad abierta da error. Elige la propiedad correcta.",
+        "Esperar resultados al día siguiente: Google habla de días o semanas. Revisa pasadas una o dos semanas.",
+        "Contenido pobre o repetido en «Rastreada: sin indexar»: mejora la página con información real de tu negocio en Valencia (zonas, servicios, casos) en lugar de pedir indexación otra vez."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Usa la IA para interpretar el resultado"
+    },
+    {
+      "type": "p",
+      "text": "Si no entiendes un motivo, pega en ChatGPT, Gemini o Claude este prompt (sin datos personales): «Soy dueño de un negocio local en Valencia. Search Console me dice que esta página está en el estado \"Rastreada: actualmente sin indexar\". Explícamelo en lenguaje sencillo y dame una lista de 5 cosas que puedo revisar yo mismo, sin prometerme plazos». Contrasta siempre la respuesta con la ayuda oficial de Google."
+    },
+    {
+      "type": "checklist",
+      "title": "Checklist final",
+      "items": [
+        "Mi web está verificada en Search Console.",
+        "He inspeccionado mi página más importante.",
+        "Sé si el estado es «en Google», «con problemas» o «no está».",
+        "Si no está, he mirado el motivo en «Indexación de páginas».",
+        "He hecho «Probar URL publicada».",
+        "He pedido indexación una sola vez y he anotado la fecha.",
+        "Mis páginas clave están enlazadas desde el menú.",
+        "Revisaré el resultado pasadas una o dos semanas."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer después"
+    },
+    {
+      "type": "p",
+      "text": "Cuando tus páginas estén indexadas, el siguiente paso es medir qué consultas te traen impresiones: tienes la lección sobre el informe de Rendimiento y la guía de por qué una web no aparece en Google, enlazadas abajo. Si prefieres delegarlo, en LevanteHUB ofrecemos SEO local y gestión de la ficha de Google Business, sin compromiso."
+    },
+    {
+      "type": "p",
+      "text": "Fuentes oficiales para confirmar menús y estados: ayuda de Search Console sobre la herramienta de inspección de URLs (support.google.com/webmasters/answer/9012289) y el informe de indexación de páginas (support.google.com/webmasters/answer/7440203). Hoy no hemos podido releerlas; los pasos coinciden con los que ya verificamos en el tutorial de sitemap del 22-nov-2026."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Qué significa «La URL no está en Google»?",
+      "a": "Que esa página no puede aparecer en los resultados de búsqueda. La herramienta indica el motivo y en «Indexación de páginas» verás el detalle."
+    },
+    {
+      "q": "¿Cuánto tarda Google en indexar tras pedirlo?",
+      "a": "Según la ayuda oficial, desde aproximadamente un día hasta una o dos semanas, y nunca es instantáneo ni está garantizado."
+    },
+    {
+      "q": "¿Estar indexada es lo mismo que salir en los resultados?",
+      "a": "No. Estar indexada es imprescindible, pero que se muestre depende de la relevancia y la calidad para cada búsqueda."
+    },
+    {
+      "q": "¿Puedo pedir indexación de todas mis páginas?",
+      "a": "La solicitud es página a página y tiene límite diario. Reserva las solicitudes para páginas importantes y deja que el sitemap haga el resto."
+    },
+    {
+      "q": "Mi web es nueva, ¿es normal que no aparezca?",
+      "a": "Sí, puede tardar una semana o más. Comprueba que tienes sitemap, que las páginas están enlazadas entre sí y que ninguna tiene noindex."
+    },
+    {
+      "q": "¿Necesito saber programar?",
+      "a": "No. Se hace desde el navegador. Solo si aparece un bloqueo o noindex por error necesitarás a quien gestiona tu web."
+    }
+  ],
+  "related": [
+    "por-que-mi-web-no-aparece-en-google",
+    "tutorial-sitemap-y-solicitar-indexacion-search-console",
+    "search-console-herramienta-gratuita-para-tu-web",
+    "que-debe-tener-la-web-de-un-negocio-local"
+  ]
+}
