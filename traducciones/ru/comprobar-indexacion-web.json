@@ -1,7 +1,7 @@
 {
   "slug": "proverka-indeksatsii",
   "slug_es": "comprobar-indexacion-web",
-  "es_path": "/servicios-web/guias/comprobar-indexacion-web",
+  "es_path": "/servicios-web/comprobar-indexacion-web",
   "tipo": "tutorial",
   "title": "Как проверить, проиндексировал ли Google ваш сайт (проверка URL)",
   "description": "Проверьте за минуту, есть ли сайт в индексе Google, через проверку URL в Search Console: что значит каждый статус и что делать, если страницы нет.",

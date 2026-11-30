@@ -1,7 +1,7 @@
 {
   "slug": "check-google-indexing",
   "slug_es": "comprobar-indexacion-web",
-  "es_path": "/servicios-web/guias/comprobar-indexacion-web",
+  "es_path": "/servicios-web/comprobar-indexacion-web",
   "tipo": "tutorial",
   "title": "How to Check If Google Has Indexed Your Website (URL Inspection)",
   "description": "Check in one minute whether Google has indexed your website using Search Console's URL Inspection tool, what each status means and what to do if you're missing.",

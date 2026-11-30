@@ -1,0 +1,153 @@
+[
+ {
+  "fecha": "2026-11-30",
+  "hora": "06:50",
+  "depto": "contenido",
+  "agente": "clara",
+  "web": "levantehub",
+  "tipo": "guia",
+  "estado": "hecho",
+  "tarea": "Tutorial: comprueba si Google ve tu web",
+  "resumen": "Cómo saber si Google tiene tu web indexada con la inspección de URL y qué hacer si no está. Personaje: Tuerca. Tema de la cola de Marta (58 impresiones en 4 consultas).",
+  "enlaces": [
+   {
+    "t": "Ver en español",
+    "u": "https://levantehub.es/servicios-web/comprobar-indexacion-web"
+   },
+   {
+    "t": "Ver en inglés",
+    "u": "https://levantehub.es/en/guides/check-google-indexing"
+   },
+   {
+    "t": "Ver en ruso",
+    "u": "https://levantehub.es/ru/rukovodstva/proverka-indeksatsii"
+   }
+  ],
+  "_path": "tareas/2026-11-30_contenido_indexacion"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "06:50",
+  "depto": "contenido",
+  "agente": "monica-y-mila",
+  "web": "levantehub",
+  "tipo": "traduccion",
+  "estado": "hecho",
+  "tarea": "Traducciones EN y RU del tutorial de indexación",
+  "resumen": "Inglés y ruso abren con su título. No había traducciones atrasadas: hoy solo la del día.",
+  "enlaces": [
+   {
+    "t": "Inglés",
+    "u": "https://levantehub.es/en/guides/check-google-indexing"
+   },
+   {
+    "t": "Ruso",
+    "u": "https://levantehub.es/ru/rukovodstva/proverka-indeksatsii"
+   },
+   {
+    "t": "Original en español",
+    "u": "https://levantehub.es/servicios-web/comprobar-indexacion-web"
+   }
+  ],
+  "_path": "tareas/2026-11-30_contenido_traduccion"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "06:50",
+  "depto": "marketing",
+  "agente": "leo",
+  "web": "levantehub",
+  "tipo": "reel",
+  "estado": "trabajando",
+  "tarea": "Reel: ¿Google ve tu web? (Tuerca)",
+  "resumen": "Lo publica Leo a las 12:50. Reel de 73 s con voz de Tuerca sobre el tutorial de indexación.",
+  "enlaces": [
+   {
+    "t": "Descargar reel",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_comprobar-indexacion-web/reel-short.mp4"
+   },
+   {
+    "t": "Portada",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_comprobar-indexacion-web/portada.jpg"
+   },
+   {
+    "t": "Textos del día",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-11-30_comprobar-indexacion-web/LEEME-DEL-DIA.md"
+   }
+  ],
+  "publicar": [
+   {
+    "red": "instagram",
+    "tipo": "Reel",
+    "cuenta": "LevanteHUB",
+    "texto": "🔎 ¿Tu web existe pero Google no la ve?\n\n1. Pega la dirección en la barra de Search Console\n2. Lee el estado: ¿está o no está en Google?\n3. Si no está, mira el motivo en «Indexación de páginas»\n4. Prueba la URL publicada si cambiaste algo\n5. Pide indexación una sola vez\n\nTutorial gratis, paso a paso: https://levantehub.es/servicios-web/comprobar-indexacion-web\n\nGuárdalo y mándaselo a quien tenga web en Valencia 📍\n\n#searchconsole #seolocal #indexacion #valencia #LevanteHUB"
+   }
+  ],
+  "_path": "tareas/2026-11-30_marketing_reel"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "06:50",
+  "depto": "marketing",
+  "agente": "leo",
+  "web": "levantehub",
+  "tipo": "short",
+  "estado": "trabajando",
+  "tarea": "Short: ¿Estás en Google o solo crees que estás?",
+  "resumen": "Lo publica Leo a las 13:35. Short de 23 s con voz de Tuerca.",
+  "enlaces": [
+   {
+    "t": "Descargar Short",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_comprobar-indexacion-web/short-youtube.mp4"
+   },
+   {
+    "t": "Textos del día",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-11-30_comprobar-indexacion-web/LEEME-DEL-DIA.md"
+   }
+  ],
+  "publicar": [
+   {
+    "red": "youtube",
+    "tipo": "Short",
+    "cuenta": "LevanteHUB",
+    "titulo": "Cómo saber si Google tiene tu web indexada",
+    "texto": "Título: Cómo saber si Google tiene tu web indexada\nhttps://levantehub.es/servicios-web/comprobar-indexacion-web\nComprueba en un minuto si Google tiene tu página en su índice y qué hacer si no aparece.\n#Shorts #searchconsole #seolocal #valencia"
+   }
+  ],
+  "_path": "tareas/2026-11-30_marketing_short"
+ },
+ {
+  "fecha": "2026-11-30",
+  "hora": "06:50",
+  "depto": "marketing",
+  "agente": "leo",
+  "web": "levantehub",
+  "tipo": "post",
+  "estado": "trabajando",
+  "tarea": "Carrusel de 7 y 3 stories: ¿Google ve tu web?",
+  "resumen": "Lo publica Leo a las 14:05. Carrusel de 7 imágenes y 3 stories con el enlace al tutorial.",
+  "enlaces": [
+   {
+    "t": "Portada del carrusel",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_comprobar-indexacion-web/post-01.jpg"
+   },
+   {
+    "t": "Story 1",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_comprobar-indexacion-web/story-01.jpg"
+   },
+   {
+    "t": "Textos del día",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-11-30_comprobar-indexacion-web/LEEME-DEL-DIA.md"
+   }
+  ],
+  "publicar": [
+   {
+    "red": "instagram",
+    "tipo": "Carrusel",
+    "cuenta": "LevanteHUB",
+    "texto": "¿Google ve tu web? Compruébalo en 1 minuto, gratis.\n\n1. Pega tu dirección en la barra de inspección de Search Console\n2. Lee el estado: «La URL está en Google» o «no está»\n3. Si no está, mira el motivo en «Indexación de páginas»\n4. «Probar URL publicada» te enseña lo que Google ve hoy\n5. Pide indexación una sola vez\n\nTutorial gratis: https://levantehub.es/servicios-web/comprobar-indexacion-web\n\n#searchconsole #seolocal #indexacion #valencia #LevanteHUB"
+   }
+  ],
+  "_path": "tareas/2026-11-30_marketing_post"
+ }
+]
