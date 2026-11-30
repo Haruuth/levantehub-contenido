@@ -6,10 +6,10 @@
   if(window.__lhBubble)return;window.__lhBubble=1;
   var C=window.LHBubble||{};
   var T={
-    hy:{q:"Ցանկանո՞ւմ եք նման կայք, որը նաև հաճախորդներ է բերում:",go:"Տեսնել առաջարկը",wa:"Գրել WhatsApp-ով",x:"Փակել",aria:"Կայքի պատվեր"},
-    ru:{q:"Хотите такой же сайт, который приводит клиентов?",go:"Узнать подробнее",wa:"Написать в WhatsApp",x:"Закрыть",aria:"Заказать сайт"},
-    en:{q:"Want a website like this one, that also brings you customers?",go:"See how it works",wa:"Message on WhatsApp",x:"Close",aria:"Get a website"},
-    es:{q:"¿Quieres una web así, que también atraiga clientes?",go:"Ver cómo funciona",wa:"Escribir por WhatsApp",x:"Cerrar",aria:"Quiero una web"}
+    hy:{q:"Ցանկանո՞ւմ եք նման կայք, որը նաև հաճախորդներ է բերում:",go:"Տեսնել առաջարկը",wa:"Գրել WhatsApp-ով",x:"Փակել",aria:"Կայքի պատվեր",m:"Բարև, ցանկանում եմ կայք պատվիրել և իմանալ գինը:"},
+    ru:{q:"Хотите такой же сайт, который приводит клиентов?",go:"Узнать подробнее",wa:"Написать в WhatsApp",x:"Закрыть",aria:"Заказать сайт",m:"Здравствуйте! Хочу заказать сайт, подскажите стоимость."},
+    en:{q:"Want a website like this one, that also brings you customers?",go:"See how it works",wa:"Message on WhatsApp",x:"Close",aria:"Get a website",m:"Hi! I would like a website, can you send me a quote?"},
+    es:{q:"¿Quieres una web así, que también atraiga clientes?",go:"Ver cómo funciona",wa:"Escribir por WhatsApp",x:"Cerrar",aria:"Quiero una web",m:"Hola, quiero una web y me gustaría un presupuesto."}
   };
   var l=(C.lang||document.documentElement.lang||"en").slice(0,2).toLowerCase();
   if(!T[l])l="en";var t=T[l];
@@ -31,8 +31,9 @@
   function init(){
     var s=document.createElement("style");s.textContent=css;document.head.appendChild(s);
     var d=document.createElement("div");d.id="lhb";d.className=closed?"":"jump";
-    var wa=C.wa?'<a class="w" href="https://wa.me/'+C.wa+'" rel="noopener">'+t.wa+'</a>':"";
-    d.innerHTML='<div class="p" role="dialog" aria-label="'+t.aria+'"><button class="x" aria-label="'+t.x+'">×</button><p>'+t.q+'</p><a class="g" href="'+url+'">'+t.go+' →</a>'+wa+'</div><button class="f" aria-label="'+t.aria+'" aria-expanded="false">💬</button>';
+    var wa=C.wa?'<a class="w" href="https://wa.me/'+C.wa+'?text='+encodeURIComponent(t.m)+'" rel="noopener">'+t.wa+'</a>':"";
+    var go=C.urls?'<a class="g" href="'+url+'">'+t.go+' →</a>':"";
+    d.innerHTML='<div class="p" role="dialog" aria-label="'+t.aria+'"><button class="x" aria-label="'+t.x+'">×</button><p>'+t.q+'</p>'+go+wa+'</div><button class="f" aria-label="'+t.aria+'" aria-expanded="false">💬</button>';
     document.body.appendChild(d);
     var f=d.querySelector(".f");
     function open(){d.classList.add("open");f.setAttribute("aria-expanded","true")}
