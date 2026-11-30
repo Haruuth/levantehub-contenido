@@ -50,3 +50,5 @@ Sticker de enlace: https://levantehub.es/servicios-web/comprobar-indexacion-web 
 9. Según Google, puede tardar desde un día hasta una o dos semanas. Nunca es instantáneo. [audio: voz-09-135451.wav]
 10. Pega la dirección, lee el estado, mira el motivo y pide indexación una sola vez. [audio: voz-10-130436.wav]
 11. Guarda este reel y comprueba hoy tu página. El tutorial gratis está en levantehub punto es. [audio: voz-11-151751.wav]
+
+Destacadas: Tutoriales y Diseño web ✔ (17:20, Nuri)
