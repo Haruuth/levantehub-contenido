@@ -1,0 +1,209 @@
+{
+ "slug": "mide-tu-web-y-tu-ficha-de-google-gratis",
+ "title": "Mide tu web y tu ficha de Google gratis: Search Console, PageSpeed y estadísticas del perfil",
+ "description": "Aprende a medir gratis cuántos te encuentran en Google, si tu web carga bien en móvil y qué hace la gente en tu ficha, con una rutina de 15 minutos.",
+ "date": "2026-11-30",
+ "area": "Web",
+ "character": "tuerca",
+ "nivel": "Inicial",
+ "duracion": "1 h en total",
+ "busqueda": "search console para qué sirve / cómo medir mi web y mi ficha de Google gratis",
+ "resultado": "Tendrás Search Console verificada, tus cifras de partida (consultas, velocidad y llamadas/indicaciones de la ficha) apuntadas en una hoja y una rutina de 15 minutos a la semana para decidir qué mejorar.",
+ "intro": "Muchos negocios tienen web y ficha de Google pero no saben si funcionan. Google ofrece tres herramientas gratuitas para saberlo: Search Console, PageSpeed Insights y el informe de Rendimiento de tu Perfil de Empresa. En este curso las configuras, lees sus cifras sin complicarte y sacas una decisión concreta de cada una. Sin promesas de posiciones: aprenderás a medir, mejorar una cosa cada vez y comprobar si ha funcionado.",
+ "para_quien": [
+  "Dueños de negocios locales con web (propia o hecha por otra persona) y ficha de Google",
+  "Autónomos y pymes que quieren saber si su web y su ficha les traen clientes",
+  "Quien ha oído «mira Search Console» y no sabe por dónde empezar"
+ ],
+ "materiales": [
+  "Una cuenta de Google",
+  "Acceso a tu web (o a quien la gestiona) y a tu ficha de Google",
+  "Google Sheets (gratis)",
+  "search.google.com/search-console, pagespeed.web.dev y business.google.com"
+ ],
+ "lecciones": [
+  {
+   "titulo": "Qué medir y con qué herramienta (3 herramientas, 3 preguntas)",
+   "resumen": "Antes de abrir nada, entiende qué te cuenta cada herramienta gratuita de Google para no mezclar cifras que no son comparables.",
+   "minutos": 8,
+   "pasos": [
+    "Apunta las tres preguntas que vas a contestar: «¿Me encuentra la gente en Google?», «¿Mi web carga bien en el móvil?» y «¿Qué hace la gente cuando ve mi ficha?».",
+    "Asocia cada pregunta a su herramienta: Search Console (cómo te encuentra Google), PageSpeed Insights (cómo carga tu página) y el informe «Rendimiento» de tu ficha de Google (llamadas, indicaciones, clics a tu web).",
+    "Ten claro que son fuentes distintas: las impresiones de Search Console (Búsqueda de Google) no son las visualizaciones de tu ficha (Búsqueda y Maps). No las sumes ni las compares entre sí.",
+    "Crea una hoja de cálculo (Google Sheets, gratis) con tres pestañas: «Search Console», «Velocidad» y «Ficha». En cada una pon una columna «Fecha» para apuntar la cifra cada semana o mes.",
+    "Anota la fecha de hoy como «punto de partida»: dentro de un mes compararás contra ella."
+   ],
+   "aplicacion": "Una peluquería de Valencia con web y ficha en Google quiere saber si su inversión en la web sirve. Sus tres preguntas: ¿aparece al buscar «peluquería Ruzafa»?, ¿abre rápido la reserva en el móvil?, ¿cuántas personas llaman desde Maps? Cada pregunta se contesta en una herramienta diferente.",
+   "tarea": "Crea la hoja con las tres pestañas y la fecha de hoy como punto de partida. Compruébalo: la hoja existe y tiene las tres pestañas.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/leccion-1.mp4",
+    "titulo": "Qué medir y con qué herramienta (3 herramientas, 3 preguntas)"
+   }
+  },
+  {
+   "titulo": "Search Console: añade tu web y verifica que es tuya",
+   "resumen": "Sin Search Console trabajas a ciegas. En 10 minutos dejas tu web añadida y verificada para empezar a ver datos reales de Google.",
+   "minutos": 10,
+   "pasos": [
+    "Entra en search.google.com/search-console con la cuenta de Google que quieras usar para tu web (mejor una cuenta del negocio que una personal que puedas perder).",
+    "Pulsa «Añadir propiedad». Google ofrece dos tipos: «Dominio» (cubre todas las versiones y subdominios, se verifica con un registro DNS de tipo TXT en tu proveedor de dominio) y «Prefijo de URL» (una dirección concreta, con más métodos de verificación, como archivo HTML o etiqueta en la web).",
+    "Si tu web la gestiona otra persona (agencia, WordPress, Wix…), pasa de «yo lo hago» a «le pido el dato»: dile «necesito el código de verificación de Search Console» o pide que te añada como propietario.",
+    "Completa la verificación siguiendo el método elegido y pulsa «Verificar». Guarda el correo de la cuenta con la que lo hiciste.",
+    "Ve a «Sitemaps» y comprueba si tu web tiene mapa del sitio (suele ser tu-web.es/sitemap.xml); si lo tiene, envíalo.",
+    "Ten paciencia: puede tardar unos días en mostrar cifras. Vuelve a mirar en 2-3 días."
+   ],
+   "aplicacion": "Un taller mecánico de Torrent con web en WordPress: pide a quien le hizo la web que añada el código de verificación (el plugin SEO que ya usa suele tener un campo para ello) y, con eso, verifica la propiedad «Prefijo de URL» en 5 minutos sin tocar el DNS.",
+   "tarea": "Verifica tu web en Search Console y apunta en tu hoja el tipo de propiedad (dominio o prefijo) y la fecha. Compruébalo: Search Console te muestra el panel de tu web sin pedirte verificar.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/leccion-2.mp4",
+    "titulo": "Search Console: añade tu web y verifica que es tuya"
+   }
+  },
+  {
+   "titulo": "Search Console: lee el informe de Rendimiento (clics, impresiones, CTR y posición)",
+   "resumen": "Aprende a leer las cuatro cifras y a sacar de ellas una decisión concreta: qué página mejorar primero.",
+   "minutos": 12,
+   "pasos": [
+    "Abre Search Console, entra en «Resultados de búsqueda» (informe de Rendimiento). Por defecto verás los últimos tres meses de Google Search.",
+    "Activa las cuatro métricas sobre el gráfico: Clics (veces que entraron en tu web desde Google), Impresiones (veces que apareciste), CTR (clics ÷ impresiones) y Posición media.",
+    "Baja a la tabla y abre la pestaña «Consultas»: son las búsquedas con las que apareciste. Ordena por impresiones y apunta las 5 primeras.",
+    "Abre la pestaña «Páginas»: apunta qué página sale más veces y cuál tiene muchas impresiones y casi ningún clic.",
+    "Mira «Países» y «Dispositivos» para saber si te ve gente de tu zona y desde qué dispositivo.",
+    "Cambia el filtro de fechas: compara «últimos 3 meses» con el periodo anterior, o con el mismo periodo del año pasado, y fíjate en la tendencia, no en un día suelto. Puedes elegir hasta los últimos 16 meses para ver estacionalidad.",
+    "Recuerda: la posición media orienta, no es un puesto fijo. Google personaliza los resultados."
+   ],
+   "aplicacion": "Dato real de nuestra propia web, levantehub.es (Search Console, 28 días hasta el 26-nov-2026): 878 impresiones, 2 clics, posición media 55,7. Una consulta como «alta en google maps valencia» aparece 42 veces en posición ~68, es decir, muy lejos de la primera página. Interpretación honesta: web nueva, Google empieza a conocerla; la decisión útil es reforzar esa página, no celebrar ni preocuparse por un día.",
+   "tarea": "Apunta en tu hoja las 5 consultas con más impresiones y la página con más impresiones y menos clics. Compruébalo: tienes cinco filas con consulta, impresiones, clics y posición.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/leccion-3.mp4",
+    "titulo": "Search Console: lee el informe de Rendimiento (clics, impresiones, CTR y posición)"
+   }
+  },
+  {
+   "titulo": "PageSpeed Insights: comprueba la velocidad de tu web en el móvil",
+   "resumen": "Mide cómo carga tu página con datos reales de usuarios y de laboratorio y decide qué arreglar primero.",
+   "minutos": 10,
+   "pasos": [
+    "Abre pagespeed.web.dev, pega la dirección de tu portada y pulsa «Analizar».",
+    "Empieza por la pestaña «Móvil»: es desde donde busca la mayoría de clientes locales.",
+    "Lee primero «Datos de campo» (usuarios reales de Chrome de los últimos 28 días). Si tu web tiene poco tráfico puede que no haya datos suficientes de esa página y te muestre los de todo el sitio, o ninguno: es normal.",
+    "Mira las tres métricas de Core Web Vitals y compáralas con lo que Google considera bueno: LCP (carga del contenido principal) 2,5 s o menos, INP (respuesta al tocar) 200 ms o menos y CLS (saltos del contenido) 0,1 o menos. PageSpeed usa el percentil 75 de las visitas.",
+    "Baja a «Datos de laboratorio»: es una prueba simulada con Lighthouse. Una puntuación de 90 o más es buena, de 50 a 89 mejorable y menos de 50 mala.",
+    "Abre la lista de oportunidades y empieza por lo que más ahorro estimado da. En nuestra experiencia, en webs pequeñas suele ser reducir imágenes demasiado pesadas; comprueba en tu caso qué sale."
+   ],
+   "aplicacion": "Un restaurante de Valencia con carta en PDF y fotos de 5 MB: PageSpeed marcará imágenes pesadas. Comprimirlas y pasar a formato WebP (lo hace gratis squoosh.app) es un cambio que puedes encargar o hacer hoy, y volver a medir después.",
+   "tarea": "Analiza tu portada y tu página de servicio principal en móvil y apunta en tu hoja: puntuación, LCP, INP y CLS (o «sin datos de campo»). Compruébalo: dos filas con fecha.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/leccion-4.mp4",
+    "titulo": "PageSpeed Insights: comprueba la velocidad de tu web en el móvil"
+   }
+  },
+  {
+   "titulo": "Tu ficha de Google: las llamadas, indicaciones y visitas que te trae",
+   "resumen": "Descubre qué hace la gente cuando te ve en Google Maps y en la Búsqueda: llamar, pedir cómo llegar o entrar en tu web.",
+   "minutos": 10,
+   "pasos": [
+    "Comprueba que tu ficha está verificada: sin verificar no hay datos de rendimiento. Entra con la cuenta de Google asociada.",
+    "En el ordenador: ve a business.google.com, pulsa «Rendimiento», elige el periodo arriba y pulsa «Aplicar».",
+    "En el móvil: abre la app de Google Maps, toca «Empresa», y pulsa «Ver más» junto a «Rendimiento»; elige periodo y «Aplicar».",
+    "Lee las métricas que te salgan (solo aparecen las que aplican a tu negocio): Búsquedas (términos con los que te encontraron), Visualizaciones (personas únicas, una vez al día), Indicaciones, Llamadas, Clics a tu web y Mensajes.",
+    "Recuerda que la métrica de Búsquedas se actualiza a principios de cada mes y puede tardar hasta 5 días: no mires las búsquedas del mes en curso el día 1.",
+    "Cambia el periodo y compara con el anterior para ver si tus cambios (fotos, publicaciones, respuestas a reseñas) mueven las cifras. Verás las cifras de Google, no son estimaciones tuyas.",
+    "Si no te sale «Rendimiento» o está vacío, comprueba que has añadido tu teléfono y que estás con la cuenta correcta."
+   ],
+   "aplicacion": "Una clínica dental de Valencia comprueba que en 30 días su ficha recibió llamadas e indicaciones pero pocos clics a la web: decide mejorar la landing de citas y probarla de nuevo el mes siguiente. Sin medir no habría visto ese hueco.",
+   "tarea": "Apunta en tu hoja las llamadas, indicaciones y clics a la web del último mes completo. Compruébalo: tres números con fecha en la pestaña «Ficha».",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/leccion-5.mp4",
+    "titulo": "Tu ficha de Google: las llamadas, indicaciones y visitas que te trae"
+   }
+  },
+  {
+   "titulo": "Tu rutina de 15 minutos y qué decisión tomar con cada número",
+   "resumen": "Convierte tres herramientas en una rutina semanal corta y en decisiones concretas, sin obsesionarte con las cifras.",
+   "minutos": 10,
+   "pasos": [
+    "Bloquea en tu calendario 15 minutos cada semana (mismo día y hora) con el título «Medir web y ficha».",
+    "En cada revisión haz tres cosas: Search Console (consultas y páginas), PageSpeed solo si has tocado la web, y la ficha (llamadas, indicaciones y web) una vez al mes.",
+    "Aplica esta tabla de decisiones: muchas impresiones y pocos clics → mejora el título y la descripción de esa página; LCP o INP malos → reduce imágenes y scripts; llamadas o indicaciones bajan → revisa horarios, fotos, publicaciones y reseñas; una consulta con sentido para tu negocio y posición lejana → crea o refuerza una página sobre eso.",
+    "Haz un solo cambio cada vez y apunta qué cambiaste y la fecha, para saber qué provocó qué.",
+    "Espera antes de juzgar: los datos de Search Console tardan en reflejar un cambio. Compara a 7 y a 30 días, no al día siguiente.",
+    "No prometas ni esperes posiciones concretas: lo que controlas es medir, mejorar y repetir."
+   ],
+   "aplicacion": "La peluquería del ejemplo 1 ve en Search Console que «peluquería ruzafa» tiene impresiones y pocos clics: cambia el título de su página principal para que incluya el barrio y el servicio, lo apunta con la fecha y a los 30 días compara clics e impresiones de esa página.",
+   "tarea": "Pon la cita semanal en tu calendario y apunta en tu hoja el primer cambio que harás (qué, dónde y fecha). Compruébalo: cita creada + una fila de «cambio y fecha».",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/leccion-6.mp4",
+    "titulo": "Tu rutina de 15 minutos y qué decisión tomar con cada número"
+   }
+  }
+ ],
+ "seguimiento": [
+  "A los 7 días: repite la revisión de 15 minutos. Comprueba que Search Console ya muestra datos, apunta tus cinco consultas principales y revisa si tu ficha sigue mostrando llamadas e indicaciones. Verifica que has hecho el primer cambio y que lo anotaste con fecha.",
+  "A los 30 días: compara en Search Console los últimos 28 días con el periodo anterior (clics, impresiones y posición de la página que cambiaste). Vuelve a pasar PageSpeed a tu portada y compara con el punto de partida. En la ficha, mira el mes completo anterior y compara llamadas, indicaciones y clics. Decide el siguiente cambio."
+ ],
+ "faq": [
+  {
+   "q": "¿Search Console es gratis?",
+   "a": "Sí. Search Console, PageSpeed Insights y el informe de Rendimiento de tu Perfil de Empresa son servicios gratuitos de Google. Solo necesitas una cuenta de Google y acceso a tu web y a tu ficha."
+  },
+  {
+   "q": "¿Por qué tengo muchas impresiones y casi ningún clic?",
+   "a": "Es muy habitual en webs nuevas: apareces, pero en posiciones lejanas o con un título poco atractivo. Mira en «Páginas» cuáles tienen impresiones sin clics y mejora su título y descripción. Después compara a 7 y 30 días. No hay garantía de resultados, pero es la mejora más lógica."
+  },
+  {
+   "q": "¿Por qué PageSpeed me dice «sin datos de campo»?",
+   "a": "Los datos de campo salen de usuarios reales de Chrome de los últimos 28 días. Si tu web tiene poco tráfico, puede que no haya suficientes muestras de esa página (se muestran entonces los del conjunto del sitio) o de ninguna. Los datos de laboratorio sí aparecen siempre."
+  },
+  {
+   "q": "¿Search Console y Google Analytics son lo mismo?",
+   "a": "No. Search Console informa de lo que pasa antes de entrar en tu web: apariciones en Google, consultas y clics. Google Analytics mide lo que hace la gente una vez que está dentro. Este curso cubre las herramientas de búsqueda; Analytics es el siguiente paso opcional."
+  },
+  {
+   "q": "¿Las cifras de mi ficha coinciden con las de Search Console?",
+   "a": "No tienen por qué. El informe de la ficha cuenta visualizaciones en Búsqueda y Maps y acciones como llamadas o indicaciones; Search Console cuenta apariciones y clics de tu página web en la Búsqueda de Google. Son fuentes distintas: no las sumes."
+  },
+  {
+   "q": "¿Cada cuánto tengo que mirarlo?",
+   "a": "Con 15 minutos a la semana basta para Search Console, PageSpeed cuando cambies algo en la web y la ficha una vez al mes (la métrica de Búsquedas se actualiza a principios de mes)."
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Ayuda de Search Console: informe de rendimiento en resultados de búsqueda",
+   "url": "https://support.google.com/webmasters/answer/7576553"
+  },
+  {
+   "nombre": "Google Search Central: empezar a usar Search Console",
+   "url": "https://developers.google.com/search/docs/monitor-debug/search-console-start"
+  },
+  {
+   "nombre": "Google Search Central: depurar caídas de tráfico (filtro de 16 meses y comparar periodos)",
+   "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+  },
+  {
+   "nombre": "Documentación de PageSpeed Insights (Google)",
+   "url": "https://developers.google.com/speed/docs/insights/v5/about"
+  },
+  {
+   "nombre": "web.dev: Core Web Vitals (umbrales LCP, INP y CLS)",
+   "url": "https://web.dev/articles/vitals"
+  },
+  {
+   "nombre": "Google Search Central: Core Web Vitals",
+   "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+  },
+  {
+   "nombre": "Ayuda de Perfil de Empresa de Google: entender el rendimiento",
+   "url": "https://support.google.com/business/answer/9918094"
+  }
+ ],
+ "tags": [
+  "search console",
+  "pagespeed insights",
+  "rendimiento ficha google",
+  "medir web",
+  "seo local",
+  "core web vitals"
+ ]
+}
