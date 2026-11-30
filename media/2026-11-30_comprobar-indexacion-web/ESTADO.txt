@@ -1,0 +1,4 @@
+2026-11-30 · Tutorial comprobar-indexacion-web · Personaje: Tuerca
+Reel (73,6 s), Short (23,2 s) con voz ElevenLabs (16 generaciones, una por escena, sin repetir), carrusel de 7 y 3 stories: HECHOS.
+Avisos: el generador marca texto del botón final y personaje grande del gancho fuera de zona segura (igual que otros días). El reel dura algo más de lo ideal (73 s).
+Ayuda oficial de Google no se pudo leer hoy desde la nube (bloqueada): el tutorial usa solo pasos ya verificados en el tutorial de sitemap del 22-nov y lo dice en la pieza.
