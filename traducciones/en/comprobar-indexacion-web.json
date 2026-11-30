@@ -1,0 +1,225 @@
+{
+  "slug": "check-google-indexing",
+  "slug_es": "comprobar-indexacion-web",
+  "es_path": "/servicios-web/guias/comprobar-indexacion-web",
+  "tipo": "tutorial",
+  "title": "How to Check If Google Has Indexed Your Website (URL Inspection)",
+  "description": "Check in one minute whether Google has indexed your website using Search Console's URL Inspection tool, what each status means and what to do if you're missing.",
+  "date": "2026-11-30",
+  "character": "tuerca",
+  "tags": [
+    "tutorial",
+    "indexing",
+    "URL Inspection",
+    "Search Console",
+    "my website doesn't show on Google",
+    "local SEO Valencia",
+    "small business website"
+  ],
+  "answer": {
+    "question": "How do I know if Google has indexed my website?",
+    "text": "Open Search Console, paste your page address into the inspection bar at the top and read the status: “URL is on Google” means it is indexed; “URL is not on Google” means it cannot appear, and the tool tells you why. Being indexed does not guarantee ranking, but without it you cannot appear at all."
+  },
+  "intro": "Your website exists, but you don't show up on Google and you don't know whether Google can't see it or sees it and just doesn't show it. Those are two different problems with different fixes. This free tutorial shows you how to check in a minute with Search Console, read each status and decide what to do, with examples from businesses in Valencia. Transparency note: today we could not re-read Google's official help from our environment, so we only use the steps and statuses we already verified in our sitemap and indexing tutorial, and tell you where to confirm them; menu names may vary with your account language.",
+  "body": [
+    {
+      "type": "h2",
+      "text": "What you will get from this tutorial"
+    },
+    {
+      "type": "p",
+      "text": "You will know within minutes whether your problem is indexing (Google doesn't have your page) or ranking (Google has it but doesn't show it high). It is the first question to answer before changing anything: a hair salon in Ruzafa that searches its own name and doesn't appear needs a different answer from a clinic in Benimaclet that appears on page 8."
+    },
+    {
+      "type": "tip",
+      "title": "What almost nobody knows",
+      "text": "The URL Inspection tool has two sides: what Google HAS stored about your page (from its last visit) and what it sees TODAY if you press “Test live URL”. If you changed something yesterday, the first result may be out of date. Always compare both.",
+      "mood": "thinking"
+    },
+    {
+      "type": "h2",
+      "text": "Step 0: the quick check, no tools needed"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Open Google and type your exact business name in quotes, for example “Peluquería Lola Ruzafa”.",
+        "Also type your website address as it is (https://yourdomain.es) and see whether any result from your domain appears.",
+        "If you see nothing, don't draw conclusions yet: this test is not reliable enough to decide. Move on to Search Console, the official source."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "p",
+      "text": "What you will see: a list of results. Seeing your site here is a good sign, but not seeing it does not prove it isn't indexed: it may be indexed and sitting far down. That is why the next step is the one that counts."
+    },
+    {
+      "type": "h2",
+      "text": "Step 1: open Search Console and pick your property"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Go to search.google.com/search-console with the Google account you used to verify your site.",
+        "Pick your property at the top left. If you have none, first add and verify your website (see our Search Console guide, linked below).",
+        "Make sure it is the right version of your address: the tool only inspects addresses that belong to the open property."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "h2",
+      "text": "Step 2: inspect the page"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Copy the full address of the page you want to check, starting with https://.",
+        "Paste it into the inspection bar at the top of Search Console and press Enter.",
+        "Wait a few seconds while Google looks up what it has stored."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "p",
+      "text": "What you will see: one of these statuses, according to the tool's official documentation."
+    },
+    {
+      "type": "list",
+      "items": [
+        "“URL is on Google”: the page can appear in search results, although Google does not guarantee that it will.",
+        "“URL is on Google, but has issues”: it is indexed, but there are warnings or errors worth reading and fixing.",
+        "“URL is not on Google”: it cannot appear in results. Check the reason the tool gives."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Step 3: understand why it isn't there"
+    },
+    {
+      "type": "p",
+      "text": "When you get “URL is not on Google”, open “Page indexing” in the left-hand menu. There you will find the table “Why pages aren't indexed”. Two reasons are often confused:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "“Discovered – currently not indexed”: Google knows the address but hasn't crawled it yet. Usually a matter of time and of the page being linked from your menu or other pages.",
+        "“Crawled – currently not indexed”: Google did visit it and, for now, decided not to include it. Time to check whether the content is useful, unique and not repeating another page of yours."
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Not every “not indexed” is a problem",
+      "text": "It is normal for “thank you” pages, admin pages or duplicates not to be indexed. Look only at the pages that matter to your business: services, contact, location, menu or prices.",
+      "mood": "happy"
+    },
+    {
+      "type": "h2",
+      "text": "Step 4: run a live test"
+    },
+    {
+      "type": "list",
+      "items": [
+        "In the inspection result, press “Test live URL”.",
+        "Wait for Google to visit the page at that moment.",
+        "If the page is available to Google you will see it indicated; if not, the tool points to the problem."
+      ],
+      "ordered": true
+    },
+    {
+      "type": "p",
+      "text": "A positive result only says that today Google can reach the page; it does not guarantee indexing. There is a daily limit of live tests per property, so use it wisely."
+    },
+    {
+      "type": "h2",
+      "text": "Step 5: if it's missing, request indexing once"
+    },
+    {
+      "type": "p",
+      "text": "With the inspection open, press “Request indexing”. Google's help says this does not guarantee the page enters the index, that there is a daily limit and that it can take from roughly a day to one or two weeks. Pressing it repeatedly won't speed anything up. If your sitemap hasn't been submitted, do it with our sitemap and indexing tutorial."
+    },
+    {
+      "type": "h2",
+      "text": "Common mistakes and how to fix them"
+    },
+    {
+      "type": "list",
+      "items": [
+        "New website without a sitemap: submit the sitemap in Search Console and link your important pages from your menu.",
+        "Noindex tag or block by mistake: if the tool flags it, ask whoever built your site to remove it; it is a very common slip after a migration or with a “discourage search engines” setting on.",
+        "Wrong property: inspecting an address with a different domain or with/without www than the open property returns an error. Pick the right property.",
+        "Expecting results the next day: Google talks about days or weeks. Check again after one or two weeks.",
+        "Thin or repeated content under “Crawled – currently not indexed”: improve the page with real information about your business in Valencia (areas, services, cases) instead of requesting indexing again."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Use AI to interpret the result"
+    },
+    {
+      "type": "p",
+      "text": "If you don't understand a reason, paste this prompt into ChatGPT, Gemini or Claude (no personal data): “I own a local business in Valencia. Search Console says this page is in the status \"Crawled – currently not indexed\". Explain it in plain language and give me a list of 5 things I can check myself, without promising me timeframes”. Always cross-check the answer with Google's official help."
+    },
+    {
+      "type": "checklist",
+      "title": "Final checklist",
+      "items": [
+        "My website is verified in Search Console.",
+        "I inspected my most important page.",
+        "I know whether the status is “on Google”, “with issues” or “not on Google”.",
+        "If it's missing, I checked the reason in “Page indexing”.",
+        "I ran “Test live URL”.",
+        "I requested indexing once and noted the date.",
+        "My key pages are linked from the menu.",
+        "I will check again after one or two weeks."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to do next"
+    },
+    {
+      "type": "p",
+      "text": "Once your pages are indexed, the next step is measuring which queries bring you impressions: see the lesson on the Performance report and our guide on why a website doesn't show on Google, linked below. If you prefer to delegate it, LevanteHUB offers local SEO and Google Business Profile management, no strings attached."
+    },
+    {
+      "type": "p",
+      "text": "Official sources to confirm menus and statuses: Search Console Help on the URL Inspection tool (support.google.com/webmasters/answer/9012289) and the Page indexing report (support.google.com/webmasters/answer/7440203). We could not re-read them today; the steps match those we already verified in our sitemap tutorial of 22 Nov 2026."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does “URL is not on Google” mean?",
+      "a": "That the page cannot appear in search results. The tool states the reason, and “Page indexing” shows the details."
+    },
+    {
+      "q": "How long does Google take to index after I request it?",
+      "a": "According to Google's help, from roughly a day to one or two weeks, and it is never instant or guaranteed."
+    },
+    {
+      "q": "Is being indexed the same as showing up in results?",
+      "a": "No. Being indexed is essential, but whether it is shown depends on relevance and quality for each search."
+    },
+    {
+      "q": "Can I request indexing for all my pages?",
+      "a": "Requests are made page by page with a daily limit. Keep them for important pages and let the sitemap handle the rest."
+    },
+    {
+      "q": "My website is new, is it normal that it doesn't appear?",
+      "a": "Yes, it can take a week or more. Check that you have a sitemap, that pages link to each other and that none has noindex."
+    },
+    {
+      "q": "Do I need to know how to code?",
+      "a": "No. It is all done in the browser. Only if a block or a mistaken noindex appears will you need whoever manages your site."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Search Console Help – URL Inspection tool",
+      "url": "https://support.google.com/webmasters/answer/9012289"
+    },
+    {
+      "name": "Google Search Console Help – Page indexing report",
+      "url": "https://support.google.com/webmasters/answer/7440203"
+    }
+  ]
+}
