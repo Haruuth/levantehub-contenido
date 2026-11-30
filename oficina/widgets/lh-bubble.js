@@ -18,7 +18,7 @@
   var KEY="lhBubbleClosed",closed=false;
   try{closed=localStorage.getItem(KEY)==="1"}catch(e){}
   var css="#lhb{position:fixed;left:16px;bottom:84px;z-index:99998;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}"+
-  "#lhb button.f{width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;font-size:28px;background:linear-gradient(135deg,#4f8cff,#8c5bff);box-shadow:0 8px 24px rgba(0,0,0,.35);color:#fff}"+
+  "#lhb button.f{all:unset;box-sizing:border-box;width:58px;height:58px;min-width:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:28px;line-height:1;font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;background:linear-gradient(135deg,#4f8cff,#8c5bff);box-shadow:0 8px 24px rgba(0,0,0,.35);color:#fff}"+
   "#lhb.jump button.f{animation:lhbj 1.8s ease-in-out infinite}"+
   "@keyframes lhbj{0%,60%,100%{transform:translateY(0)}70%{transform:translateY(-14px)}80%{transform:translateY(0)}88%{transform:translateY(-6px)}}"+
   "@media (prefers-reduced-motion:reduce){#lhb.jump button.f{animation:none}}"+
