@@ -17,7 +17,7 @@ Texto para copiar:
 
 Guárdalo y mándaselo a quien tenga web en Valencia 📍
 
-#searchconsole #seolocal #googlebusiness #pagespeed #webnegocio #valencia #LevanteHUB
+#searchconsole #seolocal #googlebusiness #pagespeed #valencia
 
 ## PARA YOUTUBE · Short
 Vídeo: https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/short-curso.mp4
