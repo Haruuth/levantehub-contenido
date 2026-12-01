@@ -14,3 +14,9 @@ Una línea por acción: fecha | web | acción | enlace
 2026-12-01 | levantehub (Instagram) | Nuri publicó el carrusel de 7 y 3 stories (enlace al tutorial; destacadas Ficha Google y Tutoriales) | https://www.instagram.com/levantehub_es/
 2026-12-01 | levantehub.es | Lumen mejora título y descripción de la guía «mi web no aparece en Google» (70 impresiones, pos. 83, «peor 1» del informe semanal) y la enlaza con los tutoriales de indexación y sitemap | https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google
 2026-12-01 | panel | Lumen sube a la oficina la tarjeta de Marta del 1-dic que no había llegado (tema del 2-dic: PageSpeed) | https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/demanda/2026-12-01.md
+2026-12-01 | instagram @levantehub_es | Carruseles atrasados del 26-nov (ficha suspendida) y 27-nov (verificar ficha) publicados desde Instagram web, sin Facebook | https://www.instagram.com/levantehub_es/
+2026-12-01 | fachadaslevante.es | Título de la portada con «trabajos verticales» (mu-plugin lh-seo-ajustes.php) | https://fachadaslevante.es/
+2026-12-01 | aluacatering.es | Título y descripción de comida casera «para llevar y a domicilio» (lh-seo-ajustes.php) | https://aluacatering.es/comida-casera-para-llevar-en-valencia/
+2026-12-01 | erevanprint.com | Títulos y descripciones de la portada en armenio, ruso e inglés con servicios y WhatsApp (lh-seo-ajustes.php) | https://erevanprint.com/en/
+2026-12-01 | unicovalencia.com | Descripción de la portada con horario; redirecciones 301 de /carta, /menu, /reservar, /contacto, /cachimbas e /iconic (antes daban error) | https://unicovalencia.com/
+2026-12-01 | todas | Medición de tráfico real (recomendaciones de Álex de filtrar tráfico): resuelto con el medidor propio | https://levantehub.es/en-directo
