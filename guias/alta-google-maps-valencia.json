@@ -211,5 +211,8 @@
    "q": "¿Sirve poner palabras clave en el nombre del negocio?",
    "a": "No. Google pide el nombre real del negocio; añadir servicios o ciudades puede acabar en rechazo o suspensión."
   }
- ]
+ ],
+ "video": {
+  "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-01_alta-google-maps-valencia/reel-short.mp4"
+ }
 }

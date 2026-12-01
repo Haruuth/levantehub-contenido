@@ -1,0 +1,1 @@
+2026-12-01: todo hecho. Reel 57 s y Short 23 s con voz de Rumbo (ElevenLabs, 16 generaciones, 1 por frase), carrusel de 7, 3 stories y portada. Nota: el generador avisó de personaje grande en el gancho fuera de zona segura (diseño propio de r-hook).
