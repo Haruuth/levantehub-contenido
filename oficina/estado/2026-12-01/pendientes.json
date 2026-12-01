@@ -130,32 +130,28 @@
   "_path": "tareas/2026-12-01_marketing_carrusel"
  },
  {
-  "op": "set",
-  "path": "tareas/2026-12-01_seo_demanda",
-  "data": {
-   "fecha": "2026-12-01",
-   "hora": "19:50",
-   "depto": "seo",
-   "agente": "marta",
-   "web": "levantehub",
-   "tipo": "informe",
-   "estado": "hecho",
-   "tarea": "Investigación SEO: tema de mañana",
-   "resumen": "Mañana: guía PageSpeed Insights (ES+EN). «google insights mobile» 51 impresiones en pos. 21,2 (Search Console 28 d). Novedad de reservas descartada: sin confirmación oficial.",
-   "enlaces": [
-    {
-     "t": "Informe de demanda",
-     "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/demanda/2026-12-01.md"
-    },
-    {
-     "t": "Cola diaria",
-     "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/cola-diaria.json"
-    },
-    {
-     "t": "Informe mensual noviembre",
-     "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/mensual/2026-11.md"
-    }
-   ]
-  }
+  "fecha": "2026-12-01",
+  "hora": "19:50",
+  "depto": "seo",
+  "agente": "marta",
+  "web": "levantehub",
+  "tipo": "informe",
+  "estado": "hecho",
+  "tarea": "Investigación SEO: tema de mañana",
+  "resumen": "Mañana: guía PageSpeed Insights (ES+EN). «google insights mobile» 51 impresiones en pos. 21,2 (Search Console 28 d). Novedad de reservas descartada: sin confirmación oficial.",
+  "enlaces": [
+   {
+    "t": "Informe de demanda",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/demanda/2026-12-01.md"
+   },
+   {
+    "t": "Cola diaria",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/cola-diaria.json"
+   },
+   {
+    "t": "Informe mensual noviembre",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/mensual/2026-11.md"
+   }
+  ]
  }
 ]
