@@ -285,7 +285,6 @@
    "personaje": "rumbo"
   },
   {
-   "fecha_objetivo": "2026-12-02",
    "tipo": "novedad",
    "department": "radar",
    "slug": "google-business-profile-controla-enlaces-de-reserva",
@@ -303,7 +302,9 @@
     "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
    ],
    "investigacion": "investigacion/demanda/2026-11-25.md",
-   "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar."
+   "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar.",
+   "descartada": "2026-12-01",
+   "nota_marta": "Descartada 1-dic: sin confirmación oficial ni país (SER 9 y 23-nov son observaciones). Reabrir solo si la ayuda oficial de Google lo confirma."
   },
   {
    "tipo": "guia",
@@ -334,7 +335,40 @@
    "investigacion": "investigacion/keywords/2026-11-29.md",
    "fecha_objetivo": "2026-12-03",
    "retrasada_desde": "2026-11-30",
-   "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato."
+   "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato.",
+   "nota_marta": "1-dic: potencial bajo confirmado (8 impr., pos. 84). Mantener 3-dic solo si no hay mejor."
+  },
+  {
+   "fecha_objetivo": "2026-12-02",
+   "tipo": "guia",
+   "department": "servicios-web",
+   "slug": "pagespeed-insights-comprobar-velocidad-web",
+   "actualizar_pieza_existente": true,
+   "area": "SEO",
+   "keyword_principal": "google insights mobile",
+   "tema": "Reforzar la guía de PageSpeed Insights (ES y EN): cómo medir la velocidad de la web en el móvil, qué significan LCP, INP y CLS en lenguaje de dueño de negocio y qué arreglar primero, con ejemplo de web local de Valencia",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 d 1-28 nov, recolector 1-dic): «google insights mobile» 51 impresiones, pos. 21,2, 0 clics, más «website insights» 6 (pos. 60) y «google mobile page speed insights» 3 (pos. 22,7); la página EN suma 70 impresiones (pos. 28,8). Es la consulta con mejor posición entre las de 50+ impresiones: subir a primera página es el salto más barato del sitio. SERP (WebSearch 1-dic, titulares): ayuda oficial de Google, web.dev, Ionos, Semrush, Crehana, loading.es. Trends: sin dato.",
+   "huecos_a_cubrir": [
+    "guía en lenguaje de dueño de negocio frente a ayuda técnica de Google/web.dev",
+    "qué arreglar primero en una web local (imágenes, caché, plugins) sin prometer puntuaciones",
+    "ejemplo de web local de Valencia",
+    "qué es dato real (CrUX) y qué es de laboratorio, solo con la documentación oficial",
+    "título y meta description que respondan a «google insights mobile» y «mobile page speed insights» en EN",
+    "FAQ de 5 dudas reales"
+   ],
+   "fuentes": [
+    "https://developers.google.com/speed/docs/insights/v5/about",
+    "https://web.dev/articles/how-to-measure-speed"
+   ],
+   "enlaces_previstos": [
+    "guias/search-console-herramienta-gratuita-para-tu-web",
+    "guias/informe-rendimiento-search-console-consultas-y-paginas",
+    "guias/rendimiento-ficha-google-llamadas-indicaciones-visitas",
+    "guias/seo-gratis (cuando se publique; enlace «pendiente»)"
+   ],
+   "informe": "investigacion/demanda/2026-12-01.md",
+   "investigacion": "investigacion/demanda/2026-12-01.md",
+   "condicion": "Es actualización de una pieza publicada el 21-nov: mantener slug y URL, ampliar y mejorar título/descripción, y actualizar `date`/fecha de revisión. Si Clara no puede mejorar a Google/Ionos/Semrush, pasar a seo-gratis (3-dic)."
   }
  ]
 }
