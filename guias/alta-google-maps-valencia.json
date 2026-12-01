@@ -1,0 +1,215 @@
+{
+ "slug": "alta-google-maps-valencia",
+ "tipo": "tutorial",
+ "character": "rumbo",
+ "title": "Alta en Google Maps en Valencia: comprueba si tu negocio ya existe",
+ "description": "Tutorial para dar de alta tu negocio en Google Maps en Valencia: busca si ya existe, reclama la ficha en vez de duplicarla, rellena bien los datos y verifícala.",
+ "intro": "Si quieres aparecer en Google Maps con tu negocio de Valencia, el error más caro es crear una ficha nueva sin mirar antes si ya existe. Este tutorial te enseña el orden correcto: buscar, reclamar o crear, completar datos y verificar. Verificado el 1-dic-2026: Google bloquea la lectura automática de su ayuda (support.google.com/business/answer/7039811), así que no escribimos nombres exactos de menús que no hemos podido comprobar; confirma cada pantalla en la ayuda oficial.",
+ "department": "google-business",
+ "date": "2026-12-01",
+ "tags": [
+  "tutorial",
+  "alta Google Maps",
+  "Google Business Profile",
+  "ficha duplicada",
+  "reclamar ficha",
+  "SEO local",
+  "Valencia"
+ ],
+ "related": [
+  "verificar-ficha-google",
+  "crear-y-verificar-ficha-google-business",
+  "como-aparecer-en-google-maps-valencia",
+  "categorias-ficha-google-business-como-elegir",
+  "apelar-ficha-suspendida",
+  "ficha-google-suspendida-que-hacer"
+ ],
+ "body": [
+  {
+   "type": "answer",
+   "question": "¿Cómo doy de alta mi negocio en Google Maps?",
+   "text": "Primero busca tu negocio en Google Maps con su nombre y su calle: muchas veces la ficha ya existe, creada por Google o por un cliente. Si existe, reclámala en lugar de crear otra. Si no existe, crea una nueva con el nombre real del negocio, su dirección y su categoría, y completa la verificación que te pida Google. Un solo perfil por negocio."
+  },
+  {
+   "type": "tip",
+   "title": "Lo que casi nadie sabe",
+   "text": "Tu negocio puede estar ya en Maps aunque tú nunca lo hayas dado de alta: cualquiera puede sugerir lugares y Google también los genera con sus datos. Crear una segunda ficha por no mirar antes es la causa típica de duplicados, y los duplicados te quitan reseñas, visitas y a veces provocan suspensiones."
+  },
+  {
+   "type": "h2",
+   "text": "Por qué no se debe empezar creando la ficha"
+  },
+  {
+   "type": "p",
+   "text": "Imagina que abres una peluquería en Ruzafa y el portal del edificio ya tiene un cartel con tu nombre puesto por un vecino. Si pones otro cartel al lado, la gente no sabe cuál es el bueno. Con Maps pasa igual: dos fichas del mismo negocio se reparten reseñas, llamadas y rutas, y Google puede acabar fusionando o retirando una de ellas."
+  },
+  {
+   "type": "p",
+   "text": "Por eso el orden importa: primero buscar, después reclamar o crear. Las pautas de Google piden un único perfil por negocio; confírmalo en su ayuda oficial."
+  },
+  {
+   "type": "h2",
+   "text": "Antes de empezar: prepara los datos"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Nombre del negocio exactamente como en tu rótulo y en tu factura, sin añadir palabras clave ni ciudades.",
+    "Dirección completa del local (calle, número, código postal de Valencia) o, si trabajas yendo a casa del cliente, tu zona de servicio.",
+    "Teléfono del negocio al que contesta alguien y una web si la tienes.",
+    "Categoría principal que mejor describa lo que haces (peluquería, clínica dental, taller mecánico...).",
+    "Una cuenta de Google que será la propietaria de la ficha: mejor una cuenta del negocio que una personal que luego se pierde.",
+    "Si te piden verificar por vídeo: móvil cargado y poder recorrer el local sin cortes."
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Truco con IA: prepara tus datos en un minuto",
+   "text": "Pega esto en ChatGPT, Gemini o Claude y rellena lo que va entre corchetes: «Soy [tipo de negocio] en [barrio], Valencia. Dame, en una tabla, el nombre tal como debería figurar en Google Maps (sin añadir palabras clave), la categoría principal más adecuada, dos categorías secundarias posibles y una descripción de 600 caracteres sin precios ni ofertas ni enlaces.» Revisa el resultado: la categoría y la descripción deben ser ciertas, y la herramienta no sabe lo que ofreces tú."
+  },
+  {
+   "type": "h2",
+   "text": "Paso 1. Comprueba si tu negocio ya existe"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Abre Google Maps en el móvil o en maps.google.com en el ordenador, con la sesión de Google que quieras usar como propietaria.",
+    "Escribe el nombre del negocio y la calle (por ejemplo, «Peluquería Lola Ruzafa Valencia») y mira los resultados del mapa.",
+    "Prueba también con el teléfono, con variantes del nombre y con el nombre del anterior inquilino del local si el negocio es un traspaso.",
+    "Abre cada resultado que se parezca y comprueba la dirección, el teléfono y las fotos. Anota la captura con la fecha.",
+    "Mira si la ficha te ofrece reclamarla o pedir acceso; en pantalla suele aparecer una opción del estilo «¿Eres el propietario de este negocio?» u otra equivalente. El texto exacto puede variar: confírmalo en la ayuda oficial."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Qué verás: si ya existe, una ficha con tu nombre, quizá con reseñas y con datos antiguos o incompletos. Si no existe, el mapa no mostrará ningún resultado que coincida con tu negocio."
+  },
+  {
+   "type": "h2",
+   "text": "Paso 2A. Si ya existe: reclámala, no la dupliques"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Abre la ficha existente y elige la opción de reclamar o gestionar el negocio que te muestre Google.",
+    "Inicia sesión con la cuenta propietaria que preparaste.",
+    "Comprueba que los datos son correctos y corrígelos si no lo son: nombre, dirección, teléfono, horario y categoría.",
+    "Completa la verificación con el método que te ofrezca Google. Tienes el tutorial completo en verificar tu ficha y qué hacer si falla.",
+    "Si Google dice que otra persona ya gestiona la ficha, no abras otra: usa la solicitud de acceso que ofrezca y pregunta antes a quien pudo darla de alta (un socio, el anterior dueño o una agencia)."
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Dato útil",
+   "text": "Si te dio de alta una agencia o un freelance, pídele que te añada como propietario o transfiera la propiedad a una cuenta tuya. Una ficha controlada por un tercero es un riesgo: si se acaba la relación, pierdes el acceso a reseñas, fotos y datos."
+  },
+  {
+   "type": "h2",
+   "text": "Paso 2B. Si no existe: crea la ficha nueva"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Entra en Google con la cuenta propietaria y busca «mi negocio» o abre Google Business Profile desde tu cuenta; elige la opción de añadir o crear tu negocio. Los nombres de botones cambian: guíate por la ayuda oficial.",
+    "Escribe el nombre real del negocio, sin palabras clave añadidas.",
+    "Elige la categoría principal. Es el dato que más pesa para saber en qué búsquedas puedes salir; tienes una guía para elegirla bien.",
+    "Indica si los clientes visitan el local. Si sí, pon la dirección completa de Valencia y coloca el marcador en el punto exacto.",
+    "Si vas tú a casa del cliente y no recibes visitas, indica que es un negocio con zona de servicio y elige las zonas; en ese caso la dirección no se enseña al público.",
+    "Añade teléfono, web, horario y servicios. Los datos tienen que coincidir con tu web y con tu rótulo.",
+    "Lee el aviso de verificación que muestre Google y completa el método que te ofrezca."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dirección, área de servicio y categoría: errores típicos en Valencia"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Poner el nombre con palabras clave («Fontanero Valencia 24h barato»): suele ser motivo de rechazo o suspensión. Usa el nombre real.",
+    "Usar la dirección de una oficina compartida o de un buzón para parecer más céntrico: Google puede pedir pruebas y suspender si no operas ahí.",
+    "Marcar zona de servicio cuando tienes local abierto al público, o al revés.",
+    "Escoger como categoría principal algo demasiado amplio. Elige la más concreta; las secundarias complementan.",
+    "Dejar sin hacer la verificación: la ficha queda a medias y sin control total."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ejemplos de negocios de Valencia"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Peluquería en Ruzafa que se traspasa: la ficha del dueño anterior sigue en Maps con otro teléfono. Se reclama o se pide acceso en lugar de crear una nueva.",
+    "Clínica dental en Benimaclet que abrió con un socio: la ficha la creó él con su cuenta personal. Hay que pedir acceso de propietario o transferir la propiedad.",
+    "Taller mecánico que atiende en un polígono: ficha con dirección visible y categoría concreta, sin añadir «24 horas» al nombre.",
+    "Electricista autónomo que va a domicilio: ficha con zona de servicio y sin dirección pública."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Si ya tienes una ficha duplicada o suspendida"
+  },
+  {
+   "type": "p",
+   "text": "Si descubres dos fichas del mismo negocio, no crees una tercera ni las borres a ciegas: reclama la que tenga datos y reseñas, y usa las opciones de Google para denunciar o solicitar el cierre o la fusión del duplicado, según indique la ayuda oficial. Si una ficha aparece suspendida, tienes el tutorial para apelar una ficha suspendida."
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist final del alta",
+   "items": [
+    "He buscado mi negocio en Maps con nombre, calle y teléfono",
+    "No hay otra ficha duplicada",
+    "El nombre es el de mi rótulo, sin palabras clave añadidas",
+    "Dirección o zona de servicio correctas",
+    "Categoría principal concreta",
+    "Cuenta propietaria controlada por mí",
+    "Verificación completada",
+    "Capturas con fecha guardadas"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Qué hacer después"
+  },
+  {
+   "type": "p",
+   "text": "Con la ficha activa, completa horario, servicios y fotos, y empieza a pedir reseñas con el enlace oficial de tu ficha, sin ofrecer nada a cambio. Siguiente lección gratuita del temario de SEO local: elegir bien las categorías de tu ficha."
+  },
+  {
+   "type": "p",
+   "text": "Y si prefieres delegarlo, LevanteHUB ofrece SEO local y gestión de la ficha de Google en Valencia, sin compromiso. Aviso de transparencia: no prometemos plazos ni posiciones; Google decide cuándo y cómo se muestra cada ficha."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿Cuánto cuesta dar de alta un negocio en Google Maps?",
+   "a": "Crear y gestionar una ficha de Google Business Profile no tiene coste según la ayuda de Google. Desconfía de quien te cobre por «darte de alta» sin explicarte qué hace."
+  },
+  {
+   "q": "¿Cuánto tarda en aparecer mi negocio en Maps?",
+   "a": "Google no garantiza un plazo y depende de la verificación y de la revisión de los datos. No prometemos tiempos: sigue el estado que muestre tu ficha."
+  },
+  {
+   "q": "¿Puedo tener dos fichas si tengo dos locales en Valencia?",
+   "a": "Cada local atendido al público puede tener su ficha propia, con su dirección y su teléfono. Lo que no se admite es duplicar el mismo local. Confirma las pautas en la ayuda de Google."
+  },
+  {
+   "q": "¿Qué hago si la ficha de mi negocio la creó otra persona?",
+   "a": "Pide acceso de propietario desde la propia ficha y contacta con quien la creó. No abras otra ficha sin resolverlo."
+  },
+  {
+   "q": "¿Necesito web para aparecer en Google Maps?",
+   "a": "No es obligatorio para tener una ficha, pero ayuda a que los datos coincidan en todas partes. Si tienes web, pon la misma dirección, teléfono y nombre que en la ficha."
+  },
+  {
+   "q": "¿Sirve poner palabras clave en el nombre del negocio?",
+   "a": "No. Google pide el nombre real del negocio; añadir servicios o ciudades puede acabar en rechazo o suspensión."
+  }
+ ]
+}
