@@ -1,67 +1,67 @@
 {
- "generado": "2026-11-30 06:45 (Madrid)",
+ "generado": "2026-12-01 06:40 (Madrid)",
  "estado": "warn",
- "resumen": "Tutorial «Comprueba si Google ve tu web» publicado en ES, EN y RU con vídeo. Reel, Short, carrusel de 7 y 3 stories con voz de Tuerca listos para Leo. Curso de la semana (lunes) ya subido. Avisos: no se pudo leer la ayuda oficial de Google y hreflang sigue sin verse en el HTML.",
+ "resumen": "Tutorial «Alta en Google Maps en Valencia» publicado en ES, EN y RU (con Rumbo). Reel, Short, carrusel de 7 y 3 stories con voz de Rumbo listos para Leo. Aviso: la ayuda oficial de Google sigue sin poder leerse desde la nube y el tutorial lo avisa.",
  "aprobar": [
   {
-   "id": "ig-30",
-   "titulo": "Reel de hoy: ¿Google ve tu web?",
+   "id": "ig-01dic",
+   "titulo": "Reel de hoy: ¿Ya estás en Maps?",
    "plataforma": "Instagram",
    "hora": "Hoy 12:50 (lo publica Leo)",
-   "archivo": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_comprobar-indexacion-web/reel-short.mp4",
-   "leeme": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-11-30_comprobar-indexacion-web/LEEME-DEL-DIA.md",
-   "copiar": "🔎 ¿Tu web existe pero Google no la ve?\n\n1. Pega la dirección en la barra de Search Console\n2. Lee el estado: ¿está o no está en Google?\n3. Si no está, mira el motivo en «Indexación de páginas»\n4. Prueba la URL publicada si cambiaste algo\n5. Pide indexación una sola vez\n\nTutorial gratis, paso a paso: https://levantehub.es/servicios-web/comprobar-indexacion-web\n\nGuárdalo y mándaselo a quien tenga web en Valencia 📍\n\n#searchconsole #seolocal #indexacion #valencia #LevanteHUB"
+   "archivo": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/reel-short.mp4",
+   "leeme": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-01_alta-google-maps-valencia/LEEME-DEL-DIA.md",
+   "copiar": "📍 ¿Tu negocio ya está en Google Maps sin que lo sepas?\n\n1. Busca tu nombre y tu calle en Maps (y prueba con el teléfono)\n2. Si existe: reclámala o pide acceso, no crees otra\n3. Si no existe: créala con el nombre real de tu rótulo, sin palabras clave\n4. Verifica la ficha con el método que te ofrezca Google\n\nTutorial gratis, paso a paso: https://levantehub.es/google-business/guias/alta-google-maps-valencia\n\nGuárdalo y mándaselo a quien abra negocio en Valencia 📍\n\n#googlemaps #fichadegoogle #seolocal #valencia #LevanteHUB"
   },
   {
-   "id": "yt-30",
-   "titulo": "Short de hoy: Cómo saber si Google tiene tu web indexada",
+   "id": "yt-01dic",
+   "titulo": "Short de hoy: Alta en Google Maps: busca antes si ya existe",
    "plataforma": "YouTube",
    "hora": "Hoy 13:35 (lo publica Leo)",
-   "archivo": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_comprobar-indexacion-web/short-youtube.mp4",
-   "leeme": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-11-30_comprobar-indexacion-web/LEEME-DEL-DIA.md",
-   "copiar": "Cómo saber si Google tiene tu web indexada\n\nTítulo: Cómo saber si Google tiene tu web indexada\nhttps://levantehub.es/servicios-web/comprobar-indexacion-web\nComprueba en un minuto si Google tiene tu página en su índice y qué hacer si no aparece.\n#Shorts #searchconsole #seolocal #valencia"
+   "archivo": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/short-youtube.mp4",
+   "leeme": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-01_alta-google-maps-valencia/LEEME-DEL-DIA.md",
+   "copiar": "Alta en Google Maps: busca antes si ya existe\n\nhttps://levantehub.es/google-business/guias/alta-google-maps-valencia\nComprueba si tu negocio ya está en Google Maps antes de crear una ficha nueva, y qué hacer si existe.\n#Shorts #googlemaps #seolocal #valencia"
   }
  ],
  "tareas_dueno": [
-  "Pedir la indexación en Search Console de: https://levantehub.es/servicios-web/comprobar-indexacion-web",
+  "Pedir la indexación en Search Console de: https://levantehub.es/google-business/guias/alta-google-maps-valencia",
   "Comprobar a las 12:50, 13:35 y 14:05 que Leo ha publicado reel, Short y carrusel (si no, subirlos a mano desde la carpeta del día)",
-  "Mirar la ayuda oficial de inspección de URL (support.google.com/webmasters/answer/9012289) y confirmar que el tutorial coincide: hoy no se pudo leer"
+  "Mirar la ayuda oficial de Google sobre añadir o reclamar un negocio (support.google.com/business/answer/7039811) y confirmar que el tutorial coincide: hoy no se pudo leer"
  ],
  "linea": [
   {
    "hora": "06:10",
-   "tarea": "Tutorial publicado: comprobar si Google indexa tu web",
+   "tarea": "Tutorial publicado: alta en Google Maps (Valencia)",
    "dept": "web",
    "estado": "hecho",
-   "nota": "Slug comprobar-indexacion-web. Personaje: Tuerca. Tema de la cola de Marta."
+   "nota": "Slug alta-google-maps-valencia. Personaje: Rumbo. Tema de la cola de Marta (84 impresiones en Search Console)."
   },
   {
-   "hora": "06:20",
+   "hora": "06:25",
    "tarea": "Traducciones EN y RU",
    "dept": "web",
    "estado": "hecho",
    "nota": "Solo la de hoy: no había atrasadas. Abren con su título."
   },
   {
-   "hora": "06:35",
-   "tarea": "Reel y Short con voz de Tuerca",
+   "hora": "06:15",
+   "tarea": "Voz de Rumbo (16 frases)",
    "dept": "marketing",
    "estado": "hecho",
-   "nota": "Reel 73,6 s, Short 23,2 s, audio -23,8 y -24,1 dB."
+   "nota": "Una generación por frase, voz Mateo."
   },
   {
    "hora": "06:35",
-   "tarea": "Carrusel de 7 y 3 stories",
+   "tarea": "Reel, Short, carrusel y 3 stories",
    "dept": "marketing",
    "estado": "hecho",
-   "nota": "En la carpeta del día de GitHub."
+   "nota": "Reel 57 s y Short 23 s con audio."
   },
   {
-   "hora": "06:45",
-   "tarea": "Revisión de calidad (Susi)",
+   "hora": "06:40",
+   "tarea": "Supervisión de Susi",
    "dept": "calidad",
    "estado": "hecho",
-   "nota": "Páginas clave en 200. Aviso: hreflang no visible."
+   "nota": "Páginas clave 200; pieza ES/EN/RU con Article, FAQ, hreflang e index,follow."
   },
   {
    "hora": "12:50",
@@ -125,11 +125,10 @@
  ],
  "deptos": {
   "web": {
-   "resumen": "Tutorial de hoy publicado en ES, EN y RU con vídeo incrustado. Curso gratis de la semana ya subido (lunes).",
+   "resumen": "Tutorial de alta en Google Maps (Valencia) publicado en ES, EN y RU. Sin traducciones atrasadas.",
    "mejoras": [
-    "Tutorial nuevo: comprobar si Google ha indexado tu web (inspección de URL)",
-    "Traducción EN y RU del tutorial (no había atrasadas)",
-    "Curso gratis: Mide tu web y tu ficha de Google (6 lecciones, vídeos con voz de Tuerca)"
+    "Nuevo tutorial: buscar si el negocio ya existe, reclamar o crear, verificar",
+    "Traducciones EN y RU del tutorial"
    ],
    "kpis": [
     {
@@ -142,31 +141,31 @@
     }
    ],
    "articulo": {
-    "titulo": "Tutorial: comprueba si Google ve tu web (inspección de URL)",
-    "tipo": "Tutorial (Servicios web) · personaje Tuerca",
+    "titulo": "Alta en Google Maps en Valencia: comprueba si tu negocio ya existe",
+    "tipo": "tutorial",
     "urls": {
-     "es": "https://levantehub.es/servicios-web/comprobar-indexacion-web",
-     "en": "https://levantehub.es/en/guides/check-google-indexing",
-     "ru": "https://levantehub.es/ru/rukovodstva/proverka-indeksatsii"
+     "es": "https://levantehub.es/google-business/guias/alta-google-maps-valencia",
+     "en": "https://levantehub.es/en/guides/google-maps-listing-valencia",
+     "ru": "https://levantehub.es/ru/rukovodstva/registratsiya-google-maps"
     },
-    "origen": "Cola de Marta (informe 29-nov): la familia «mi web no aparece en google» suma 58 impresiones en 4 consultas, posiciones 82-85 y 0 clics, sin tutorial práctico de comprobación (Search Console, 28 días, dato de Marta)."
+    "origen": "Marta (cola): Search Console, «alta en google maps valencia» 49 imp. + «alta en google my business valencia» 35 imp., 0 clics (28 d a 27-nov)"
    }
   },
   "marketing": {
-   "resumen": "Reel (73,6 s) y Short (23,2 s) de Tuerca con voz, carrusel de 7 y 3 stories. Los publica Leo a las 12:50, 13:35 y 14:05.",
+   "resumen": "Reel (57,4 s) y Short (22,7 s) de Rumbo con voz, carrusel de 7 y 3 stories. Los publica Leo a las 12:50, 13:35 y 14:05.",
    "mejoras": [
-    "Gancho reel: «¿Google ve tu web?»",
-    "Short distinto: «¿Estás en Google o solo crees que estás?»",
-    "16 frases de voz de Tuerca (voz Rafa N), una generación por frase, sin repetir"
+    "Gancho reel: «¿Ya estás en Maps?»",
+    "Short distinto: «¿Ya estás sin saberlo?»",
+    "16 frases de voz de Rumbo (voz Mateo), una generación por frase, sin repetir"
    ],
    "kpis": [
     {
      "nombre": "Reel",
-     "valor": "73,6 s, audio -23,8 dB"
+     "valor": "57,4 s, audio -21,9 dB"
     },
     {
      "nombre": "Short",
-     "valor": "23,2 s, audio -24,1 dB"
+     "valor": "22,7 s, audio -21,8 dB"
     }
    ]
   },
@@ -176,7 +175,7 @@
    "kpis": []
   },
   "calidad": {
-   "resumen": "Páginas clave ES/EN/RU en 200; pieza de hoy y sus 2 traducciones abren con su título, index,follow, canonical, Article y FAQPage, vídeo incrustado; sitemap incluye la pieza. Aviso: no aparece hreflang en el HTML. Vídeos con audio.",
+   "resumen": "Páginas clave de ES/EN/RU con 200. Pieza de hoy en los 3 idiomas con index,follow, Article, FAQPage y hreflang. Sitemap incluye las 3 URLs. Vídeo se incrusta en el próximo build.",
    "mejoras": [],
    "kpis": [
     {
@@ -187,13 +186,19 @@
   }
  },
  "search_console": {
-  "periodo": "28 días hasta 27-nov (Search Console, Recolector)",
-  "clics": 3,
-  "impresiones": 1069,
-  "ctr": "0,28%",
-  "posicion": "54,5",
-  "delta": "Sin comparación de 28 días anteriores (aún sin datos); últimos 7 días: 970 impresiones, 2 clics, posición 54,3",
+  "periodo": "7 días hasta 28-nov (recolector 1-dic)",
+  "clics": 2,
+  "impresiones": 1112,
+  "ctr": "0,2 %",
+  "posicion": "53,8",
+  "delta": "+1 clic, +967 impresiones, posición de 59,8 a 53,8 (vs 7 días anteriores)",
   "consultas": [
+   {
+    "q": "alta en google maps valencia",
+    "clics": 0,
+    "imp": 56,
+    "pos": 65.6
+   },
    {
     "q": "google insights mobile",
     "clics": 0,
@@ -201,22 +206,16 @@
     "pos": 21.2
    },
    {
-    "q": "alta en google maps valencia",
-    "clics": 0,
-    "imp": 49,
-    "pos": 66.7
-   },
-   {
     "q": "alta en google my business valencia",
     "clics": 0,
-    "imp": 35,
-    "pos": 59.7
+    "imp": 40,
+    "pos": 57.5
    },
    {
     "q": "mi web no aparece en google",
     "clics": 0,
-    "imp": 34,
-    "pos": 81.8
+    "imp": 40,
+    "pos": 81.9
    },
    {
     "q": "seo levante",
@@ -249,27 +248,12 @@
  "problemas": [
   {
    "sev": "aviso",
-   "texto": "La ayuda oficial de Google (inspección de URL) no se pudo leer desde la nube (acceso bloqueado). El tutorial usa solo pasos ya verificados el 22-nov y lo avisa dentro. Conviene revisarlo.",
+   "texto": "La ayuda oficial de Google (añadir o reclamar negocio) no se pudo leer desde la nube (acceso bloqueado). El tutorial da el proceso general sin nombres de menú inventados y lo avisa. Conviene revisarlo.",
    "dept": "web"
   },
   {
    "sev": "aviso",
-   "texto": "No aparece hreflang (alternate) en el HTML de la pieza de hoy en ES, EN ni RU. Ya estaba anotado el 27-nov; es del código de la web.",
-   "dept": "web"
-  },
-  {
-   "sev": "aviso",
-   "texto": "No se pudieron subir vídeo ni imágenes al panel de la Oficina (herramienta de subida no disponible): están en la carpeta del día en GitHub.",
-   "dept": "marketing"
-  },
-  {
-   "sev": "aviso",
-   "texto": "Las tarjetas de la Oficina no se pudieron escribir directamente (herramienta db_write no disponible): están en oficina/estado/2026-11-30/pendientes.json y Susanna las sube a las 9:07.",
-   "dept": "calidad"
-  },
-  {
-   "sev": "aviso",
-   "texto": "El reel dura 73,6 s (más de los 50-65 s ideales) y el generador marca el botón final fuera de la zona segura, como otros días.",
+   "texto": "No se pudieron subir vídeo ni imágenes al panel de la Oficina (herramienta de subida no disponible en esta sesión): están en la carpeta del día en GitHub.",
    "dept": "marketing"
   }
  ],
@@ -303,6 +287,11 @@
    "fecha": "2026-11-30",
    "estado": "warn",
    "resumen": "Tutorial comprobar indexación publicado ES/EN/RU con vídeo (Tuerca); reel, Short, carrusel y stories listos; curso semanal subido; ayuda oficial de Google no legible."
+  },
+  {
+   "fecha": "2026-12-01",
+   "estado": "warn",
+   "resumen": "Tutorial alta en Google Maps publicado ES/EN/RU (Rumbo); reel, Short, carrusel y stories listos; ayuda oficial de Google no legible."
   }
  ],
  "equipo": [
@@ -539,6 +528,21 @@
    "que_hace": "Se ocupa de fichas de Google, reseñas y que te encuentren en el mapa. Será la cara de los vídeos del 14 al 20 de dic.",
    "horario": "Según se pida",
    "trabajos": [
+    {
+     "estado": "hecho",
+     "hora": "06:30",
+     "titulo": "Presenta el tutorial de alta en Google Maps",
+     "enlaces": [
+      {
+       "t": "Tutorial ES",
+       "u": "https://levantehub.es/google-business/guias/alta-google-maps-valencia"
+      },
+      {
+       "t": "Reel",
+       "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/reel-short.mp4"
+      }
+     ]
+    },
     {
      "estado": "proximo",
      "hora": "Pendiente",
