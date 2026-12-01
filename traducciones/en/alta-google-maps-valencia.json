@@ -1,0 +1,216 @@
+{
+ "slug": "google-maps-listing-valencia",
+ "title": "Add Your Business to Google Maps in Valencia: Check If It Already Exists",
+ "h1": "How to add your business to Google Maps in Valencia",
+ "description": "Tutorial to add your business to Google Maps in Valencia: check if it already exists, claim the listing instead of duplicating it, fill in details and verify it.",
+ "slug_es": "alta-google-maps-valencia",
+ "es_path": "/google-business/guias/alta-google-maps-valencia",
+ "tipo": "tutorial",
+ "date": "2026-12-01",
+ "character": "rumbo",
+ "tags": [
+  "tutorial",
+  "add business to Google Maps",
+  "Google Business Profile",
+  "duplicate listing",
+  "claim listing",
+  "local SEO",
+  "Valencia"
+ ],
+ "answer": {
+  "question": "How do I add my business to Google Maps?",
+  "text": "First search for your business on Google Maps by name and street: the listing often already exists, created by Google or by a customer. If it does, claim it instead of creating another. If it does not, create a new one with the real business name, address and category, and complete the verification Google asks for. One profile per business."
+ },
+ "intro": "If you want your Valencia business to appear on Google Maps, the costliest mistake is creating a new listing without checking whether one already exists. This tutorial shows the right order: search, claim or create, complete details and verify. Verified 1 Dec 2026: Google blocks automated reading of its help (support.google.com/business/answer/7039811), so we do not write exact menu names we could not check; confirm each screen in the official help.",
+ "body": [
+  {
+   "type": "tip",
+   "title": "What almost nobody knows",
+   "text": "Your business may already be on Maps even if you never added it: anyone can suggest places and Google also generates listings from its own data. Creating a second listing without checking first is the classic cause of duplicates, which split your reviews and visits and can sometimes trigger suspensions."
+  },
+  {
+   "type": "h2",
+   "text": "Why you should not start by creating the listing"
+  },
+  {
+   "type": "p",
+   "text": "Imagine you open a hair salon in Ruzafa and a neighbour has already put up a sign with your name at the building entrance. If you hang another sign next to it, people cannot tell which one is real. Maps works the same way: two listings for the same business split reviews, calls and route requests, and Google may end up merging or removing one of them."
+  },
+  {
+   "type": "p",
+   "text": "That is why order matters: search first, then claim or create. Google's guidelines ask for a single profile per business; confirm it in the official help."
+  },
+  {
+   "type": "h2",
+   "text": "Before you start: get your details ready"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Business name exactly as on your sign and your invoices, without adding keywords or city names.",
+    "Full address of the premises (street, number, Valencia postcode) or, if you travel to customers, your service area.",
+    "A business phone number someone answers, and a website if you have one.",
+    "The main category that best describes what you do (hair salon, dental clinic, car repair shop...).",
+    "A Google account that will own the listing: better a business account than a personal one that may get lost later.",
+    "If you are asked to verify by video: a charged phone and the ability to walk through the premises without cuts."
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "AI shortcut: prepare your details in one minute",
+   "text": "Paste this into ChatGPT, Gemini or Claude and fill in the brackets: “I am a [type of business] in [neighbourhood], Valencia. Give me, in a table, the name as it should appear on Google Maps (without adding keywords), the most suitable main category, two possible secondary categories and a 600-character description without prices, offers or links.” Review the result: the category and description must be true, and the tool does not know what you actually offer."
+  },
+  {
+   "type": "h2",
+   "text": "Step 1. Check whether your business already exists"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Open Google Maps on your phone, or maps.google.com on a computer, signed in with the Google account you want to be the owner.",
+    "Type the business name and street (for example, “Peluquería Lola Ruzafa Valencia”) and look at the map results.",
+    "Also try the phone number, name variants and the name of the previous tenant if the business was taken over.",
+    "Open each result that looks similar and check the address, phone and photos. Save a dated screenshot.",
+    "See whether the listing offers to claim it or request access; on screen you usually see an option like “Own this business?” or equivalent. The exact wording may vary: confirm it in the official help."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "What you will see: if it exists, a listing with your name, maybe reviews, and outdated or incomplete details. If it does not exist, the map will show no result matching your business."
+  },
+  {
+   "type": "h2",
+   "text": "Step 2A. If it already exists: claim it, do not duplicate it"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Open the existing listing and choose the option to claim or manage the business that Google shows.",
+    "Sign in with the owner account you prepared.",
+    "Check the details are correct and fix them if not: name, address, phone, hours and category.",
+    "Complete verification with the method Google offers. The full tutorial is in how to verify your listing and what to do if it fails.",
+    "If Google says someone else already manages the listing, do not open another one: use the access request it offers and first ask whoever may have created it (a partner, the previous owner or an agency)."
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Useful fact",
+   "text": "If an agency or freelancer set you up, ask them to add you as owner or transfer ownership to an account of yours. A listing controlled by a third party is a risk: if the relationship ends, you lose access to reviews, photos and data."
+  },
+  {
+   "type": "h2",
+   "text": "Step 2B. If it does not exist: create the new listing"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Sign in to Google with the owner account and search “my business” or open Google Business Profile from your account; choose the option to add or create your business. Button names change: follow the official help.",
+    "Enter the real business name, without added keywords.",
+    "Choose the main category. It is the detail that weighs most in deciding which searches you can appear for; there is a guide to choosing it well.",
+    "Say whether customers visit the premises. If yes, enter the full Valencia address and place the marker on the exact spot.",
+    "If you go to the customer's home and receive no visits, say you are a service-area business and choose the areas; in that case the address is not shown publicly.",
+    "Add phone, website, hours and services. The details must match your website and your sign.",
+    "Read the verification notice Google shows and complete the method it offers."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Address, service area and category: typical mistakes in Valencia"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "Putting keywords in the name (“Plumber Valencia 24h cheap”): this often leads to rejection or suspension. Use the real name.",
+    "Using the address of a shared office or mailbox to look more central: Google may ask for proof and suspend if you do not operate there.",
+    "Marking a service area when you have premises open to the public, or the other way round.",
+    "Choosing a category that is too broad as the main one. Pick the most specific; secondary ones complement it.",
+    "Leaving verification undone: the listing stays half-finished and you lack full control."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Examples from Valencia businesses"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    "A hair salon in Ruzafa being taken over: the previous owner's listing is still on Maps with another phone number. You claim it or request access instead of creating a new one.",
+    "A dental clinic in Benimaclet that opened with a partner: he created the listing with his personal account. You need to request owner access or have ownership transferred.",
+    "A car repair shop in an industrial estate: listing with visible address and a specific category, without adding “24 hours” to the name.",
+    "A self-employed electrician who works at customers' homes: listing with a service area and no public address."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If you already have a duplicate or suspended listing"
+  },
+  {
+   "type": "p",
+   "text": "If you find two listings for the same business, do not create a third and do not delete blindly: claim the one with data and reviews, and use Google's options to report or request closing or merging the duplicate, as the official help indicates. If a listing shows as suspended, there is a tutorial on appealing a suspended listing."
+  },
+  {
+   "type": "checklist",
+   "title": "Final checklist for the listing",
+   "items": [
+    "I searched Maps for my business by name, street and phone",
+    "There is no duplicate listing",
+    "The name matches my sign, with no added keywords",
+    "Address or service area are correct",
+    "Specific main category",
+    "Owner account controlled by me",
+    "Verification completed",
+    "Dated screenshots saved"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do next"
+  },
+  {
+   "type": "p",
+   "text": "With the listing active, complete hours, services and photos, and start asking for reviews with your listing's official link, without offering anything in return. Next free lesson in the local SEO syllabus: choosing your listing's categories well."
+  },
+  {
+   "type": "p",
+   "text": "And if you prefer to delegate, LevanteHUB offers local SEO and Google listing management in Valencia, no commitment. Transparency notice: we promise no timelines or rankings; Google decides when and how each listing is shown."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How much does it cost to add a business to Google Maps?",
+   "a": "Creating and managing a Google Business Profile has no cost according to Google's help. Be wary of anyone charging you to “add you” without explaining what they do."
+  },
+  {
+   "q": "How long until my business appears on Maps?",
+   "a": "Google guarantees no timeframe and it depends on verification and data review. We promise no timelines: follow the status your listing shows."
+  },
+  {
+   "q": "Can I have two listings if I have two premises in Valencia?",
+   "a": "Each premises open to the public can have its own listing, with its own address and phone. What is not allowed is duplicating the same premises. Confirm the guidelines in Google's help."
+  },
+  {
+   "q": "What do I do if someone else created my business listing?",
+   "a": "Request owner access from the listing itself and contact whoever created it. Do not open another listing without resolving it."
+  },
+  {
+   "q": "Do I need a website to appear on Google Maps?",
+   "a": "It is not mandatory to have a listing, but it helps keep details consistent everywhere. If you have one, use the same address, phone and name as on the listing."
+  },
+  {
+   "q": "Does putting keywords in the business name help?",
+   "a": "No. Google asks for the real business name; adding services or cities can end in rejection or suspension."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Google Business Profile Help",
+   "url": "https://support.google.com/business/answer/7039811"
+  }
+ ]
+}
