@@ -1,0 +1,132 @@
+[
+ {
+  "fecha": "2026-12-01",
+  "web": "levantehub",
+  "hora": "06:50",
+  "depto": "contenido",
+  "agente": "clara",
+  "tipo": "guia",
+  "estado": "hecho",
+  "tarea": "Tutorial: alta en Google Maps en Valencia",
+  "resumen": "Cómo comprobar si tu negocio ya está en Maps, reclamarlo o crearlo y verificarlo. Personaje: Rumbo. Tema de la cola de Marta (84 impresiones).",
+  "enlaces": [
+   {
+    "t": "Ver en español",
+    "u": "https://levantehub.es/google-business/guias/alta-google-maps-valencia"
+   },
+   {
+    "t": "Ver en inglés",
+    "u": "https://levantehub.es/en/guides/google-maps-listing-valencia"
+   },
+   {
+    "t": "Ver en ruso",
+    "u": "https://levantehub.es/ru/rukovodstva/registratsiya-google-maps"
+   }
+  ],
+  "_path": "tareas/2026-12-01_contenido_alta-maps"
+ },
+ {
+  "fecha": "2026-12-01",
+  "web": "levantehub",
+  "hora": "06:55",
+  "depto": "contenido",
+  "agente": "monica-y-mila",
+  "tipo": "traduccion",
+  "estado": "hecho",
+  "tarea": "Traducciones EN y RU: alta en Google Maps",
+  "resumen": "Inglés y ruso del tutorial de hoy, ya abren con su título. No había traducciones atrasadas.",
+  "enlaces": [
+   {
+    "t": "Ver en inglés",
+    "u": "https://levantehub.es/en/guides/google-maps-listing-valencia"
+   },
+   {
+    "t": "Ver en ruso",
+    "u": "https://levantehub.es/ru/rukovodstva/registratsiya-google-maps"
+   },
+   {
+    "t": "Original en español",
+    "u": "https://levantehub.es/google-business/guias/alta-google-maps-valencia"
+   }
+  ],
+  "_path": "tareas/2026-12-01_contenido_traduccion"
+ },
+ {
+  "fecha": "2026-12-01",
+  "web": "levantehub",
+  "hora": "06:45",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "reel",
+  "estado": "trabajando",
+  "tarea": "Reel: ¿Ya estás en Maps?",
+  "resumen": "Lo publica Leo a las 12:50. Reel de 57 s con voz de Rumbo.",
+  "enlaces": [
+   {
+    "t": "Vídeo del reel",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/reel-short.mp4"
+   },
+   {
+    "t": "Portada",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/portada.jpg"
+   },
+   {
+    "t": "Textos para copiar",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-01_alta-google-maps-valencia/LEEME-DEL-DIA.md"
+   }
+  ],
+  "_path": "tareas/2026-12-01_marketing_reel"
+ },
+ {
+  "fecha": "2026-12-01",
+  "web": "levantehub",
+  "hora": "06:45",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "short",
+  "estado": "trabajando",
+  "tarea": "Short: Alta en Google Maps, busca antes",
+  "resumen": "Lo publica Leo a las 13:35. Short de 23 s con voz de Rumbo.",
+  "enlaces": [
+   {
+    "t": "Vídeo del Short",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/short-youtube.mp4"
+   },
+   {
+    "t": "Portada",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/portada.jpg"
+   },
+   {
+    "t": "Textos para copiar",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-01_alta-google-maps-valencia/LEEME-DEL-DIA.md"
+   }
+  ],
+  "_path": "tareas/2026-12-01_marketing_short"
+ },
+ {
+  "fecha": "2026-12-01",
+  "web": "levantehub",
+  "hora": "06:45",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "post",
+  "estado": "trabajando",
+  "tarea": "Carrusel de 7 y 3 stories: alta en Maps",
+  "resumen": "Lo publica Leo a las 14:05. Carrusel de 7 imágenes y 3 stories, con Rumbo.",
+  "enlaces": [
+   {
+    "t": "Portada del carrusel",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/post-01.jpg"
+   },
+   {
+    "t": "Primera story",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/story-01.jpg"
+   },
+   {
+    "t": "Textos para copiar",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-01_alta-google-maps-valencia/LEEME-DEL-DIA.md"
+   }
+  ],
+  "_path": "tareas/2026-12-01_marketing_carrusel"
+ }
+]
