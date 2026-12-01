@@ -7,3 +7,6 @@ fecha | ficha | tema | enlace del botón
 2026-11-30 | LevanteHUB | Tutorial: comprueba si Google ve tu web (inspección de URL) | https://levantehub.es/servicios-web/comprobar-indexacion-web
 2026-11-30 | Reformanova SL | Revisar cubiertas, terrazas y patios de luces antes del invierno (goteras y humedades) | Llamar 642 58 00 70
 2026-11-30 | Fachadas Levante | Grietas y frentes de balcón sin andamio + calculadora gratuita | https://fachadaslevante.es/presupuesto-fachadas-valencia/
+2026-12-01 | LevanteHUB | Tutorial: alta en Google Maps en Valencia (comprueba si tu negocio ya existe) | https://levantehub.es/google-business/guias/alta-google-maps-valencia
+2026-12-01 | Pub UNICO Valencia | Los 3 cócteles de la semana (Margarita, Diablo, White Russian) | https://unicovalencia.com/reserva-unico/?modo=mesa
+2026-12-01 | Pub ICONIC Club | Cómo reservar: interior o terraza, aforo 35, ver carta y adelantar pedido | https://unicovalencia.com/reserva-iconic/?modo=mesa
