@@ -10,3 +10,5 @@ Una línea por acción: fecha | web | acción | enlace
 2026-11-30 | levantehub.es | Lumen mejora título y descripción de la guía en inglés «verify your business on Google» (62 impresiones, pos. 70) | https://levantehub.es/en/guides/how-to-verify-your-business-on-google
 2026-11-30 | levantehub.es | Lumen mejora título y descripción de la guía «responder reseñas negativas» (71 impresiones, pos. 74) | https://levantehub.es/google-business/guias/responder-resenas-negativas-google-y-denunciar-falsas
 2026-11-30 | panel | Lumen sube a la oficina la tarjeta de Marta del 30-nov que no había llegado (tema del 1-dic) | https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/demanda/2026-11-30.md
+2026-12-01 | levantehub (Instagram) | Nuri publicó el reel «¿Ya estás en Maps?» desde BlueStacks (importado con «Importar desde Windows») | https://www.instagram.com/levantehub_es/
+2026-12-01 | levantehub (Instagram) | Nuri publicó el carrusel de 7 y 3 stories (enlace al tutorial; destacadas Ficha Google y Tutoriales) | https://www.instagram.com/levantehub_es/
