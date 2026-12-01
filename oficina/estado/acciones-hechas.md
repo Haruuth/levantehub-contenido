@@ -20,3 +20,4 @@ Una línea por acción: fecha | web | acción | enlace
 2026-12-01 | erevanprint.com | Títulos y descripciones de la portada en armenio, ruso e inglés con servicios y WhatsApp (lh-seo-ajustes.php) | https://erevanprint.com/en/
 2026-12-01 | unicovalencia.com | Descripción de la portada con horario; redirecciones 301 de /carta, /menu, /reservar, /contacto, /cachimbas e /iconic (antes daban error) | https://unicovalencia.com/
 2026-12-01 | todas | Medición de tráfico real (recomendaciones de Álex de filtrar tráfico): resuelto con el medidor propio | https://levantehub.es/en-directo
+2026-12-01 22:12 | Pub ICONIC Club (ficha Google) | Orden «otra» horario 18:00 en diciembre: NO aplicada, sin ordenador ni Chrome conectado; pendiente del dueño (tu-ok) | https://claude.ai/code/artifact/e329682e-9a42-4a74-8d51-b71a934fbac9
