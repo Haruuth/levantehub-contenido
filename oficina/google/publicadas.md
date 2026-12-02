@@ -10,3 +10,7 @@ fecha | ficha | tema | enlace del botón
 2026-12-01 | LevanteHUB | Tutorial: alta en Google Maps en Valencia (comprueba si tu negocio ya existe) | https://levantehub.es/google-business/guias/alta-google-maps-valencia
 2026-12-01 | Pub UNICO Valencia | Los 3 cócteles de la semana (Margarita, Diablo, White Russian) | https://unicovalencia.com/reserva-unico/?modo=mesa
 2026-12-01 | Pub ICONIC Club | Cómo reservar: interior o terraza, aforo 35, ver carta y adelantar pedido | https://unicovalencia.com/reserva-iconic/?modo=mesa
+2026-12-02 | LevanteHUB | Herramienta gratis: QR para pedir reseñas de Google (con logo y cartel A4) | https://levantehub.es/herramientas/qr-resenas-google
+2026-12-02 | Charlie Brownie | Arroces y paellas por encargo (24 h de antelación) | https://charliebrownie.es/reservar/
+2026-12-02 | La Pizca de Sal | Menú para comidas y cenas de empresa en diciembre (42 € / 52 € con bebida) | https://lapizcadesal.es/reserva-directa/
+2026-12-02 | ALUA Catering | Catering para empresas antes de las fiestas (coffee break, desayunos, reuniones) | https://aluacatering.es/presupuesto-whatsapp/
