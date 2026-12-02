@@ -37,6 +37,21 @@
   {
    "type": "p",
    "text": "Why we recommend it: it comes from Google, it is quick to use and it gives you an objective starting point before you spend money changing your website."
+  },
+  {
+   "type": "h2",
+   "text": "Google Insights for mobile: the quick check"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Open pagespeed.web.dev (PageSpeed Insights, often searched as “Google Insights”) on your computer or phone.",
+    "Paste the address of your page and press “Analyze”.",
+    "Stay on the “Mobile” tab: it is the one that counts for customers searching from their phone. “Desktop” is the tab next to it.",
+    "Look first at the Core Web Vitals box at the top (real users) and then at the Performance score (simulated test).",
+    "Scroll down to the suggestions and fix the one that saves the most time first, usually images that are too heavy."
+   ]
   }
  ],
  "faq": [],

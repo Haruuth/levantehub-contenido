@@ -35,6 +35,12 @@
   ],
   "enlaces": [
     {
+      "titulo": "QR para pedir reseñas de Google (herramienta gratis)",
+      "ruta": "/herramientas/qr-resenas-google",
+      "tipo": "herramienta",
+      "nota": "Pega tu enlace y descarga el QR con tu logo o un cartel A4."
+    },
+    {
       "titulo": "Tutorial con vídeo: pedir reseñas en Google con el enlace y el QR oficial, sin incentivos",
       "ruta": "/google-business/guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos",
       "tipo": "tutorial",
@@ -45,5 +51,6 @@
       "ruta": "/google-business/guias/responder-resenas-negativas-google-y-denunciar-falsas",
       "tipo": "guia"
     }
-  ]
+  ],
+  "actualizado": "2026-12-02"
 }
