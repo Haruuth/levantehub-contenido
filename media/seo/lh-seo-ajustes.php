@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.0 (1-dic-2026)
+ * Version: 1.1 (2-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -19,6 +19,20 @@ function lh_seo_ajuste() {
             '/comida-casera-para-llevar-en-valencia/' => [
                 't' => 'Comida casera para llevar y a domicilio en Valencia | ALUA',
                 'd' => 'Comida casera para llevar y a domicilio en Valencia: menú del día para oficinas, casa y equipos, sin depender del delivery. Pide hoy por WhatsApp con ALUA Catering.',
+            ],
+            '/catering-a-domicilio-en-valencia/' => [
+                't' => 'Catering a domicilio en Valencia: menús, montaje y camareros | ALUA',
+                'd' => 'Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp.',
+            ],
+        ],
+        'lapizcadesal.es' => [
+            '/comidas-y-cenas-de-empresa/' => [
+                't' => 'Cenas y comidas de empresa de Navidad en Valencia | La Pizca de Sal',
+                'd' => 'Menú de empresa para Navidad junto a las Torres de Quart: desde 42 € por persona, o 52 € con bebida incluida. Consulta disponibilidad para vuestra fecha.',
+            ],
+            '/' => [
+                't' => 'Restaurante en Valencia centro junto a las Torres de Quart | La Pizca de Sal',
+                'd' => 'Restaurante en Valencia centro, junto a las Torres de Quart: arroces, cocina mediterránea, menú del día y terraza en Ciutat Vella. Reserva tu mesa online.',
             ],
         ],
         'erevanprint.com' => [
