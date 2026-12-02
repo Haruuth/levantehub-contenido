@@ -46,6 +46,8 @@ Cada jefe revisa a diario que su departamento no tenga fallos y, si algo no se h
 
 ## Reglas de toda la oficina
 
+- **No tocar la configuración ni el aspecto de las páginas de WordPress (decisión del dueño, 2-dic-2026).** Al editar el contenido de una página o entrada: no cambies nunca su plantilla (en ALUA las páginas usan «Elementor a ancho completo», `elementor_header_footer`), ni el título visible, ni la cabecera, el pie, el autor o la fecha, ni los ajustes de Astra o Elementor. Una página nueva copia la plantilla y los ajustes de una que ya exista en esa web. Después de guardar, abre la página pública y comprueba que se ve igual que antes, sin el título de WordPress ni «Por admin / fecha»; si algo cambió, déjalo como estaba. El 2-dic se rompieron así Empresas, Coffee Break y A domicilio de ALUA.
+
 1. **Preparan, el dueño aprueba.** Nada se publica en redes, fichas de Google ni webs de clientes sin su OK (estado `tu-ok` en el panel). Excepciones: LevanteHUB, que ya publica sola su pieza diaria; las redes de LevanteHUB que publica Leo; y las novedades de las fichas de Google que publica Lucía (sin inventar nada).
 2. **Todo gratis** hasta que LevanteHUB tenga ingresos recurrentes: no contratar servicios ni gastar créditos de más (ElevenLabs: una generación por pieza, sin repetir).
 3. **Nada inventado:** ni datos, ni reseñas, ni precios, ni teléfonos. Si falta un dato, se pide en `accion_tuya`.
