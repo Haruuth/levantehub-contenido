@@ -1,0 +1,132 @@
+[
+ {
+  "fecha": "2026-12-02",
+  "web": "levantehub",
+  "hora": "06:35",
+  "depto": "contenido",
+  "agente": "clara",
+  "tipo": "guia",
+  "estado": "hecho",
+  "tarea": "Guía: Google Insights móvil, mide la velocidad de tu web",
+  "resumen": "Cómo medir gratis la velocidad en el móvil con PageSpeed Insights y entender LCP, INP y CLS. Firma Tuerca. Tema de la cola de Marta (51 impresiones, posición 21).",
+  "enlaces": [
+   {
+    "t": "Ver en español",
+    "u": "https://levantehub.es/servicios-web/guias/velocidad-web-movil"
+   },
+   {
+    "t": "Ver en inglés",
+    "u": "https://levantehub.es/en/guides/page-speed-mobile"
+   },
+   {
+    "t": "Ver en ruso",
+    "u": "https://levantehub.es/ru/rukovodstva/skorost-sayta-mobile"
+   }
+  ],
+  "_path": "tareas/2026-12-02_contenido_velocidad-web"
+ },
+ {
+  "fecha": "2026-12-02",
+  "web": "levantehub",
+  "hora": "06:35",
+  "depto": "contenido",
+  "agente": "monica-y-mila",
+  "tipo": "traduccion",
+  "estado": "hecho",
+  "tarea": "Traducciones EN y RU: velocidad web en móvil",
+  "resumen": "Inglés y ruso de la guía de hoy, ya abren con su título. No había traducciones atrasadas.",
+  "enlaces": [
+   {
+    "t": "Ver en inglés",
+    "u": "https://levantehub.es/en/guides/page-speed-mobile"
+   },
+   {
+    "t": "Ver en ruso",
+    "u": "https://levantehub.es/ru/rukovodstva/skorost-sayta-mobile"
+   },
+   {
+    "t": "Original en español",
+    "u": "https://levantehub.es/servicios-web/guias/velocidad-web-movil"
+   }
+  ],
+  "_path": "tareas/2026-12-02_contenido_traduccion"
+ },
+ {
+  "fecha": "2026-12-02",
+  "web": "levantehub",
+  "hora": "06:40",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "reel",
+  "estado": "trabajando",
+  "tarea": "Reel: ¿Tu web va lenta en móvil?",
+  "resumen": "Lo publica Leo a las 12:50. Reel de 85 s con voz de Tuerca.",
+  "enlaces": [
+   {
+    "t": "Vídeo del reel",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-02_velocidad-web-movil/reel-short.mp4"
+   },
+   {
+    "t": "Portada",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-02_velocidad-web-movil/portada.jpg"
+   },
+   {
+    "t": "Textos para copiar",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-02_velocidad-web-movil/LEEME-DEL-DIA.md"
+   }
+  ],
+  "_path": "tareas/2026-12-02_marketing_reel"
+ },
+ {
+  "fecha": "2026-12-02",
+  "web": "levantehub",
+  "hora": "06:40",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "short",
+  "estado": "trabajando",
+  "tarea": "Short: Cómo medir la velocidad de tu web en el móvil",
+  "resumen": "Lo publica Leo a las 13:35. Short de 33 s con voz de Tuerca.",
+  "enlaces": [
+   {
+    "t": "Vídeo del Short",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-02_velocidad-web-movil/short-youtube.mp4"
+   },
+   {
+    "t": "Portada",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-02_velocidad-web-movil/portada.jpg"
+   },
+   {
+    "t": "Textos para copiar",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-02_velocidad-web-movil/LEEME-DEL-DIA.md"
+   }
+  ],
+  "_path": "tareas/2026-12-02_marketing_short"
+ },
+ {
+  "fecha": "2026-12-02",
+  "web": "levantehub",
+  "hora": "06:40",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "post",
+  "estado": "trabajando",
+  "tarea": "Carrusel de 7 y 3 stories: velocidad web móvil",
+  "resumen": "Lo publica Leo a las 14:05. Imágenes post-01 a post-07 y story-01 a story-03 en la carpeta del día.",
+  "enlaces": [
+   {
+    "t": "Portada del carrusel",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-02_velocidad-web-movil/post-01.jpg"
+   },
+   {
+    "t": "Story 1",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-02_velocidad-web-movil/story-01.jpg"
+   },
+   {
+    "t": "Textos para copiar",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-02_velocidad-web-movil/LEEME-DEL-DIA.md"
+   }
+  ],
+  "_path": "tareas/2026-12-02_marketing_post"
+ }
+]

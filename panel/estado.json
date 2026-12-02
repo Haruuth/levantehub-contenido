@@ -1,88 +1,66 @@
 {
- "generado": "2026-12-01 06:40 (Madrid)",
- "estado": "warn",
- "resumen": "Tutorial «Alta en Google Maps en Valencia» publicado en ES, EN y RU (con Rumbo). Reel, Short, carrusel de 7 y 3 stories con voz de Rumbo listos para Leo. Aviso: la ayuda oficial de Google sigue sin poder leerse desde la nube y el tutorial lo avisa.",
+ "generado": "2026-12-02 06:40 (Madrid)",
+ "estado": "ok",
+ "resumen": "Guía «Google Insights móvil: mide la velocidad de tu web» publicada en ES, EN y RU (las tres abren con su título). Tuerca firma hoy reel, Short, carrusel y stories. Todo lo de hoy está listo y sin fallos.",
  "aprobar": [
   {
-   "id": "ig-01dic",
-   "titulo": "Reel de hoy: ¿Ya estás en Maps?",
+   "id": "ig-02dic",
+   "titulo": "Reel de hoy: ¿Tu web va lenta en móvil?",
    "plataforma": "Instagram",
    "hora": "Hoy 12:50 (lo publica Leo)",
-   "archivo": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/reel-short.mp4",
-   "leeme": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-01_alta-google-maps-valencia/LEEME-DEL-DIA.md",
-   "copiar": "📍 ¿Tu negocio ya está en Google Maps sin que lo sepas?\n\n1. Busca tu nombre y tu calle en Maps (y prueba con el teléfono)\n2. Si existe: reclámala o pide acceso, no crees otra\n3. Si no existe: créala con el nombre real de tu rótulo, sin palabras clave\n4. Verifica la ficha con el método que te ofrezca Google\n\nTutorial gratis, paso a paso: https://levantehub.es/google-business/guias/alta-google-maps-valencia\n\nGuárdalo y mándaselo a quien abra negocio en Valencia 📍\n\n#googlemaps #fichadegoogle #seolocal #valencia #LevanteHUB"
+   "archivo": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-02_velocidad-web-movil/reel-short.mp4",
+   "leeme": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-02_velocidad-web-movil/LEEME-DEL-DIA.md",
+   "copiar": "⚡ ¿Tu web va lenta en el móvil? Mídelo gratis en un minuto.\n\n1. Entra en pagespeed.web.dev y pega la dirección de tu página\n2. Mira primero la pestaña móvil\n3. Cifras buenas según Google: LCP 2,5 s o menos · INP 200 ms o menos · CLS 0,1 o menos\n4. Si no entiendes el informe, pídele a una IA que te lo explique sencillo\n\nGuía gratis, paso a paso: https://levantehub.es/servicios-web/guias/velocidad-web-movil\n\nGuárdalo y mándaselo a quien tenga web de negocio en Valencia ⚡\n\n#velocidadweb #pagespeed #seotecnico #valencia #LevanteHUB"
   },
   {
-   "id": "yt-01dic",
-   "titulo": "Short de hoy: Alta en Google Maps: busca antes si ya existe",
+   "id": "yt-02dic",
+   "titulo": "Short de hoy: Mídela en un minuto",
    "plataforma": "YouTube",
    "hora": "Hoy 13:35 (lo publica Leo)",
-   "archivo": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-01_alta-google-maps-valencia/short-youtube.mp4",
-   "leeme": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-01_alta-google-maps-valencia/LEEME-DEL-DIA.md",
-   "copiar": "Alta en Google Maps: busca antes si ya existe\n\nhttps://levantehub.es/google-business/guias/alta-google-maps-valencia\nComprueba si tu negocio ya está en Google Maps antes de crear una ficha nueva, y qué hacer si existe.\n#Shorts #googlemaps #seolocal #valencia"
+   "archivo": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-02_velocidad-web-movil/short-youtube.mp4",
+   "leeme": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-02_velocidad-web-movil/LEEME-DEL-DIA.md",
+   "copiar": "Cómo medir la velocidad de tu web en el móvil\n\nhttps://levantehub.es/servicios-web/guias/velocidad-web-movil\nMide gratis la velocidad de tu web en el móvil con PageSpeed Insights y entiende LCP, INP y CLS.\n#Shorts #velocidadweb #pagespeed #valencia"
   }
  ],
  "tareas_dueno": [
-  "Pedir la indexación en Search Console de: https://levantehub.es/google-business/guias/alta-google-maps-valencia",
-  "Comprobar a las 12:50, 13:35 y 14:05 que Leo ha publicado reel, Short y carrusel (si no, subirlos a mano desde la carpeta del día)",
-  "Mirar la ayuda oficial de Google sobre añadir o reclamar un negocio (support.google.com/business/answer/7039811) y confirmar que el tutorial coincide: hoy no se pudo leer"
+  "Pedir la indexación en Search Console de: https://levantehub.es/servicios-web/guias/velocidad-web-movil",
+  "Comprobar a las 12:50, 13:35 y 14:05 que Leo ha publicado reel, Short y carrusel (si no, subirlos a mano desde la carpeta del día)"
  ],
  "linea": [
   {
-   "hora": "06:10",
-   "tarea": "Tutorial publicado: alta en Google Maps (Valencia)",
+   "hora": "06:05",
+   "tarea": "Guía publicada: Google Insights móvil (velocidad web)",
    "dept": "web",
    "estado": "hecho",
-   "nota": "Slug alta-google-maps-valencia. Personaje: Rumbo. Tema de la cola de Marta (84 impresiones en Search Console)."
+   "nota": "Slug velocidad-web-movil. Personaje: Tuerca. Tema de la cola de Marta («google insights mobile», 51 impresiones, posición 21). Es una guía nueva; la pieza de Radar de PageSpeed sigue como estaba."
   },
   {
-   "hora": "06:25",
+   "hora": "06:10",
    "tarea": "Traducciones EN y RU",
    "dept": "web",
    "estado": "hecho",
    "nota": "Solo la de hoy: no había atrasadas. Abren con su título."
   },
   {
-   "hora": "06:15",
-   "tarea": "Voz de Rumbo (16 frases)",
+   "hora": "06:12",
+   "tarea": "Voz de Tuerca (16 frases)",
    "dept": "marketing",
    "estado": "hecho",
-   "nota": "Una generación por frase, voz Mateo."
+   "nota": "Una generación por frase, voz Rafa N."
   },
   {
-   "hora": "06:35",
-   "tarea": "Reel, Short, carrusel y 3 stories",
+   "hora": "06:19",
+   "tarea": "Reel, Short, carrusel de 7 y 3 stories",
    "dept": "marketing",
    "estado": "hecho",
-   "nota": "Reel 57 s y Short 23 s con audio."
+   "nota": "Reel 85 s (más largo de lo ideal), Short 33 s, audio -24,2 dB."
   },
   {
-   "hora": "06:40",
-   "tarea": "Supervisión de Susi",
+   "hora": "06:30",
+   "tarea": "Revisión de Susi",
    "dept": "calidad",
    "estado": "hecho",
-   "nota": "Páginas clave 200; pieza ES/EN/RU con Article, FAQ, hreflang e index,follow."
-  },
-  {
-   "hora": "12:50",
-   "tarea": "Leo publica el reel",
-   "dept": "marketing",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "hora": "13:35",
-   "tarea": "Leo publica el Short",
-   "dept": "marketing",
-   "estado": "pendiente",
-   "nota": ""
-  },
-  {
-   "hora": "14:05",
-   "tarea": "Leo publica carrusel y stories",
-   "dept": "marketing",
-   "estado": "pendiente",
-   "nota": ""
+   "nota": "Páginas clave 200; pieza en sitemap, index/follow, Article y FAQPage."
   }
  ],
  "proximas": [
@@ -125,15 +103,16 @@
  ],
  "deptos": {
   "web": {
-   "resumen": "Tutorial de alta en Google Maps (Valencia) publicado en ES, EN y RU. Sin traducciones atrasadas.",
+   "resumen": "Guía de velocidad web en móvil publicada en ES, EN y RU. Sin traducciones atrasadas.",
    "mejoras": [
-    "Nuevo tutorial: buscar si el negocio ya existe, reclamar o crear, verificar",
-    "Traducciones EN y RU del tutorial"
+    "Nueva guía: medir la velocidad con PageSpeed Insights y entender LCP, INP y CLS",
+    "Traducciones EN y RU de la guía",
+    "Mejoras de las 4 webs de clientes de ayer (títulos, medidor propio, burbuja de WhatsApp)"
    ],
    "kpis": [
     {
      "nombre": "Piezas en la web",
-     "valor": "21"
+     "valor": "23"
     },
     {
      "nombre": "Traducciones subidas hoy",
@@ -141,31 +120,31 @@
     }
    ],
    "articulo": {
-    "titulo": "Alta en Google Maps en Valencia: comprueba si tu negocio ya existe",
-    "tipo": "tutorial",
+    "titulo": "Google Insights móvil: mide la velocidad de tu web",
+    "tipo": "guia",
     "urls": {
-     "es": "https://levantehub.es/google-business/guias/alta-google-maps-valencia",
-     "en": "https://levantehub.es/en/guides/google-maps-listing-valencia",
-     "ru": "https://levantehub.es/ru/rukovodstva/registratsiya-google-maps"
+     "es": "https://levantehub.es/servicios-web/guias/velocidad-web-movil",
+     "en": "https://levantehub.es/en/guides/page-speed-mobile",
+     "ru": "https://levantehub.es/ru/rukovodstva/skorost-sayta-mobile"
     },
-    "origen": "Marta (cola): Search Console, «alta en google maps valencia» 49 imp. + «alta en google my business valencia» 35 imp., 0 clics (28 d a 27-nov)"
+    "origen": "Marta (cola): Search Console, «google insights mobile» 51 impresiones, posición 21,2, 0 clics (28 d a 27-nov)"
    }
   },
   "marketing": {
-   "resumen": "Reel (57,4 s) y Short (22,7 s) de Rumbo con voz, carrusel de 7 y 3 stories. Los publica Leo a las 12:50, 13:35 y 14:05.",
+   "resumen": "Reel (85 s) y Short (33 s) de Tuerca con voz, carrusel de 7 y 3 stories. Los publica Leo a las 12:50, 13:35 y 14:05.",
    "mejoras": [
-    "Gancho reel: «¿Ya estás en Maps?»",
-    "Short distinto: «¿Ya estás sin saberlo?»",
-    "16 frases de voz de Rumbo (voz Mateo), una generación por frase, sin repetir"
+    "Gancho reel: «¿Tu web va lenta en móvil?»",
+    "Short distinto: «Mídela en un minuto»",
+    "16 frases de voz de Tuerca (voz Rafa N), una generación por frase, sin repetir"
    ],
    "kpis": [
     {
      "nombre": "Reel",
-     "valor": "57,4 s, audio -21,9 dB"
+     "valor": "85,4 s, audio -24,2 dB"
     },
     {
      "nombre": "Short",
-     "valor": "22,7 s, audio -21,8 dB"
+     "valor": "33,1 s, audio -24,2 dB"
     }
    ]
   },
@@ -175,7 +154,7 @@
    "kpis": []
   },
   "calidad": {
-   "resumen": "Páginas clave de ES/EN/RU con 200. Pieza de hoy en los 3 idiomas con index,follow, Article, FAQPage y hreflang. Sitemap incluye las 3 URLs. Vídeo se incrusta en el próximo build.",
+   "resumen": "Páginas clave de ES/EN/RU con 200. Pieza de hoy en el sitemap, robots index/follow, canonical correcto y datos Article y FAQPage. EN y RU sin texto en español. Vídeos con audio y menos de 100 MB. Sin precios en guías.",
    "mejoras": [],
    "kpis": [
     {
@@ -186,18 +165,18 @@
   }
  },
  "search_console": {
-  "periodo": "7 días hasta 28-nov (recolector 1-dic)",
-  "clics": 2,
-  "impresiones": 1112,
+  "periodo": "28 días hasta 29-nov (recolector 2-dic)",
+  "clics": 3,
+  "impresiones": 1487,
   "ctr": "0,2 %",
-  "posicion": "53,8",
-  "delta": "+1 clic, +967 impresiones, posición de 59,8 a 53,8 (vs 7 días anteriores)",
+  "posicion": "54,4",
+  "delta": "7 días: 2 clics y 1.297 impresiones frente a 1 clic y 190 (7 días anteriores); posición de 61,8 a 53,3",
   "consultas": [
    {
     "q": "alta en google maps valencia",
     "clics": 0,
-    "imp": 56,
-    "pos": 65.6
+    "imp": 63,
+    "pos": 64.9
    },
    {
     "q": "google insights mobile",
@@ -208,14 +187,14 @@
    {
     "q": "alta en google my business valencia",
     "clics": 0,
-    "imp": 40,
-    "pos": 57.5
+    "imp": 45,
+    "pos": 57.2
    },
    {
     "q": "mi web no aparece en google",
     "clics": 0,
-    "imp": 40,
-    "pos": 81.9
+    "imp": 43,
+    "pos": 82.0
    },
    {
     "q": "seo levante",
@@ -227,9 +206,9 @@
  },
  "oportunidades": [
   {
-   "titulo": "Subir «google insights mobile» de la posición 21",
-   "por_que": "51 impresiones, posición 21,2 (Search Console, 28 días hasta 27-nov)",
-   "accion": "Actualizar la pieza de PageSpeed Insights (ES/EN)",
+   "titulo": "Seguir «google insights mobile»",
+   "por_que": "Hoy se publica la guía; antes 51 impresiones en posición 21,2 (Search Console, 28 d a 27-nov)",
+   "accion": "Pedir indexación de la guía y mirar en 2 semanas si sube de posición",
    "dept": "web"
   },
   {
@@ -248,21 +227,16 @@
  "problemas": [
   {
    "sev": "aviso",
-   "texto": "La ayuda oficial de Google (añadir o reclamar negocio) no se pudo leer desde la nube (acceso bloqueado). El tutorial da el proceso general sin nombres de menú inventados y lo avisa. Conviene revisarlo.",
+   "texto": "La ayuda oficial de Google no se puede leer desde la nube; la guía de hoy usa las cifras de la documentación de PageSpeed ya verificadas en la pieza de Radar y no inventa menús.",
    "dept": "web"
   },
   {
    "sev": "aviso",
-   "texto": "No se pudieron subir vídeo ni imágenes al panel de la Oficina (herramienta de subida no disponible en esta sesión): están en la carpeta del día en GitHub.",
+   "texto": "El reel de hoy dura 85 s, más largo de lo ideal (50-65 s).",
    "dept": "marketing"
   }
  ],
  "historial": [
-  {
-   "fecha": "2026-11-25",
-   "estado": "warn",
-   "resumen": "Guía de hoy publicada en el repositorio (Google Ads para negocio local), con EN/RU y vídeos con voz listos. La web la está publicando (compila cada hora). Los 1"
-  },
   {
    "fecha": "2026-11-26",
    "estado": "warn",
@@ -292,6 +266,11 @@
    "fecha": "2026-12-01",
    "estado": "warn",
    "resumen": "Tutorial alta en Google Maps publicado ES/EN/RU (Rumbo); reel, Short, carrusel y stories listos; ayuda oficial de Google no legible."
+  },
+  {
+   "fecha": "2026-12-02",
+   "estado": "ok",
+   "resumen": "Guía «Google Insights móvil» (velocidad web, Tuerca) publicada en ES/EN/RU y viva en la web. Reel (85 s), Short (33 s), carrusel de 7 y 3 stories con voz de Tuerca listos para Leo."
   }
  ],
  "equipo": [
@@ -480,6 +459,21 @@
    "que_hace": "Cuida que la web cargue rápido, se vea bien en el móvil y que las herramientas funcionen.",
    "horario": "Según se pida",
    "trabajos": [
+    {
+     "estado": "hecho",
+     "hora": "2-dic",
+     "titulo": "Personaje del día: guía «Google Insights móvil» (reel, Short, carrusel y stories con su voz)",
+     "enlaces": [
+      {
+       "t": "Guía",
+       "u": "https://levantehub.es/servicios-web/guias/velocidad-web-movil"
+      },
+      {
+       "t": "Textos del día",
+       "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-02_velocidad-web-movil/LEEME-DEL-DIA.md"
+      }
+     ]
+    },
     {
      "estado": "hecho",
      "hora": "30-nov",
