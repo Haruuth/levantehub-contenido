@@ -1,3 +1,14 @@
+# ⚡ CAMBIO 2-dic-2026 (orden del dueño: que la cuenta de Instagram crezca y se viralice). PREVALECE SOBRE TODO LO DEMÁS DE ESTE ARCHIVO PARA LOS REELS DE INSTAGRAM
+Lee primero la sección «FORMATO VIRAL v2» y «Lo aprendido de @marketingaagency» de tools/instagram/PLAYBOOK.md (rama contenido-instagram de levantehub-web). Resumen operativo:
+- Se generan **3 REELS CORTOS de Instagram al día** (12-25 s cada uno, máx. 30; reel.js avisa con REVISAR si pasan), NO el reel de 50-65 s. Nombres: `reel-short.mp4` (reel A, lo sube Leo a las 12:50), `reel-b.mp4` (17:50) y `reel-c.mp4` (21:50), con textos para copiar de cada uno en LEEME-DEL-DIA.md (secciones PARA INSTAGRAM A / B / C). El Short de YouTube NO cambia (30-60 s, `short-youtube.mp4`).
+- **Reel A** = ángulo corto (humor, mito, error o prueba real) de la pieza de hoy; enlaza a su URL exacta.
+- **Reels B y C** = NOVEDAD o HERRAMIENTA GRATUITA REAL del día que le interese a cualquier autónomo o negocio (IA, Google, WhatsApp, Maps, herramientas gratis), NO sobre la pieza de hoy. Búscalas con WebSearch (novedades de los últimos 7 días, fuente oficial con fecha), no repitas ninguna de los últimos 15 reels (temas.txt) y comprueba que lo que dices es cierto y que de verdad es gratis. Enlaza a la pieza más relacionada de levantehub.es (Radar, herramienta gratuita o guía; URL exacta que cargue con 200) o, si no hay, a https://levantehub.es/herramientas. Un reel de los tres puede ser de Valencia/local; los otros dos no hace falta.
+- Plantilla fija en B y C: fondo oscuro, titular enorme con 1 palabra de color, píldora de apoyo («gratis · sin registro», «modelo abierto», «sin tarjeta»), logos o iconos reconocibles de la herramienta cuando existan en assets (nunca inventes un logo), 1 idea, texto legible sin sonido, voz del personaje que mejor encaje, gancho en 0-1 s, cierre «Comenta GUÍA y te respondemos con el enlace» (en el vídeo solo la palabra y el caption lleva la URL).
+- Caption de cada reel: línea 1 = palabra clave + gancho, máx. 3 líneas, URL exacta, máx. 5 hashtags, ubicación Valencia, y «Comenta GUÍA…».
+- Nada de precios, planes ni ofertas de pago en los reels (regla del 27-nov). Nada inventado.
+- Coste: voz solo con ElevenLabs, una generación por escena, sin repetir. Si falta tiempo o créditos, entrega A y B, o solo A, y escríbelo en ESTADO.txt; nunca bloquees el día.
+- Los pasos 4-7 de abajo se aplican al reel A y al Short como siempre salvo la duración; B y C se escriben como content/reel-AAAA-MM-DD-b.js y -c.js y se renderizan igual.
+
 # FASE C · Reel de Instagram + Short de YouTube con voz
 
 (Instrucciones de la tarea maestra «LevanteHUB · Día completo (6:03)». Sin notificaciones: el único aviso lo manda la tarea maestra al final.)
