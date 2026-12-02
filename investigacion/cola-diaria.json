@@ -375,18 +375,35 @@
    "nota": "Publicada como guia nueva velocidad-web-movil (la pieza Radar original se mantiene, URL intacta)."
   },
   {
-   "fecha_objetivo": "2026-12-03",
    "tipo": "recomendacion",
    "department": "radar",
-   "slug": "POR-ELEGIR-MARTA",
-   "area": "SEO",
-   "tema": "RECOMENDACIÓN de Radar (orden del dueño 2-dic): herramienta o práctica gratuita verificada en su documentación oficial. Marta la elige a las 19:47 del 2-dic con datos de Search Console/Trends y sustituye este slug. Si hay novedad confirmada en 2 fuentes fiables, puede ser novedad.",
+   "slug": "bing-webmaster-tools-ai-performance-gratis",
+   "area": "GEO",
+   "tema": "Recomendación gratuita: Bing Webmaster Tools y su informe «AI Performance», la herramienta oficial y gratis de Microsoft para ver si Copilot cita tu web (medir GEO); qué mide y qué no, cómo darse de alta (importando desde Search Console) y qué hacer con los datos, para un negocio local de Valencia",
    "huecos_a_cubrir": [
-    "fuente oficial leída antes de afirmar nada",
-    "enlaces internos (campo enlaces) a guía o tutorial del «cómo hacerlo"
+    "explicar que mide citas en Copilot y buscadores de Microsoft, NO ChatGPT ni Gemini",
+    "alta paso a paso solo con rutas verificadas en la ayuda oficial de Bing (importar desde Search Console o verificar sitio)",
+    "qué datos da (páginas citadas, consultas) y qué acciones sencillas tomar",
+    "avisar de estado vista previa/limitaciones y de que no consta disponibilidad por país si la doc no lo dice",
+    "no prometer aparecer en IA",
+    "FAQ de 4-5 dudas"
    ],
-   "fuentes": [],
-   "investigacion": "pendiente (Marta, 2-dic 19:47)"
+   "fuentes": [
+    "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview",
+    "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
+    "https://about.ads.microsoft.com/en/blog/post/march-2026/the-ai-performance-dashboard-your-view-into-where-your-brand-appears-across-the-ai-web",
+    "https://searchengineland.com/bing-webmaster-tools-ai-performance-report-468751"
+   ],
+   "investigacion": "investigacion/demanda/2026-12-02.md",
+   "keyword_principal": "cómo controlar si apareces en chatgpt",
+   "por_que": "Search Console (sc-domain:levantehub.es, 28 d 2-29 nov, recolector 2-dic): «cómo controlar si apareces en chatgpt» 9 impresiones, pos. 86,6, 0 clics (+1 de «cómo aparecer en chatgpt y gemini»), servida por la guía aparecer-en-chatgpt-y-ias que no enseña a medir. Muestra pequeña, volumen real sin dato; Trends sin dato. Fuentes (titulares leídos 2-dic): blog oficial de Bing (feb-2026 AI Performance en vista previa; jun-2026 Intents, Topics, Citation Share, Compare), Microsoft Advertising (mar-2026), Search Engine Land y Search Engine Journal. SERP: casi solo SEO/GEO en inglés, sin explicación para dueño de negocio.",
+   "enlaces_previstos": [
+    "aparecer-en-chatgpt-y-ias (guía; enlace de vuelta a esta pieza)",
+    "search-console-herramienta-gratuita-para-tu-web"
+   ],
+   "informe": "investigacion/demanda/2026-12-02.md",
+   "condicion": "Leer antes la documentación oficial de Bing; si no se puede verificar alta/disponibilidad, no escribir rutas y usar reserva Radar: Google Trends para negocio local (developers.google.com/search/docs/monitor-debug/trends-start).",
+   "fecha_objetivo": "2026-12-03"
   }
  ]
 }
