@@ -1,1 +1,46 @@
-[{"fecha":"2026-12-01","cuenta":"@levantehub_es","seguidores":8,"seguidos":114,"publicaciones":10,"reproducciones_30d":1718,"espectadores_30d":1225,"reproducciones_reels_30d":1400,"reproducciones_historias_30d":156}]
+[
+  {
+    "fecha": "2026-12-01",
+    "cuenta": "@levantehub_es",
+    "seguidores": 8,
+    "seguidos": 114,
+    "publicaciones": 10,
+    "reproducciones_30d": 1718,
+    "espectadores_30d": 1225,
+    "reproducciones_reels_30d": 1400,
+    "reproducciones_historias_30d": 156
+  },
+  {
+    "fecha": "2026-12-02",
+    "cuenta": "@levantehub_es",
+    "seguidores": 10,
+    "seguidos": 143,
+    "publicaciones": 13,
+    "reproducciones_30d": 1777,
+    "espectadores_30d": 1256,
+    "tercera_tarjeta": {
+      "nombre": "Visualizaciones de seguidores",
+      "valor": 263
+    },
+    "reproducciones_reels_30d": 1500,
+    "reproducciones_historias_30d": 165,
+    "reproducciones_publicaciones_30d": 64,
+    "top": [
+      {
+        "tipo": "Reel",
+        "fecha": "2026-11-25",
+        "reproducciones": 366
+      },
+      {
+        "tipo": "Reel",
+        "fecha": "2026-11-18",
+        "reproducciones": 188
+      },
+      {
+        "tipo": "Reel",
+        "fecha": "2026-11-28",
+        "reproducciones": 122
+      }
+    ]
+  }
+]
