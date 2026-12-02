@@ -1,0 +1,182 @@
+{
+ "slug": "velocidad-web-movil",
+ "tipo": "guia",
+ "character": "tuerca",
+ "title": "Google Insights móvil: mide la velocidad de tu web",
+ "description": "Cómo medir la velocidad de tu web en el móvil con PageSpeed Insights, qué significan LCP, INP y CLS y qué arreglar primero en un negocio local.",
+ "intro": "Si tu web tarda en cargar en el móvil, muchos clientes se van antes de verla. Esta guía te enseña a medir la velocidad con la herramienta gratuita de Google (PageSpeed Insights), a entender sus tres cifras clave sin tecnicismos y a decidir qué arreglar primero. Verificado el 2-dic-2026 con la documentación oficial de PageSpeed Insights.",
+ "department": "servicios-web",
+ "date": "2026-12-02",
+ "tags": [
+  "velocidad web",
+  "PageSpeed Insights",
+  "Core Web Vitals",
+  "LCP",
+  "INP",
+  "CLS",
+  "SEO técnico"
+ ],
+ "related": [
+  "pagespeed-insights-comprobar-velocidad-web",
+  "search-console-herramienta-gratuita-para-tu-web",
+  "informe-rendimiento-search-console-consultas-y-paginas",
+  "comprobar-indexacion-web"
+ ],
+ "body": [
+  {
+   "type": "answer",
+   "question": "¿Cómo compruebo si mi web va rápida en el móvil?",
+   "text": "Entra en PageSpeed Insights (pagespeed.web.dev), pega la dirección de tu portada y mira primero la pestaña de móvil. Google marca como buenas tres cifras: LCP de 2,5 segundos o menos, INP de 200 milisegundos o menos y CLS de 0,1 o menos. Si alguna sale en rojo, arregla primero esa."
+  },
+  {
+   "type": "tip",
+   "title": "Lo que casi nadie sabe",
+   "text": "PageSpeed Insights te enseña dos cosas distintas: datos de campo (usuarios reales de Chrome de los últimos 28 días) y datos de laboratorio (una carga simulada con Lighthouse). Si tu web tiene poco tráfico puede que no haya datos de campo suficientes. Lo que cuenta de verdad es lo de campo; la puntuación de laboratorio es solo una guía para saber qué tocar."
+  },
+  {
+   "type": "tip",
+   "title": "Prueba la página que trae clientes",
+   "text": "No midas solo la portada. Prueba también la página de tu servicio principal y la de contacto: son las que visita quien te va a llamar. Una portada rápida y una página de servicio lenta te cuestan clientes igual."
+  },
+  {
+   "type": "h2",
+   "text": "Qué mide PageSpeed Insights y por qué empezar por el móvil"
+  },
+  {
+   "type": "p",
+   "text": "PageSpeed Insights es una herramienta gratuita de Google que analiza una página en móvil y en ordenador y te dice qué mejorar. No necesitas registrarte ni instalar nada: pegas la dirección y esperas unos segundos."
+  },
+  {
+   "type": "p",
+   "text": "Empieza siempre por la pestaña de móvil. Quien busca una peluquería, un fontanero o una clínica en Valencia suele hacerlo desde el teléfono, muchas veces con cobertura justa. Si tu web va bien en ordenador pero mal en móvil, estás fallando justo donde más clientes locales te miran."
+  },
+  {
+   "type": "h2",
+   "text": "LCP, INP y CLS en lenguaje de dueño de negocio"
+  },
+  {
+   "type": "p",
+   "text": "Son las tres métricas que Google llama Core Web Vitals. Piensa en entrar a una tienda:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "LCP (contenido principal): cuánto tarda en aparecer lo importante, normalmente la foto grande o el titular de arriba. Es la puerta de la tienda abriéndose. Bueno: 2,5 segundos o menos.",
+    "INP (respuesta al toque): cuánto tarda la página en reaccionar cuando pulsas un botón o abres el menú. Es el dependiente contestándote cuando le hablas. Bueno: 200 milisegundos o menos.",
+    "CLS (saltos de pantalla): cuánto se mueve el contenido mientras carga. Es cuando vas a pulsar «Llamar» y el botón se desplaza y pulsas otra cosa. Bueno: 0,1 o menos."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cómo hacer la prueba paso a paso"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Entra en pagespeed.web.dev.",
+    "Pega la dirección completa de tu página (con https://) y pulsa en analizar.",
+    "Mira primero la pestaña de móvil.",
+    "Si aparece el apartado con datos de usuarios reales, anota LCP, INP y CLS: son los que cuentan.",
+    "Baja hasta las oportunidades y diagnósticos: ahí Google indica qué arreglar y cuánto podría ahorrar.",
+    "Repite la prueba con tu página de servicio principal y apunta las cifras para comparar dentro de un mes."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Qué verás en pantalla: una puntuación de rendimiento de 0 a 100 (90 o más es bueno, de 50 a 89 mejorable y menos de 50 malo, según la documentación de Google) y, debajo, la lista de recomendaciones. No te obsesiones con llegar a 100: nadie lo necesita."
+  },
+  {
+   "type": "h2",
+   "text": "Qué arreglar primero en una web de negocio local"
+  },
+  {
+   "type": "p",
+   "text": "Imagina la web de una clínica dental de Valencia hecha con un gestor de contenidos. Estos son los candidatos habituales, de más a menos habitual; confirma en tu informe cuál te afecta, porque cada web es distinta:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Imágenes demasiado grandes: una foto de 4 MB de la fachada en la portada es la causa clásica de un LCP lento. Reduce su tamaño y comprímela antes de subirla.",
+    "Demasiados plugins o scripts: chats, mapas, vídeos y herramientas de seguimiento que cargan todos a la vez. Quita los que no uses.",
+    "Elementos que se mueven al cargar (CLS): banners, fuentes o imágenes sin tamaño fijo. Reserva su espacio.",
+    "Hosting lento: si todo lo demás está bien y la web sigue tardando, puede que el alojamiento sea el límite."
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "No prometas ni esperes milagros",
+   "text": "Mejorar la velocidad ayuda a que quien llega a tu web no se marche, pero no garantiza subir posiciones en Google. Úsalo como mejora de experiencia, no como botón mágico de SEO."
+  },
+  {
+   "type": "h2",
+   "text": "Una IA puede ayudarte a entender el informe"
+  },
+  {
+   "type": "p",
+   "text": "Si el informe te parece un idioma raro, copia las recomendaciones y pide a ChatGPT, Gemini o Claude que te las traduzca. Un prompt que puedes copiar:"
+  },
+  {
+   "type": "p",
+   "text": "«Soy dueño de una clínica dental en Valencia y mi web tiene LCP 4,1 s, INP 350 ms y CLS 0,2 en móvil. Explícame en lenguaje sencillo qué significa cada cifra y dame una lista de 5 cosas que revisar, de más fácil a más difícil, sin tecnicismos.»"
+  },
+  {
+   "type": "p",
+   "text": "Contrasta siempre lo que responda con el informe de Google antes de cambiar nada."
+  },
+  {
+   "type": "h2",
+   "text": "Errores típicos"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Medir solo en ordenador y creer que todo va bien.",
+    "Hacer una sola prueba: los resultados varían, repite 2-3 veces.",
+    "Fiarse solo de la puntuación de laboratorio e ignorar los datos de usuarios reales.",
+    "Arreglar el diseño sin tocar las imágenes, que suelen ser lo que más pesa."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Checklist final",
+   "items": [
+    "He probado portada y página de servicio principal en móvil.",
+    "Tengo anotados LCP, INP y CLS.",
+    "He comprimido las imágenes grandes.",
+    "He quitado scripts o plugins que no uso.",
+    "Repetiré la prueba dentro de un mes y compararé."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Siguiente lección gratuita"
+  },
+  {
+   "type": "p",
+   "text": "Para ver cómo llega la gente a tu web y qué buscan, sigue con la guía de Search Console y el informe de rendimiento. Y si prefieres delegar la revisión técnica de tu web o tu ficha de Google, en LevanteHUB ofrecemos SEO local y gestión de ficha de Google."
+  }
+ ],
+ "faq": [
+  {
+   "q": "¿PageSpeed Insights es gratis?",
+   "a": "Sí, es una herramienta gratuita de Google y no necesitas cuenta."
+  },
+  {
+   "q": "¿Qué puntuación es buena?",
+   "a": "Según la documentación de Google, 90 o más es bueno, de 50 a 89 mejorable y menos de 50 malo. Pero los datos de usuarios reales pesan más que la nota."
+  },
+  {
+   "q": "¿Por qué no me salen datos de usuarios reales?",
+   "a": "Si tu página tiene poco tráfico, Chrome puede no tener datos suficientes de los últimos 28 días; entonces solo verás la prueba de laboratorio."
+  },
+  {
+   "q": "¿Qué son LCP, INP y CLS?",
+   "a": "Las tres métricas Core Web Vitals: velocidad de carga del contenido principal, respuesta a los toques y estabilidad visual. Bueno es LCP ≤ 2,5 s, INP ≤ 200 ms y CLS ≤ 0,1."
+  },
+  {
+   "q": "¿Una web más rápida sale mejor en Google?",
+   "a": "No hay garantía. Mejora la experiencia de quien visita tu web, pero no promete posiciones."
+  }
+ ]
+}
