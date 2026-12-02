@@ -7,6 +7,7 @@ Lee primero la sección «FORMATO VIRAL v2» y «Lo aprendido de @marketingaagen
 - Caption de cada reel: línea 1 = palabra clave + gancho, máx. 3 líneas, URL exacta, máx. 5 hashtags, ubicación Valencia, y «Comenta GUÍA…».
 - Nada de precios, planes ni ofertas de pago en los reels (regla del 27-nov). Nada inventado.
 - Coste: voz solo con ElevenLabs, una generación por escena, sin repetir. Si falta tiempo o créditos, entrega A y B, o solo A, y escríbelo en ESTADO.txt; nunca bloquees el día.
+- **SHORT DE YOUTUBE (también cambia, ver «SHORTS DE YOUTUBE v2» en PLAYBOOK.md):** `short-youtube.mp4` de 20-40 s (máx. 45), con la respuesta o el resultado en el segundo 0, final que enlaza con el principio (bucle), título ≤60 caracteres como búsqueda o curiosidad. Además, `reel-b.mp4` y `reel-c.mp4` se suben también como Shorts de YouTube: escribe en LEEME-DEL-DIA.md, para cada uno, PARA YOUTUBE B / C con título (≤60) y descripción (URL exacta en la 1.ª línea + 2 frases + #Shorts + máx. 3 hashtags) y un comentario para fijar (pregunta de respuesta corta). Esto anula la duración «20-45 s / reel y Short nunca comparten gancho» solo para B y C.
 - Los pasos 4-7 de abajo se aplican al reel A y al Short como siempre salvo la duración; B y C se escriben como content/reel-AAAA-MM-DD-b.js y -c.js y se renderizan igual.
 
 # FASE C · Reel de Instagram + Short de YouTube con voz
