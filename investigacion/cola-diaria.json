@@ -333,10 +333,11 @@
     "guias/comprar-dominio-es"
    ],
    "investigacion": "investigacion/keywords/2026-11-29.md",
-   "fecha_objetivo": "2026-12-03",
+   "fecha_objetivo": "2026-12-05",
    "retrasada_desde": "2026-11-30",
    "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato.",
-   "nota_marta": "1-dic: potencial bajo confirmado (8 impr., pos. 84). Mantener 3-dic solo si no hay mejor."
+   "nota_marta": "1-dic: potencial bajo confirmado (8 impr., pos. 84). Mantener 3-dic solo si no hay mejor.",
+   "nota_dueno": "2-dic: el dueño pide más Radar; seo-gratis pasa al 5-dic (guía)."
   },
   {
    "fecha_objetivo": "2026-12-02",
@@ -372,6 +373,20 @@
    "hecho": "2026-12-02",
    "slug_publicado": "velocidad-web-movil",
    "nota": "Publicada como guia nueva velocidad-web-movil (la pieza Radar original se mantiene, URL intacta)."
+  },
+  {
+   "fecha_objetivo": "2026-12-03",
+   "tipo": "recomendacion",
+   "department": "radar",
+   "slug": "POR-ELEGIR-MARTA",
+   "area": "SEO",
+   "tema": "RECOMENDACIÓN de Radar (orden del dueño 2-dic): herramienta o práctica gratuita verificada en su documentación oficial. Marta la elige a las 19:47 del 2-dic con datos de Search Console/Trends y sustituye este slug. Si hay novedad confirmada en 2 fuentes fiables, puede ser novedad.",
+   "huecos_a_cubrir": [
+    "fuente oficial leída antes de afirmar nada",
+    "enlaces internos (campo enlaces) a guía o tutorial del «cómo hacerlo"
+   ],
+   "fuentes": [],
+   "investigacion": "pendiente (Marta, 2-dic 19:47)"
   }
  ]
 }
