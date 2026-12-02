@@ -13,3 +13,7 @@ Fuentes consultadas (resultados de búsqueda): creatorsjet.com (análisis de 200
 - Final que enlaza con el principio para favorecer el bucle.
 
 Aplicado hoy: Reel = pregunta + analogía del buzón; Short = respuesta directa («Tu ficha ya trae un QR…») con bucle final.
+
+## 2026-12-02 · Reels v2 (cambio de formato por baja difusión)
+Resultado hasta hoy: 10 reels de 60-110 s, ~1.400 reproducciones/30 días. Nuevo formato en tools/instagram/PLAYBOOK.md (FORMATO VIRAL v2): 12-25 s, gancho de 0-1 s, 5 ángulos (humor pyme, mito, error, prueba real, novedad), 2 reels cortos al día (14:30 y 21:00).
+Tabla de seguimiento (rellenar cada día, una fila por reel): fecha | reel A/B | ángulo | tipo de gancho | duración | reproducciones | enviados/guardados
