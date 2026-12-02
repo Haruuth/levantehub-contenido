@@ -368,7 +368,10 @@
    ],
    "informe": "investigacion/demanda/2026-12-01.md",
    "investigacion": "investigacion/demanda/2026-12-01.md",
-   "condicion": "Es actualización de una pieza publicada el 21-nov: mantener slug y URL, ampliar y mejorar título/descripción, y actualizar `date`/fecha de revisión. Si Clara no puede mejorar a Google/Ionos/Semrush, pasar a seo-gratis (3-dic)."
+   "condicion": "Es actualización de una pieza publicada el 21-nov: mantener slug y URL, ampliar y mejorar título/descripción, y actualizar `date`/fecha de revisión. Si Clara no puede mejorar a Google/Ionos/Semrush, pasar a seo-gratis (3-dic).",
+   "hecho": "2026-12-02",
+   "slug_publicado": "velocidad-web-movil",
+   "nota": "Publicada como guia nueva velocidad-web-movil (la pieza Radar original se mantiene, URL intacta)."
   }
  ]
 }

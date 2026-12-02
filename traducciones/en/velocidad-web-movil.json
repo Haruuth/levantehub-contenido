@@ -1,0 +1,183 @@
+{
+ "slug": "page-speed-mobile",
+ "title": "Google Insights Mobile: Check Your Website Speed",
+ "h1": "How to check your website speed on mobile with PageSpeed Insights",
+ "description": "How to measure your website speed on mobile with PageSpeed Insights, what LCP, INP and CLS mean and what to fix first on a local business site.",
+ "slug_es": "velocidad-web-movil",
+ "es_path": "/servicios-web/guias/velocidad-web-movil",
+ "tipo": "guia",
+ "date": "2026-12-02",
+ "character": "tuerca",
+ "tags": [
+  "website speed",
+  "PageSpeed Insights",
+  "Core Web Vitals",
+  "LCP",
+  "INP",
+  "CLS",
+  "technical SEO"
+ ],
+ "answer": {
+  "question": "How do I check if my website is fast on mobile?",
+  "text": "Go to PageSpeed Insights (pagespeed.web.dev), paste your homepage address and look at the mobile tab first. Google marks three figures as good: LCP of 2.5 seconds or less, INP of 200 milliseconds or less and CLS of 0.1 or less. If any shows red, fix that one first."
+ },
+ "intro": "If your website is slow on mobile, many customers leave before seeing it. This guide shows you how to measure speed with Google's free tool (PageSpeed Insights), understand its three key figures without jargon and decide what to fix first. Verified on 2 Dec 2026 against the official PageSpeed Insights documentation.",
+ "body": [
+  {
+   "type": "tip",
+   "title": "What almost nobody knows",
+   "text": "PageSpeed Insights shows two different things: field data (real Chrome users over the last 28 days) and lab data (a simulated load with Lighthouse). If your site has little traffic there may not be enough field data. Field data is what really counts; the lab score is only a guide to what to fix."
+  },
+  {
+   "type": "tip",
+   "title": "Test the page that brings customers",
+   "text": "Do not test only the homepage. Also test your main service page and your contact page: those are the ones people visit before calling you. A fast homepage and a slow service page cost you customers just the same."
+  },
+  {
+   "type": "h2",
+   "text": "What PageSpeed Insights measures and why to start with mobile"
+  },
+  {
+   "type": "p",
+   "text": "PageSpeed Insights is a free Google tool that analyses a page on mobile and desktop and tells you what to improve. No sign-up or installation: paste the address and wait a few seconds."
+  },
+  {
+   "type": "p",
+   "text": "Always start with the mobile tab. People looking for a hairdresser, a plumber or a clinic in Valencia usually search from their phone, often with weak signal. If your site is fine on desktop but poor on mobile, you are failing exactly where most local customers look at you."
+  },
+  {
+   "type": "h2",
+   "text": "LCP, INP and CLS in business-owner language"
+  },
+  {
+   "type": "p",
+   "text": "These are the three metrics Google calls Core Web Vitals. Think of walking into a shop:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "LCP (main content): how long the important part takes to appear, usually the big photo or headline at the top. It is the shop door opening. Good: 2.5 seconds or less.",
+    "INP (response to taps): how long the page takes to react when you press a button or open the menu. It is the assistant answering when you speak. Good: 200 milliseconds or less.",
+    "CLS (layout jumps): how much the content moves while loading. It is when you go to tap \"Call\" and the button shifts so you tap something else. Good: 0.1 or less."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to run the test step by step"
+  },
+  {
+   "type": "list",
+   "ordered": true,
+   "items": [
+    "Go to pagespeed.web.dev.",
+    "Paste the full address of your page (with https://) and press analyse.",
+    "Look at the mobile tab first.",
+    "If the real-user data section appears, note LCP, INP and CLS: those are the ones that count.",
+    "Scroll down to the opportunities and diagnostics: Google tells you what to fix and how much it could save.",
+    "Repeat with your main service page and note the figures to compare in a month."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "What you will see: a performance score from 0 to 100 (90 or more is good, 50 to 89 needs improvement and below 50 is poor, according to Google's documentation) and, below it, the list of recommendations. Do not obsess over reaching 100: nobody needs it."
+  },
+  {
+   "type": "h2",
+   "text": "What to fix first on a local business website"
+  },
+  {
+   "type": "p",
+   "text": "Picture the website of a dental clinic in Valencia built with a content management system. These are the usual suspects, from most to least common; check your own report to see which apply, because every site is different:"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Images that are too big: a 4 MB photo of the shopfront on the homepage is the classic cause of a slow LCP. Reduce its size and compress it before uploading.",
+    "Too many plugins or scripts: chats, maps, videos and tracking tools all loading at once. Remove the ones you do not use.",
+    "Elements that move while loading (CLS): banners, fonts or images without a fixed size. Reserve their space.",
+    "Slow hosting: if everything else is fine and the site is still slow, the hosting may be the limit."
+   ]
+  },
+  {
+   "type": "tip",
+   "title": "Do not promise or expect miracles",
+   "text": "Improving speed helps visitors stay on your site, but it does not guarantee higher Google rankings. Treat it as a better experience, not a magic SEO button."
+  },
+  {
+   "type": "h2",
+   "text": "An AI can help you understand the report"
+  },
+  {
+   "type": "p",
+   "text": "If the report reads like a foreign language, copy the recommendations and ask ChatGPT, Gemini or Claude to translate them. A prompt you can copy:"
+  },
+  {
+   "type": "p",
+   "text": "\"I own a dental clinic in Valencia and my website has LCP 4.1 s, INP 350 ms and CLS 0.2 on mobile. Explain in plain language what each figure means and give me a list of 5 things to check, from easiest to hardest, without jargon.\""
+  },
+  {
+   "type": "p",
+   "text": "Always compare the answer with Google's report before changing anything."
+  },
+  {
+   "type": "h2",
+   "text": "Common mistakes"
+  },
+  {
+   "type": "list",
+   "items": [
+    "Measuring only on desktop and assuming all is well.",
+    "Running a single test: results vary, repeat 2-3 times.",
+    "Trusting only the lab score and ignoring real-user data.",
+    "Fixing the design without touching the images, which are usually the heaviest part."
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "Final checklist",
+   "items": [
+    "I tested the homepage and the main service page on mobile.",
+    "I noted LCP, INP and CLS.",
+    "I compressed the big images.",
+    "I removed scripts or plugins I do not use.",
+    "I will repeat the test in a month and compare."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Next free lesson"
+  },
+  {
+   "type": "p",
+   "text": "To see how people reach your site and what they search for, continue with the Search Console guide and the performance report. And if you would rather delegate the technical review of your website or Google profile, LevanteHUB offers local SEO and Google Business Profile management."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is PageSpeed Insights free?",
+   "a": "Yes, it is a free Google tool and you do not need an account."
+  },
+  {
+   "q": "What score is good?",
+   "a": "According to Google's documentation, 90 or more is good, 50 to 89 needs improvement and below 50 is poor. But real-user data weighs more than the score."
+  },
+  {
+   "q": "Why do I not see real-user data?",
+   "a": "If your page has little traffic, Chrome may not have enough data from the last 28 days; then you only see the lab test."
+  },
+  {
+   "q": "What are LCP, INP and CLS?",
+   "a": "The three Core Web Vitals: loading speed of the main content, response to taps and visual stability. Good is LCP ≤ 2.5 s, INP ≤ 200 ms and CLS ≤ 0.1."
+  },
+  {
+   "q": "Does a faster website rank higher on Google?",
+   "a": "There is no guarantee. It improves the visitor experience but does not promise rankings."
+  }
+ ],
+ "sources": [
+  {
+   "name": "PageSpeed Insights documentation (Google)",
+   "url": "https://developers.google.com/speed/docs/insights/v5/about"
+  }
+ ]
+}
