@@ -42,5 +42,38 @@
         "reproducciones": 122
       }
     ]
+  },
+  {
+    "fecha": "2026-12-03",
+    "cuenta": "@levantehub_es",
+    "seguidores": 12,
+    "seguidos": 143,
+    "publicaciones": 14,
+    "reproducciones_30d": 1831,
+    "espectadores_30d": 1284,
+    "tercera_tarjeta": {
+      "nombre": "Visualizaciones de seguidores",
+      "valor": 272
+    },
+    "reproducciones_reels_30d": 1500,
+    "reproducciones_historias_30d": 172,
+    "reproducciones_publicaciones_30d": 66,
+    "top": [
+      {
+        "tipo": "Reel",
+        "fecha": "2026-11-25",
+        "reproducciones": 367
+      },
+      {
+        "tipo": "Reel",
+        "fecha": "2026-11-18",
+        "reproducciones": 188
+      },
+      {
+        "tipo": "Reel",
+        "fecha": "2026-11-28",
+        "reproducciones": 122
+      }
+    ]
   }
 ]
