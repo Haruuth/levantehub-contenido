@@ -2,7 +2,7 @@
 
 Solo lectura en Instagram (BlueStacks, @levantehub_es). Nada de seguir, dar «me gusta», comentar ni mandar mensajes (decisión del dueño, 2-dic-2026). Cifras tal y como se leen en pantalla; `null` = no se vio.
 
-## Resumen acumulado de patrones (actualizado 2026-12-03, 12 reels)
+## Resumen acumulado de patrones (actualizado 2026-12-03 tarde, 24 reels)
 | # | Patrón | Reels que lo apoyan |
 |---|---|---|
 | 1 | **Gancho de noticia o dato en el segundo 0** («Ya es OFICIAL…», «BOMBAZO», «90 %») con el tema caliente del momento (ChatGPT/IA + Google Maps) | 4 (davidlozano.pro, gonzalo…, l3gmarketing, jaime.cuglievan) |
@@ -12,7 +12,12 @@ Solo lectura en Instagram (BlueStacks, @levantehub_es). Nada de seguir, dar «me
 | 5 | **Error/«nunca hagas esto» + pantalla grabada de Google** (reseña de una estrella, 715 mil, 9.597 envíos) | 2 |
 | 6 | **Comparación visual con sello «NO COINCIDE»/ tick-cruz** (web vs ficha) en cuentas pequeñas: 2–6 mil | 2 (qiromedia_digital, ambos) |
 | 7 | **Mucho «envío»**: los reels con más envíos son útiles o graciosos para mandar a un compañero (5–40 mil envíos) | 7 |
-| 8 | Lo que NO se ve en los nuestros: gancho de noticia/dato, CTA de palabra clave, humor, personaje animado con diálogo | — |
+| 8 | **Animación 3D/ilustrada con un personaje, escena cotidiana y texto grande que entra palabra a palabra** (estilo cuentos): 59 mil – 1 M de reproducciones | 9 de los 12 de la 2.ª ronda (+ bythegenmedia de la 1.ª) |
+| 9 | **Dinero y derechos del autónomo en una pregunta de dolor** («si te pones malo no cobras…», «5 gastos que puedes desgravar», «0 € facturados: ¿cuánto pagas?», «cobra sin abogado»): 86 mil – 1 M y hasta 13,7 mil envíos | 4 (oficinapp.es ×2, autonomos.info, facturak2) |
+| 10 | **Metáfora de la vida real para explicar algo digital** (el portero de Google, «¿pasaría tu web la ITV?», el sobrino que te hizo la web): 60–75 mil con cuentas pequeñas | 3 (relyviews, infandvm, impulsoweb.ec) |
+| 11 | **Gancho de curiosidad con dato** («¿Sabías que alguien simuló tráfico en Google Maps con un carrito y 99 móviles?», «22 años»): 703–854 mil | 2 (escalodigital, senseitruko) |
+| 12 | **WhatsApp Business** es tema fuerte: 138 mil – 703 mil en tres reels distintos (agente que contesta de noche, respuestas rápidas, 3 herramientas) | 3 |
+| 13 | Lo que NO se ve en los nuestros: gancho de noticia/dato, CTA de palabra clave, humor, personaje animado con diálogo | — |
 
 ## 2026-12-03 · Reels analizados (12)
 Búsquedas: «ficha de google negocio», «reseñas google», «chatgpt autonomos», «conseguir clientes negocio». Fecha de publicación: no visible en la vista de búsqueda (null).
@@ -38,3 +43,28 @@ Búsquedas: «ficha de google negocio», «reseñas google», «chatgpt autonomo
 - Lo más compartido tiene una situación reconocible por cualquier dueño de negocio («el taller de enfrente», «hazlo más corto»).
 - No vemos en los nuestros: gancho de noticia/dato, CTA con palabra clave, humor, diálogo entre dos personajes.
 - Pendiente: fecha de publicación de cada reel (no se ve desde la búsqueda).
+
+## 2026-12-03 (tarde, 2.ª ronda) · Reels analizados (12)
+Búsquedas: «whatsapp business», «facturas autonomos», «pagina web negocio». Solo lectura (sin seguir, sin «me gusta», sin comentar). Las cifras salen del reel abierto en Instagram (BlueStacks); `null` = no se leyó. Fecha de publicación: no visible desde la búsqueda (null). Envíos = icono del avión.
+
+| Usuario | Reproducciones | Likes | Comentarios | Envíos | Gancho (0-2 s) | Formato / estructura | CTA / pie |
+|---|---|---|---|---|---|---|---|
+| enginecortex (México; solo formato) | 138 mil | 10,2 mil | 1.093 | 1.607 | Reloj «11:00 p. m.» + «estás dormido, y alguien te quiere comprar» | Diagrama animado con robot: nota de voz → agente busca en catálogo → levanta pedido → pago lo marca una persona → «a las 9 abres el teléfono: pedido listo» | «Comenta CORTEX y te paso cómo hacerlo tuyo». Pie: «Contestar ya es gratis. Vender, no.» |
+| senseitruko | 703 mil | 99,1 mil | 112 | 15,7 mil | «22 AÑOS» + personaje 3D en una cocina, «WhatsApp» | Historia con personaje, consejos numerados (4 porciones…), subtítulo grande palabra a palabra, más de 40 s | Pie: «Cómo vender por WhatsApp y que te contesten #emprendedores» |
+| vilmanunez | null | 27,7 mil | 250 | 62 | Pregunta «¿Quieres saber cómo sacarle más provecho a WhatsApp para tu negocio?» | Mujer a cámara con titulares naranja («desde un móvil, desde WhatsApp Business», «bots e inteligencia artificial», «nuevo número en la nube») | Pie con pregunta; 3 herramientas |
+| oficinapp.es | 320 mil | 5.643 | 177 | 1.377 | «Si eres autónomo y te pones malo, los 3 primeros días no cobras ni un euro» | Cartoon: calendario día 1 con 0 €, monedas, barras 75 %, recibo de cuota mínima | Pie con el mismo gancho |
+| autonomos.info | 1 M | 38,9 mil | 191 | 13,7 mil | «Carlos, electricista autónomo» + factura impagada de 1.800 € | Cartoon con personajes: cliente no paga → deja en visto → «monitorio» (solución) | Pie: «¿Un cliente te debe una factura y te deja en visto?…» |
+| oficinapp.es | 297 mil | 5.288 | 58 | 9.571 | «Cinco gastos que puedes desgravar» + cartas 1-5 «DESGRAVABLE» | Lista numerada, una carta por gasto con importe («hasta 500», «hasta 26,67») | Pie: «5 gastos que puedes desgravar como autónomo… y casi nadie lo hace» |
+| facturak2 (nombre parcial) | 86 mil | 2.063 | 168 | 444 | «0 € facturados… ¿cuánto pagas?» | Ilustración comparando Francia (≈21 %) con España; muestra de cuota | Pie: «Mes flojo, cero facturas… y la cuota llega igual» |
+| impulsoweb.ec (Ecuador; solo formato) | 75,2 mil | 4.456 | 85 | 1.267 | «¿Tu sobrino te está haciendo la página web de tu negocio?» | 3D low-poly: registro del dominio «a nombre de tu sobrino», caja registradora, «puede dejarte sin web» | Pie: la pregunta del gancho |
+| relyviews | 59,5 mil | 2.228 | 242 | 890 | «¿Por qué tu web no sale en Google? El portero te hace 6 preguntas» | Metáfora del portero de discoteca, pantalla de Search Console con 0 páginas indexadas, marcas ✗/✓ | Pie: el gancho |
+| escalodigital | 854 mil | 26,3 mil | 25 | 1.880 | «Tráfico…» + persona con carrito rojo en la calle | Animación: «¿Sabías que alguien logró simular tráfico en Google Maps con un carrito y 99 celulares?» → «¿Cómo?» → mapa rojo | Pie: la pregunta del gancho |
+| cami.elabogado y phylolegalcol (Colombia; solo formato) | null | 6.461 | 1.014 | 4.808 | «No quiero que mi sitio web sea demandado» | Abogado a cámara con números 1, 2… y pantalla de Claude | Pie: «Hacer tu página web con IA toma una tarde. Que sea legal toma 9 prompts 👇» |
+| infandvm y mascael | null | 3.982 | 9 | 1.602 | «¿Tu web pasaría la ITV? 3 comprobaciones» (papeles, cookies, Google) | Pantalla de web, «hasta 30.000 € sin consentimiento» (cookies) | Pie con pregunta y 3 comprobaciones |
+
+### Patrones de esta ronda
+- Lo más repartido (300 mil – 1 M) es animación con personaje y una situación de dinero o de negocio reconocible; los de 60–140 mil son metáforas de la vida real con cuentas pequeñas.
+- Los reels de autónomos (cuota, gastos, impagos) y WhatsApp Business superan a los de «web» y «ficha»; la gente los manda (hasta 15,7 mil envíos).
+- Casi todos abren con una pregunta o una frase que empieza por «Si eres…» / «¿Sabías que…?» y la repiten en la primera línea del pie.
+- Nuestros reels siguen sin: personaje con historia, importe o cifra real en pantalla, y CTA de palabra clave (el de @enginecortex tiene 1.093 comentarios).
+- Ojo: varios de los más vistos mezclan países (México, Ecuador, Colombia); se usan solo como formato.
