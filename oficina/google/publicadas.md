@@ -14,3 +14,5 @@ fecha | ficha | tema | enlace del botón
 2026-12-02 | Charlie Brownie | Arroces y paellas por encargo (24 h de antelación) | https://charliebrownie.es/reservar/
 2026-12-02 | La Pizca de Sal | Menú para comidas y cenas de empresa en diciembre (42 € / 52 € con bebida) | https://lapizcadesal.es/reserva-directa/
 2026-12-02 | ALUA Catering | Catering para empresas antes de las fiestas (coffee break, desayunos, reuniones) | https://aluacatering.es/presupuesto-whatsapp/
+2026-12-03 | LevanteHUB | Radar: Bing Webmaster Tools «AI Performance», mira gratis si Copilot cita tu web | https://levantehub.es/radar/bing-webmaster-ia
+2026-12-03 | Vahe Photo | Sesiones de pedida, preboda y postboda + reportaje, vídeo y dron; pedir disponibilidad por WhatsApp | https://wa.me/34633878699?text=Hola%20Vahe%2C%20quiero%20pedir%20presupuesto%20para%20mi%20boda
