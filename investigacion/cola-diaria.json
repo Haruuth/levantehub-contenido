@@ -406,6 +406,39 @@
    "fecha_objetivo": "2026-12-03",
    "hecho": "2026-12-03",
    "slug_publicado": "bing-webmaster-ia"
+  },
+  {
+   "fecha_objetivo": "2026-12-04",
+   "tipo": "recomendacion",
+   "department": "radar",
+   "area": "GEO",
+   "slug": "datos-coherentes-ficha-y-web-respuestas-ia-google",
+   "keyword_principal": "horario ficha google",
+   "tema": "Recomendación gratuita: mantén iguales los datos de tu ficha de Google y de tu web (nombre, dirección, teléfono, horario, categoría) porque Google los usa también en sus respuestas con IA y en Maps; checklist de 10 minutos para un negocio local de Valencia",
+   "por_que": "Search Console (sc-domain:levantehub.es, 3-30 nov, recolector 3-dic, estado.json sin errores): 1.737 impresiones, 4 clics, pos. media 53,5. Consultas afines: «horario ficha google» 5 impresiones, pos. 41,8 (página de horarios especiales) y «cómo controlar si apareces en chatgpt» 10 impresiones, pos. 86,5 (guía aparecer-en-chatgpt-y-ias). Muestra pequeña; volumen real y Google Trends: sin dato. Fuentes leídas hoy solo por titular (WebSearch 3-dic): ppc.land («Google Business Profile is now a data layer that feeds AI, Maps and Search»), Search Engine Journal (guía para preparar tu negocio para la IA, Ask Maps) y Search Engine Land (Ask Maps y visibilidad). SERP dominada por inglés y agencias de EE. UU.; hueco: checklist en español para dueño de negocio, sin cifras de estudios no leídas.",
+   "huecos_a_cubrir": [
+    "explicar en una frase por qué importa la coherencia: Google combina ficha y web",
+    "checklist verificable: NAP, horario (incl. festivos), categoría principal, enlaces y servicios",
+    "dónde mirar cada dato SOLO con rutas verificadas en ayuda oficial; si no se leen, no escribir menús",
+    "no prometer aparecer en respuestas de IA ni dar porcentajes sin leer el estudio",
+    "ejemplo local: peluquería o clínica de Valencia con horario distinto en ficha y web",
+    "FAQ de 4-5 dudas"
+   ],
+   "fuentes": [
+    "https://ppc.land/google-business-profile-is-now-a-data-layer-that-feeds-ai-maps-and-search/",
+    "https://searchenginejournal.com/google-ask-maps-updates-how-they-impact-your-business-profile/577542/",
+    "https://searchengineland.com/google-ask-maps-optimize-visibility-478060",
+    "https://developers.google.com/search/docs/appearance/ai-features"
+   ],
+   "enlaces_previstos": [
+    "aparecer-en-chatgpt-y-ias (guía; enlace de vuelta)",
+    "bing-webmaster-ia (recomendación publicada el 3-dic, para medir)",
+    "horarios-especiales-festivos-ficha-google-negocio",
+    "ask-maps-google-maps-gemini-que-es-y-donde-esta"
+   ],
+   "informe": "investigacion/demanda/2026-12-03.md",
+   "investigacion": "investigacion/demanda/2026-12-03.md",
+   "condicion": "Clara: leer antes la fuente oficial (developers.google.com/search/docs/appearance/ai-features) y al menos 2 de las 3 fuentes; si no se confirma que Google usa la ficha en respuestas de IA, reformular a «coherencia de datos para Maps y Búsqueda» sin mencionar IA. Reserva: Google Trends para negocio local."
   }
  ]
 }
