@@ -1,0 +1,52 @@
+{
+  "slug": "bing-webmaster-ia",
+  "tipo": "recomendacion",
+  "personaje": "lumen",
+  "title": "Bing Webmaster Tools: mira gratis si Copilot cita tu web",
+  "description": "Bing Webmaster Tools tiene un informe gratuito, AI Performance, que muestra si Copilot y los resúmenes de IA de Bing citan tu web. Qué mide y qué no.",
+  "date": "2026-12-03",
+  "answer": "Sí: el informe AI Performance de Bing Webmaster Tools, gratuito y en vista previa pública, muestra cuántas veces citan tu web Microsoft Copilot y los resúmenes de IA de Bing. No mide ChatGPT ni Gemini.",
+  "body": [
+    "Si te preguntas cómo controlar si apareces en las respuestas de una IA, hay una herramienta oficial y gratuita que te da datos reales: Bing Webmaster Tools. Microsoft añadió en febrero de 2026 un conjunto de informes llamado AI Performance, ahora en vista previa pública.",
+    "Qué muestra, según el anuncio oficial de Bing (10 de febrero de 2026): cómo aparece el contenido de tu web en respuestas generadas por IA en Microsoft Copilot, en los resúmenes generados por IA de Bing y en algunas integraciones de socios. Es decir, mide el ecosistema de Microsoft, no ChatGPT ni Gemini.",
+    "Los datos que da el panel: total de citas (veces que tu web se muestra como fuente en una respuesta de IA en el periodo elegido), media de páginas citadas al día, actividad de citas por cada página de tu web, la evolución de la actividad a lo largo del tiempo y las llamadas «grounding queries», las frases clave que la IA usó al buscar el contenido que cita.",
+    "Ojo con lo que NO te dice, y Bing lo avisa: el número de citas no indica la posición dentro de la respuesta; la media de páginas citadas no mide ranking ni autoridad; y las grounding queries son solo una muestra de toda la actividad. Además, al ser una vista previa, la herramienta puede cambiar.",
+    "Cómo usarlo con cabeza en un negocio local de Valencia: mira qué páginas de tu web ya se citan (por ejemplo, la de servicios o una guía) y refuérzalas; busca páginas indexadas que casi no se citan y revisa si responden de forma clara a lo que la gente pregunta. Bing sugiere además IndexNow para avisar de contenido nuevo y, para negocios locales, darse de alta en Bing Places for Business.",
+    "Qué no podemos confirmar: el anuncio no describe los pasos del alta ni indica en qué países o idiomas está disponible, así que no te damos una ruta de menús que no hemos podido verificar. Entra en Bing Webmaster Tools con tu cuenta de Microsoft y sigue su propia ayuda. Un sitio con poco tráfico verá pocas o ninguna cita al principio: es normal y no hay que prometerse resultados.",
+    "Nuestra opinión (consejo de LevanteHUB, no de Microsoft): es gratis, es de la propia fuente y te enseña a medir antes de tocar nada. Complementa a Search Console, que te dice cómo te ve Google. Para saber cómo aparecer en las IAs, empieza por nuestra guía sobre aparecer en ChatGPT y otras IAs."
+  ],
+  "source": {
+    "name": "Introducing AI Performance in Bing Webmaster Tools Public Preview (blog oficial de Bing, 10-feb-2026)",
+    "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+  },
+  "tags": [
+    "geo",
+    "bing",
+    "copilot",
+    "herramientas",
+    "medición"
+  ],
+  "enlaces": [
+    {
+      "titulo": "Cómo aparecer en ChatGPT y otras IAs",
+      "ruta": "/academia/guias/aparecer-en-chatgpt-y-ias",
+      "tipo": "guia",
+      "nota": "Qué hacer para que las IAs te citen; esta pieza te enseña a medirlo.",
+      "pendiente": false
+    },
+    {
+      "titulo": "Search Console: la herramienta gratuita de Google",
+      "ruta": "/radar/search-console-herramienta-gratuita-para-tu-web",
+      "tipo": "radar",
+      "nota": "El equivalente de Google para ver cómo te encuentran.",
+      "pendiente": false
+    },
+    {
+      "titulo": "SEO local en Valencia",
+      "ruta": "/diagnostico",
+      "tipo": "servicio",
+      "nota": "Si prefieres que revisemos tu web nosotros.",
+      "pendiente": false
+    }
+  ]
+}

@@ -403,7 +403,9 @@
    ],
    "informe": "investigacion/demanda/2026-12-02.md",
    "condicion": "Leer antes la documentación oficial de Bing; si no se puede verificar alta/disponibilidad, no escribir rutas y usar reserva Radar: Google Trends para negocio local (developers.google.com/search/docs/monitor-debug/trends-start).",
-   "fecha_objetivo": "2026-12-03"
+   "fecha_objetivo": "2026-12-03",
+   "hecho": "2026-12-03",
+   "slug_publicado": "bing-webmaster-ia"
   }
  ]
 }
