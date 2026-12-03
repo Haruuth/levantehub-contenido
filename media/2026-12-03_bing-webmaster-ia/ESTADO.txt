@@ -1,0 +1,5 @@
+3-dic-2026 · Personaje: Lumen (tema IA/GEO medido con datos y diagnóstico).
+VOZ: SIN VOZ EN LOS VÍDEOS. Las 9 voces de Lumen (voice_id y61xxgIMVdoS4fQJ9kHP, eleven_multilingual_v2) SE GENERARON bien en ElevenLabs (flow https://elevenlabs.io/app/flows/107pwI0RJUTOTv79zVsx) pero la descarga desde el servidor dio 403 Forbidden del proxy (dominio elevenlabsusercontent.com no permitido). No se repitió ninguna generación. Reel y Short entregados con música y subtítulos, boca cerrada. Si el dueño quiere voz: descargar los 9 audios del flow y avisar para remezclar. Guion de voz en LEEME-REEL.md.
+REELS B y C: no se hicieron hoy (sin voz y para no gastar créditos sin poder usarlos). Solo reel A + Short.
+Short: 12 s (más corto de lo habitual por ir sin voz).
+Carrusel de 7 y 3 stories: hechos (post-01..07.jpg, story-01..03.jpg). portada.jpg = fotograma 1080x1920 del reel.
