@@ -1,0 +1,140 @@
+[
+ {
+  "fecha": "2026-12-03",
+  "web": "levantehub",
+  "hora": "06:40",
+  "depto": "contenido",
+  "agente": "clara",
+  "tipo": "guia",
+  "estado": "hecho",
+  "tarea": "Recomendación: Bing Webmaster Tools y la IA (firma Lumen)",
+  "resumen": "Informe gratis AI Performance de Bing: muestra si Copilot cita tu web. No mide ChatGPT. Personaje del día: Lumen. Tema de Marta.",
+  "enlaces": [
+   {
+    "t": "Ver en español",
+    "u": "https://levantehub.es/radar/bing-webmaster-ia"
+   },
+   {
+    "t": "Ver en inglés",
+    "u": "https://levantehub.es/en/radar/bing-ai-performance"
+   },
+   {
+    "t": "Ver en ruso",
+    "u": "https://levantehub.es/ru/radar/bing-ii-otchet"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "web": "levantehub",
+  "hora": "06:40",
+  "depto": "contenido",
+  "agente": "monica-y-mila",
+  "tipo": "traduccion",
+  "estado": "hecho",
+  "tarea": "Traducciones EN y RU: Bing Webmaster Tools",
+  "resumen": "Subida la versión en inglés y en ruso (abren con su título). No había traducciones atrasadas.",
+  "enlaces": [
+   {
+    "t": "Inglés",
+    "u": "https://levantehub.es/en/radar/bing-ai-performance"
+   },
+   {
+    "t": "Ruso",
+    "u": "https://levantehub.es/ru/radar/bing-ii-otchet"
+   },
+   {
+    "t": "Original en español",
+    "u": "https://levantehub.es/radar/bing-webmaster-ia"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "web": "levantehub",
+  "hora": "06:45",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "reel",
+  "estado": "trabajando",
+  "tarea": "Reel: ¿Te cita la IA? (Lumen, sin voz)",
+  "resumen": "Lo publica Leo a las 12:50. Ojo: va sin voz; las voces se generaron pero el servidor no pudo descargarlas (403).",
+  "enlaces": [
+   {
+    "t": "Reel (mp4)",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-03_bing-webmaster-ia/reel-short.mp4"
+   },
+   {
+    "t": "Portada",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-03_bing-webmaster-ia/portada.jpg"
+   },
+   {
+    "t": "Textos del día",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-03_bing-webmaster-ia/LEEME-DEL-DIA.md"
+   }
+  ],
+  "publicar": [
+   {
+    "red": "instagram",
+    "texto": "🔎 ¿Te cita la IA? Hay un informe gratis para saberlo.\n\nBing Webmaster Tools tiene «AI Performance» (vista previa pública): muestra cuántas veces Copilot y los resúmenes de IA de Bing citan tu web, qué páginas y con qué frases.\n⚠️ No mide ChatGPT ni Gemini, ni tu posición.\n\nExplicación gratis, sin humo: https://levantehub.es/radar/bing-webmaster-ia\n\nGuárdalo y mándaselo a quien tenga web de negocio en Valencia 🔎\n\n#geo #seo #copilot #valencia #LevanteHUB"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "web": "levantehub",
+  "hora": "06:45",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "short",
+  "estado": "trabajando",
+  "tarea": "Short: ¿Te cita Copilot? Mídelo gratis con Bing",
+  "resumen": "Lo publica Leo a las 13:35. Va sin voz (ver nota del reel).",
+  "enlaces": [
+   {
+    "t": "Short (mp4)",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-03_bing-webmaster-ia/short-youtube.mp4"
+   },
+   {
+    "t": "Portada",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-03_bing-webmaster-ia/portada.jpg"
+   },
+   {
+    "t": "Textos del día",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-03_bing-webmaster-ia/LEEME-DEL-DIA.md"
+   }
+  ],
+  "publicar": [
+   {
+    "red": "youtube",
+    "titulo": "¿Te cita Copilot? Mídelo gratis con Bing",
+    "texto": "https://levantehub.es/radar/bing-webmaster-ia\nBing Webmaster Tools tiene un informe gratis, AI Performance, que muestra si Copilot cita tu web. No mide ChatGPT.\n#Shorts #geo #copilot #valencia"
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-03",
+  "web": "levantehub",
+  "hora": "06:45",
+  "depto": "marketing",
+  "agente": "leo",
+  "tipo": "post",
+  "estado": "trabajando",
+  "tarea": "Carrusel de 7 y 3 stories: Bing Webmaster Tools",
+  "resumen": "Lo publica Leo a las 14:05. Imágenes hechas en la carpeta del día (post-01..07.jpg, story-01..03.jpg).",
+  "enlaces": [
+   {
+    "t": "Portada del carrusel",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-03_bing-webmaster-ia/post-01.jpg"
+   },
+   {
+    "t": "Story 1",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-03_bing-webmaster-ia/story-01.jpg"
+   },
+   {
+    "t": "Textos del día",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/media/2026-12-03_bing-webmaster-ia/LEEME-DEL-DIA.md"
+   }
+  ]
+ }
+]
