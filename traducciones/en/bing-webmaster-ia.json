@@ -1,0 +1,74 @@
+{
+ "slug": "bing-ai-performance",
+ "slug_es": "bing-webmaster-ia",
+ "es_path": "/radar/bing-webmaster-ia",
+ "tipo": "recomendacion",
+ "title": "Bing Webmaster Tools: See for Free if Copilot Cites Your Website",
+ "description": "Bing Webmaster Tools has a free AI Performance report showing whether Copilot and Bing's AI summaries cite your website. What it measures and what it doesn't.",
+ "date": "2026-12-03",
+ "character": "lumen",
+ "tags": [
+  "geo",
+  "bing",
+  "copilot",
+  "tools",
+  "measurement"
+ ],
+ "answer": {
+  "question": "Is there a free way to check whether AI cites my website?",
+  "text": "Yes: the AI Performance report in Bing Webmaster Tools, free and in public preview, shows how often Microsoft Copilot and Bing's AI summaries cite your site. It does not measure ChatGPT or Gemini."
+ },
+ "intro": "If you wonder how to check whether you appear in AI answers, there is an official, free tool with real data: Bing Webmaster Tools. In February 2026 Microsoft added a set of reports called AI Performance, now in public preview.",
+ "body": [
+  {
+   "type": "p",
+   "text": "What it shows, according to Bing's official announcement (10 February 2026): how your content appears in AI-generated answers in Microsoft Copilot, in AI-generated summaries in Bing and in some partner integrations. In other words, it measures Microsoft's ecosystem, not ChatGPT or Gemini."
+  },
+  {
+   "type": "p",
+   "text": "The data in the dashboard: total citations (times your site is shown as a source in an AI answer in the chosen period), average cited pages per day, citation activity for each page of your site, the trend over time, and so-called grounding queries, the key phrases the AI used when retrieving the content it cites."
+  },
+  {
+   "type": "p",
+   "text": "Mind what it does NOT tell you, as Bing itself warns: the number of citations does not indicate position within the answer; average cited pages does not measure ranking or authority; and grounding queries are only a sample of all activity. Being a preview, the tool may also change."
+  },
+  {
+   "type": "p",
+   "text": "How to use it sensibly for a local business in Valencia: see which pages of your site are already cited (for example a services page or a guide) and strengthen them; look for indexed pages that are rarely cited and check whether they answer clearly what people ask. Bing also suggests IndexNow to flag new content and, for local businesses, signing up to Bing Places for Business."
+  },
+  {
+   "type": "p",
+   "text": "What we cannot confirm: the announcement does not describe the sign-up steps or say in which countries or languages it is available, so we are not giving you a menu path we could not verify. Sign in to Bing Webmaster Tools with your Microsoft account and follow its own help. A site with little traffic will see few or no citations at first: that is normal, and no results should be promised."
+  },
+  {
+   "type": "p",
+   "text": "Our view (LevanteHUB advice, not Microsoft's): it is free, it comes from the source and it teaches you to measure before changing anything. It complements Search Console, which tells you how Google sees you. To learn how to get cited by AI, start with our guide on appearing in ChatGPT and other AIs."
+  },
+  {
+   "type": "list",
+   "title": "Key points",
+   "items": [
+    "Free, official tool from Microsoft, in public preview",
+    "Measures Copilot, AI summaries in Bing and some partner integrations, not ChatGPT or Gemini",
+    "Citation counts do not show position, ranking or authority"
+   ]
+  },
+  {
+   "type": "checklist",
+   "title": "What to do",
+   "items": [
+    "Sign in to Bing Webmaster Tools with your Microsoft account",
+    "Check which pages get cited and strengthen them",
+    "Review indexed pages with few citations",
+    "Compare with Search Console data"
+   ]
+  }
+ ],
+ "faq": [],
+ "sources": [
+  {
+   "name": "Introducing AI Performance in Bing Webmaster Tools Public Preview (official Bing blog, 10 Feb 2026)",
+   "url": "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview"
+  }
+ ]
+}
