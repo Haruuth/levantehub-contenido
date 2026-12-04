@@ -36,7 +36,7 @@ Equipo: la clave `equipo` conserva a Susi, Lumen, Nuri, Tuerca, Rumbo y «Captac
 ## 4. Para el aviso único
 Devuelve a la tarea maestra: el estado, el resumen de 2 líneas por departamento, los problemas y el enlace al panel, para que lo ponga en el resumen final.
 
-ALTAS DE LA OFICINA: antes de crear una tarea programada para un contratado, mira las que ya existen (list_triggers): «🔵 Marta · Investigación SEO: tema de mañana · 19:47» y «Analista de tráfico · seguimiento semanal» ya están creadas el 25-nov; al dar de alta a Marta o al analista, vincúlalas a su ficha en vez de duplicarlas. El flujo entre departamentos está en instrucciones/FLUJO-EDITORIAL.md.
+ALTAS DE LA OFICINA: antes de crear una tarea programada para un contratado, mira las que ya existen (list_triggers): «🔵 Romu · Investigación SEO: tema de mañana · 19:47» y «Analista de tráfico · seguimiento semanal» ya están creadas el 25-nov; al dar de alta a Romu o al analista, vincúlalas a su ficha en vez de duplicarlas. El flujo entre departamentos está en instrucciones/FLUJO-EDITORIAL.md.
 
 ## 4. Tarjetas en la OFICINA (obligatorio, además del panel de arriba)
 El dueño mira cada día la **Oficina LevanteHUB** (artefacto `e329682e-9a42-4a74-8d51-b71a934fbac9`, https://claude.ai/artifact/V3xEN4BoGpEmcp5S9KoRg4). Si no dejas aquí las tarjetas, para él el día está vacío. Carga con ToolSearch `select:mcp__claude-artifacts__db_write,mcp__claude-artifacts__db_get,mcp__claude-artifacts__upload_asset` y sigue `oficina/PROTOCOLO-PANEL.md` (formato, accesos directos, campo `publicar`). Un solo `db_write`, fecha y hora de Madrid, web "levantehub", ids `tareas/<AAAA-MM-DD>_<depto>_<tipo>`:
@@ -47,4 +47,4 @@ El dueño mira cada día la **Oficina LevanteHUB** (artefacto `e329682e-9a42-4a7
  e) depto "contenido", tipo "informe": tema de mañana y la métrica que lo respalda.
  f) cualquier fallo: tarjeta "error" con el motivo y qué hacer.
  g) depto "marketing", agente "leo", tipo "post", estado "tu-ok": las 7 imágenes del carrusel subidas con upload_asset en `media` ({"tipo":"imagen"}), `publicar` con el texto del carrusel para Instagram; y otra tarjeta tipo "story" con las 3 stories y el enlace del sticker.
- h) depto "seo", agente "marta", tipo "informe", estado "hecho": la investigación de Marta del día (investigacion/demanda/AAAA-MM-DD.md): qué busca la gente, cifras y tema de mañana, con enlace al informe.
+ h) depto "seo", agente "marta", tipo "informe", estado "hecho": la investigación de Romu del día (investigacion/demanda/AAAA-MM-DD.md): qué busca la gente, cifras y tema de mañana, con enlace al informe.

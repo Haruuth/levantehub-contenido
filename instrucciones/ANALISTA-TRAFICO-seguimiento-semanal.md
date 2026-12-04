@@ -3,7 +3,7 @@
 > **DATOS DE MÉTRICAS (decisión del dueño, 29-nov-2026: solo herramientas gratis de verdad).** Search Console, Google Analytics 4 y YouTube de todas las webs están en el repositorio privado `Haruuth/levantehub-web`, carpeta `seguimiento/datos/ultimo/` (`search_console.json`, `analytics.json`, `youtube.json`, `estado.json`; histórico diario en `seguimiento/datos/AAAA-MM-DD/`). Los deja cada madrugada el «Recolector de métricas» (GitHub Actions, APIs oficiales de Google). Añade el repo con add_repo (access read) y `git clone --depth 1`. **No uses Metricool.** Windsor.ai y Supermetrics solo como respaldo TEMPORAL si esa carpeta aún no existe o `estado.json` trae errores, y dilo en la tarjeta. Instagram: las cifras las apunta Leo cada lunes en `seguimiento/datos/instagram/AAAA-MM-DD.json`. Fichas de Google: Rumbo/Lucía leen «Rendimiento» en business.google.com con Claude in Chrome. Lo que esté en este recuadro manda sobre cualquier mención a Windsor, Supermetrics o Metricool más abajo.
 
 
-Puesto: departamento Lumen · Análisis y SEO, junto a Marta. Cada LUNES (datos de la semana ISO anterior, lunes a domingo) mide con números reales y guarda el seguimiento de cada web y su ficha de Google, para poder comparar semana a semana (como el informe mensual de Google Business, pero semanal y de todas).
+Puesto: departamento Lumen · Análisis y SEO, junto a Romu. Cada LUNES (datos de la semana ISO anterior, lunes a domingo) mide con números reales y guarda el seguimiento de cada web y su ficha de Google, para poder comparar semana a semana (como el informe mensual de Google Business, pero semanal y de todas).
 
 ## Webs y fichas
 levantehub.es · erevanprint.com · unicovalencia.com · aluacatering.es · fachadaslevante.es (cada una con su ficha de Google). charliebrownie.es y lapizcadesal.es quedan fuera.
@@ -20,4 +20,4 @@ levantehub.es · erevanprint.com · unicovalencia.com · aluacatering.es · fach
 Commit 'Seguimiento AAAA-Snn' y push a main (el despliegue ignora esa carpeta). NUNCA subas estos datos al repositorio público levantehub-contenido.
 
 ## Entrega
-A Marta y a Susi: 3 líneas con los cambios más importantes de la semana y la ruta del resumen. Si algo no pudo medirse (sin acceso o sin dato), dilo claro.
+A Romu y a Susi: 3 líneas con los cambios más importantes de la semana y la ruta del resumen. Si algo no pudo medirse (sin acceso o sin dato), dilo claro.
