@@ -27,7 +27,7 @@
   try{closed=localStorage.getItem(KEY)==="1"}catch(e){}
   var css=
   /* LevanteHUB: abajo a la izquierda, quieto */
-  "#lhb{position:fixed;left:16px;bottom:84px;z-index:99998;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}"+
+  "#lhb{position:fixed;left:16px;bottom:20px;z-index:99998;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}"+
   "#lhb button.f{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;height:44px;padding:0 12px 0 4px;border-radius:999px;cursor:pointer;background:#fff;color:#111;border:1px solid rgba(0,0,0,.1);box-shadow:0 6px 18px rgba(0,0,0,.25);font:600 12px/1.2 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}"+
   "#lhb button.f img{width:36px;height:36px;border-radius:50%;display:block;pointer-events:none}"+
   "#lhb button.f span{max-width:150px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}"+
@@ -61,6 +61,9 @@
     for(var i=0;i<as.length;i++){var a=as[i];if(a.closest("#lhb,#lhown"))continue;var h=a.getAttribute("href")||"";
       if(!wa){var n=num(h);if(n&&n!==LH)wa=n}
       if(!tel&&/^tel:/i.test(h)){var tn=h.replace(/^tel:/i,"").replace(/[^\d+]/g,"");if(tn.replace(/\D/g,"").slice(-9)!==LH.slice(-9))tel=tn}}
+    if(!wa){ /* número de WhatsApp usado por formularios de reserva (en scripts de la propia web) */
+      var re=/wa\.me\/\+?(\d{7,15})/g,m,html=document.documentElement.innerHTML;
+      while((m=re.exec(html))){if(m[1]!==LH){wa=m[1];break}}}
     return{wa:wa,tel:tel};
   }
   function isFixed(el){for(var e=el;e&&e!==document.body;e=e.parentElement){var p=getComputedStyle(e).position;if(p==="fixed"||p==="sticky")return true}return false}
@@ -76,7 +79,51 @@
       if(seen.indexOf(a)<0){seen.push(a);out.push(a)}}
     return out;
   }
+  /* Pie «Desarrollado por LevanteHUB» traducido al idioma de la página (en español se deja igual) */
+  var FT={
+    hy:{by:"Մշակվել է՝",sub:"Վեբ դիզայն և տեղային SEO · Վալենսիա, Իսպանիա",q:"Ստանալ գնառաջարկ",d:"Անվճար կայքի ստուգում"},
+    ru:{by:"Разработано",sub:"Веб-дизайн и локальное SEO · Валенсия, Испания",q:"Запросить цену",d:"Бесплатная проверка сайта"},
+    en:{by:"Developed by",sub:"Web design and local SEO · Valencia, Spain",q:"Get a quote",d:"Free website check"}
+  };
+  function footer(){
+    var ft=FT[l];if(!ft)return;
+    var boxes=document.querySelectorAll(".levantehub-credito");
+    for(var i=0;i<boxes.length;i++){var b=boxes[i];
+      var p=b.querySelector("p");
+      if(p)for(var n=p.firstChild;n;n=n.nextSibling){if(n.nodeType===3&&/Desarrollado por/.test(n.nodeValue)){n.nodeValue=n.nodeValue.replace("Desarrollado por",ft.by);break}}
+      var sp=p&&p.querySelector("span");if(sp&&/Valencia/.test(sp.textContent))sp.textContent=ft.sub;
+      var as=b.querySelectorAll("a");
+      for(var j=0;j<as.length;j++){var h=as[j].getAttribute("href")||"";
+        if(/\/contacto/.test(h))as[j].textContent=ft.q;
+        else if(/\/diagnostico/.test(h))as[j].textContent=ft.d;}
+    }
+  }
+  /* Que no se solapen con nada: selector de idiomas, avisos de WhatsApp de la web, barras de abajo, campanita… */
+  var OURS="#lhb,#lhown";
+  function obstacles(withNov){
+    var out=[],all=document.body.getElementsByTagName("*");
+    for(var i=0;i<all.length;i++){var e=all[i];
+      if(e.offsetParent!==null||e.closest(OURS))continue;
+      if(!withNov&&e.closest("#lhnov"))continue;
+      var st=getComputedStyle(e);if(st.position!=="fixed"||st.display==="none"||st.visibility==="hidden"||+st.opacity===0)continue;
+      var r=e.getBoundingClientRect();if(r.width<8||r.height<8)continue;
+      if(r.bottom<innerHeight*.4||r.height>innerHeight*.45)continue;
+      if(/cookie|cmplz|consent|gdpr/i.test((e.id||"")+" "+(typeof e.className==="string"?e.className:"")))continue;
+      out.push(r)}
+    if(withNov){var nb=document.querySelector("#lhnov .b");if(nb){var rr=nb.getBoundingClientRect();if(rr.width)out.push(rr)}}
+    return out;
+  }
+  function hit(a,b){return !(a.right<=b.left||a.left>=b.right||a.bottom<=b.top||a.top>=b.bottom)}
+  function place(el,base,obs){
+    var w=el.getBoundingClientRect(),h=w.height,b=base;
+    for(var n=0;n<8;n++){var me={left:w.left-4,right:w.right+4,top:innerHeight-b-h-4,bottom:innerHeight-b+4},moved=false;
+      for(var i=0;i<obs.length;i++){if(hit(me,obs[i])){b=Math.ceil(innerHeight-obs[i].top+10);moved=true;break}}
+      if(!moved)break}
+    if(b>innerHeight*.6)b=base;
+    el.style.bottom=b+"px";
+  }
   function init(){
+    footer();
     var s=document.createElement("style");s.textContent=css;document.head.appendChild(s);
     /* 1) LevanteHUB a la izquierda */
     var d=document.createElement("div");d.id="lhb";
@@ -89,7 +136,8 @@
     function close(){d.classList.remove("open");f.setAttribute("aria-expanded","false");try{localStorage.setItem(KEY,"1")}catch(e){}}
     f.addEventListener("click",function(){d.classList.contains("open")?close():open()});
     d.querySelector(".x").addEventListener("click",close);
-    if(!closed)setTimeout(function(){if(!d.classList.contains("open"))open()},12000);
+    function popupClash(){var pp=d.querySelector(".p");if(!d.classList.contains("open"))return false;var r=pp.getBoundingClientRect(),o=obstacles(true);for(var i=0;i<o.length;i++)if(hit(r,o[i]))return true;return false}
+    if(!closed)setTimeout(function(){if(d.classList.contains("open"))return;open();if(popupClash()){d.classList.remove("open");f.setAttribute("aria-expanded","false")}},12000);
     /* 2) Contacto de la empresa a la derecha, con movimiento */
     var made=null;
     function own(){
@@ -106,6 +154,8 @@
       setTimeout(function(){var b=made&&made.querySelector("b");if(b)b.style.display="none"},8000);
     }
     /* esperar a que carguen los botones de plugins (joinchat, etc.) antes de crear uno propio */
+    function layout(){var o=obstacles(false);place(d,20,o);if(made)place(made,24,o);if(popupClash()){d.classList.remove("open");f.setAttribute("aria-expanded","false")}}
+    layout();setInterval(layout,900);addEventListener("resize",layout);
     setTimeout(own,2500);var k=0,iv=setInterval(function(){own();if(++k>8)clearInterval(iv)},3000);
   }
   if(document.readyState!=="loading")init();else document.addEventListener("DOMContentLoaded",init);
