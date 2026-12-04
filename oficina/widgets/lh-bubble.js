@@ -57,6 +57,9 @@
   function ownNumbers(){
     var wa="",tel="";
     if(C.own)wa=String(C.own).replace(/\D/g,"");
+    /* WhatsApp de cada negocio por si la página no lo enlaza (p. ej. artículos del blog) */
+    var KNOWN={"charliebrownie.es":"34961930329","lapizcadesal.es":"34652166026","fachadaslevante.es":"34746069546","unicovalencia.com":"34637030809","aluacatering.es":"34653058456","erevanprint.com":"37441620002"};
+    if(!wa&&KNOWN[host])wa=KNOWN[host];
     var as=document.querySelectorAll('a[href*="wa.me/"],a[href*="whatsapp.com/send"],a[href^="whatsapp:"],a[href^="tel:"]');
     for(var i=0;i<as.length;i++){var a=as[i];if(a.closest("#lhb,#lhown"))continue;var h=a.getAttribute("href")||"";
       if(!wa){var n=num(h);if(n&&n!==LH)wa=n}
