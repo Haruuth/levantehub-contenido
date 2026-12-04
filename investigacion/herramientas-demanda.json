@@ -94,23 +94,5 @@
   "faqs": [
    "¿Margen y beneficio son lo mismo?"
   ]
- },
- {
-  "herramienta": "NUEVA (propuesta): Calculadora de IRPF retención en factura",
-  "busqueda": "calculadora irpf factura autónomo",
-  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución)",
-  "fuente": "WebSearch 4-dic (Billin y Infoautonomos tienen página propia)",
-  "tendencia": "sin dato",
-  "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
-  "huecos": "Hipótesis: la calculadora de IVA actual ya cubre IRPF; decidir si separar en página propia solo si SC muestra demanda.",
-  "titulo_sugerido": "Calculadora de IRPF de una factura de autónomo",
-  "descripcion_sugerida": "Calcula la retención de IRPF y el total a cobrar de tu factura.",
-  "slug_sugerido": "calculadora-irpf-factura",
-  "enlaces_internos": [
-   "/herramientas/calculadora-iva"
-  ],
-  "faqs": [
-   "¿Qué retención aplicar a una factura?"
-  ]
  }
 ]
