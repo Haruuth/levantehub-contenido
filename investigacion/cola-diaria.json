@@ -443,6 +443,100 @@
    "slug_publicado": "datos-coherentes-ficha-web",
    "personaje": "rumbo",
    "nota": "Publicada como guía (checklist gratis + plantilla + servicios) en google-business."
+  },
+  {
+   "web": "erevanprint",
+   "idiomas": [
+    "hy",
+    "ru",
+    "en"
+   ],
+   "tipo": "pagina-servicio",
+   "department": "erevanprint",
+   "area": "SEO local Ereván",
+   "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
+   "fuentes": [
+    "Search Console erevanprint.com 28 días (datos 4-dic)",
+    "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
+   ],
+   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
+   "fecha_objetivo": "2026-12-09",
+   "accion": "mejorar https://erevanprint.com/new-year-printing-yerevan/ (y /ru/novogodnyaya-poligrafiya-erevan/, /en/new-year-printing-yerevan/)",
+   "slug": "new-year-printing-yerevan",
+   "keyword_principal": "Ամանորյա տպագրություն / новогодняя полиграфия ереван",
+   "tema": "Mejorar la página de Año Nuevo: fecha límite de pedido, plazos de entrega, FAQ de calendarios 2027 y regalos de empresa; comprobar que entra en el sitemap",
+   "volumen": "sin dato",
+   "intencion": "compra",
+   "por_que": "La página dice «plazos por WhatsApp», sin fechas ni precios; no está en page-sitemap.xml (15 URLs, la línea base tenía 18); temporada de calendarios hasta ~20-dic.",
+   "titulo_sugerido": "Ամանորյա տպագրություն Երևանում՝ օրացույցներ 2027 և նվերներ | Erevan Print",
+   "descripcion_sugerida": "Calendarios 2027, tarjetas, tazas y embalaje con su logo. Plazos claros y presupuesto por WhatsApp (traducir a hy/ru/en).",
+   "enlaces_internos": [
+    "/sticker-label-printing-yerevan/",
+    "/#contacto"
+   ]
+  },
+  {
+   "web": "erevanprint",
+   "idiomas": [
+    "hy",
+    "ru",
+    "en"
+   ],
+   "tipo": "pagina-servicio",
+   "department": "erevanprint",
+   "area": "SEO local Ereván",
+   "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
+   "fuentes": [
+    "Search Console erevanprint.com 28 días (datos 4-dic)",
+    "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
+   ],
+   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
+   "fecha_objetivo": "2026-12-16",
+   "accion": "nueva",
+   "slug": "precio-tarjetas-de-visita-erevan",
+   "keyword_principal": "print price / տպագրություն գնացուցակ / цена визитки ереван",
+   "tema": "Cuánto cuesta imprimir tarjetas de visita en Ereván: de qué depende el precio, tirada y papel, plazos y cómo pedir por WhatsApp (hy, ru, en)",
+   "volumen": "sin dato",
+   "intencion": "compra/informativa",
+   "por_que": "«տպագրություն գնացուցակ» 15 impr. pos 9,4 (30-nov); «print price» 1 impr.; no existe página de precios ni de tarjetas. Volumen de mercado: sin dato.",
+   "titulo_sugerido": "Tarjetas de visita en Ereván: precios y plazos | Erevan Print",
+   "descripcion_sugerida": "Qué influye en el precio, tiradas, papel y plazo. Presupuesto en minutos por WhatsApp.",
+   "enlaces_internos": [
+    "/ru/",
+    "/en/",
+    "/new-year-printing-yerevan/"
+   ]
+  },
+  {
+   "web": "erevanprint",
+   "idiomas": [
+    "hy",
+    "ru",
+    "en"
+   ],
+   "tipo": "pagina-servicio",
+   "department": "erevanprint",
+   "area": "SEO local Ereván",
+   "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
+   "fuentes": [
+    "Search Console erevanprint.com 28 días (datos 4-dic)",
+    "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
+   ],
+   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
+   "fecha_objetivo": "2026-12-23",
+   "accion": "nueva (hipótesis)",
+   "slug": "menus-cartas-impresos-restaurantes-erevan",
+   "keyword_principal": "menú impreso restaurantes Ereván",
+   "tema": "Impresión de menús y cartas para restaurantes y cafés de Ereván (HoReCa): materiales, plazos y pedido por WhatsApp",
+   "volumen": "sin dato",
+   "intencion": "compra",
+   "por_que": "Servicio listado en la portada sin página propia. Hipótesis sin volumen: se confirmará con Keyword Planner/Wordstat.",
+   "titulo_sugerido": "Menús y cartas impresos para restaurantes en Ereván | Erevan Print",
+   "descripcion_sugerida": "Menús plastificados, cartas y carteles para HoReCa con entrega rápida. Pide presupuesto por WhatsApp.",
+   "enlaces_internos": [
+    "/ru/",
+    "/en/"
+   ]
   }
  ]
 }
