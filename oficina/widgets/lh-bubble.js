@@ -108,8 +108,9 @@
       var st=getComputedStyle(e);if(st.position!=="fixed"||st.display==="none"||st.visibility==="hidden"||+st.opacity===0)continue;
       var r=e.getBoundingClientRect();if(r.width<8||r.height<8)continue;
       if(r.bottom<innerHeight*.4||r.height>innerHeight*.45)continue;
-      if(/cookie|cmplz|consent|gdpr/i.test((e.id||"")+" "+(typeof e.className==="string"?e.className:"")))continue;
+      if((r.height>120||r.width>innerWidth*.5)&&/cookie|cmplz|consent|gdpr/i.test((e.id||"")+" "+(typeof e.className==="string"?e.className:"")))continue; /* banners de cookies grandes (temporales) no cuentan; el iconito sí */
       out.push(r)}
+    var bl=document.querySelector("#lhnov .bell");if(bl){var br=bl.getBoundingClientRect();if(br.width)out.push(br)} /* campanita de novedades */
     if(withNov){var nb=document.querySelector("#lhnov .b");if(nb){var rr=nb.getBoundingClientRect();if(rr.width)out.push(rr)}}
     return out;
   }
