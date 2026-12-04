@@ -537,6 +537,92 @@
     "/ru/",
     "/en/"
    ]
+  },
+  {
+   "web": "levantehub",
+   "fecha_objetivo": "2026-12-07",
+   "tipo": "guia",
+   "tema": "Cotización de autónomos y pensión desde 2027: qué cambia y cómo calcularlo",
+   "keyword_principal": "pensión autónomos 2027",
+   "volumen": "sin dato (sin Keyword Planner en esta ronda)",
+   "intencion": "informativa",
+   "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
+   "por_que": "Merca2 (27-may-2026): desde 1-ene-2027 la escala de la pensión se ralentiza; con base 1.800 € pasa de 96 % (1.728 €) a 94 % (~1.692 €), 36 €/mes menos. Pico de búsqueda esperado en diciembre-enero (cambio de año).",
+   "fuentes": [
+    "https://www.merca2.es/2026/05/27/cotizacion-autonomos-pension-2027-2384986/",
+    "https://www.infoautonomos.com/blog/novedades-2027-autonomos-pymes/"
+   ],
+   "titulo_sugerido": "Cotización de autónomos 2027: qué cambia en tu pensión (con ejemplo)",
+   "descripcion_sugerida": "Qué cambia en 2027 para la pensión de autónomos, con un ejemplo de cálculo y qué mirar antes de fin de año.",
+   "enlaces_internos": [
+    "/herramientas/calculadora-cuota-autonomos"
+   ],
+   "accion": "nuevo",
+   "department": "seo-romu"
+  },
+  {
+   "web": "levantehub",
+   "fecha_objetivo": "2026-12-09",
+   "tipo": "guia",
+   "tema": "Verifactu y factura electrónica: fechas que debe conocer un autónomo (confirmar antes de publicar)",
+   "keyword_principal": "verifactu autónomos fecha",
+   "volumen": "sin dato (sin Keyword Planner en esta ronda)",
+   "intencion": "informativa",
+   "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
+   "por_que": "Las fuentes se contradicen: Diario de León (6-oct-2026) titula octubre 2027 pero el cuerpo dice octubre 2028 para Verifactu; factura electrónica: 6-oct-2027 (>8 M€) y 6-oct-2028 (resto). Otra fuente (oie.es) habla de 1-jul-2027. Monika: confirmar en BOE/AEAT antes de escribir.",
+   "fuentes": [
+    "https://www.diariodeleon.es/economia/261006/2099460/hacienda-retrasa-verifactu-octubre-2027-hacerlo-coincidir-factura-electronica.html",
+    "https://www.oie.es/verifactu-autonomos-cuando-es-obligatorio/"
+   ],
+   "titulo_sugerido": "Verifactu: la fecha real para autónomos (y el error que circula)",
+   "descripcion_sugerida": "Qué es Verifactu, a quién afecta y qué fecha manda según la AEAT.",
+   "enlaces_internos": [
+    "/herramientas/generador-facturas-albaranes-presupuestos"
+   ],
+   "accion": "nuevo",
+   "department": "seo-romu"
+  },
+  {
+   "web": "unicovalencia",
+   "fecha_objetivo": "2026-12-08",
+   "tipo": "post web",
+   "tema": "Nochevieja y cenas/copas de fin de año en Valencia: qué ofrece ÚNICO (Calle Joan Llorenç 55, Extramurs)",
+   "keyword_principal": "nochevieja valencia copas",
+   "volumen": "sin dato (sin Keyword Planner en esta ronda)",
+   "intencion": "reserva",
+   "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
+   "por_que": "Hipótesis de temporada: pico de reservas de fin de año en las 3 semanas previas. Datos propios: la web tuvo 77 clics y 4.145 impresiones en 7 días (hasta 1-dic); sin dato de volumen específico.",
+   "fuentes": [
+    "https://www.eldebate.com/espana/comunidad-valenciana/20260404/inicio-semana-santa-2027-coincidira-final-fallas-valencia_403224.html"
+   ],
+   "titulo_sugerido": "Nochevieja en Valencia: reserva mesa y copas en ÚNICO",
+   "descripcion_sugerida": "Reserva para Nochevieja y fiestas de Navidad en ÚNICO, Extramurs.",
+   "enlaces_internos": [
+    "/"
+   ],
+   "accion": "nuevo",
+   "department": "seo-romu"
+  },
+  {
+   "web": "aluacatering",
+   "fecha_objetivo": "2026-12-10",
+   "tipo": "mejorar https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
+   "tema": "Ampliar el menú de Navidad a domicilio con Nochevieja, Reyes y cenas de empresa tardías",
+   "keyword_principal": "menú navidad a domicilio valencia",
+   "volumen": "sin dato (sin Keyword Planner en esta ronda)",
+   "intencion": "compra",
+   "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
+   "por_que": "Search Console (25-nov a 1-dic): esta página tiene 18 clics, 170 impresiones, posición 6,7 y CTR 10,6 %, la mejor de la web. Demócrata (6-nov-2026): 65 % de cenas de empresa se reservó antes del verano, +15 % de peticiones, así que lo que queda es de última hora.",
+   "fuentes": [
+    "https://www.democrata.es/economia/el-65-de-las-cenas-de-empresa-de-navidad-se-cerro-antes-del-verano-y-la-demanda-sube-un-15/"
+   ],
+   "titulo_sugerido": "Menú de Navidad a domicilio en Valencia: pedidos hasta el 22 de diciembre",
+   "descripcion_sugerida": "Menús de Navidad, Nochevieja y Reyes a domicilio en Valencia, con plazos de pedido.",
+   "enlaces_internos": [
+    "/catering-para-empresas-en-valencia/"
+   ],
+   "accion": "mejorar",
+   "department": "seo-romu"
   }
  ]
 }
