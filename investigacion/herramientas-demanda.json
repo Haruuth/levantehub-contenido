@@ -1,0 +1,116 @@
+[
+ {
+  "herramienta": "Calculadora de IVA (sumar/quitar, IRPF)",
+  "busqueda": "calculadora de iva",
+  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 54 impresiones/28 d, pos. 29,6 (+ «calculadora de iva e irpf» 2 impr.)",
+  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web) + WebSearch",
+  "tendencia": "sin dato (sin Google Trends)",
+  "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
+  "huecos": "Competidores combinan IVA+IRPF (Billin, Infoautonomos) y recargo de equivalencia (Infoautonomos). Revisar si la nuestra lo cubre (página no leída en esta ronda).",
+  "titulo_sugerido": "Calculadora de IVA e IRPF online: suma o quita el IVA (21, 10, 4 %)",
+  "descripcion_sugerida": "Calcula el IVA y el IRPF de una factura al momento: base, cuota y total. Gratis, sin registro.",
+  "slug_sugerido": "calculadora-iva (mantener)",
+  "enlaces_internos": [
+   "/herramientas/generador-facturas-albaranes-presupuestos",
+   "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
+  ],
+  "faqs": [
+   "¿Cómo se quita el IVA de un precio?",
+   "¿Qué tipos de IVA hay en España?",
+   "¿Cuánto IRPF se retiene en una factura?"
+  ]
+ },
+ {
+  "herramienta": "Calculadora de porcentajes y descuentos",
+  "busqueda": "calculadora de porcentaje de descuento",
+  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 25 impr., pos. 28,6; consultas: calculadora con porcentaje, de descuento(s)",
+  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+  "tendencia": "sin dato",
+  "competencia": "no analizada en esta ronda",
+  "huecos": "Pendiente leer SERP.",
+  "titulo_sugerido": "Calculadora de descuentos y porcentajes: precio final y ahorro",
+  "descripcion_sugerida": "Calcula un descuento, un aumento o qué porcentaje es una cantidad. Gratis y sin registro.",
+  "slug_sugerido": "calculadora-porcentajes (mantener)",
+  "enlaces_internos": [
+   "/herramientas/calculadora-margen-precio-venta"
+  ],
+  "faqs": [
+   "¿Cómo calculo un descuento del 20 %?",
+   "¿Cómo sé qué porcentaje es X de Y?"
+  ]
+ },
+ {
+  "herramienta": "Calculadora de cuota de autónomos",
+  "busqueda": "calculadora cuota autonomos 2026 / 2027",
+  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 12 impr., pos. 53 (6 variantes 2022-2026)",
+  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+  "tendencia": "Cambio de pensión de autónomos el 1-ene-2027 (Merca2, 27-may-2026): probable repunte en dic-ene; sin cifra",
+  "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
+  "huecos": "Las consultas piden año: titular y contenido deben decir 2027 si los tramos están publicados (verificar en BOE antes de cambiar cifras).",
+  "titulo_sugerido": "Calculadora de cuota de autónomos 2027 por ingresos reales",
+  "descripcion_sugerida": "Calcula tu cuota de autónomo según tus ingresos netos. Gratis, con los tramos vigentes.",
+  "slug_sugerido": "calculadora-cuota-autonomos (mantener)",
+  "enlaces_internos": [
+   "/herramientas/calculadora-iva"
+  ],
+  "faqs": [
+   "¿Cuánto paga un autónomo en 2027?",
+   "¿Cómo se calcula el rendimiento neto?"
+  ]
+ },
+ {
+  "herramienta": "Generador de facturas, albaranes y presupuestos",
+  "busqueda": "albaranes gratis / generador de facturas gratis",
+  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: «albaranes gratis» 3 impr., pos. 32,7",
+  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+  "tendencia": "Verifactu y factura electrónica con fechas aún confusas (Diario de León, 6-oct-2026): tema de actualidad, sin cifra",
+  "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
+  "huecos": "Aviso Verifactu: si la herramienta genera facturas, explicar si cumple Verifactu (confirmar en AEAT antes de afirmarlo).",
+  "titulo_sugerido": "Generador de facturas gratis online (PDF) para autónomos",
+  "descripcion_sugerida": "Crea facturas, presupuestos y albaranes en PDF, guarda clientes y numera sola. Gratis hasta 3 clientes.",
+  "slug_sugerido": "generador-facturas-albaranes-presupuestos (mantener)",
+  "enlaces_internos": [
+   "/herramientas/calculadora-iva"
+  ],
+  "faqs": [
+   "¿Qué debe llevar una factura?",
+   "¿Es obligatorio Verifactu para autónomos?"
+  ]
+ },
+ {
+  "herramienta": "Calculadora de margen y precio de venta",
+  "busqueda": "calculadora de margen de beneficio",
+  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 1 impresión, pos. 6",
+  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+  "tendencia": "sin dato",
+  "competencia": "no analizada",
+  "huecos": "Pendiente SERP. Recomendación: no priorizar hasta ver demanda.",
+  "titulo_sugerido": "Calculadora de margen y precio de venta",
+  "descripcion_sugerida": "Calcula el precio de venta para ganar el margen que quieres. Gratis.",
+  "slug_sugerido": "calculadora-margen-precio-venta (mantener)",
+  "enlaces_internos": [
+   "/herramientas/calculadora-porcentajes"
+  ],
+  "faqs": [
+   "¿Margen y beneficio son lo mismo?"
+  ]
+ },
+ {
+  "herramienta": "NUEVA (propuesta): Calculadora de IRPF retención en factura",
+  "busqueda": "calculadora irpf factura autónomo",
+  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución)",
+  "fuente": "WebSearch 4-dic (Billin y Infoautonomos tienen página propia)",
+  "tendencia": "sin dato",
+  "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
+  "huecos": "Hipótesis: la calculadora de IVA actual ya cubre IRPF; decidir si separar en página propia solo si SC muestra demanda.",
+  "titulo_sugerido": "Calculadora de IRPF de una factura de autónomo",
+  "descripcion_sugerida": "Calcula la retención de IRPF y el total a cobrar de tu factura.",
+  "slug_sugerido": "calculadora-irpf-factura",
+  "enlaces_internos": [
+   "/herramientas/calculadora-iva"
+  ],
+  "faqs": [
+   "¿Qué retención aplicar a una factura?"
+  ]
+ }
+]
