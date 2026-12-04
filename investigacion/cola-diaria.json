@@ -438,7 +438,11 @@
    ],
    "informe": "investigacion/demanda/2026-12-03.md",
    "investigacion": "investigacion/demanda/2026-12-03.md",
-   "condicion": "Clara: leer antes la fuente oficial (developers.google.com/search/docs/appearance/ai-features) y al menos 2 de las 3 fuentes; si no se confirma que Google usa la ficha en respuestas de IA, reformular a «coherencia de datos para Maps y Búsqueda» sin mencionar IA. Reserva: Google Trends para negocio local."
+   "condicion": "Clara: leer antes la fuente oficial (developers.google.com/search/docs/appearance/ai-features) y al menos 2 de las 3 fuentes; si no se confirma que Google usa la ficha en respuestas de IA, reformular a «coherencia de datos para Maps y Búsqueda» sin mencionar IA. Reserva: Google Trends para negocio local.",
+   "hecho": "2026-12-04",
+   "slug_publicado": "datos-coherentes-ficha-web",
+   "personaje": "rumbo",
+   "nota": "Publicada como guía (checklist gratis + plantilla + servicios) en google-business."
   }
  ]
 }
