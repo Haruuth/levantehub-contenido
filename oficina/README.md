@@ -54,3 +54,9 @@ Cada jefe revisa a diario que su departamento no tenga fallos y, si algo no se h
 4. **Todo por WhatsApp:** reservas, contacto y presupuestos de las webs van al WhatsApp de cada negocio.
 5. **Cero spam:** no enviar emails ni mensajes en frío a negocios (LSSI art. 21).
 6. Este repo es **público**: aquí no van precios internos, contraseñas ni datos personales.
+
+## Artículos nuevos en las webs WordPress (regla del dueño, 4-dic-2026)
+- **Sin comentarios nunca.** Todas las webs llevan el plugin `levantehub-sin-comentarios` (mu-plugins) que los cierra siempre; no lo quites ni abras comentarios.
+- **Mismo formato que el resto de artículos de esa web**, nada de texto plano: cabecera grande con foto, datos clave en tarjetas, bloques con fondo de color, platos/servicios en tarjetas, botones de reservar/contactar, preguntas frecuentes desplegables y la misma tipografía y colores de la web.
+- Modelo de referencia: Charlie Brownie «Menú para grupos en Valencia» (charliebrownie.es/menu-grupos-valencia/, clases `.cba` + `.cbx`). Copia su estructura y adáptala a los colores de cada web.
+- Antes de publicar, míralo en ordenador y en móvil. No inventes datos (platos, precios, horarios): solo lo que dé el negocio.
