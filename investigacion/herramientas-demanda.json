@@ -6,7 +6,7 @@
   "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web) + WebSearch",
   "tendencia": "sin dato (sin Google Trends)",
   "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
-  "huecos": "Competidores combinan IVA+IRPF (Billin, Infoautonomos) y recargo de equivalencia (Infoautonomos). Revisar si la nuestra lo cubre (página no leída en esta ronda).",
+  "huecos": "Competidores combinan IVA+IRPF (Billin, Infoautonomos) y recargo de equivalencia (Infoautonomos). Revisar si la nuestra lo cubre (página no leída en esta ronda). Comprobado 5-dic en la web pública (200): la página ya lleva retención de IRPF y título/descripción con 21, 10 y 4 %; falta confirmar recargo de equivalencia.",
   "titulo_sugerido": "Calculadora de IVA e IRPF online: suma o quita el IVA (21, 10, 4 %)",
   "descripcion_sugerida": "Calcula el IVA y el IRPF de una factura al momento: base, cuota y total. Gratis, sin registro.",
   "slug_sugerido": "calculadora-iva (mantener)",

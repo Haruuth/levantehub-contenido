@@ -714,6 +714,86 @@
    ],
    "accion": "mejorar https://aluacatering.es/coffee-break-valencia/",
    "department": "seo-romu"
+  },
+  {
+   "web": "levantehub",
+   "fecha_objetivo": "2026-12-07",
+   "fecha": "2026-12-07",
+   "tipo": "guia",
+   "department": "servicios-web",
+   "slug": "verifactu-autonomos-fecha-real-2027",
+   "keyword_principal": "verifactu autónomos 2027",
+   "tema": "Verifactu y factura electrónica para autónomos: qué es, a quién afecta y fecha real de obligatoriedad (con enlace al generador de facturas)",
+   "busqueda": "verifactu autónomos",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); Trends: sin dato",
+   "intencion": "informativa (tema de actualidad, mucha competencia de software de facturación)",
+   "competencia": "Vistos solo en titulares (5-dic): Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León. Los titulares dan fechas distintas (1-jul-2027 y octubre 2027): Monika debe confirmar la fecha en BOE/AEAT antes de escribirla. Contenido interno no leído.",
+   "por_que": "No hay ninguna página nuestra sobre Verifactu (comprobado en guías y web: 0 resultados) y la competencia fuerte es software de facturas; hueco: explicación para autónomo pequeño con herramienta gratis. Search Console propio: sin impresiones aún (tema nuevo). Potencial medio, sin cifra.",
+   "fuentes": [
+    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
+    "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
+   ],
+   "titulo_sugerido": "Verifactu para autónomos: qué es y desde cuándo es obligatorio",
+   "descripcion_sugerida": "Qué es Verifactu, a quién afecta y qué fecha manda de verdad. Con ejemplos y factura gratis.",
+   "enlaces_internos": [
+    "/herramientas/generador-facturas-albaranes-presupuestos",
+    "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
+   ],
+   "accion": "nueva guía",
+   "department_romu": "seo-romu"
+  },
+  {
+   "web": "levantehub",
+   "fecha_objetivo": "2026-12-18",
+   "fecha": "2026-12-18",
+   "tipo": "guia",
+   "department": "servicios-web",
+   "slug": "cuota-autonomos-2027-cuanto-pagar",
+   "keyword_principal": "cuota autónomos 2027",
+   "tema": "Cuota de autónomos en 2027: cuánto se paga según ingresos reales y cómo calcularla (enlaza a la calculadora de cuota)",
+   "busqueda": "cuota autónomos 2027",
+   "volumen": "sin dato de Keyword Planner; propio: «calculadora cuota autonomos» y variantes 1-3 impr. cada una, pos. 47-76 (Search Console)",
+   "intencion": "informativa/calculadora; pico previsto en enero (cambio de año)",
+   "competencia": "Vistos en titulares (5-dic): Quipu, Holded, Infoautonomos, Sage, Alegra, BOE. Contenido no leído; la tabla de 2027 debe salir de la Seguridad Social/BOE, no de memoria.",
+   "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero.",
+   "fuentes": [
+    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
+    "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
+   ],
+   "titulo_sugerido": "Cuota de autónomos 2027: tramos y cuánto pagarás",
+   "descripcion_sugerida": "Tramos de cotización por ingresos reales y cómo calcular tu cuota. Calculadora gratis.",
+   "enlaces_internos": [
+    "/herramientas/calculadora-cuota-autonomos"
+   ],
+   "accion": "nueva guía",
+   "department_romu": "seo-romu"
+  },
+  {
+   "web": "levantehub",
+   "fecha_objetivo": "2026-12-21",
+   "fecha": "2026-12-21",
+   "tipo": "guia",
+   "department": "servicios-web",
+   "slug": "cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre",
+   "keyword_principal": "cierre de año autónomos",
+   "tema": "Cierre de año para autónomos: qué revisar antes del 31 de diciembre (facturas, gastos, trimestre y plazos de enero)",
+   "busqueda": "cierre de año autónomos",
+   "volumen": "sin dato",
+   "intencion": "informativa estacional",
+   "competencia": "no analizada (sin datos reales en esta ronda)",
+   "por_que": "Época del año: el 4.º trimestre se presenta del 1 al 30 de enero (ya reflejado en nuestras guías 303 y 130). Contenido estacional que enlaza a las 3 herramientas y guías de modelos. Sin cifra de búsqueda: hipótesis de temporada.",
+   "fuentes": [
+    "Calendario fiscal (dato propio de guías 303/130)"
+   ],
+   "titulo_sugerido": "Cierre de año de autónomo: lista de 8 cosas antes del 31 de diciembre",
+   "descripcion_sugerida": "Qué revisar antes de acabar el año: facturas, gastos y el trimestre de enero.",
+   "enlaces_internos": [
+    "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+    "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+    "/herramientas/calculadora-iva"
+   ],
+   "accion": "nueva guía",
+   "department_romu": "seo-romu"
   }
  ]
 }
