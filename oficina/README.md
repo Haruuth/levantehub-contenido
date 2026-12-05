@@ -1,5 +1,7 @@
 # Oficina LevanteHUB
 
+> **⚠️ PRIORIDAD (5-dic-2026, decisión del dueño): las webs WordPress se publican y arreglan SIN navegador**, con la cola de órdenes de `oficina/wordpress/README.md`. Esto sustituye a «Claude in Chrome» en cualquier tarea que hable de WordPress (artículos de Monika, arreglos de Tuerca, mejoras de Lumen, órdenes del Ejecutor). Claude in Chrome solo se usa para las fichas de Google y el Planificador de Google Ads, o si la cola no responde (dilo en la tarjeta). Si el ordenador del dueño no está conectado, eso NO es un fallo de nadie: lo que necesite Chrome se deja para la siguiente vez sin marcarlo como IMPORTANTE, salvo que lleve más de 2 días sin hacerse.
+
 Mapa de la oficina de agentes de LevanteHUB. Cada departamento es un agente (tarea programada en la nube) que trabaja para las webs de la cartera y deja su trabajo en el **panel visual**:
 
 **Panel:** https://claude.ai/artifact/V3xEN4BoGpEmcp5S9KoRg4

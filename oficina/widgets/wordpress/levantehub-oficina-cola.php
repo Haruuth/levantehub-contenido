@@ -1,0 +1,126 @@
+<?php
+/**
+ * Plugin Name: LevanteHUB · Cola de órdenes de la oficina
+ * Description: La oficina de agentes deja órdenes (publicar artículo, arreglar un enlace, limpiar caché) en el repositorio Haruuth/levantehub-contenido, archivo oficina/wordpress/<web>.json. Esta web las lee de GitHub y las ejecuta. Sin claves: solo quien puede escribir en ese repositorio puede dar órdenes.
+ */
+if (!defined('ABSPATH')) exit;
+
+function lh_cola_host() { return preg_replace('/^www\./', '', parse_url(home_url(), PHP_URL_HOST)); }
+
+function lh_cola_get($path) {
+	$u = 'https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/' . str_replace('%2F', '/', rawurlencode($path));
+	$r = wp_remote_get($u, ['timeout' => 20, 'headers' => ['User-Agent' => 'levantehub-oficina', 'Cache-Control' => 'no-cache']]);
+	if (is_wp_error($r) || wp_remote_retrieve_response_code($r) !== 200) return null;
+	return wp_remote_retrieve_body($r);
+}
+
+function lh_cola_out($p) {
+	return ['id' => $p->ID, 'tipo' => $p->post_type, 'estado' => $p->post_status, 'slug' => $p->post_name, 'titulo' => $p->post_title, 'link' => get_permalink($p)];
+}
+
+function lh_cola_purge() {
+	wp_cache_flush(); do_action('litespeed_purge_all');
+	if (class_exists('autoptimizeCache')) autoptimizeCache::clearall();
+	if (class_exists('\\Elementor\\Plugin')) \Elementor\Plugin::$instance->files_manager->clear_cache();
+}
+
+function lh_cola_ejecutar($o) {
+	$a = $o['accion'] ?? '';
+	if ($a === 'guardar') {
+		$c = $o['contenido'] ?? null;
+		if (!empty($o['contenido_archivo'])) { $c = lh_cola_get($o['contenido_archivo']); if ($c === null) return ['ok' => false, 'error' => 'No se pudo leer ' . $o['contenido_archivo']]; }
+		$d = ['post_type' => $o['tipo'] ?? 'post', 'post_status' => $o['estado'] ?? 'publish', 'comment_status' => 'closed', 'ping_status' => 'closed'];
+		if (!empty($o['post_id'])) $d['ID'] = (int) $o['post_id'];
+		if (isset($o['titulo'])) $d['post_title'] = $o['titulo'];
+		if ($c !== null) $d['post_content'] = $c;
+		if (isset($o['slug'])) $d['post_name'] = $o['slug'];
+		if (isset($o['extracto'])) $d['post_excerpt'] = $o['extracto'];
+		if (!empty($o['categorias'])) $d['post_category'] = array_map('intval', (array) $o['categorias']);
+		$id = !empty($o['post_id']) ? wp_update_post(wp_slash($d), true) : wp_insert_post(wp_slash($d), true);
+		if (is_wp_error($id)) return ['ok' => false, 'error' => $id->get_error_message()];
+		if (isset($o['seo_titulo'])) update_post_meta($id, '_yoast_wpseo_title', $o['seo_titulo']);
+		if (isset($o['seo_desc'])) update_post_meta($id, '_yoast_wpseo_metadesc', $o['seo_desc']);
+		if (!empty($o['imagen_url'])) {
+			require_once ABSPATH . 'wp-admin/includes/media.php'; require_once ABSPATH . 'wp-admin/includes/file.php'; require_once ABSPATH . 'wp-admin/includes/image.php';
+			$img = media_sideload_image(esc_url_raw($o['imagen_url']), $id, sanitize_text_field($o['imagen_alt'] ?? ''), 'id');
+			if (!is_wp_error($img)) { set_post_thumbnail($id, $img); if (!empty($o['imagen_alt'])) update_post_meta($img, '_wp_attachment_image_alt', sanitize_text_field($o['imagen_alt'])); }
+		} elseif (!empty($o['imagen_id'])) set_post_thumbnail($id, (int) $o['imagen_id']);
+		lh_cola_purge();
+		return ['ok' => true] + lh_cola_out(get_post($id));
+	}
+	if ($a === 'reemplazar') {
+		global $wpdb;
+		$b = (string) ($o['buscar'] ?? ''); $p = (string) ($o['poner'] ?? '');
+		if ($b === '') return ['ok' => false, 'error' => 'Falta buscar'];
+		$ids = !empty($o['post_id']) ? [(int) $o['post_id']] : array_unique(array_merge(
+			$wpdb->get_col($wpdb->prepare("SELECT ID FROM {$wpdb->posts} WHERE post_status IN ('publish','draft','private') AND post_content LIKE %s", '%' . $wpdb->esc_like($b) . '%')),
+			$wpdb->get_col($wpdb->prepare("SELECT post_id FROM {$wpdb->postmeta} WHERE meta_key IN ('_elementor_data','_menu_item_url') AND meta_value LIKE %s", '%' . $wpdb->esc_like($b) . '%'))
+		));
+		$hechos = [];
+		foreach ($ids as $i) {
+			$post = get_post($i); if (!$post) continue; $n = 0;
+			if (strpos($post->post_content, $b) !== false) { $n += substr_count($post->post_content, $b); wp_update_post(wp_slash(['ID' => $i, 'post_content' => str_replace($b, $p, $post->post_content)])); }
+			foreach (['_elementor_data', '_menu_item_url'] as $k) { $m = get_post_meta($i, $k, true); if (is_string($m) && strpos($m, $b) !== false) { $n++; update_post_meta($i, $k, wp_slash(str_replace($b, $p, $m))); } }
+			if ($n) $hechos[] = ['id' => $i, 'titulo' => $post->post_title, 'tipo' => $post->post_type, 'cambios' => $n];
+		}
+		lh_cola_purge();
+		return ['ok' => (bool) $hechos, 'cambiado_en' => $hechos] + ($hechos ? [] : ['error' => 'Texto no encontrado']);
+	}
+	if ($a === 'papelera') { $r = wp_trash_post((int) ($o['post_id'] ?? 0)); lh_cola_purge(); return ['ok' => (bool) $r]; }
+	if ($a === 'purgar') { lh_cola_purge(); return ['ok' => true]; }
+	return ['ok' => false, 'error' => 'Acción desconocida: ' . $a];
+}
+
+function lh_cola_procesar() {
+	if (get_transient('lh_cola_bloqueo')) return ['ocupado' => true, 'nota' => 'Se acaba de revisar; vuelve a intentarlo en 30 segundos'];
+	set_transient('lh_cola_bloqueo', 1, 30);
+	$json = lh_cola_get('oficina/wordpress/' . lh_cola_host() . '.json');
+	$hechas = get_option('lh_cola_hechas', []);
+	$nuevas = [];
+	if ($json) {
+		$lista = json_decode($json, true);
+		if (is_array($lista)) {
+			if (!empty($lista['ordenes'])) $lista = $lista['ordenes'];
+			$prev = get_current_user_id();
+			$adm = get_users(['role' => 'administrator', 'number' => 1, 'orderby' => 'ID']);
+			if ($adm) wp_set_current_user($adm[0]->ID);
+			kses_remove_filters();
+			foreach ($lista as $o) {
+				if (empty($o['id']) || isset($hechas[$o['id']])) continue;
+				$res = lh_cola_ejecutar($o);
+				$hechas[$o['id']] = ['fecha' => current_time('mysql')] + $res;
+				$nuevas[$o['id']] = $hechas[$o['id']];
+			}
+			wp_set_current_user($prev);
+			if (count($hechas) > 300) $hechas = array_slice($hechas, -300, null, true);
+			update_option('lh_cola_hechas', $hechas, false);
+		}
+	}
+	return ['web' => lh_cola_host(), 'leida' => (bool) $json, 'nuevas' => $nuevas];
+}
+
+// Cada 5 minutos con el cron de WordPress
+add_filter('cron_schedules', function ($s) { $s['lh_5min'] = ['interval' => 300, 'display' => 'Cada 5 minutos']; return $s; });
+add_action('init', function () { if (!wp_next_scheduled('lh_cola_evento')) wp_schedule_event(time() + 60, 'lh_5min', 'lh_cola_evento'); });
+add_action('lh_cola_evento', 'lh_cola_procesar');
+
+// Rutas públicas: «procesar» solo ejecuta lo que hay en el repositorio; las demás solo leen contenido publicado.
+add_action('rest_api_init', function () {
+	$ns = 'lh-oficina/v1';
+	register_rest_route($ns, '/procesar', ['methods' => ['GET', 'POST'], 'permission_callback' => '__return_true', 'callback' => 'lh_cola_procesar']);
+	register_rest_route($ns, '/resultado', ['methods' => 'GET', 'permission_callback' => '__return_true', 'callback' => function ($r) {
+		$h = get_option('lh_cola_hechas', []);
+		return $r['id'] ? ($h[$r['id']] ?? ['pendiente' => true]) : array_slice($h, -30, null, true);
+	}]);
+	register_rest_route($ns, '/buscar', ['methods' => 'GET', 'permission_callback' => '__return_true', 'callback' => function ($r) {
+		global $wpdb; $l = '%' . $wpdb->esc_like((string) $r['texto']) . '%';
+		$a = $wpdb->get_col($wpdb->prepare("SELECT ID FROM {$wpdb->posts} WHERE post_status='publish' AND post_content LIKE %s", $l));
+		$b = $wpdb->get_col($wpdb->prepare("SELECT m.post_id FROM {$wpdb->postmeta} m JOIN {$wpdb->posts} p ON p.ID=m.post_id WHERE p.post_status='publish' AND m.meta_key IN ('_elementor_data','_menu_item_url') AND m.meta_value LIKE %s", $l));
+		return array_map(function ($i) { return lh_cola_out(get_post($i)); }, array_values(array_unique(array_merge($a, $b))));
+	}]);
+	register_rest_route($ns, '/leer', ['methods' => 'GET', 'permission_callback' => '__return_true', 'callback' => function ($r) {
+		$p = $r['id'] ? get_post((int) $r['id']) : get_page_by_path((string) $r['slug'], OBJECT, ['post', 'page']);
+		if (!$p || $p->post_status !== 'publish' || post_password_required($p)) return new WP_Error('no', 'No existe', ['status' => 404]);
+		return lh_cola_out($p) + ['contenido' => $p->post_content, 'extracto' => $p->post_excerpt, 'categorias' => wp_get_post_categories($p->ID), 'imagen' => get_the_post_thumbnail_url($p, 'full'), 'seo_titulo' => get_post_meta($p->ID, '_yoast_wpseo_title', true), 'seo_desc' => get_post_meta($p->ID, '_yoast_wpseo_metadesc', true)];
+	}]);
+});

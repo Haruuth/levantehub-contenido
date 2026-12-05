@@ -1,0 +1,32 @@
+# Cómo publica y arregla la oficina las webs WordPress (sin navegador)
+
+Decisión del dueño (5-dic-2026): **la oficina no depende de su ordenador ni de su Chrome**. Para cualquier cambio en las webs WordPress
+(unicovalencia.com, aluacatering.es, fachadaslevante.es, erevanprint.com, charliebrownie.es, lapizcadesal.es) se usa esta cola,
+NO Claude in Chrome. Chrome solo queda para lo que la cola no puede hacer (fichas de Google, Planificador de Google Ads).
+
+## Cómo funciona
+1. Añade la orden al final de `oficina/wordpress/<web>.json` (una lista JSON) con un `id` único (`AAAA-MM-DD-<agente>-<algo>`), git pull --rebase, commit y push a main.
+2. Pide a la web que la ejecute ya: `curl -s -X POST https://<web>/wp-json/lh-oficina/v1/procesar` (si responde `nuevas: {}` espera 1-5 minutos —GitHub tarda en servir el cambio— y repite; la web también lo revisa sola cada 5 minutos).
+3. Lee el resultado: `curl -s "https://<web>/wp-json/lh-oficina/v1/resultado?id=<id>"` → `ok`, `link`, `id` del post o el `error`.
+4. Comprueba siempre la página pública (curl 200, y que se ve bien).
+
+Nunca repitas un `id`: cada id se ejecuta una sola vez. No borres órdenes antiguas (sirven de registro).
+
+## Órdenes
+- **guardar** (crear o actualizar una entrada/página):
+  `{"id":"…","accion":"guardar","tipo":"post","estado":"publish","titulo":"…","slug":"…","contenido_archivo":"oficina/wordpress/contenido/<web>/<slug>.html","extracto":"…","seo_titulo":"…","seo_desc":"…","categorias":[1],"imagen_url":"https://…/foto.jpg","imagen_alt":"…"}`
+  Para actualizar una existente añade `"post_id":123`. El contenido largo va en un archivo `.html` del repo (`contenido_archivo`); también vale `"contenido":"…"` corto.
+- **reemplazar** (arreglar un enlace o texto exacto; si no das `post_id`, lo cambia en todas las entradas, páginas, plantillas de Elementor —cabecera/pie— y menús donde aparezca):
+  `{"id":"…","accion":"reemplazar","buscar":"https://web.es/pagina-rota/","poner":"https://web.es/pagina-buena/"}`
+- **papelera** (reversible): `{"id":"…","accion":"papelera","post_id":123}`
+- **purgar** (limpiar caché): `{"id":"…","accion":"purgar"}`
+
+## Para leer (sin cola)
+- `GET https://<web>/wp-json/lh-oficina/v1/buscar?texto=<enlace o texto>` → qué páginas publicadas (o plantillas/menús) lo contienen.
+- `GET https://<web>/wp-json/lh-oficina/v1/leer?slug=<slug>` (o `?id=`) → contenido en bruto de una página publicada, para copiar el diseño de los artículos que ya existen.
+- La API normal de WordPress (`/wp-json/wp/v2/posts`, `/pages`, `/categories`, `/media`) para listar.
+
+## Reglas
+- Diseño: los artículos nuevos copian la estructura y los estilos del último artículo bien diseñado de esa web (léelo con `leer`); nunca texto plano. Comentarios siempre cerrados (lo fuerza un plugin).
+- Nunca cambies plantilla, cabecera, pie, menús completos ni ajustes de Astra/Elementor: `reemplazar` es solo para enlaces o textos rotos concretos.
+- charliebrownie.es y lapizcadesal.es: solo lo que el dueño haya aprobado (botón Aplicar).
