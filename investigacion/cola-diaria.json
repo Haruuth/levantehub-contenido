@@ -875,8 +875,8 @@
    "web": "unicovalencia",
    "fecha_objetivo": "2026-12-08",
    "fecha": "2026-12-08",
-   "tipo": "guia",
-   "tema": "Nochevieja y fin de año en un pub de Valencia (Extramurs, Calle Joan Llorenç 55): cómo reservar mesa o grupo por WhatsApp. Antes de crearla, comprobar que no haya ya una página de Nochevieja. Solo publicar lo que el dueño haya confirmado (horarios, entradas, precios: no inventar).",
+   "tipo": "mejora",
+   "tema": "Mejorar la página que ya existe de Navidad y Nochevieja en ÚNICO e ICONIC (no crear otra): reforzar «nochevieja pub valencia» y «fin de año valencia», preguntas frecuentes y botón de reserva",
    "keyword_principal": "nochevieja valencia pub",
    "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); hoy 0 impresiones propias en Search Console",
    "intencion": "reserva",
@@ -891,8 +891,9 @@
     "/reservas-para-grupos-valencia/",
     "/carta-nueva/"
    ],
-   "accion": "nuevo",
-   "department": "seo-romu"
+   "accion": "mejorar https://unicovalencia.com/navidad-y-nochevieja-en-valencia/",
+   "department": "seo-romu",
+   "nota_lumen": "5-dic (Lumen): ya existe https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ (publicada el 29-nov, título «Navidad y Nochevieja en un pub de Valencia | ÚNICO e ICONIC»). Se mejora esa página; nunca dos páginas para la misma búsqueda. Solo datos que ya publica ÚNICO."
   },
   {
    "web": "unicovalencia",
