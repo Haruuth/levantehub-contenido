@@ -1,1 +1,19 @@
-[{"id":"2026-12-05-prueba-instalacion","accion":"purgar"}]
+[
+  {
+    "id": "2026-12-05-prueba-instalacion",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-05-lumen-titulo-catering-domicilio",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 2774,
+    "seo_titulo": "Catering a domicilio en Valencia: menús, montaje y camareros | ALUA",
+    "seo_desc": "Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp."
+  },
+  {
+    "id": "2026-12-05-lumen-purgar",
+    "accion": "purgar"
+  }
+]

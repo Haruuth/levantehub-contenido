@@ -23,7 +23,8 @@
     "https://support.google.com/business/answer/10313341"
    ],
    "investigacion": "investigacion/keywords/2026-11-22.md",
-   "hecho": "2026-11-23"
+   "hecho": "2026-11-23",
+   "fecha": "2026-11-23"
   },
   {
    "fecha_objetivo": "2026-11-24",
@@ -50,7 +51,8 @@
    "investigacion": "investigacion/keywords/2026-11-23.md",
    "condicion": "Novedad solo si el redactor puede confirmar la fuente en 2 medios; si el 24-nov no se puede verificar, cambiar a guía de reserva (google-my-business-o-google-business-profile-que-es-y-como-entrar).",
    "hecho": "2026-11-24",
-   "slug_publicado": "boton-mensaje-google-maps"
+   "slug_publicado": "boton-mensaje-google-maps",
+   "fecha": "2026-11-24"
   },
   {
    "fecha_objetivo": "2026-11-25",
@@ -78,7 +80,8 @@
    ],
    "investigacion": "investigacion/keywords/2026-11-24.md",
    "condicion": "Antes de redactar: leer 3 competidores (Negociario, Publiup, Marketegic) y confirmar el ángulo. Alternativa con demanda real en Search Console: tutorial ficha de Google (verificar/alta en Maps Valencia, 6-8 impresiones/mes en pos. 70-80) con ángulo nuevo.",
-   "hecho": "2026-11-25"
+   "hecho": "2026-11-25",
+   "fecha": "2026-11-25"
   },
   {
    "fecha_objetivo": "2026-11-26",
@@ -117,7 +120,8 @@
    "condicion": "WebFetch suele bloquear support.google.com: si no se puede leer la ayuda oficial, escribir solo el proceso general sin rutas de menú ni capturas de botones y decirlo. No afirmar el formulario único como hecho de Google.",
    "informe": "investigacion/demanda/2026-11-25.md",
    "hecho": "2026-11-26",
-   "slug_publicado": "apelar-ficha-suspendida"
+   "slug_publicado": "apelar-ficha-suspendida",
+   "fecha": "2026-11-26"
   },
   {
    "fecha_objetivo": "2026-11-27",
@@ -146,7 +150,8 @@
     "guias/ficha-google-suspendida-que-hacer"
    ],
    "informe": "investigacion/demanda/2026-11-26.md",
-   "hecho": "2026-11-27"
+   "hecho": "2026-11-27",
+   "fecha": "2026-11-27"
   },
   {
    "fecha_objetivo": "2026-11-28",
@@ -177,7 +182,8 @@
    "informe": "investigacion/demanda/2026-11-27.md",
    "sin_fecha_anterior": "2026-12-01",
    "investigacion": "investigacion/demanda/2026-11-27.md",
-   "hecho": "2026-11-28"
+   "hecho": "2026-11-28",
+   "fecha": "2026-11-28"
   },
   {
    "fecha_objetivo": "2026-11-29",
@@ -210,7 +216,8 @@
     "PENDIENTE: guias/que-debe-tener-la-web-de-un-negocio-local (no existe aún en guias/; no enlazar hasta que se publique)"
    ],
    "investigacion": "investigacion/demanda/2026-11-28.md",
-   "hecho": "2026-11-29"
+   "hecho": "2026-11-29",
+   "fecha": "2026-11-29"
   },
   {
    "fecha_objetivo": "2026-11-30",
@@ -247,7 +254,8 @@
    "condicion": "Leer la ayuda oficial de inspección de URL si es accesible; si no, solo proceso general, sin rutas de menú. Si el redactor ve que solapa con el tutorial de sitemap, centrar el ángulo en diagnosticar (indexada o no), no en enviar el sitemap.",
    "hecho": "2026-11-30",
    "slug_publicado": "comprobar-indexacion-web",
-   "personaje": "tuerca"
+   "personaje": "tuerca",
+   "fecha": "2026-11-30"
   },
   {
    "fecha_objetivo": "2026-12-01",
@@ -282,7 +290,8 @@
    "condicion": "Leer antes 3 competidores (GoDaddy, Ionos, ayuda oficial). Si no se logra un ángulo mejor, cambiar a actualizar PageSpeed (51 impr., pos. 21,2).",
    "hecho": "2026-12-01",
    "slug_publicado": "alta-google-maps-valencia",
-   "personaje": "rumbo"
+   "personaje": "rumbo",
+   "fecha": "2026-12-01"
   },
   {
    "tipo": "novedad",
@@ -337,7 +346,8 @@
    "retrasada_desde": "2026-11-30",
    "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato.",
    "nota_marta": "1-dic: potencial bajo confirmado (8 impr., pos. 84). Mantener 3-dic solo si no hay mejor.",
-   "nota_dueno": "2-dic: el dueño pide más Radar; seo-gratis pasa al 5-dic (guía)."
+   "nota_dueno": "2-dic: el dueño pide más Radar; seo-gratis pasa al 5-dic (guía).",
+   "fecha": "2026-12-05"
   },
   {
    "fecha_objetivo": "2026-12-02",
@@ -372,7 +382,8 @@
    "condicion": "Es actualización de una pieza publicada el 21-nov: mantener slug y URL, ampliar y mejorar título/descripción, y actualizar `date`/fecha de revisión. Si Clara no puede mejorar a Google/Ionos/Semrush, pasar a seo-gratis (3-dic).",
    "hecho": "2026-12-02",
    "slug_publicado": "velocidad-web-movil",
-   "nota": "Publicada como guia nueva velocidad-web-movil (la pieza Radar original se mantiene, URL intacta)."
+   "nota": "Publicada como guia nueva velocidad-web-movil (la pieza Radar original se mantiene, URL intacta).",
+   "fecha": "2026-12-02"
   },
   {
    "tipo": "recomendacion",
@@ -405,7 +416,8 @@
    "condicion": "Leer antes la documentación oficial de Bing; si no se puede verificar alta/disponibilidad, no escribir rutas y usar reserva Radar: Google Trends para negocio local (developers.google.com/search/docs/monitor-debug/trends-start).",
    "fecha_objetivo": "2026-12-03",
    "hecho": "2026-12-03",
-   "slug_publicado": "bing-webmaster-ia"
+   "slug_publicado": "bing-webmaster-ia",
+   "fecha": "2026-12-03"
   },
   {
    "fecha_objetivo": "2026-12-04",
@@ -442,7 +454,8 @@
    "hecho": "2026-12-04",
    "slug_publicado": "datos-coherentes-ficha-web",
    "personaje": "rumbo",
-   "nota": "Publicada como guía (checklist gratis + plantilla + servicios) en google-business."
+   "nota": "Publicada como guía (checklist gratis + plantilla + servicios) en google-business.",
+   "fecha": "2026-12-04"
   },
   {
    "web": "erevanprint",
@@ -473,7 +486,8 @@
    "enlaces_internos": [
     "/sticker-label-printing-yerevan/",
     "/#contacto"
-   ]
+   ],
+   "fecha": "2026-12-09"
   },
   {
    "web": "erevanprint",
@@ -505,7 +519,8 @@
     "/ru/",
     "/en/",
     "/new-year-printing-yerevan/"
-   ]
+   ],
+   "fecha": "2026-12-16"
   },
   {
    "web": "erevanprint",
@@ -536,7 +551,8 @@
    "enlaces_internos": [
     "/ru/",
     "/en/"
-   ]
+   ],
+   "fecha": "2026-12-23"
   },
   {
    "web": "aluacatering",
@@ -557,7 +573,8 @@
     "/catering-para-empresas-en-valencia/"
    ],
    "accion": "mejorar",
-   "department": "seo-romu"
+   "department": "seo-romu",
+   "fecha": "2026-12-10"
   },
   {
    "web": "levantehub",
@@ -1069,7 +1086,8 @@
    "enlaces_internos": [
     "/",
     "/sticker-label-printing-yerevan/"
-   ]
+   ],
+   "fecha": "2026-12-30"
   },
   {
    "web": "erevanprint",
@@ -1097,7 +1115,8 @@
    "enlaces_internos": [
     "/en/",
     "/en/new-year-printing-yerevan/"
-   ]
+   ],
+   "fecha": "2027-01-13"
   }
  ],
  "plan_semana_2026-12-07": {
