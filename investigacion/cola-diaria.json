@@ -678,29 +678,6 @@
    "department": "seo-romu"
   },
   {
-   "web": "unicovalencia",
-   "fecha_objetivo": "2026-12-15",
-   "fecha": "2026-12-15",
-   "tipo": "guia",
-   "tema": "Cumpleaños y grupos en un pub de Valencia (Calle Joan Llorenç 55, Extramurs): cómo reservar por WhatsApp",
-   "keyword_principal": "bares para festejar cumpleaños valencia",
-   "volumen": "sin dato de Keyword Planner; 35 impr. pos. 33; «sitio para celebrar cumpleaños» objetivo del cliente",
-   "intencion": "reserva",
-   "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-   "por_que": "Search Console: la consulta tiene 35 impresiones en pos. 33,3. El cliente quiere más grupos y cumpleaños; reservas solo por WhatsApp. Comprobar si ya hay página de cumpleaños antes de crearla (web no leída). No prometer precios.",
-   "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
-   ],
-   "titulo_sugerido": "Cumpleaños en un pub de Valencia: reserva para grupos en ÚNICO",
-   "descripcion_sugerida": "Celebra tu cumpleaños en ÚNICO, Extramurs: terraza, futbolín y dardos. Reserva por WhatsApp.",
-   "enlaces_internos": [
-    "/pub-en-valencia-centro/",
-    "/carta-nueva/"
-   ],
-   "accion": "nuevo",
-   "department": "seo-romu"
-  },
-  {
    "web": "aluacatering",
    "fecha_objetivo": "2026-12-17",
    "fecha": "2026-12-17",
@@ -874,6 +851,121 @@
     "/servicios-de-trabajos-verticales-en-valencia/",
     "/presupuesto-fachadas-valencia/"
    ]
+  },
+  {
+   "web": "unicovalencia",
+   "fecha_objetivo": "2026-12-08",
+   "fecha": "2026-12-08",
+   "tipo": "guia",
+   "tema": "Nochevieja y fin de año en un pub de Valencia (Extramurs, Calle Joan Llorenç 55): cómo reservar mesa o grupo por WhatsApp. Antes de crearla, comprobar que no haya ya una página de Nochevieja. Solo publicar lo que el dueño haya confirmado (horarios, entradas, precios: no inventar).",
+   "keyword_principal": "nochevieja valencia pub",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); hoy 0 impresiones propias en Search Console",
+   "intencion": "reserva",
+   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+   "por_que": "Pico: 31-dic (a 26 días). La web aún no sale por búsquedas de Nochevieja (0 impresiones en 28 días), así que hay que llegar antes de que se busque. Pendiente de confirmar con el dueño qué ofrece esa noche.",
+   "fuentes": [
+    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+   ],
+   "titulo_sugerido": "Nochevieja en Valencia: reserva tu mesa en ÚNICO",
+   "descripcion_sugerida": "Nochevieja en ÚNICO, Extramurs (Valencia): reserva tu grupo por WhatsApp.",
+   "enlaces_internos": [
+    "/reservas-para-grupos-valencia/",
+    "/carta-nueva/"
+   ],
+   "accion": "nuevo",
+   "department": "seo-romu"
+  },
+  {
+   "web": "unicovalencia",
+   "fecha_objetivo": "2026-12-15",
+   "fecha": "2026-12-15",
+   "tipo": "mejorar https://unicovalencia.com/reservas-para-grupos-valencia/",
+   "tema": "Mejorar la página de reservas para grupos y cumpleaños: ya existe, no crear otra. Añadir la búsqueda «bares para festejar cumpleaños valencia» en título y primer párrafo, pasos para reservar por WhatsApp (terraza hasta las 19:15, interior hasta las 23:15) y preguntas frecuentes.",
+   "keyword_principal": "bares para festejar cumpleaños valencia",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 38 impr. pos. 33; «bares en valencia para celebrar cumpleaños» 14 impr. pos. 9",
+   "intencion": "reserva",
+   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+   "por_que": "Search Console: la página de grupos tiene 356 impresiones, 2 clics, posición 14,1 (CTR 0,6 %). Las búsquedas de cumpleaños aparecen pero casi sin clics: el título no responde a lo que se busca.",
+   "fuentes": [
+    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+   ],
+   "titulo_sugerido": "Cumpleaños y grupos en un pub de Valencia: reserva en ÚNICO",
+   "descripcion_sugerida": "Celebra tu cumpleaños en ÚNICO, Extramurs: terraza, futbolín y dardos. Reserva por WhatsApp.",
+   "enlaces_internos": [
+    "/pub-en-valencia-centro/",
+    "/carta-nueva/"
+   ],
+   "accion": "mejorar",
+   "department": "seo-romu"
+  },
+  {
+   "web": "unicovalencia",
+   "fecha_objetivo": "2026-12-22",
+   "fecha": "2026-12-22",
+   "tipo": "mejorar https://unicovalencia.com/tardeo-en-valencia/",
+   "tema": "Mejorar la página de tardeo: añadir «tardeos en valencia», horarios reales del tardeo y qué ofrece ÚNICO por la tarde (solo lo confirmado).",
+   "keyword_principal": "tardeos en valencia",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 39 impr. pos. 9,5; otras: «bar de copas en valencia» 8 impr. en esta página pos. 62",
+   "intencion": "informativa y reserva",
+   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+   "por_que": "Search Console: la página tiene 660 impresiones, 7 clics, posición 21,7; la búsqueda exacta ya está en posición 9,5 pero con 1 clic.",
+   "fuentes": [
+    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+   ],
+   "titulo_sugerido": "Tardeo en Valencia: planes de tarde en ÚNICO, Extramurs",
+   "descripcion_sugerida": "Tardeo en Valencia con terraza, cócteles y futbolín en ÚNICO. Horarios y cómo reservar.",
+   "enlaces_internos": [
+    "/reservas-para-grupos-valencia/",
+    "/cocteles/"
+   ],
+   "accion": "mejorar",
+   "department": "seo-romu"
+  },
+  {
+   "web": "unicovalencia",
+   "fecha_objetivo": "2026-12-29",
+   "fecha": "2026-12-29",
+   "tipo": "mejorar https://unicovalencia.com/cocteles/",
+   "tema": "Mejorar la página de cócteles: es la 5ª con más impresiones pero casi sin clics. Título y primer párrafo con «bar de cócteles Valencia» / «coctelería Valencia», carta clara y enlace a reservar.",
+   "keyword_principal": "bar de cócteles valencia",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 36 impr. pos. 47 («bar de cócteles valencia»), 18 impr. pos. 52 («coctelería»)",
+   "intencion": "comparación y reserva",
+   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+   "por_que": "Search Console: 906 impresiones, 3 clics, posición 30. Hay demanda; la página está lejos del top 10.",
+   "fuentes": [
+    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+   ],
+   "titulo_sugerido": "Bar de cócteles en Valencia: carta y precios | ÚNICO",
+   "descripcion_sugerida": "Cócteles de autor y clásicos en ÚNICO, Extramurs. Mira la carta y reserva tu mesa.",
+   "enlaces_internos": [
+    "/carta-nueva/",
+    "/reservas-para-grupos-valencia/"
+   ],
+   "accion": "mejorar",
+   "department": "seo-romu"
+  },
+  {
+   "web": "unicovalencia",
+   "fecha_objetivo": "2027-01-05",
+   "fecha": "2027-01-05",
+   "tipo": "mejorar https://unicovalencia.com/salir-en-valencia-unico-juan-llorens/",
+   "tema": "Mejorar la página del pub con futbolín y dardos: añadir «bar con dardos cerca de mí» y «bar con futbolín» con una sección clara de juegos.",
+   "keyword_principal": "bar con dardos cerca de mi",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: «bar con dardos cerca de mi» 33 impr. pos. 25, «bares con dardos cerca de mi» 32 pos. 22, «bar con futbolín cerca de mi» 10 pos. 7",
+   "intencion": "búsqueda local",
+   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+   "por_que": "Search Console: la página existe (790 impresiones, 9 clics, pos. 9,3). Búsquedas «cerca de mí» con 0 clics.",
+   "fuentes": [
+    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+   ],
+   "titulo_sugerido": "Bar con dardos y futbolín en Valencia | ÚNICO Extramurs",
+   "descripcion_sugerida": "Dardos, futbolín, terraza y cócteles en ÚNICO, Calle Joan Llorenç 55 (Valencia).",
+   "enlaces_internos": [
+    "/reservas-para-grupos-valencia/",
+    "/tardeo-en-valencia/"
+   ],
+   "accion": "mejorar",
+   "department": "seo-romu"
   }
  ]
 }
