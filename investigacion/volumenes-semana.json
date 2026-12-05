@@ -9,5 +9,12 @@
   "unicovalencia": [],
   "aluacatering": [],
   "erevanprint": []
+ },
+ "fuente_nueva": {
+  "desde": "2026-12-05",
+  "que": "Los volúmenes ya NO necesitan Chrome: los saca la API de Google Ads cada día a las 6:37 (flujo «Volúmenes de Keyword Planner» del repo Haruuth/levantehub-web).",
+  "leer": "Haruuth/levantehub-web → seguimiento/datos/keywords/ultimo.json (ideas por web con busquedas_mes, competencia, CPC y últimos 12 meses).",
+  "pedir": "Para volúmenes de palabras exactas, añade un bloque en 'pedidas' de seguimiento/keywords-semillas.json (levantehub-web) {para, zonas, keywords} y haz push: el flujo se lanza solo y en ~2 min está el resultado. También: gh workflow run keywords.yml --repo Haruuth/levantehub-web --ref main.",
+  "si_falla": "Si ultimo.json tiene estado 'error' (permiso de Google aún sin activar), usa el Keyword Planner con Chrome si hay uno conectado; si no, sigue sin volúmenes. Nunca inventes cifras y no es IMPORTANTE."
  }
 }
