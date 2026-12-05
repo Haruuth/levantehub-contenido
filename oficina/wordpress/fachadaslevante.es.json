@@ -1,1 +1,2 @@
-[{"id":"2026-12-05-prueba-instalacion","accion":"purgar"}]
+[{"id":"2026-12-05-prueba-instalacion","accion":"purgar"},
+ {"id":"2026-12-05-prueba-borrador","accion":"guardar","tipo":"post","estado":"draft","titulo":"Prueba de la oficina (borrador, se borra solo)","contenido":"<p>Prueba</p>"}]
