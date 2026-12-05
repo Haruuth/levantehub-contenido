@@ -754,8 +754,8 @@
   },
   {
    "web": "levantehub",
-   "fecha_objetivo": "2026-12-21",
-   "fecha": "2026-12-21",
+   "fecha_objetivo": "2026-12-09",
+   "fecha": "2026-12-09",
    "tipo": "guia",
    "department": "servicios-web",
    "slug": "cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre",
@@ -777,7 +777,9 @@
     "/herramientas/calculadora-iva"
    ],
    "accion": "nueva guía",
-   "department_romu": "seo-romu"
+   "department_romu": "seo-romu",
+   "adelantada_desde": "2026-12-21",
+   "nota_romu": "5-dic: adelantada al miércoles 9 (hueco de LevanteHUB) para que Google la indexe antes del 31-dic; no repite las guías 303/130, las enlaza. 5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato»."
   },
   {
    "web": "fachadaslevante",
@@ -1039,5 +1041,26 @@
     "/contacto/"
    ]
   }
- ]
+ ],
+ "plan_semana_2026-12-07": {
+  "preparado": "2026-12-05 por Romu",
+  "aviso": "5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato».",
+  "lunes 7": [
+   "levantehub · verifactu-autonomos-fecha-real-2027 (guía nueva)",
+   "fachadaslevante · mejorar /servicios-de-trabajos-verticales-en-valencia/"
+  ],
+  "martes 8": [
+   "unicovalencia · Nochevieja en pub de Valencia (confirmar oferta con el dueño)"
+  ],
+  "miércoles 9": [
+   "levantehub · cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre (guía nueva)",
+   "erevanprint · mejorar new-year-printing-yerevan (hy/ru/en)"
+  ],
+  "jueves 10": [
+   "aluacatering · mejorar /menu-navidad-a-domicilio-valencia/ (Nochevieja, Reyes, cenas de empresa)"
+  ],
+  "viernes 11": [
+   "levantehub · mejorar /academia/guias/por-que-mi-web-no-aparece-en-google"
+  ]
+ }
 }
