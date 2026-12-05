@@ -1,1144 +1,1259 @@
 {
- "descripcion": "Cola de investigación DIARIA: cada día la tarea de las 6:00 publica la pieza de hoy y deja aquí, investigado con datos reales, el tema de mañana. Tiene prioridad sobre temas-prioritarios.json (que reescribe el domingo la tarea semanal). Interés de Google Trends = relativo (0-100), no volumen absoluto.",
- "temas": [
-  {
-   "fecha_objetivo": "2026-11-23",
-   "tipo": "tutorial",
-   "department": "google-business",
-   "slug": "pedir-resenas-google-enlace-qr-oficial-sin-incentivos",
-   "keyword_principal": "reseñas google",
-   "tema": "Cómo pedir reseñas en Google con el enlace y el QR oficial de tu ficha, sin incentivos prohibidos: paso a paso en móvil y ordenador, plantillas de mensaje (WhatsApp, mostrador) y ejemplos de negocios de Valencia",
-   "por_que": "Google Trends ES (12 meses, relativo): «reseñas google» = 100 frente a 21-35 de «google my business» y 10-23 de «seo local». Relacionadas: reseñas google maps (31), cómo poner reseñas en google (2), tarjeta nfc reseñas google (1-2). Competencia (Metricool 2021, Arsys 2024, EmbedSocial 2025): sin enlace/QR oficial, sin rutas de menú verificadas; Arsys aconseja descuentos por reseña, lo que Google prohíbe.",
-   "huecos_a_cubrir": [
-    "rutas de menú verificadas y fechadas, móvil y ordenador",
-    "enlace y QR oficial (support.google.com/business/answer/16816815)",
-    "bloque «qué NO hacer»: incentivos y reseñas condicionadas (support.google.com/business/answer/3474122)",
-    "errores típicos y qué hacer si la reseña no aparece (answer/10313341)",
-    "plantillas de mensaje y ejemplos locales",
-    "FAQ real de 6 dudas"
-   ],
-   "fuentes": [
-    "https://support.google.com/business/answer/3474122?hl=es",
-    "https://support.google.com/business/answer/16816815",
-    "https://support.google.com/business/answer/10313341"
-   ],
-   "investigacion": "investigacion/keywords/2026-11-22.md",
-   "hecho": "2026-11-23",
-   "fecha": "2026-11-23"
-  },
-  {
-   "fecha_objetivo": "2026-11-24",
-   "tipo": "novedad",
-   "department": "radar",
-   "slug": "google-maps-boton-mensaje-junto-a-llamar",
-   "area": "SEO",
-   "keyword_principal": "google maps botón mensaje negocio",
-   "tema": "Google Maps muestra un botón «Mensaje» junto a «Llamar» en las fichas de negocio (WhatsApp o SMS) en Android e iOS, según el boletín de pequeños negocios de noviembre de 2026; qué puede hacer un negocio local de Valencia para estar preparado",
-   "por_que": "Search Engine Roundtable (6-nov-2026) y Relevant Audience (7-nov-2026) citan el boletín mensual de Google para pequeños negocios publicado en el foro oficial de Google Business Profile (support.google.com/business/thread/476642299). Barra de acciones: botón Mensaje junto a Llamar en Android e iOS; destinos WhatsApp y SMS. Ninguna fuente dice si ya está disponible en España y Relevant Audience indica que Google no dio lista de países. Verificado hoy 23-nov (lectura de ambos artículos); el boletín original no se pudo abrir (WebFetch bloqueado para support.google.com).",
-   "huecos_a_cubrir": [
-    "distinguir lo que dice Google (boletín) de lo que es consejo nuestro",
-    "avisar con claridad de que no consta disponibilidad en España y no prometer que el botón vaya a aparecer",
-    "qué revisar en la ficha: canal de mensajería vinculado, teléfono, horario y tiempos de respuesta",
-    "ejemplo local: peluquería, clínica, taller de Valencia",
-    "ayuda oficial del chat: support.google.com/business/answer/15013580 (leerla antes de publicar si está accesible)"
-   ],
-   "fuentes": [
-    "https://support.google.com/business/thread/476642299?hl=en",
-    "https://www.seroundtable.com/google-maps-messaging-android-ios-42472.html",
-    "https://www.relevantaudience.com/seo/google-maps-message-button-business-profile-bulletin-november-2026/",
-    "https://support.google.com/business/answer/15013580?hl=en"
-   ],
-   "investigacion": "investigacion/keywords/2026-11-23.md",
-   "condicion": "Novedad solo si el redactor puede confirmar la fuente en 2 medios; si el 24-nov no se puede verificar, cambiar a guía de reserva (google-my-business-o-google-business-profile-que-es-y-como-entrar).",
-   "hecho": "2026-11-24",
-   "slug_publicado": "boton-mensaje-google-maps",
-   "fecha": "2026-11-24"
-  },
-  {
-   "fecha_objetivo": "2026-11-25",
-   "tipo": "guia",
-   "department": "academia",
-   "slug": "google-ads-negocio-local",
-   "area": "SEM",
-   "keyword_principal": "google ads negocio local",
-   "tema": "Primera campaña de Google Ads para un negocio local de Valencia: qué es SEM, cómo funciona la subasta, presupuesto prudente, palabras clave negativas y los errores que más dinero cuestan (lección SEM nº1 del temario gratuito)",
-   "por_que": "REVISADO 24-nov (con datos). Search Console (sc-domain:levantehub.es, 28 días, Windsor): 66 filas, 0 clics, posiciones medias 12-99; las impresiones se concentran en ficha de Google (verificar, reseñas negativas, alta en Maps Valencia, horarios) y 'mi web no aparece en google'; no hay ninguna consulta SEM. Google Trends ES (relativo 0-100, 90 días, 'google ads'/'seo local'/'reseñas google'): 'google ads' pico 100 en sep-2026 y ~22 en oct-nov; 'reseñas google' ~16-22; 'seo local' 6-14. Las consultas relacionadas en ascenso de 'google ads' son ruido (cupones, apuestas, VPN), así que el término es ambiguo y no mide demanda de negocios locales. Competencia en español ya cubre el tema: Negociario, Marketegic, Publiup, venderporinternet.org, StubGroup, Karma Studio, Roger Montero, Atalaya SEO (titulares de SERP; no leídas en detalle). El hueco NO es el tema general sino un ángulo concreto. Conclusión honesta: se mantiene como pieza SEM de temario, pero con prioridad media; la demanda real de la web hoy es ficha de Google.",
-   "huecos_a_cubrir": [
-    "ÁNGULO propio obligatorio (el tema general ya está cubierto por 8+ webs): p. ej. «cuándo NO pagar anuncios y mejorar antes la ficha de Google» con checklist de decisión, o errores de la primera campaña verificados en ayuda oficial",
-    "explicar SEM vs SEO en una frase",
-    "ejemplos locales (cerrajero, clínica dental, taller) y presupuesto prudente sin prometer resultados",
-    "palabras clave negativas y concordancia",
-    "ubicación y radio (Valencia)",
-    "errores típicos: Performance Max sin control, no medir llamadas",
-    "rutas de menú SOLO si se verifican en ayuda oficial; si no, no escribirlas",
-    "FAQ de 4-6 dudas; cierre con siguiente lección SEM"
-   ],
-   "fuentes": [
-    "https://business.google.com/es/resources/articles/how-to-setup-google-ads-a-checklist/",
-    "https://business.google.com/es/google-ads/how-ads-work/",
-    "https://support.google.com/google-ads/supporthub?hl=es-419"
-   ],
-   "investigacion": "investigacion/keywords/2026-11-24.md",
-   "condicion": "Antes de redactar: leer 3 competidores (Negociario, Publiup, Marketegic) y confirmar el ángulo. Alternativa con demanda real en Search Console: tutorial ficha de Google (verificar/alta en Maps Valencia, 6-8 impresiones/mes en pos. 70-80) con ángulo nuevo.",
-   "hecho": "2026-11-25",
-   "fecha": "2026-11-25"
-  },
-  {
-   "fecha_objetivo": "2026-11-26",
-   "tipo": "tutorial",
-   "department": "google-business",
-   "slug": "apelar-ficha-google-suspendida-formulario-paso-a-paso",
-   "area": "SEO",
-   "keyword_principal": "ficha de google suspendida apelar",
-   "tema": "Cómo apelar una ficha de Google Business Profile suspendida, paso a paso: qué pruebas preparar, cómo usar el formulario de apelación y qué esperar después, con ejemplos de negocios de Valencia",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 25-nov; datos hasta 23-nov): 78 filas, 0 clics en filas de consulta (1 clic diario el 18-nov sin consulta visible), ~257 impresiones en 7 días de datos. La familia «ficha suspendida» suma 7 impresiones en 3 consultas (2+4+1); «recuperar una ficha suspendida» está en posición 12, la mejor de toda la web (el resto 50-95). Noticia: Search Engine Roundtable (24-nov-2026) dice que el formulario de apelación pasa a ser único con ID de caso; fuente = post de LinkedIn de un tercero, no de Google. Hay además un artículo previo de SER sobre subida de pruebas en las apelaciones (seroundtable.com/google-business-profile-appeal-evidence-uploads-41641.html, solo titular). Competencia (solo titulares de SERP): ayuda oficial de Google (answer/4569145 y 13597551), Search Engine Land, BrightLocal, Merchynt, Sterling Sky y Search Atlas en inglés; en español EmbedSocial («suspendido: solución en 6 pasos») y Ranktracker, genéricos y sin ejemplos locales. Trends: sin dato hoy (herramienta no disponible); último relativo conocido en keywords/2026-11-24.md. Complementa la guía del 18-nov (causas y pruebas) con el paso a paso.",
-   "huecos_a_cubrir": [
-    "paso a paso del formulario SOLO con rutas confirmadas en la ayuda oficial; si algún paso no se puede confirmar, no escribirlo",
-    "checklist de pruebas por tipo de negocio (local con rótulo, servicio a domicilio, sin local) con ejemplos de Valencia",
-    "cuándo apelar y cuándo corregir primero (nombre, categoría, dirección, duplicadas)",
-    "qué esperar: ID de caso, plazos sin prometer cifras que Google no dé, qué hacer si rechazan",
-    "nota prudente: el formulario único lo cuenta Search Engine Roundtable con fuente de tercero; indicar fecha y que Google no lo ha confirmado en la ayuda leída",
-    "errores típicos: apelar varias veces, crear ficha nueva, pagar a intermediarios",
-    "vídeo gancho: «Tu ficha desapareció: haz esto antes de apelar»",
-    "FAQ de 5-6 dudas reales"
-   ],
-   "fuentes": [
-    "https://support.google.com/business/answer/4569145?hl=es",
-    "https://support.google.com/business/answer/13597551",
-    "https://support.google.com/business/?p=manage_appeals",
-    "https://www.seroundtable.com/google-business-profiles-appeals-form-simplified-42593.html",
-    "https://searchengineland.com/google-business-profile-suspension-reappeal-440524",
-    "https://support.google.com/business/contact/local_appeals",
-    "https://www.seroundtable.com/google-business-profile-appeal-evidence-uploads-41641.html"
-   ],
-   "enlaces_previstos": [
-    "guias/ficha-google-suspendida-que-hacer (guía madre; añadir enlace de vuelta al tutorial)",
-    "guias/crear-y-verificar-ficha-google-business",
-    "guias/responder-resenas-negativas-google-y-denunciar-falsas"
-   ],
-   "investigacion": "investigacion/demanda/2026-11-25.md",
-   "condicion": "WebFetch suele bloquear support.google.com: si no se puede leer la ayuda oficial, escribir solo el proceso general sin rutas de menú ni capturas de botones y decirlo. No afirmar el formulario único como hecho de Google.",
-   "informe": "investigacion/demanda/2026-11-25.md",
-   "hecho": "2026-11-26",
-   "slug_publicado": "apelar-ficha-suspendida",
-   "fecha": "2026-11-26"
-  },
-  {
-   "fecha_objetivo": "2026-11-27",
-   "tipo": "tutorial",
-   "department": "google-business",
-   "slug": "verificar-ficha-google",
-   "area": "SEO",
-   "keyword_principal": "cómo verificar google my business",
-   "tema": "Verificar tu ficha de Google: métodos disponibles y qué hacer cuando la verificación falla",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, consultado 26-nov, Windsor): 16 impresiones en 9 consultas de verificación en español (p. ej. «como verificar mi negocio en google» 4, «verificar negocio google» 3, «como verificar google my business» 2), 0 clics, posiciones 53-83; más 9 impresiones en 4 consultas en inglés en /en/guides/how-to-verify-your-business-on-google. Serie diaria en alza (24-nov: 150 impresiones frente a 12 el 18-nov, base pequeña). Competencia (titulares SERP): Google, SER, Search Engine Land, Whitespark, Sterling Sky en inglés; en español solo Metricool genérico; sin pieza que diagnostique fallos con ejemplos de Valencia. Trends: sin dato hoy. Ya existe la guía crear-y-verificar-ficha-google-business: el ángulo nuevo es el diagnóstico de fallos.",
-   "huecos_a_cubrir": [
-    "rutas verificadas en ayuda oficial (si no se puede leer, escribir solo proceso general y decirlo, como en apelar-ficha-suspendida)",
-    "qué hacer si falla la verificación (vídeo, teléfono, correo)",
-    "sin prometer plazos que Google no dé",
-    "enlace a tutorial apelar-ficha-suspendida y a la guía madre",
-    "vídeo gancho"
-   ],
-   "fuentes": [
-    "https://support.google.com/business/answer/7107242",
-    "https://support.google.com/business/answer/14271705"
-   ],
-   "investigacion": "investigacion/demanda/2026-11-26.md",
-   "enlaces_previstos": [
-    "guias/crear-y-verificar-ficha-google-business",
-    "guias/apelar-ficha-suspendida",
-    "guias/ficha-google-suspendida-que-hacer"
-   ],
-   "informe": "investigacion/demanda/2026-11-26.md",
-   "hecho": "2026-11-27",
-   "fecha": "2026-11-27"
-  },
-  {
-   "fecha_objetivo": "2026-11-28",
-   "tipo": "guia",
-   "department": "google-business",
-   "slug": "plantillas-resenas-negativas",
-   "keyword_principal": "responder reseñas negativas google",
-   "tema": "Plantillas para responder reseñas negativas en Google según el sector (peluquería, clínica, taller, restaurante) con ejemplos de Valencia; complementa la guía de responder y denunciar reseñas falsas",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 27-nov; datos hasta 25-nov): familia «responder reseñas negativas» = 47 impresiones en 14 consultas (p. ej. «como responder a las reseñas negativas de google» 12, «reseñas negativas en google my business» 10, «responder reseñas negativas google» 5), 0 clics, posiciones 46-95; es la familia con más impresiones propias sin pieza de plantillas (alta en Maps 67 ya tiene guía y curso). Serie diaria al alza: 25-nov 241 impresiones frente a 12 el 18-nov (base pequeña). Competencia (solo titulares de SERP 27-nov): Trengo, Smash Balloon, Tagembed, EmbedSocial, thestacc, Growave, Mailchimp, Ionos, HubSpot, Pipedrive, Publer, Cyberclick, emprendedores.es; sectoriales solo Treatwell y Zenoti (peluquería/salones); ninguna con clínica, taller o restaurante ni ejemplos de Valencia (por confirmar al leerlas). Trends: sin dato hoy.",
-   "huecos_a_cubrir": [
-    "plantillas por sector (peluquería, clínica, taller, restaurante) y por tipo de queja, con ejemplos de Valencia",
-    "qué NO decir y errores típicos",
-    "cuándo responder y cuándo denunciar según la política de Google (answer/3474122)",
-    "antes de escribir: leer 3 competidores (Treatwell, EmbedSocial, Cyberclick) y confirmar el ángulo",
-    "FAQ de 5-6 dudas reales"
-   ],
-   "fuentes": [
-    "https://support.google.com/business/answer/3474122?hl=es",
-    "https://www.treatwell.es/partners/recursos/blog/como-responder-resenas-negativas-peluqueria-salon/",
-    "https://embedsocial.com/es/blog/plantillas-respuesta-resenas-negativas/",
-    "https://www.cyberclick.es/numerical-blog/como-responder-a-las-resenas-de-google-de-la-mejor-forma"
-   ],
-   "area": "SEO",
-   "enlaces_previstos": [
-    "guias/responder-resenas-negativas-google-y-denunciar-falsas",
-    "guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos"
-   ],
-   "informe": "investigacion/demanda/2026-11-27.md",
-   "sin_fecha_anterior": "2026-12-01",
-   "investigacion": "investigacion/demanda/2026-11-27.md",
-   "hecho": "2026-11-28",
-   "fecha": "2026-11-28"
-  },
-  {
-   "fecha_objetivo": "2026-11-29",
-   "tipo": "tutorial",
-   "department": "servicios-web",
-   "slug": "comprar-dominio-es",
-   "area": "SEO",
-   "keyword_principal": "comprar dominio .es",
-   "tema": "Cómo comprar un dominio .es paso a paso para tu negocio de Valencia: elegir nombre, comprobar disponibilidad, registrarlo a tu nombre, privacidad de datos, renovación y errores que cuestan caro",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 28-nov, 19:48 Madrid; confirmado en investigacion/demanda/2026-11-28.md. Es la única familia con demanda y sin pieza propia; serie diaria SC hasta 26-nov: 230 impresiones/día): la familia «comprar dominio .es» suma 11 impresiones en 6 consultas («comprar dominios es» 4, «comprar dominio .es» 2, «comprar dominio es» 2, «como comprar un dominio .es» 1, «comprar dominio.es» 1, «comprar dominios .es» 1), 0 clics, posiciones 57-83, y no hay pieza propia en guias/. Trends: consulta fallida hoy (Supermetrics pide una consulta por término), sin dato. Competencia (solo titulares SERP 28-nov, por confirmar al leerlas): Arsys, IONOS, Shopify, Kinsta, Hostinger, GoDaddy, EuroDNS, the.hosting; son tiendas de dominios, ninguna independiente ni con ejemplo local de Valencia.",
-   "huecos_a_cubrir": [
-    "guía independiente sin vender un registrador concreto",
-    "qué es el .es y quién puede registrarlo (verificar en dominios.es / Red.es)",
-    "registrar el dominio a nombre del negocio, no de la agencia ni del freelance",
-    "datos de contacto y privacidad, renovación y caducidad",
-    "errores típicos: dominio a nombre de otro, no renovar, comprar de más",
-    "ejemplo local: peluquería, clínica o taller de Valencia",
-    "FAQ 5-6 dudas reales; sin precios inventados"
-   ],
-   "fuentes": [
-    "https://www.dominios.es/",
-    "https://www.arsys.es/blog/como-comprar-un-dominio-web-paso-a-paso",
-    "https://www.hostinger.com/es/tutoriales/como-comprar-nombre-de-dominio/",
-    "https://administracion.gob.es/pag_Home/es/Tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/derechos/dominios-es"
-   ],
-   "enlaces_previstos": [
-    "guias/informe-rendimiento-search-console-consultas-y-paginas",
-    "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
-    "guias/search-console-herramienta-gratuita-para-tu-web",
-    "PENDIENTE: guias/que-debe-tener-la-web-de-un-negocio-local (no existe aún en guias/; no enlazar hasta que se publique)"
-   ],
-   "investigacion": "investigacion/demanda/2026-11-28.md",
-   "hecho": "2026-11-29",
-   "fecha": "2026-11-29"
-  },
-  {
-   "fecha_objetivo": "2026-11-30",
-   "tipo": "tutorial",
-   "department": "servicios-web",
-   "slug": "comprobar-si-google-indexa-tu-web-inspeccion-url",
-   "area": "SEO",
-   "keyword_principal": "mi web no aparece en google",
-   "tema": "Cómo comprobar si Google ha indexado tu web con la inspección de URL de Search Console y qué hacer si no aparece, paso a paso, con ejemplos de negocios de Valencia",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov; datos hasta 27-nov): la familia «mi web no aparece en google» suma 58 impresiones en 4 consultas («mi web no aparece en google» 34, «por qué tu web no aparece en google» 14, «por qué mi página web no aparece en google» 6, «mi web no sale en google» 4), posiciones 82-85, 0 clics. Es la mayor demanda propia sin tutorial práctico: la guía /academia/guias/por-que-mi-web-no-aparece-en-google (59 impr., pos. 83) da las causas, falta el paso a paso de comprobación. Sustituye a «seo-gratis» (~11 impr., SERP dominada por Semrush, Ahrefs, IEB y la guía oficial de Google), que se retrasa al 3-dic. Competencia (solo titulares SERP 29-nov): ayuda oficial de Google (answer/9012289), Semrush, Ahrefs, AIOSEO, GoDaddy, Crehana, Wix; ninguna con ejemplo local de Valencia (por confirmar al leerlas). Trends: sin dato.",
-   "huecos_a_cubrir": [
-    "paso a paso de la inspección de URL SOLO con rutas confirmadas en la ayuda oficial; si no se puede leer, escribir solo el proceso general y decirlo",
-    "cómo distinguir «no está indexada», «rastreada pero no indexada» y «bloqueada» sin prometer plazos",
-    "comprobación rápida sin herramientas (buscar tu dominio en Google) y con Search Console",
-    "qué hacer si no está: sitemap, solicitar indexación, contenido y enlaces internos; sin garantías",
-    "errores típicos: web nueva sin sitemap, bloqueo en robots o noindex, dominio duplicado con y sin www",
-    "ejemplo local: peluquería, clínica o taller de Valencia",
-    "vídeo gancho: «¿Tu web existe pero Google no la ve? Compruébalo en 1 minuto»",
-    "FAQ de 5-6 dudas reales"
-   ],
-   "fuentes": [
-    "https://support.google.com/webmasters/answer/9012289?hl=es",
-    "https://developers.google.com/search/help/crawling-index-faq?hl=es",
-    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
-   ],
-   "enlaces_previstos": [
-    "academia/guias/por-que-mi-web-no-aparece-en-google (guía madre; añadir enlace de vuelta al tutorial)",
-    "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
-    "guias/search-console-herramienta-gratuita-para-tu-web",
-    "servicios-web/que-debe-tener-la-web-de-un-negocio-local (YA PUBLICADA, pos. 4,3: enlace activo, ya no pendiente)"
-   ],
-   "investigacion": "investigacion/demanda/2026-11-29.md",
-   "informe": "investigacion/demanda/2026-11-29.md",
-   "condicion": "Leer la ayuda oficial de inspección de URL si es accesible; si no, solo proceso general, sin rutas de menú. Si el redactor ve que solapa con el tutorial de sitemap, centrar el ángulo en diagnosticar (indexada o no), no en enviar el sitemap.",
-   "hecho": "2026-11-30",
-   "slug_publicado": "comprobar-indexacion-web",
-   "personaje": "tuerca",
-   "fecha": "2026-11-30"
-  },
-  {
-   "fecha_objetivo": "2026-12-01",
-   "tipo": "tutorial",
-   "department": "google-business",
-   "slug": "alta-negocio-google-maps-valencia-comprobar-si-ya-existe",
-   "area": "SEO local",
-   "keyword_principal": "alta en google maps valencia",
-   "tema": "Dar de alta tu negocio en Google Maps (Valencia): comprobar si ya existe, reclamar la ficha o crear una nueva, y verificarla; paso a paso en móvil y ordenador con errores típicos (duplicados, dirección, categoría)",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 d a 27-nov, recolector 30-nov): «alta en google maps valencia» 49 impr. (pos. 66,7) + «alta en google my business valencia» 35 impr. (pos. 59,7) = 84 impr., 0 clics; sin tutorial específico (hay guías generales, páginas con 72 y 36 impr.). SERP 30-nov: GoDaddy, Ionos, Tiendanube, Kommo, Malavida y ayuda oficial de Google, todo genérico y ninguno centrado en Valencia ni en buscar duplicados antes de crear. Trends: sin dato. Potencial medio (posición lejana).",
-   "huecos_a_cubrir": [
-    "paso previo: buscar si el negocio ya existe en Maps y reclamarlo en vez de crear un duplicado",
-    "rutas de menú verificadas en ayuda oficial (solo escribir las que se comprueben)",
-    "dirección, área de servicio y categoría correctas para un negocio de Valencia",
-    "verificación: enlazar al tutorial del 27-nov",
-    "qué hacer con una ficha duplicada o suspendida",
-    "FAQ de 5-6 dudas reales"
-   ],
-   "fuentes": [
-    "https://support.google.com/business/answer/7039811?hl=es",
-    "https://www.godaddy.com/resources/es/marketing/haz-que-tu-negocio-aparezca-facilmente-en-google-maps",
-    "https://www.ionos.com/es-us/digitalguide/online-marketing/vender-en-internet/como-aparecer-en-google-maps/"
-   ],
-   "enlaces_previstos": [
-    "https://levantehub.es/google-business/guias/crear-y-verificar-ficha-google-business",
-    "https://levantehub.es/google-business/guias/como-aparecer-en-google-maps-valencia",
-    "guias/verificar-ficha-google",
-    "guias/apelar-ficha-suspendida",
-    "guias/categorias-ficha-google-business-como-elegir"
-   ],
-   "investigacion": "investigacion/demanda/2026-11-30.md",
-   "condicion": "Leer antes 3 competidores (GoDaddy, Ionos, ayuda oficial). Si no se logra un ángulo mejor, cambiar a actualizar PageSpeed (51 impr., pos. 21,2).",
-   "hecho": "2026-12-01",
-   "slug_publicado": "alta-google-maps-valencia",
-   "personaje": "rumbo",
-   "fecha": "2026-12-01"
-  },
-  {
-   "tipo": "novedad",
-   "department": "radar",
-   "slug": "google-business-profile-controla-enlaces-de-reserva",
-   "area": "SEO",
-   "keyword_principal": "google business profile reservas citas enlaces",
-   "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
-   "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
-   "huecos_a_cubrir": [
-    "distinguir lo que dice Google de consejo nuestro",
-    "no prometer disponibilidad en España",
-    "qué revisar: socios de reserva activos, enlaces correctos",
-    "ejemplo local: peluquería, clínica, restaurante"
-   ],
-   "fuentes": [
-    "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
-   ],
-   "investigacion": "investigacion/demanda/2026-11-25.md",
-   "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar.",
-   "descartada": "2026-12-01",
-   "nota_marta": "Descartada 1-dic: sin confirmación oficial ni país (SER 9 y 23-nov son observaciones). Reabrir solo si la ayuda oficial de Google lo confirma."
-  },
-  {
-   "tipo": "guia",
-   "department": "academia",
-   "slug": "seo-gratis",
-   "area": "SEO",
-   "keyword_principal": "posicionamiento en google gratis",
-   "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
-   "huecos_a_cubrir": [
-    "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
-    "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
-    "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
-    "ejemplo local: peluquería, clínica o taller de Valencia",
-    "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
-    "enlaces a las piezas de Search Console, PageSpeed y ficha"
-   ],
-   "fuentes": [
-    "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
-    "https://support.google.com/webmasters/answer/9128668?hl=es"
-   ],
-   "enlaces_previstos": [
-    "guias/search-console-herramienta-gratuita-para-tu-web",
-    "guias/pagespeed-insights-comprobar-velocidad-web",
-    "guias/verificar-ficha-google",
-    "guias/comprar-dominio-es"
-   ],
-   "investigacion": "investigacion/keywords/2026-11-29.md",
-   "fecha_objetivo": "2026-12-05",
-   "retrasada_desde": "2026-11-30",
-   "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato.",
-   "nota_marta": "1-dic: potencial bajo confirmado (8 impr., pos. 84). Mantener 3-dic solo si no hay mejor.",
-   "nota_dueno": "2-dic: el dueño pide más Radar; seo-gratis pasa al 5-dic (guía).",
-   "fecha": "2026-12-05"
-  },
-  {
-   "fecha_objetivo": "2026-12-02",
-   "tipo": "guia",
-   "department": "servicios-web",
-   "slug": "pagespeed-insights-comprobar-velocidad-web",
-   "actualizar_pieza_existente": true,
-   "area": "SEO",
-   "keyword_principal": "google insights mobile",
-   "tema": "Reforzar la guía de PageSpeed Insights (ES y EN): cómo medir la velocidad de la web en el móvil, qué significan LCP, INP y CLS en lenguaje de dueño de negocio y qué arreglar primero, con ejemplo de web local de Valencia",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 d 1-28 nov, recolector 1-dic): «google insights mobile» 51 impresiones, pos. 21,2, 0 clics, más «website insights» 6 (pos. 60) y «google mobile page speed insights» 3 (pos. 22,7); la página EN suma 70 impresiones (pos. 28,8). Es la consulta con mejor posición entre las de 50+ impresiones: subir a primera página es el salto más barato del sitio. SERP (WebSearch 1-dic, titulares): ayuda oficial de Google, web.dev, Ionos, Semrush, Crehana, loading.es. Trends: sin dato.",
-   "huecos_a_cubrir": [
-    "guía en lenguaje de dueño de negocio frente a ayuda técnica de Google/web.dev",
-    "qué arreglar primero en una web local (imágenes, caché, plugins) sin prometer puntuaciones",
-    "ejemplo de web local de Valencia",
-    "qué es dato real (CrUX) y qué es de laboratorio, solo con la documentación oficial",
-    "título y meta description que respondan a «google insights mobile» y «mobile page speed insights» en EN",
-    "FAQ de 5 dudas reales"
-   ],
-   "fuentes": [
-    "https://developers.google.com/speed/docs/insights/v5/about",
-    "https://web.dev/articles/how-to-measure-speed"
-   ],
-   "enlaces_previstos": [
-    "guias/search-console-herramienta-gratuita-para-tu-web",
-    "guias/informe-rendimiento-search-console-consultas-y-paginas",
-    "guias/rendimiento-ficha-google-llamadas-indicaciones-visitas",
-    "guias/seo-gratis (cuando se publique; enlace «pendiente»)"
-   ],
-   "informe": "investigacion/demanda/2026-12-01.md",
-   "investigacion": "investigacion/demanda/2026-12-01.md",
-   "condicion": "Es actualización de una pieza publicada el 21-nov: mantener slug y URL, ampliar y mejorar título/descripción, y actualizar `date`/fecha de revisión. Si Clara no puede mejorar a Google/Ionos/Semrush, pasar a seo-gratis (3-dic).",
-   "hecho": "2026-12-02",
-   "slug_publicado": "velocidad-web-movil",
-   "nota": "Publicada como guia nueva velocidad-web-movil (la pieza Radar original se mantiene, URL intacta).",
-   "fecha": "2026-12-02"
-  },
-  {
-   "tipo": "recomendacion",
-   "department": "radar",
-   "slug": "bing-webmaster-tools-ai-performance-gratis",
-   "area": "GEO",
-   "tema": "Recomendación gratuita: Bing Webmaster Tools y su informe «AI Performance», la herramienta oficial y gratis de Microsoft para ver si Copilot cita tu web (medir GEO); qué mide y qué no, cómo darse de alta (importando desde Search Console) y qué hacer con los datos, para un negocio local de Valencia",
-   "huecos_a_cubrir": [
-    "explicar que mide citas en Copilot y buscadores de Microsoft, NO ChatGPT ni Gemini",
-    "alta paso a paso solo con rutas verificadas en la ayuda oficial de Bing (importar desde Search Console o verificar sitio)",
-    "qué datos da (páginas citadas, consultas) y qué acciones sencillas tomar",
-    "avisar de estado vista previa/limitaciones y de que no consta disponibilidad por país si la doc no lo dice",
-    "no prometer aparecer en IA",
-    "FAQ de 4-5 dudas"
-   ],
-   "fuentes": [
-    "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview",
-    "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
-    "https://about.ads.microsoft.com/en/blog/post/march-2026/the-ai-performance-dashboard-your-view-into-where-your-brand-appears-across-the-ai-web",
-    "https://searchengineland.com/bing-webmaster-tools-ai-performance-report-468751"
-   ],
-   "investigacion": "investigacion/demanda/2026-12-02.md",
-   "keyword_principal": "cómo controlar si apareces en chatgpt",
-   "por_que": "Search Console (sc-domain:levantehub.es, 28 d 2-29 nov, recolector 2-dic): «cómo controlar si apareces en chatgpt» 9 impresiones, pos. 86,6, 0 clics (+1 de «cómo aparecer en chatgpt y gemini»), servida por la guía aparecer-en-chatgpt-y-ias que no enseña a medir. Muestra pequeña, volumen real sin dato; Trends sin dato. Fuentes (titulares leídos 2-dic): blog oficial de Bing (feb-2026 AI Performance en vista previa; jun-2026 Intents, Topics, Citation Share, Compare), Microsoft Advertising (mar-2026), Search Engine Land y Search Engine Journal. SERP: casi solo SEO/GEO en inglés, sin explicación para dueño de negocio.",
-   "enlaces_previstos": [
-    "aparecer-en-chatgpt-y-ias (guía; enlace de vuelta a esta pieza)",
-    "search-console-herramienta-gratuita-para-tu-web"
-   ],
-   "informe": "investigacion/demanda/2026-12-02.md",
-   "condicion": "Leer antes la documentación oficial de Bing; si no se puede verificar alta/disponibilidad, no escribir rutas y usar reserva Radar: Google Trends para negocio local (developers.google.com/search/docs/monitor-debug/trends-start).",
-   "fecha_objetivo": "2026-12-03",
-   "hecho": "2026-12-03",
-   "slug_publicado": "bing-webmaster-ia",
-   "fecha": "2026-12-03"
-  },
-  {
-   "fecha_objetivo": "2026-12-04",
-   "tipo": "recomendacion",
-   "department": "radar",
-   "area": "GEO",
-   "slug": "datos-coherentes-ficha-y-web-respuestas-ia-google",
-   "keyword_principal": "horario ficha google",
-   "tema": "Recomendación gratuita: mantén iguales los datos de tu ficha de Google y de tu web (nombre, dirección, teléfono, horario, categoría) porque Google los usa también en sus respuestas con IA y en Maps; checklist de 10 minutos para un negocio local de Valencia",
-   "por_que": "Search Console (sc-domain:levantehub.es, 3-30 nov, recolector 3-dic, estado.json sin errores): 1.737 impresiones, 4 clics, pos. media 53,5. Consultas afines: «horario ficha google» 5 impresiones, pos. 41,8 (página de horarios especiales) y «cómo controlar si apareces en chatgpt» 10 impresiones, pos. 86,5 (guía aparecer-en-chatgpt-y-ias). Muestra pequeña; volumen real y Google Trends: sin dato. Fuentes leídas hoy solo por titular (WebSearch 3-dic): ppc.land («Google Business Profile is now a data layer that feeds AI, Maps and Search»), Search Engine Journal (guía para preparar tu negocio para la IA, Ask Maps) y Search Engine Land (Ask Maps y visibilidad). SERP dominada por inglés y agencias de EE. UU.; hueco: checklist en español para dueño de negocio, sin cifras de estudios no leídas.",
-   "huecos_a_cubrir": [
-    "explicar en una frase por qué importa la coherencia: Google combina ficha y web",
-    "checklist verificable: NAP, horario (incl. festivos), categoría principal, enlaces y servicios",
-    "dónde mirar cada dato SOLO con rutas verificadas en ayuda oficial; si no se leen, no escribir menús",
-    "no prometer aparecer en respuestas de IA ni dar porcentajes sin leer el estudio",
-    "ejemplo local: peluquería o clínica de Valencia con horario distinto en ficha y web",
-    "FAQ de 4-5 dudas"
-   ],
-   "fuentes": [
-    "https://ppc.land/google-business-profile-is-now-a-data-layer-that-feeds-ai-maps-and-search/",
-    "https://searchenginejournal.com/google-ask-maps-updates-how-they-impact-your-business-profile/577542/",
-    "https://searchengineland.com/google-ask-maps-optimize-visibility-478060",
-    "https://developers.google.com/search/docs/appearance/ai-features"
-   ],
-   "enlaces_previstos": [
-    "aparecer-en-chatgpt-y-ias (guía; enlace de vuelta)",
-    "bing-webmaster-ia (recomendación publicada el 3-dic, para medir)",
-    "horarios-especiales-festivos-ficha-google-negocio",
-    "ask-maps-google-maps-gemini-que-es-y-donde-esta"
-   ],
-   "informe": "investigacion/demanda/2026-12-03.md",
-   "investigacion": "investigacion/demanda/2026-12-03.md",
-   "condicion": "Clara: leer antes la fuente oficial (developers.google.com/search/docs/appearance/ai-features) y al menos 2 de las 3 fuentes; si no se confirma que Google usa la ficha en respuestas de IA, reformular a «coherencia de datos para Maps y Búsqueda» sin mencionar IA. Reserva: Google Trends para negocio local.",
-   "hecho": "2026-12-04",
-   "slug_publicado": "datos-coherentes-ficha-web",
-   "personaje": "rumbo",
-   "nota": "Publicada como guía (checklist gratis + plantilla + servicios) en google-business.",
-   "fecha": "2026-12-04"
-  },
-  {
-   "web": "erevanprint",
-   "idiomas": [
-    "hy",
-    "ru",
-    "en"
-   ],
-   "tipo": "pagina-servicio",
-   "department": "erevanprint",
-   "area": "SEO local Ereván",
-   "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
-   "fuentes": [
-    "Search Console erevanprint.com 28 días (datos 4-dic)",
-    "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
-   ],
-   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
-   "fecha_objetivo": "2026-12-09",
-   "accion": "mejorar https://erevanprint.com/new-year-printing-yerevan/ (y /ru/novogodnyaya-poligrafiya-erevan/, /en/new-year-printing-yerevan/)",
-   "slug": "new-year-printing-yerevan",
-   "keyword_principal": "Ամանորյա տպագրություն / новогодняя полиграфия ереван",
-   "tema": "Mejorar la página de Año Nuevo: fecha límite de pedido, plazos de entrega, FAQ de calendarios 2027 y regalos de empresa; comprobar que entra en el sitemap",
-   "volumen": "sin dato",
-   "intencion": "compra",
-   "por_que": "La página dice «plazos por WhatsApp», sin fechas ni precios; no está en page-sitemap.xml (15 URLs, la línea base tenía 18); temporada de calendarios hasta ~20-dic.",
-   "titulo_sugerido": "Ամանորյա տպագրություն Երևանում՝ օրացույցներ 2027 և նվերներ | Erevan Print",
-   "descripcion_sugerida": "Calendarios 2027, tarjetas, tazas y embalaje con su logo. Plazos claros y presupuesto por WhatsApp (traducir a hy/ru/en).",
-   "enlaces_internos": [
-    "/sticker-label-printing-yerevan/",
-    "/#contacto"
-   ],
-   "fecha": "2026-12-09"
-  },
-  {
-   "web": "erevanprint",
-   "idiomas": [
-    "hy",
-    "ru",
-    "en"
-   ],
-   "tipo": "pagina-servicio",
-   "department": "erevanprint",
-   "area": "SEO local Ereván",
-   "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
-   "fuentes": [
-    "Search Console erevanprint.com 28 días (datos 4-dic)",
-    "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
-   ],
-   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
-   "fecha_objetivo": "2026-12-16",
-   "accion": "nueva",
-   "slug": "precio-tarjetas-de-visita-erevan",
-   "keyword_principal": "print price / տպագրություն գնացուցակ / цена визитки ереван",
-   "tema": "Cuánto cuesta imprimir tarjetas de visita en Ereván: de qué depende el precio, tirada y papel, plazos y cómo pedir por WhatsApp (hy, ru, en)",
-   "volumen": "sin dato",
-   "intencion": "compra/informativa",
-   "por_que": "«տպագրություն գնացուցակ» 15 impr. pos 9,4 (30-nov); «print price» 1 impr.; no existe página de precios ni de tarjetas. Volumen de mercado: sin dato.",
-   "titulo_sugerido": "Tarjetas de visita en Ereván: precios y plazos | Erevan Print",
-   "descripcion_sugerida": "Qué influye en el precio, tiradas, papel y plazo. Presupuesto en minutos por WhatsApp.",
-   "enlaces_internos": [
-    "/ru/",
-    "/en/",
-    "/new-year-printing-yerevan/"
-   ],
-   "fecha": "2026-12-16"
-  },
-  {
-   "web": "erevanprint",
-   "idiomas": [
-    "hy",
-    "ru",
-    "en"
-   ],
-   "tipo": "pagina-servicio",
-   "department": "erevanprint",
-   "area": "SEO local Ereván",
-   "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
-   "fuentes": [
-    "Search Console erevanprint.com 28 días (datos 4-dic)",
-    "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
-   ],
-   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
-   "fecha_objetivo": "2026-12-23",
-   "accion": "nueva (hipótesis)",
-   "slug": "menus-cartas-impresos-restaurantes-erevan",
-   "keyword_principal": "menú impreso restaurantes Ereván",
-   "tema": "Impresión de menús y cartas para restaurantes y cafés de Ereván (HoReCa): materiales, plazos y pedido por WhatsApp",
-   "volumen": "sin dato",
-   "intencion": "compra",
-   "por_que": "Servicio listado en la portada sin página propia. Hipótesis sin volumen: se confirmará con Keyword Planner/Wordstat.",
-   "titulo_sugerido": "Menús y cartas impresos para restaurantes en Ereván | Erevan Print",
-   "descripcion_sugerida": "Menús plastificados, cartas y carteles para HoReCa con entrega rápida. Pide presupuesto por WhatsApp.",
-   "enlaces_internos": [
-    "/ru/",
-    "/en/"
-   ],
-   "fecha": "2026-12-23"
-  },
-  {
-   "web": "aluacatering",
-   "fecha_objetivo": "2026-12-10",
-   "tipo": "mejorar https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
-   "tema": "Ampliar el menú de Navidad a domicilio con Nochevieja, Reyes y cenas de empresa tardías",
-   "keyword_principal": "menú navidad a domicilio valencia",
-   "volumen": "sin dato (sin Keyword Planner en esta ronda)",
-   "intencion": "compra",
-   "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
-   "por_que": "Search Console (25-nov a 1-dic): esta página tiene 18 clics, 170 impresiones, posición 6,7 y CTR 10,6 %, la mejor de la web. Demócrata (6-nov-2026): 65 % de cenas de empresa se reservó antes del verano, +15 % de peticiones, así que lo que queda es de última hora.",
-   "fuentes": [
-    "https://www.democrata.es/economia/el-65-de-las-cenas-de-empresa-de-navidad-se-cerro-antes-del-verano-y-la-demanda-sube-un-15/"
-   ],
-   "titulo_sugerido": "Menú de Navidad a domicilio en Valencia: pedidos hasta el 22 de diciembre",
-   "descripcion_sugerida": "Menús de Navidad, Nochevieja y Reyes a domicilio en Valencia, con plazos de pedido.",
-   "enlaces_internos": [
-    "/catering-para-empresas-en-valencia/"
-   ],
-   "accion": "mejorar",
-   "department": "seo-romu",
-   "fecha": "2026-12-10"
-  },
-  {
-   "web": "levantehub",
-   "fecha_objetivo": "2026-12-11",
-   "fecha": "2026-12-11",
-   "tipo": "mejora",
-   "tema": "Mejorar la guía «Por qué mi web no aparece en Google»",
-   "keyword_principal": "mi web no aparece en google",
-   "volumen": "sin dato de Keyword Planner; 51 impr. + 23+11+9 en variantes",
-   "intencion": "informativa",
-   "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-   "por_que": "Search Console: 4 variantes suman ~94 impresiones/28 d en posición 82-86, 0 clics. Ya existe la guía: mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google (título con la búsqueda exacta, checklist de indexación, enlaces desde la portada).",
-   "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
-   ],
-   "titulo_sugerido": "Mi web no aparece en Google: 7 causas y cómo comprobarlas",
-   "descripcion_sugerida": "Comprueba en minutos si Google no te indexa o no te posiciona y qué arreglar primero.",
-   "enlaces_internos": [
-    "/academia/guias/por-que-mi-web-no-aparece-en-google"
-   ],
-   "accion": "mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google",
-   "department": "seo-romu"
-  },
-  {
-   "web": "levantehub",
-   "fecha_objetivo": "2026-12-14",
-   "fecha": "2026-12-14",
-   "tipo": "mejora",
-   "tema": "Mejorar la guía de SEO local en Valencia",
-   "keyword_principal": "seo levante",
-   "volumen": "sin dato de Keyword Planner; «seo levante» 25 impr. pos. 56,7",
-   "intencion": "informativa/local",
-   "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-   "por_que": "Search Console: «seo levante» 25 impresiones, 0 clics. Guía existente: mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno (25 impr., pos. 60).",
-   "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
-   ],
-   "titulo_sugerido": "SEO local en Valencia para un negocio pequeño: guía 2026",
-   "descripcion_sugerida": "Pasos concretos de ficha, web y reseñas para aparecer en tu zona.",
-   "enlaces_internos": [
-    "/google-business"
-   ],
-   "accion": "mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno",
-   "department": "seo-romu"
-  },
-  {
-   "web": "levantehub",
-   "fecha_objetivo": "2026-12-16",
-   "fecha": "2026-12-16",
-   "tipo": "mejora",
-   "tema": "Mejorar la guía de aparecer en ChatGPT y respuestas de IA",
-   "keyword_principal": "cómo controlar si apareces en chatgpt",
-   "volumen": "sin dato de Keyword Planner; 12 impr. pos. 86,6",
-   "intencion": "informativa",
-   "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-   "por_que": "Existe https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias (19 impr., pos. 72). Añadir cómo medirlo con Bing Webmaster (guía del 3-dic).",
-   "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
-   ],
-   "titulo_sugerido": "Aparecer en ChatGPT y Gemini: qué puede hacer un negocio local",
-   "descripcion_sugerida": "Qué controlas y qué no, y cómo medirlo gratis.",
-   "enlaces_internos": [
-    "/guias/bing-webmaster-ia"
-   ],
-   "accion": "mejorar https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias",
-   "department": "seo-romu"
-  },
-  {
-   "web": "fachadaslevante",
-   "fecha_objetivo": "2026-12-07",
-   "fecha": "2026-12-07",
-   "tipo": "mejora",
-   "tema": "Mejorar la página de trabajos verticales en Valencia (primera página de Google)",
-   "keyword_principal": "trabajos verticales valencia",
-   "volumen": "sin dato de Keyword Planner; 345 impr./28 d (pos. 14,1) + 98 «en valencia» + 111 «trabajos verticales» (pos. 2,9)",
-   "intencion": "comparación/compra",
-   "competencia": "Habitissimo y Cronoshare listan empresas de trabajos verticales en Valencia (directorios, no webs de empresa). Nuestra página tiene título «Trabajos verticales en Valencia | Precio sin andamio», 1.068 palabras, sin FAQ ni datos estructurados FAQ. Ya existe además /trabajos-verticales-o-andamios-valencia/ (comparación): enlazarla.",
-   "por_que": "Search Console (28 d): «trabajos verticales valencia» 350 impr., pos. 15,1, 2 clics; la portada recibe 158+105 impr. de esa búsqueda (pos. 1-2 en la versión http y con utm = ficha de Google) pero /servicios-de-trabajos-verticales-en-valencia/ está en pos. 41,6 con 1.075 impr. y 1 clic: Google no sabe cuál de las dos es la principal. Mejorar la página de servicio con la búsqueda exacta en H1 y primer párrafo, añadir FAQ y enlazarla desde la portada con ese texto.",
-   "fuentes": [
-    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
-   ],
-   "titulo_sugerido": "Trabajos verticales en Valencia: fachadas sin andamio",
-   "descripcion_sugerida": "Rehabilitación y pintura de fachadas con trabajos verticales, sin andamio. Pide presupuesto.",
-   "enlaces_internos": [
-    "/trabajos-verticales-o-andamios-valencia/",
-    "/presupuesto-fachadas-valencia/",
-    "/trabajos-realizados/"
-   ],
-   "accion": "mejorar https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/",
-   "department": "seo-romu"
-  },
-  {
-   "web": "fachadaslevante",
-   "fecha_objetivo": "2026-12-14",
-   "fecha": "2026-12-14",
-   "tipo": "mejora",
-   "tema": "Mejorar la página de rehabilitación de fachadas en Valencia para comunidades: pasos, IEEV/ITE y ayudas",
-   "keyword_principal": "rehabilitación de fachadas valencia",
-   "volumen": "sin dato de Keyword Planner; 203+189+134+74+72 impr. en variantes, pos. 40-50, 0 clics",
-   "intencion": "compra/informativa",
-   "competencia": "Ya EXISTE la página (título «Rehabilitación de fachadas en Valencia | Precio online», 1.329 palabras) pero está en pos. 56,9 con 1.069 impr. y 0 clics. Cronoshare y Habitissimo tienen guías de precios (pintar fachada/comunidad); falta en ellas lo local de Valencia.",
-   "por_que": "Search Console (28 d): 1.069 impr. en pos. 56,9 en esa página; consultas relacionadas «rehabilitación edificios valencia» 22 impr. (pos. 33,8, 2 clics), «rehabilitación de fachadas» 32 (pos. 9,8), «restauración fachadas valencia» 76 (pos. 55). Mejora: añadir bloque de IEEV/ITE y de ayudas con enlace a la convocatoria vigente de la Generalitat (leerla antes; no citar importes sin verlos) y un caso real de comunidad.",
-   "fuentes": [
-    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
-    "Titulares Valencia Plaza «Solo el 3,6 % de los inmuebles de más de 50 años de la Comunitat ha pasado la ITV de los edificios» y valencianews «Sanciones de hasta 6.000 € a las comunidades sin informe de evaluación»: leer y confirmar fechas antes de citar"
-   ],
-   "titulo_sugerido": "Rehabilitación de fachadas en Valencia: guía para comunidades de propietarios",
-   "descripcion_sugerida": "Pasos, plazos, ITE y ayudas, y cómo pedir presupuesto sin andamio.",
-   "enlaces_internos": [
-    "/administradores-de-fincas-valencia/",
-    "/arquitectos-rehabilitacion-valencia/",
-    "/rehabilitacion-patios-de-luces-valencia/",
-    "/presupuesto-fachadas-valencia/"
-   ],
-   "accion": "mejorar https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
-   "department": "seo-romu"
-  },
-  {
-   "web": "aluacatering",
-   "fecha_objetivo": "2026-12-17",
-   "fecha": "2026-12-17",
-   "tipo": "mejora",
-   "tema": "Mejorar la página de coffee break y añadir desayunos de empresa",
-   "keyword_principal": "desayunos de empresa valencia",
-   "volumen": "sin dato de Keyword Planner; 60+30 impr. «desayunos (de) empresa(s)», pos. 39-48; «catering coffee break» 52 impr. pos. 70,6",
-   "intencion": "compra",
-   "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-   "por_que": "Search Console: la página /coffee-break-valencia/ tiene 220 impresiones en pos. 52,8 y 2 clics. Mejorar https://aluacatering.es/coffee-break-valencia/ con desayunos de empresa y menú diario para oficinas («comida para oficinas valencia» 46 impr.). Sin precios inventados: pedir al dueño.",
-   "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
-   ],
-   "titulo_sugerido": "Desayunos de empresa y coffee break en Valencia",
-   "descripcion_sugerida": "Catering de desayunos y coffee break para oficinas en Valencia. Pide presupuesto por WhatsApp con fecha y comensales.",
-   "enlaces_internos": [
-    "/catering-para-empresas-en-valencia/"
-   ],
-   "accion": "mejorar https://aluacatering.es/coffee-break-valencia/",
-   "department": "seo-romu"
-  },
-  {
-   "web": "levantehub",
-   "fecha_objetivo": "2026-12-07",
-   "fecha": "2026-12-07",
-   "tipo": "guia",
-   "department": "servicios-web",
-   "slug": "verifactu-autonomos-fecha-real-2027",
-   "keyword_principal": "verifactu autónomos 2027",
-   "tema": "Verifactu y factura electrónica para autónomos: qué es, a quién afecta y fecha real de obligatoriedad (con enlace al generador de facturas)",
-   "busqueda": "verifactu autónomos",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); Trends: sin dato",
-   "intencion": "informativa (tema de actualidad, mucha competencia de software de facturación)",
-   "competencia": "Vistos solo en titulares (5-dic): Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León. Los titulares dan fechas distintas (1-jul-2027 y octubre 2027): Monika debe confirmar la fecha en BOE/AEAT antes de escribirla. Contenido interno no leído.",
-   "por_que": "No hay ninguna página nuestra sobre Verifactu (comprobado en guías y web: 0 resultados) y la competencia fuerte es software de facturas; hueco: explicación para autónomo pequeño con herramienta gratis. Search Console propio: sin impresiones aún (tema nuevo). Potencial medio, sin cifra.",
-   "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
-    "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
-   ],
-   "titulo_sugerido": "Verifactu para autónomos: qué es y desde cuándo es obligatorio",
-   "descripcion_sugerida": "Qué es Verifactu, a quién afecta y qué fecha manda de verdad. Con ejemplos y factura gratis.",
-   "enlaces_internos": [
-    "/herramientas/generador-facturas-albaranes-presupuestos",
-    "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
-   ],
-   "accion": "nueva guía",
-   "department_romu": "seo-romu"
-  },
-  {
-   "web": "levantehub",
-   "fecha_objetivo": "2026-12-18",
-   "fecha": "2026-12-18",
-   "tipo": "guia",
-   "department": "servicios-web",
-   "slug": "cuota-autonomos-2027-cuanto-pagar",
-   "keyword_principal": "cuota autónomos 2027",
-   "tema": "Cuota de autónomos en 2027: cuánto se paga según ingresos reales y cómo calcularla (enlaza a la calculadora de cuota)",
-   "busqueda": "cuota autónomos 2027",
-   "volumen": "sin dato de Keyword Planner; propio: «calculadora cuota autonomos» y variantes 1-3 impr. cada una, pos. 47-76 (Search Console)",
-   "intencion": "informativa/calculadora; pico previsto en enero (cambio de año)",
-   "competencia": "Vistos en titulares (5-dic): Quipu, Holded, Infoautonomos, Sage, Alegra, BOE. Contenido no leído; la tabla de 2027 debe salir de la Seguridad Social/BOE, no de memoria.",
-   "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero.",
-   "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
-    "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
-   ],
-   "titulo_sugerido": "Cuota de autónomos 2027: tramos y cuánto pagarás",
-   "descripcion_sugerida": "Tramos de cotización por ingresos reales y cómo calcular tu cuota. Calculadora gratis.",
-   "enlaces_internos": [
-    "/herramientas/calculadora-cuota-autonomos"
-   ],
-   "accion": "nueva guía",
-   "department_romu": "seo-romu"
-  },
-  {
-   "web": "levantehub",
-   "fecha_objetivo": "2026-12-09",
-   "fecha": "2026-12-09",
-   "tipo": "guia",
-   "department": "servicios-web",
-   "slug": "cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre",
-   "keyword_principal": "cierre de año autónomos",
-   "tema": "Cierre de año para autónomos: qué revisar antes del 31 de diciembre (facturas, gastos, trimestre y plazos de enero)",
-   "busqueda": "cierre de año autónomos",
-   "volumen": "sin dato",
-   "intencion": "informativa estacional",
-   "competencia": "no analizada (sin datos reales en esta ronda)",
-   "por_que": "Época del año: el 4.º trimestre se presenta del 1 al 30 de enero (ya reflejado en nuestras guías 303 y 130). Contenido estacional que enlaza a las 3 herramientas y guías de modelos. Sin cifra de búsqueda: hipótesis de temporada.",
-   "fuentes": [
-    "Calendario fiscal (dato propio de guías 303/130)"
-   ],
-   "titulo_sugerido": "Cierre de año de autónomo: lista de 8 cosas antes del 31 de diciembre",
-   "descripcion_sugerida": "Qué revisar antes de acabar el año: facturas, gastos y el trimestre de enero.",
-   "enlaces_internos": [
-    "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
-    "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
-    "/herramientas/calculadora-iva"
-   ],
-   "accion": "nueva guía",
-   "department_romu": "seo-romu",
-   "adelantada_desde": "2026-12-21",
-   "nota_romu": "5-dic: adelantada al miércoles 9 (hueco de LevanteHUB) para que Google la indexe antes del 31-dic; no repite las guías 303/130, las enlaza. 5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato»."
-  },
-  {
-   "web": "fachadaslevante",
-   "department": "seo-romu",
-   "intencion": "informativa/compra",
-   "volumen": "sin dato de Keyword Planner",
-   "fuentes": [
-    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
-   ],
-   "fecha_objetivo": "2026-12-21",
-   "fecha": "2026-12-21",
-   "tipo": "guia",
-   "accion": "nuevo",
-   "tema": "ITE / IEEV en Valencia: qué es, a quién obliga y cuándo pasarla (con checklist para comunidades)",
-   "keyword_principal": "ITE edificios valencia",
-   "competencia": "No hay página nuestra sobre ITE/IEEV (comprobado en el sitemap del 5-dic). Fuentes con titulares: Valencia Plaza, valencianews, Consell/Decreto 53/2018.",
-   "por_que": "Hueco temático: la página de rehabilitación necesita un enlace que responda la duda previa del administrador de fincas. Search Console no muestra aún impresiones propias de ITE/IEEV (sin dato). Hipótesis a medir; usar solo datos de la fuente oficial (DOGV/Generalitat).",
-   "titulo_sugerido": "ITE e IEEV en Valencia: qué es, quién debe pasarla y cuándo",
-   "descripcion_sugerida": "Guía para comunidades de propietarios de Valencia: qué es el informe de evaluación del edificio, plazos y qué obras suelen salir de él.",
-   "enlaces_internos": [
-    "/rehabilitacion-de-edificios-valencia/",
-    "/administradores-de-fincas-valencia/",
-    "/arquitectos-rehabilitacion-valencia/"
-   ]
-  },
-  {
-   "web": "fachadaslevante",
-   "department": "seo-romu",
-   "intencion": "informativa/compra",
-   "volumen": "sin dato de Keyword Planner",
-   "fuentes": [
-    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
-   ],
-   "fecha_objetivo": "2026-12-28",
-   "fecha": "2026-12-28",
-   "tipo": "mejora",
-   "accion": "mejorar https://fachadaslevante.es/ (sección) o nueva página de limpieza",
-   "tema": "Limpieza de fachadas en Valencia sin andamio: precio y cuándo conviene",
-   "keyword_principal": "limpieza de fachadas valencia",
-   "competencia": "No hay página propia: la búsqueda cae en la portada (pos. 60-68). Competencia por leer.",
-   "por_que": "Search Console (28 d): «limpieza de fachadas valencia» 81 impr. (pos. 67,5) + 20 (pos. 63,5) + «limpieza fachadas sin andamios valencia» 21 (pos. 60): unas 120 impr., 0 clics, todas en la portada.",
-   "titulo_sugerido": "Limpieza de fachadas en Valencia sin andamio: cuándo y cuánto cuesta",
-   "descripcion_sugerida": "Limpieza de fachadas de edificios y comunidades en Valencia con trabajos verticales. Precio orientativo y presupuesto en 1 minuto.",
-   "enlaces_internos": [
-    "/pintura-de-fachadas-valencia/",
-    "/presupuesto-fachadas-valencia/"
-   ]
-  },
-  {
-   "web": "fachadaslevante",
-   "department": "seo-romu",
-   "intencion": "informativa/compra",
-   "volumen": "sin dato de Keyword Planner",
-   "fuentes": [
-    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
-   ],
-   "fecha_objetivo": "2027-01-04",
-   "fecha": "2027-01-04",
-   "tipo": "mejora",
-   "accion": "mejorar https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/",
-   "tema": "Cambio de bajantes en Valencia sin obras: precio, cuándo y fibrocemento",
-   "keyword_principal": "cambio de bajantes valencia",
-   "competencia": "Habitissimo tiene un listado «revisar o reparar bajantes sin andamiaje». Nuestra página existe pero está en pos. 31.",
-   "por_que": "Search Console (28 d): «cambio de bajantes valencia» 67 impr. (pos. 38), «bajantes fibrocemento a pvc» 11 (pos. 30), «bajantes comunidades campanar» 7 (pos. 35), «torrefiel» 8 (pos. 23); la página suma 215 impr., 1 clic.",
-   "titulo_sugerido": "Cambio de bajantes en Valencia sin obras ni andamio",
-   "descripcion_sugerida": "Sustitución de bajantes de fibrocemento a PVC en comunidades de Valencia, sin picar fachadas. Pide presupuesto.",
-   "enlaces_internos": [
-    "/servicios-de-trabajos-verticales-en-valencia/",
-    "/presupuesto-fachadas-valencia/"
-   ]
-  },
-  {
-   "web": "unicovalencia",
-   "fecha_objetivo": "2026-12-08",
-   "fecha": "2026-12-08",
-   "tipo": "mejora",
-   "tema": "Mejorar la página que ya existe de Navidad y Nochevieja en ÚNICO e ICONIC (no crear otra): reforzar «nochevieja pub valencia» y «fin de año valencia», preguntas frecuentes y botón de reserva",
-   "keyword_principal": "nochevieja valencia pub",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); hoy 0 impresiones propias en Search Console",
-   "intencion": "reserva",
-   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-   "por_que": "Pico: 31-dic (a 26 días). La web aún no sale por búsquedas de Nochevieja (0 impresiones en 28 días), así que hay que llegar antes de que se busque. Pendiente de confirmar con el dueño qué ofrece esa noche.",
-   "fuentes": [
-    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-   ],
-   "titulo_sugerido": "Nochevieja en Valencia: reserva tu mesa en ÚNICO",
-   "descripcion_sugerida": "Nochevieja en ÚNICO, Extramurs (Valencia): reserva tu grupo por WhatsApp.",
-   "enlaces_internos": [
-    "/reservas-para-grupos-valencia/",
-    "/carta-nueva/"
-   ],
-   "accion": "mejorar https://unicovalencia.com/navidad-y-nochevieja-en-valencia/",
-   "department": "seo-romu",
-   "nota_lumen": "5-dic (Lumen): ya existe https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ (publicada el 29-nov, título «Navidad y Nochevieja en un pub de Valencia | ÚNICO e ICONIC»). Se mejora esa página; nunca dos páginas para la misma búsqueda. Solo datos que ya publica ÚNICO."
-  },
-  {
-   "web": "unicovalencia",
-   "fecha_objetivo": "2026-12-15",
-   "fecha": "2026-12-15",
-   "tipo": "mejorar https://unicovalencia.com/reservas-para-grupos-valencia/",
-   "tema": "Mejorar la página de reservas para grupos y cumpleaños: ya existe, no crear otra. Añadir la búsqueda «bares para festejar cumpleaños valencia» en título y primer párrafo, pasos para reservar por WhatsApp (terraza hasta las 19:15, interior hasta las 23:15) y preguntas frecuentes.",
-   "keyword_principal": "bares para festejar cumpleaños valencia",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 38 impr. pos. 33; «bares en valencia para celebrar cumpleaños» 14 impr. pos. 9",
-   "intencion": "reserva",
-   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-   "por_que": "Search Console: la página de grupos tiene 356 impresiones, 2 clics, posición 14,1 (CTR 0,6 %). Las búsquedas de cumpleaños aparecen pero casi sin clics: el título no responde a lo que se busca.",
-   "fuentes": [
-    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-   ],
-   "titulo_sugerido": "Cumpleaños y grupos en un pub de Valencia: reserva en ÚNICO",
-   "descripcion_sugerida": "Celebra tu cumpleaños en ÚNICO, Extramurs: terraza, futbolín y dardos. Reserva por WhatsApp.",
-   "enlaces_internos": [
-    "/pub-en-valencia-centro/",
-    "/carta-nueva/"
-   ],
-   "accion": "mejorar",
-   "department": "seo-romu"
-  },
-  {
-   "web": "unicovalencia",
-   "fecha_objetivo": "2026-12-22",
-   "fecha": "2026-12-22",
-   "tipo": "mejorar https://unicovalencia.com/tardeo-en-valencia/",
-   "tema": "Mejorar la página de tardeo: añadir «tardeos en valencia», horarios reales del tardeo y qué ofrece ÚNICO por la tarde (solo lo confirmado).",
-   "keyword_principal": "tardeos en valencia",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 39 impr. pos. 9,5; otras: «bar de copas en valencia» 8 impr. en esta página pos. 62",
-   "intencion": "informativa y reserva",
-   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-   "por_que": "Search Console: la página tiene 660 impresiones, 7 clics, posición 21,7; la búsqueda exacta ya está en posición 9,5 pero con 1 clic.",
-   "fuentes": [
-    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-   ],
-   "titulo_sugerido": "Tardeo en Valencia: planes de tarde en ÚNICO, Extramurs",
-   "descripcion_sugerida": "Tardeo en Valencia con terraza, cócteles y futbolín en ÚNICO. Horarios y cómo reservar.",
-   "enlaces_internos": [
-    "/reservas-para-grupos-valencia/",
-    "/cocteles/"
-   ],
-   "accion": "mejorar",
-   "department": "seo-romu"
-  },
-  {
-   "web": "unicovalencia",
-   "fecha_objetivo": "2026-12-29",
-   "fecha": "2026-12-29",
-   "tipo": "mejorar https://unicovalencia.com/cocteles/",
-   "tema": "Mejorar la página de cócteles: es la 5ª con más impresiones pero casi sin clics. Título y primer párrafo con «bar de cócteles Valencia» / «coctelería Valencia», carta clara y enlace a reservar.",
-   "keyword_principal": "bar de cócteles valencia",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 36 impr. pos. 47 («bar de cócteles valencia»), 18 impr. pos. 52 («coctelería»)",
-   "intencion": "comparación y reserva",
-   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-   "por_que": "Search Console: 906 impresiones, 3 clics, posición 30. Hay demanda; la página está lejos del top 10.",
-   "fuentes": [
-    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-   ],
-   "titulo_sugerido": "Bar de cócteles en Valencia: carta y precios | ÚNICO",
-   "descripcion_sugerida": "Cócteles de autor y clásicos en ÚNICO, Extramurs. Mira la carta y reserva tu mesa.",
-   "enlaces_internos": [
-    "/carta-nueva/",
-    "/reservas-para-grupos-valencia/"
-   ],
-   "accion": "mejorar",
-   "department": "seo-romu"
-  },
-  {
-   "web": "unicovalencia",
-   "fecha_objetivo": "2027-01-05",
-   "fecha": "2027-01-05",
-   "tipo": "mejorar https://unicovalencia.com/salir-en-valencia-unico-juan-llorens/",
-   "tema": "Mejorar la página del pub con futbolín y dardos: añadir «bar con dardos cerca de mí» y «bar con futbolín» con una sección clara de juegos.",
-   "keyword_principal": "bar con dardos cerca de mi",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: «bar con dardos cerca de mi» 33 impr. pos. 25, «bares con dardos cerca de mi» 32 pos. 22, «bar con futbolín cerca de mi» 10 pos. 7",
-   "intencion": "búsqueda local",
-   "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-   "por_que": "Search Console: la página existe (790 impresiones, 9 clics, pos. 9,3). Búsquedas «cerca de mí» con 0 clics.",
-   "fuentes": [
-    "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-   ],
-   "titulo_sugerido": "Bar con dardos y futbolín en Valencia | ÚNICO Extramurs",
-   "descripcion_sugerida": "Dardos, futbolín, terraza y cócteles en ÚNICO, Calle Joan Llorenç 55 (Valencia).",
-   "enlaces_internos": [
-    "/reservas-para-grupos-valencia/",
-    "/tardeo-en-valencia/"
-   ],
-   "accion": "mejorar",
-   "department": "seo-romu"
-  },
-  {
-   "web": "aluacatering",
-   "department": "seo-romu",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
-   "fuentes": [
-    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
-   ],
-   "fecha_objetivo": "2026-12-24",
-   "fecha": "2026-12-24",
-   "tipo": "mejora",
-   "accion": "mejorar https://aluacatering.es/catering-para-empresas-en-valencia/",
-   "tema": "Mejorar catering para empresas: comida para oficinas y menús para eventos (enero)",
-   "keyword_principal": "catering para empresas valencia",
-   "intencion": "compra",
-   "competencia": "No analizada a fondo: la web pública no se pudo leer hoy (permiso denegado).",
-   "por_que": "La página tiene 281 impr. en pos. 42 y 1 clic. Consultas de esa página: «desayunos de empresa valencia» 41 impr. (pos. 20), «menu catering para eventos» 30 (pos. 64), «comida para oficinas valencia» 23 (pos. 65), «desayunos empresariales en valencia» 18 (pos. 24). Ya hay otra página de comida casera para oficinas que compite: aclarar cuál es cuál con enlaces. Sin precios inventados: pedir al dueño.",
-   "titulo_sugerido": "Catering para empresas en Valencia: desayunos, comidas y eventos",
-   "descripcion_sugerida": "Catering para empresas en Valencia: desayunos, comidas de oficina y eventos. Pide presupuesto por WhatsApp con fecha y comensales.",
-   "enlaces_internos": [
-    "/coffee-break-valencia/",
-    "/comida-casera-para-llevar-en-valencia/",
-    "/menu-navidad-a-domicilio-valencia/"
-   ]
-  },
-  {
-   "web": "aluacatering",
-   "department": "seo-romu",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
-   "fuentes": [
-    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
-   ],
-   "fecha_objetivo": "2026-12-31",
-   "fecha": "2026-12-31",
-   "tipo": "mejora",
-   "accion": "mejorar https://aluacatering.es/catering-para-bautizos-en-valencia/",
-   "tema": "Mejorar la página de bautizos: precio del menú y cómo pedir",
-   "keyword_principal": "precio menú bautizo valencia",
-   "intencion": "compra",
-   "competencia": "No analizada a fondo (web pública sin leer hoy).",
-   "por_que": "La página tiene 144 impr. en pos. 50 y 0 clics. «precio menu bautizo valencia» 46+8 impr. (pos. 47-56), «celebrar bautizo valencia» 39 (pos. 55), «bautizos valencia» 21 (pos. 50). Intención clara de precio: mostrar «desde» solo si el dueño lo confirma.",
-   "titulo_sugerido": "Catering para bautizos en Valencia: menús y presupuesto",
-   "descripcion_sugerida": "Menús para bautizos en Valencia a domicilio o en tu local. Pide presupuesto por WhatsApp con fecha e invitados.",
-   "enlaces_internos": [
-    "/catering-canapes-valencia/",
-    "/catering-cumpleanos-valencia/",
-    "/contacto/"
-   ]
-  },
-  {
-   "web": "aluacatering",
-   "department": "seo-romu",
-   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
-   "fuentes": [
-    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
-   ],
-   "fecha_objetivo": "2027-01-07",
-   "fecha": "2027-01-07",
-   "tipo": "guia",
-   "accion": "nuevo (comprobar antes en el sitemap que no exista página de comuniones)",
-   "tema": "Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
-   "keyword_principal": "catering comunión valencia",
-   "intencion": "compra",
-   "competencia": "Titulares de bodas.net y directorios (trustlocal, cronoshare) salen en la búsqueda de catering en Valencia; no leído su contenido a fondo.",
-   "por_que": "Temporada fuerte según la ficha del cliente (primavera). Search Console solo muestra 2 impr. de «catering comunion valencia» (pos. 57) y 0 clics: hueco. Pico de búsquedas esperado en primavera (sin dato de Trends); preparar con 3-4 meses de antelación.",
-   "titulo_sugerido": "Catering para comuniones en Valencia: menús y presupuesto",
-   "descripcion_sugerida": "Catering para comuniones en Valencia con camareros o entrega a domicilio. Pide presupuesto por WhatsApp con fecha e invitados.",
-   "enlaces_internos": [
-    "/catering-canapes-valencia/",
-    "/catering-para-bautizos-en-valencia/",
-    "/contacto/"
-   ]
-  },
-  {
-   "web": "erevanprint",
-   "idiomas": [
-    "hy",
-    "ru",
-    "en"
-   ],
-   "department": "erevanprint",
-   "area": "SEO local Ereván",
-   "fuentes": [
-    "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)"
-   ],
-   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
-   "volumen": "sin dato",
-   "tipo": "pagina-servicio",
-   "fecha_objetivo": "2026-12-30",
-   "accion": "nueva (hipótesis; antes comprobar que no hay página)",
-   "slug": "print-documents-yerevan",
-   "keyword_principal": "распечатать документы ереван / print documents yerevan",
-   "tema": "Impresión de documentos, copias y encuadernación en Ereván: formatos, plazos y precio orientativo",
-   "intencion": "compra",
-   "competencia": "spyur.am y otras imprentas; sin análisis detallado (sin dato)",
-   "por_que": "«распечатать документы ереван» 12 impresiones, 1 clic, pos. 9,2 en 28 días; además aparecen consultas en inglés de encuadernación/folletos con 1-6 impresiones y pos. 27-93, sin página propia.",
-   "titulo_sugerido": "Impresión de documentos en Ereván: rápido y desde hoy | Erevan Print",
-   "descripcion_sugerida": "A4/A3 color y B/N, encuadernación y folletos. Envía el archivo por WhatsApp (traducir a hy/ru/en).",
-   "enlaces_internos": [
-    "/",
-    "/sticker-label-printing-yerevan/"
-   ],
-   "fecha": "2026-12-30"
-  },
-  {
-   "web": "erevanprint",
-   "idiomas": [
-    "hy",
-    "ru",
-    "en"
-   ],
-   "department": "erevanprint",
-   "area": "SEO local Ereván",
-   "fuentes": [
-    "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)"
-   ],
-   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
-   "volumen": "sin dato",
-   "tipo": "mejora",
-   "fecha_objetivo": "2027-01-13",
-   "accion": "mejorar https://erevanprint.com/en/sticker-label-printing-yerevan/",
-   "tema": "Subir la página inglesa de pegatinas: pos. 18,2 frente a pos. 5-6 en hy y ru",
-   "intencion": "compra",
-   "competencia": "sin dato",
-   "por_que": "EN: 160 impr., 10 clics, pos. 18,2; hy: 145 impr., 14 clics, pos. 6,4; ru: 130 impr., 13 clics, pos. 5,1 (28 días). 'sticker printing near me' 3 impr., 2 clics.",
-   "titulo_sugerido": "Custom Sticker & Label Printing in Yerevan | Erevan Print",
-   "descripcion_sugerida": "Vinyl stickers and labels, fast turnaround, order via WhatsApp.",
-   "enlaces_internos": [
-    "/en/",
-    "/en/new-year-printing-yerevan/"
-   ],
-   "fecha": "2027-01-13"
+  "descripcion": "Cola de investigación DIARIA: cada día la tarea de las 6:00 publica la pieza de hoy y deja aquí, investigado con datos reales, el tema de mañana. Tiene prioridad sobre temas-prioritarios.json (que reescribe el domingo la tarea semanal). Interés de Google Trends = relativo (0-100), no volumen absoluto.",
+  "temas": [
+    {
+      "fecha_objetivo": "2026-11-23",
+      "tipo": "tutorial",
+      "department": "google-business",
+      "slug": "pedir-resenas-google-enlace-qr-oficial-sin-incentivos",
+      "keyword_principal": "reseñas google",
+      "tema": "Cómo pedir reseñas en Google con el enlace y el QR oficial de tu ficha, sin incentivos prohibidos: paso a paso en móvil y ordenador, plantillas de mensaje (WhatsApp, mostrador) y ejemplos de negocios de Valencia",
+      "por_que": "Google Trends ES (12 meses, relativo): «reseñas google» = 100 frente a 21-35 de «google my business» y 10-23 de «seo local». Relacionadas: reseñas google maps (31), cómo poner reseñas en google (2), tarjeta nfc reseñas google (1-2). Competencia (Metricool 2021, Arsys 2024, EmbedSocial 2025): sin enlace/QR oficial, sin rutas de menú verificadas; Arsys aconseja descuentos por reseña, lo que Google prohíbe.",
+      "huecos_a_cubrir": [
+        "rutas de menú verificadas y fechadas, móvil y ordenador",
+        "enlace y QR oficial (support.google.com/business/answer/16816815)",
+        "bloque «qué NO hacer»: incentivos y reseñas condicionadas (support.google.com/business/answer/3474122)",
+        "errores típicos y qué hacer si la reseña no aparece (answer/10313341)",
+        "plantillas de mensaje y ejemplos locales",
+        "FAQ real de 6 dudas"
+      ],
+      "fuentes": [
+        "https://support.google.com/business/answer/3474122?hl=es",
+        "https://support.google.com/business/answer/16816815",
+        "https://support.google.com/business/answer/10313341"
+      ],
+      "investigacion": "investigacion/keywords/2026-11-22.md",
+      "hecho": "2026-11-23",
+      "fecha": "2026-11-23"
+    },
+    {
+      "fecha_objetivo": "2026-11-24",
+      "tipo": "novedad",
+      "department": "radar",
+      "slug": "google-maps-boton-mensaje-junto-a-llamar",
+      "area": "SEO",
+      "keyword_principal": "google maps botón mensaje negocio",
+      "tema": "Google Maps muestra un botón «Mensaje» junto a «Llamar» en las fichas de negocio (WhatsApp o SMS) en Android e iOS, según el boletín de pequeños negocios de noviembre de 2026; qué puede hacer un negocio local de Valencia para estar preparado",
+      "por_que": "Search Engine Roundtable (6-nov-2026) y Relevant Audience (7-nov-2026) citan el boletín mensual de Google para pequeños negocios publicado en el foro oficial de Google Business Profile (support.google.com/business/thread/476642299). Barra de acciones: botón Mensaje junto a Llamar en Android e iOS; destinos WhatsApp y SMS. Ninguna fuente dice si ya está disponible en España y Relevant Audience indica que Google no dio lista de países. Verificado hoy 23-nov (lectura de ambos artículos); el boletín original no se pudo abrir (WebFetch bloqueado para support.google.com).",
+      "huecos_a_cubrir": [
+        "distinguir lo que dice Google (boletín) de lo que es consejo nuestro",
+        "avisar con claridad de que no consta disponibilidad en España y no prometer que el botón vaya a aparecer",
+        "qué revisar en la ficha: canal de mensajería vinculado, teléfono, horario y tiempos de respuesta",
+        "ejemplo local: peluquería, clínica, taller de Valencia",
+        "ayuda oficial del chat: support.google.com/business/answer/15013580 (leerla antes de publicar si está accesible)"
+      ],
+      "fuentes": [
+        "https://support.google.com/business/thread/476642299?hl=en",
+        "https://www.seroundtable.com/google-maps-messaging-android-ios-42472.html",
+        "https://www.relevantaudience.com/seo/google-maps-message-button-business-profile-bulletin-november-2026/",
+        "https://support.google.com/business/answer/15013580?hl=en"
+      ],
+      "investigacion": "investigacion/keywords/2026-11-23.md",
+      "condicion": "Novedad solo si el redactor puede confirmar la fuente en 2 medios; si el 24-nov no se puede verificar, cambiar a guía de reserva (google-my-business-o-google-business-profile-que-es-y-como-entrar).",
+      "hecho": "2026-11-24",
+      "slug_publicado": "boton-mensaje-google-maps",
+      "fecha": "2026-11-24"
+    },
+    {
+      "fecha_objetivo": "2026-11-25",
+      "tipo": "guia",
+      "department": "academia",
+      "slug": "google-ads-negocio-local",
+      "area": "SEM",
+      "keyword_principal": "google ads negocio local",
+      "tema": "Primera campaña de Google Ads para un negocio local de Valencia: qué es SEM, cómo funciona la subasta, presupuesto prudente, palabras clave negativas y los errores que más dinero cuestan (lección SEM nº1 del temario gratuito)",
+      "por_que": "REVISADO 24-nov (con datos). Search Console (sc-domain:levantehub.es, 28 días, Windsor): 66 filas, 0 clics, posiciones medias 12-99; las impresiones se concentran en ficha de Google (verificar, reseñas negativas, alta en Maps Valencia, horarios) y 'mi web no aparece en google'; no hay ninguna consulta SEM. Google Trends ES (relativo 0-100, 90 días, 'google ads'/'seo local'/'reseñas google'): 'google ads' pico 100 en sep-2026 y ~22 en oct-nov; 'reseñas google' ~16-22; 'seo local' 6-14. Las consultas relacionadas en ascenso de 'google ads' son ruido (cupones, apuestas, VPN), así que el término es ambiguo y no mide demanda de negocios locales. Competencia en español ya cubre el tema: Negociario, Marketegic, Publiup, venderporinternet.org, StubGroup, Karma Studio, Roger Montero, Atalaya SEO (titulares de SERP; no leídas en detalle). El hueco NO es el tema general sino un ángulo concreto. Conclusión honesta: se mantiene como pieza SEM de temario, pero con prioridad media; la demanda real de la web hoy es ficha de Google.",
+      "huecos_a_cubrir": [
+        "ÁNGULO propio obligatorio (el tema general ya está cubierto por 8+ webs): p. ej. «cuándo NO pagar anuncios y mejorar antes la ficha de Google» con checklist de decisión, o errores de la primera campaña verificados en ayuda oficial",
+        "explicar SEM vs SEO en una frase",
+        "ejemplos locales (cerrajero, clínica dental, taller) y presupuesto prudente sin prometer resultados",
+        "palabras clave negativas y concordancia",
+        "ubicación y radio (Valencia)",
+        "errores típicos: Performance Max sin control, no medir llamadas",
+        "rutas de menú SOLO si se verifican en ayuda oficial; si no, no escribirlas",
+        "FAQ de 4-6 dudas; cierre con siguiente lección SEM"
+      ],
+      "fuentes": [
+        "https://business.google.com/es/resources/articles/how-to-setup-google-ads-a-checklist/",
+        "https://business.google.com/es/google-ads/how-ads-work/",
+        "https://support.google.com/google-ads/supporthub?hl=es-419"
+      ],
+      "investigacion": "investigacion/keywords/2026-11-24.md",
+      "condicion": "Antes de redactar: leer 3 competidores (Negociario, Publiup, Marketegic) y confirmar el ángulo. Alternativa con demanda real en Search Console: tutorial ficha de Google (verificar/alta en Maps Valencia, 6-8 impresiones/mes en pos. 70-80) con ángulo nuevo.",
+      "hecho": "2026-11-25",
+      "fecha": "2026-11-25"
+    },
+    {
+      "fecha_objetivo": "2026-11-26",
+      "tipo": "tutorial",
+      "department": "google-business",
+      "slug": "apelar-ficha-google-suspendida-formulario-paso-a-paso",
+      "area": "SEO",
+      "keyword_principal": "ficha de google suspendida apelar",
+      "tema": "Cómo apelar una ficha de Google Business Profile suspendida, paso a paso: qué pruebas preparar, cómo usar el formulario de apelación y qué esperar después, con ejemplos de negocios de Valencia",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 25-nov; datos hasta 23-nov): 78 filas, 0 clics en filas de consulta (1 clic diario el 18-nov sin consulta visible), ~257 impresiones en 7 días de datos. La familia «ficha suspendida» suma 7 impresiones en 3 consultas (2+4+1); «recuperar una ficha suspendida» está en posición 12, la mejor de toda la web (el resto 50-95). Noticia: Search Engine Roundtable (24-nov-2026) dice que el formulario de apelación pasa a ser único con ID de caso; fuente = post de LinkedIn de un tercero, no de Google. Hay además un artículo previo de SER sobre subida de pruebas en las apelaciones (seroundtable.com/google-business-profile-appeal-evidence-uploads-41641.html, solo titular). Competencia (solo titulares de SERP): ayuda oficial de Google (answer/4569145 y 13597551), Search Engine Land, BrightLocal, Merchynt, Sterling Sky y Search Atlas en inglés; en español EmbedSocial («suspendido: solución en 6 pasos») y Ranktracker, genéricos y sin ejemplos locales. Trends: sin dato hoy (herramienta no disponible); último relativo conocido en keywords/2026-11-24.md. Complementa la guía del 18-nov (causas y pruebas) con el paso a paso.",
+      "huecos_a_cubrir": [
+        "paso a paso del formulario SOLO con rutas confirmadas en la ayuda oficial; si algún paso no se puede confirmar, no escribirlo",
+        "checklist de pruebas por tipo de negocio (local con rótulo, servicio a domicilio, sin local) con ejemplos de Valencia",
+        "cuándo apelar y cuándo corregir primero (nombre, categoría, dirección, duplicadas)",
+        "qué esperar: ID de caso, plazos sin prometer cifras que Google no dé, qué hacer si rechazan",
+        "nota prudente: el formulario único lo cuenta Search Engine Roundtable con fuente de tercero; indicar fecha y que Google no lo ha confirmado en la ayuda leída",
+        "errores típicos: apelar varias veces, crear ficha nueva, pagar a intermediarios",
+        "vídeo gancho: «Tu ficha desapareció: haz esto antes de apelar»",
+        "FAQ de 5-6 dudas reales"
+      ],
+      "fuentes": [
+        "https://support.google.com/business/answer/4569145?hl=es",
+        "https://support.google.com/business/answer/13597551",
+        "https://support.google.com/business/?p=manage_appeals",
+        "https://www.seroundtable.com/google-business-profiles-appeals-form-simplified-42593.html",
+        "https://searchengineland.com/google-business-profile-suspension-reappeal-440524",
+        "https://support.google.com/business/contact/local_appeals",
+        "https://www.seroundtable.com/google-business-profile-appeal-evidence-uploads-41641.html"
+      ],
+      "enlaces_previstos": [
+        "guias/ficha-google-suspendida-que-hacer (guía madre; añadir enlace de vuelta al tutorial)",
+        "guias/crear-y-verificar-ficha-google-business",
+        "guias/responder-resenas-negativas-google-y-denunciar-falsas"
+      ],
+      "investigacion": "investigacion/demanda/2026-11-25.md",
+      "condicion": "WebFetch suele bloquear support.google.com: si no se puede leer la ayuda oficial, escribir solo el proceso general sin rutas de menú ni capturas de botones y decirlo. No afirmar el formulario único como hecho de Google.",
+      "informe": "investigacion/demanda/2026-11-25.md",
+      "hecho": "2026-11-26",
+      "slug_publicado": "apelar-ficha-suspendida",
+      "fecha": "2026-11-26"
+    },
+    {
+      "fecha_objetivo": "2026-11-27",
+      "tipo": "tutorial",
+      "department": "google-business",
+      "slug": "verificar-ficha-google",
+      "area": "SEO",
+      "keyword_principal": "cómo verificar google my business",
+      "tema": "Verificar tu ficha de Google: métodos disponibles y qué hacer cuando la verificación falla",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, consultado 26-nov, Windsor): 16 impresiones en 9 consultas de verificación en español (p. ej. «como verificar mi negocio en google» 4, «verificar negocio google» 3, «como verificar google my business» 2), 0 clics, posiciones 53-83; más 9 impresiones en 4 consultas en inglés en /en/guides/how-to-verify-your-business-on-google. Serie diaria en alza (24-nov: 150 impresiones frente a 12 el 18-nov, base pequeña). Competencia (titulares SERP): Google, SER, Search Engine Land, Whitespark, Sterling Sky en inglés; en español solo Metricool genérico; sin pieza que diagnostique fallos con ejemplos de Valencia. Trends: sin dato hoy. Ya existe la guía crear-y-verificar-ficha-google-business: el ángulo nuevo es el diagnóstico de fallos.",
+      "huecos_a_cubrir": [
+        "rutas verificadas en ayuda oficial (si no se puede leer, escribir solo proceso general y decirlo, como en apelar-ficha-suspendida)",
+        "qué hacer si falla la verificación (vídeo, teléfono, correo)",
+        "sin prometer plazos que Google no dé",
+        "enlace a tutorial apelar-ficha-suspendida y a la guía madre",
+        "vídeo gancho"
+      ],
+      "fuentes": [
+        "https://support.google.com/business/answer/7107242",
+        "https://support.google.com/business/answer/14271705"
+      ],
+      "investigacion": "investigacion/demanda/2026-11-26.md",
+      "enlaces_previstos": [
+        "guias/crear-y-verificar-ficha-google-business",
+        "guias/apelar-ficha-suspendida",
+        "guias/ficha-google-suspendida-que-hacer"
+      ],
+      "informe": "investigacion/demanda/2026-11-26.md",
+      "hecho": "2026-11-27",
+      "fecha": "2026-11-27"
+    },
+    {
+      "fecha_objetivo": "2026-11-28",
+      "tipo": "guia",
+      "department": "google-business",
+      "slug": "plantillas-resenas-negativas",
+      "keyword_principal": "responder reseñas negativas google",
+      "tema": "Plantillas para responder reseñas negativas en Google según el sector (peluquería, clínica, taller, restaurante) con ejemplos de Valencia; complementa la guía de responder y denunciar reseñas falsas",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 27-nov; datos hasta 25-nov): familia «responder reseñas negativas» = 47 impresiones en 14 consultas (p. ej. «como responder a las reseñas negativas de google» 12, «reseñas negativas en google my business» 10, «responder reseñas negativas google» 5), 0 clics, posiciones 46-95; es la familia con más impresiones propias sin pieza de plantillas (alta en Maps 67 ya tiene guía y curso). Serie diaria al alza: 25-nov 241 impresiones frente a 12 el 18-nov (base pequeña). Competencia (solo titulares de SERP 27-nov): Trengo, Smash Balloon, Tagembed, EmbedSocial, thestacc, Growave, Mailchimp, Ionos, HubSpot, Pipedrive, Publer, Cyberclick, emprendedores.es; sectoriales solo Treatwell y Zenoti (peluquería/salones); ninguna con clínica, taller o restaurante ni ejemplos de Valencia (por confirmar al leerlas). Trends: sin dato hoy.",
+      "huecos_a_cubrir": [
+        "plantillas por sector (peluquería, clínica, taller, restaurante) y por tipo de queja, con ejemplos de Valencia",
+        "qué NO decir y errores típicos",
+        "cuándo responder y cuándo denunciar según la política de Google (answer/3474122)",
+        "antes de escribir: leer 3 competidores (Treatwell, EmbedSocial, Cyberclick) y confirmar el ángulo",
+        "FAQ de 5-6 dudas reales"
+      ],
+      "fuentes": [
+        "https://support.google.com/business/answer/3474122?hl=es",
+        "https://www.treatwell.es/partners/recursos/blog/como-responder-resenas-negativas-peluqueria-salon/",
+        "https://embedsocial.com/es/blog/plantillas-respuesta-resenas-negativas/",
+        "https://www.cyberclick.es/numerical-blog/como-responder-a-las-resenas-de-google-de-la-mejor-forma"
+      ],
+      "area": "SEO",
+      "enlaces_previstos": [
+        "guias/responder-resenas-negativas-google-y-denunciar-falsas",
+        "guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos"
+      ],
+      "informe": "investigacion/demanda/2026-11-27.md",
+      "sin_fecha_anterior": "2026-12-01",
+      "investigacion": "investigacion/demanda/2026-11-27.md",
+      "hecho": "2026-11-28",
+      "fecha": "2026-11-28"
+    },
+    {
+      "fecha_objetivo": "2026-11-29",
+      "tipo": "tutorial",
+      "department": "servicios-web",
+      "slug": "comprar-dominio-es",
+      "area": "SEO",
+      "keyword_principal": "comprar dominio .es",
+      "tema": "Cómo comprar un dominio .es paso a paso para tu negocio de Valencia: elegir nombre, comprobar disponibilidad, registrarlo a tu nombre, privacidad de datos, renovación y errores que cuestan caro",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 28-nov, 19:48 Madrid; confirmado en investigacion/demanda/2026-11-28.md. Es la única familia con demanda y sin pieza propia; serie diaria SC hasta 26-nov: 230 impresiones/día): la familia «comprar dominio .es» suma 11 impresiones en 6 consultas («comprar dominios es» 4, «comprar dominio .es» 2, «comprar dominio es» 2, «como comprar un dominio .es» 1, «comprar dominio.es» 1, «comprar dominios .es» 1), 0 clics, posiciones 57-83, y no hay pieza propia en guias/. Trends: consulta fallida hoy (Supermetrics pide una consulta por término), sin dato. Competencia (solo titulares SERP 28-nov, por confirmar al leerlas): Arsys, IONOS, Shopify, Kinsta, Hostinger, GoDaddy, EuroDNS, the.hosting; son tiendas de dominios, ninguna independiente ni con ejemplo local de Valencia.",
+      "huecos_a_cubrir": [
+        "guía independiente sin vender un registrador concreto",
+        "qué es el .es y quién puede registrarlo (verificar en dominios.es / Red.es)",
+        "registrar el dominio a nombre del negocio, no de la agencia ni del freelance",
+        "datos de contacto y privacidad, renovación y caducidad",
+        "errores típicos: dominio a nombre de otro, no renovar, comprar de más",
+        "ejemplo local: peluquería, clínica o taller de Valencia",
+        "FAQ 5-6 dudas reales; sin precios inventados"
+      ],
+      "fuentes": [
+        "https://www.dominios.es/",
+        "https://www.arsys.es/blog/como-comprar-un-dominio-web-paso-a-paso",
+        "https://www.hostinger.com/es/tutoriales/como-comprar-nombre-de-dominio/",
+        "https://administracion.gob.es/pag_Home/es/Tu-espacio-europeo/derechos-obligaciones/empresas/inicio-gestion-cierre/derechos/dominios-es"
+      ],
+      "enlaces_previstos": [
+        "guias/informe-rendimiento-search-console-consultas-y-paginas",
+        "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
+        "guias/search-console-herramienta-gratuita-para-tu-web",
+        "PENDIENTE: guias/que-debe-tener-la-web-de-un-negocio-local (no existe aún en guias/; no enlazar hasta que se publique)"
+      ],
+      "investigacion": "investigacion/demanda/2026-11-28.md",
+      "hecho": "2026-11-29",
+      "fecha": "2026-11-29"
+    },
+    {
+      "fecha_objetivo": "2026-11-30",
+      "tipo": "tutorial",
+      "department": "servicios-web",
+      "slug": "comprobar-si-google-indexa-tu-web-inspeccion-url",
+      "area": "SEO",
+      "keyword_principal": "mi web no aparece en google",
+      "tema": "Cómo comprobar si Google ha indexado tu web con la inspección de URL de Search Console y qué hacer si no aparece, paso a paso, con ejemplos de negocios de Valencia",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov; datos hasta 27-nov): la familia «mi web no aparece en google» suma 58 impresiones en 4 consultas («mi web no aparece en google» 34, «por qué tu web no aparece en google» 14, «por qué mi página web no aparece en google» 6, «mi web no sale en google» 4), posiciones 82-85, 0 clics. Es la mayor demanda propia sin tutorial práctico: la guía /academia/guias/por-que-mi-web-no-aparece-en-google (59 impr., pos. 83) da las causas, falta el paso a paso de comprobación. Sustituye a «seo-gratis» (~11 impr., SERP dominada por Semrush, Ahrefs, IEB y la guía oficial de Google), que se retrasa al 3-dic. Competencia (solo titulares SERP 29-nov): ayuda oficial de Google (answer/9012289), Semrush, Ahrefs, AIOSEO, GoDaddy, Crehana, Wix; ninguna con ejemplo local de Valencia (por confirmar al leerlas). Trends: sin dato.",
+      "huecos_a_cubrir": [
+        "paso a paso de la inspección de URL SOLO con rutas confirmadas en la ayuda oficial; si no se puede leer, escribir solo el proceso general y decirlo",
+        "cómo distinguir «no está indexada», «rastreada pero no indexada» y «bloqueada» sin prometer plazos",
+        "comprobación rápida sin herramientas (buscar tu dominio en Google) y con Search Console",
+        "qué hacer si no está: sitemap, solicitar indexación, contenido y enlaces internos; sin garantías",
+        "errores típicos: web nueva sin sitemap, bloqueo en robots o noindex, dominio duplicado con y sin www",
+        "ejemplo local: peluquería, clínica o taller de Valencia",
+        "vídeo gancho: «¿Tu web existe pero Google no la ve? Compruébalo en 1 minuto»",
+        "FAQ de 5-6 dudas reales"
+      ],
+      "fuentes": [
+        "https://support.google.com/webmasters/answer/9012289?hl=es",
+        "https://developers.google.com/search/help/crawling-index-faq?hl=es",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      ],
+      "enlaces_previstos": [
+        "academia/guias/por-que-mi-web-no-aparece-en-google (guía madre; añadir enlace de vuelta al tutorial)",
+        "guias/tutorial-sitemap-y-solicitar-indexacion-search-console",
+        "guias/search-console-herramienta-gratuita-para-tu-web",
+        "servicios-web/que-debe-tener-la-web-de-un-negocio-local (YA PUBLICADA, pos. 4,3: enlace activo, ya no pendiente)"
+      ],
+      "investigacion": "investigacion/demanda/2026-11-29.md",
+      "informe": "investigacion/demanda/2026-11-29.md",
+      "condicion": "Leer la ayuda oficial de inspección de URL si es accesible; si no, solo proceso general, sin rutas de menú. Si el redactor ve que solapa con el tutorial de sitemap, centrar el ángulo en diagnosticar (indexada o no), no en enviar el sitemap.",
+      "hecho": "2026-11-30",
+      "slug_publicado": "comprobar-indexacion-web",
+      "personaje": "tuerca",
+      "fecha": "2026-11-30"
+    },
+    {
+      "fecha_objetivo": "2026-12-01",
+      "tipo": "tutorial",
+      "department": "google-business",
+      "slug": "alta-negocio-google-maps-valencia-comprobar-si-ya-existe",
+      "area": "SEO local",
+      "keyword_principal": "alta en google maps valencia",
+      "tema": "Dar de alta tu negocio en Google Maps (Valencia): comprobar si ya existe, reclamar la ficha o crear una nueva, y verificarla; paso a paso en móvil y ordenador con errores típicos (duplicados, dirección, categoría)",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 d a 27-nov, recolector 30-nov): «alta en google maps valencia» 49 impr. (pos. 66,7) + «alta en google my business valencia» 35 impr. (pos. 59,7) = 84 impr., 0 clics; sin tutorial específico (hay guías generales, páginas con 72 y 36 impr.). SERP 30-nov: GoDaddy, Ionos, Tiendanube, Kommo, Malavida y ayuda oficial de Google, todo genérico y ninguno centrado en Valencia ni en buscar duplicados antes de crear. Trends: sin dato. Potencial medio (posición lejana).",
+      "huecos_a_cubrir": [
+        "paso previo: buscar si el negocio ya existe en Maps y reclamarlo en vez de crear un duplicado",
+        "rutas de menú verificadas en ayuda oficial (solo escribir las que se comprueben)",
+        "dirección, área de servicio y categoría correctas para un negocio de Valencia",
+        "verificación: enlazar al tutorial del 27-nov",
+        "qué hacer con una ficha duplicada o suspendida",
+        "FAQ de 5-6 dudas reales"
+      ],
+      "fuentes": [
+        "https://support.google.com/business/answer/7039811?hl=es",
+        "https://www.godaddy.com/resources/es/marketing/haz-que-tu-negocio-aparezca-facilmente-en-google-maps",
+        "https://www.ionos.com/es-us/digitalguide/online-marketing/vender-en-internet/como-aparecer-en-google-maps/"
+      ],
+      "enlaces_previstos": [
+        "https://levantehub.es/google-business/guias/crear-y-verificar-ficha-google-business",
+        "https://levantehub.es/google-business/guias/como-aparecer-en-google-maps-valencia",
+        "guias/verificar-ficha-google",
+        "guias/apelar-ficha-suspendida",
+        "guias/categorias-ficha-google-business-como-elegir"
+      ],
+      "investigacion": "investigacion/demanda/2026-11-30.md",
+      "condicion": "Leer antes 3 competidores (GoDaddy, Ionos, ayuda oficial). Si no se logra un ángulo mejor, cambiar a actualizar PageSpeed (51 impr., pos. 21,2).",
+      "hecho": "2026-12-01",
+      "slug_publicado": "alta-google-maps-valencia",
+      "personaje": "rumbo",
+      "fecha": "2026-12-01"
+    },
+    {
+      "tipo": "novedad",
+      "department": "radar",
+      "slug": "google-business-profile-controla-enlaces-de-reserva",
+      "area": "SEO",
+      "keyword_principal": "google business profile reservas citas enlaces",
+      "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
+      "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
+      "huecos_a_cubrir": [
+        "distinguir lo que dice Google de consejo nuestro",
+        "no prometer disponibilidad en España",
+        "qué revisar: socios de reserva activos, enlaces correctos",
+        "ejemplo local: peluquería, clínica, restaurante"
+      ],
+      "fuentes": [
+        "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
+      ],
+      "investigacion": "investigacion/demanda/2026-11-25.md",
+      "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar.",
+      "descartada": "2026-12-01",
+      "nota_marta": "Descartada 1-dic: sin confirmación oficial ni país (SER 9 y 23-nov son observaciones). Reabrir solo si la ayuda oficial de Google lo confirma."
+    },
+    {
+      "tipo": "guia",
+      "department": "academia",
+      "slug": "seo-gratis",
+      "area": "SEO",
+      "keyword_principal": "posicionamiento en google gratis",
+      "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
+      "huecos_a_cubrir": [
+        "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
+        "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
+        "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
+        "ejemplo local: peluquería, clínica o taller de Valencia",
+        "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
+        "enlaces a las piezas de Search Console, PageSpeed y ficha"
+      ],
+      "fuentes": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://support.google.com/webmasters/answer/9128668?hl=es"
+      ],
+      "enlaces_previstos": [
+        "guias/search-console-herramienta-gratuita-para-tu-web",
+        "guias/pagespeed-insights-comprobar-velocidad-web",
+        "guias/verificar-ficha-google",
+        "guias/comprar-dominio-es"
+      ],
+      "investigacion": "investigacion/keywords/2026-11-29.md",
+      "fecha_objetivo": "2026-12-05",
+      "retrasada_desde": "2026-11-30",
+      "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato.",
+      "nota_marta": "1-dic: potencial bajo confirmado (8 impr., pos. 84). Mantener 3-dic solo si no hay mejor.",
+      "nota_dueno": "2-dic: el dueño pide más Radar; seo-gratis pasa al 5-dic (guía).",
+      "fecha": "2026-12-05"
+    },
+    {
+      "fecha_objetivo": "2026-12-02",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "pagespeed-insights-comprobar-velocidad-web",
+      "actualizar_pieza_existente": true,
+      "area": "SEO",
+      "keyword_principal": "google insights mobile",
+      "tema": "Reforzar la guía de PageSpeed Insights (ES y EN): cómo medir la velocidad de la web en el móvil, qué significan LCP, INP y CLS en lenguaje de dueño de negocio y qué arreglar primero, con ejemplo de web local de Valencia",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 d 1-28 nov, recolector 1-dic): «google insights mobile» 51 impresiones, pos. 21,2, 0 clics, más «website insights» 6 (pos. 60) y «google mobile page speed insights» 3 (pos. 22,7); la página EN suma 70 impresiones (pos. 28,8). Es la consulta con mejor posición entre las de 50+ impresiones: subir a primera página es el salto más barato del sitio. SERP (WebSearch 1-dic, titulares): ayuda oficial de Google, web.dev, Ionos, Semrush, Crehana, loading.es. Trends: sin dato.",
+      "huecos_a_cubrir": [
+        "guía en lenguaje de dueño de negocio frente a ayuda técnica de Google/web.dev",
+        "qué arreglar primero en una web local (imágenes, caché, plugins) sin prometer puntuaciones",
+        "ejemplo de web local de Valencia",
+        "qué es dato real (CrUX) y qué es de laboratorio, solo con la documentación oficial",
+        "título y meta description que respondan a «google insights mobile» y «mobile page speed insights» en EN",
+        "FAQ de 5 dudas reales"
+      ],
+      "fuentes": [
+        "https://developers.google.com/speed/docs/insights/v5/about",
+        "https://web.dev/articles/how-to-measure-speed"
+      ],
+      "enlaces_previstos": [
+        "guias/search-console-herramienta-gratuita-para-tu-web",
+        "guias/informe-rendimiento-search-console-consultas-y-paginas",
+        "guias/rendimiento-ficha-google-llamadas-indicaciones-visitas",
+        "guias/seo-gratis (cuando se publique; enlace «pendiente»)"
+      ],
+      "informe": "investigacion/demanda/2026-12-01.md",
+      "investigacion": "investigacion/demanda/2026-12-01.md",
+      "condicion": "Es actualización de una pieza publicada el 21-nov: mantener slug y URL, ampliar y mejorar título/descripción, y actualizar `date`/fecha de revisión. Si Clara no puede mejorar a Google/Ionos/Semrush, pasar a seo-gratis (3-dic).",
+      "hecho": "2026-12-02",
+      "slug_publicado": "velocidad-web-movil",
+      "nota": "Publicada como guia nueva velocidad-web-movil (la pieza Radar original se mantiene, URL intacta).",
+      "fecha": "2026-12-02"
+    },
+    {
+      "tipo": "recomendacion",
+      "department": "radar",
+      "slug": "bing-webmaster-tools-ai-performance-gratis",
+      "area": "GEO",
+      "tema": "Recomendación gratuita: Bing Webmaster Tools y su informe «AI Performance», la herramienta oficial y gratis de Microsoft para ver si Copilot cita tu web (medir GEO); qué mide y qué no, cómo darse de alta (importando desde Search Console) y qué hacer con los datos, para un negocio local de Valencia",
+      "huecos_a_cubrir": [
+        "explicar que mide citas en Copilot y buscadores de Microsoft, NO ChatGPT ni Gemini",
+        "alta paso a paso solo con rutas verificadas en la ayuda oficial de Bing (importar desde Search Console o verificar sitio)",
+        "qué datos da (páginas citadas, consultas) y qué acciones sencillas tomar",
+        "avisar de estado vista previa/limitaciones y de que no consta disponibilidad por país si la doc no lo dice",
+        "no prometer aparecer en IA",
+        "FAQ de 4-5 dudas"
+      ],
+      "fuentes": [
+        "https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview",
+        "https://blogs.bing.com/search/June-2026/New-AI-Visibility-Insights-in-Bing-Webmaster-Tools-Intents-Topics-Citation-Share-Compare",
+        "https://about.ads.microsoft.com/en/blog/post/march-2026/the-ai-performance-dashboard-your-view-into-where-your-brand-appears-across-the-ai-web",
+        "https://searchengineland.com/bing-webmaster-tools-ai-performance-report-468751"
+      ],
+      "investigacion": "investigacion/demanda/2026-12-02.md",
+      "keyword_principal": "cómo controlar si apareces en chatgpt",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 d 2-29 nov, recolector 2-dic): «cómo controlar si apareces en chatgpt» 9 impresiones, pos. 86,6, 0 clics (+1 de «cómo aparecer en chatgpt y gemini»), servida por la guía aparecer-en-chatgpt-y-ias que no enseña a medir. Muestra pequeña, volumen real sin dato; Trends sin dato. Fuentes (titulares leídos 2-dic): blog oficial de Bing (feb-2026 AI Performance en vista previa; jun-2026 Intents, Topics, Citation Share, Compare), Microsoft Advertising (mar-2026), Search Engine Land y Search Engine Journal. SERP: casi solo SEO/GEO en inglés, sin explicación para dueño de negocio.",
+      "enlaces_previstos": [
+        "aparecer-en-chatgpt-y-ias (guía; enlace de vuelta a esta pieza)",
+        "search-console-herramienta-gratuita-para-tu-web"
+      ],
+      "informe": "investigacion/demanda/2026-12-02.md",
+      "condicion": "Leer antes la documentación oficial de Bing; si no se puede verificar alta/disponibilidad, no escribir rutas y usar reserva Radar: Google Trends para negocio local (developers.google.com/search/docs/monitor-debug/trends-start).",
+      "fecha_objetivo": "2026-12-03",
+      "hecho": "2026-12-03",
+      "slug_publicado": "bing-webmaster-ia",
+      "fecha": "2026-12-03"
+    },
+    {
+      "fecha_objetivo": "2026-12-04",
+      "tipo": "recomendacion",
+      "department": "radar",
+      "area": "GEO",
+      "slug": "datos-coherentes-ficha-y-web-respuestas-ia-google",
+      "keyword_principal": "horario ficha google",
+      "tema": "Recomendación gratuita: mantén iguales los datos de tu ficha de Google y de tu web (nombre, dirección, teléfono, horario, categoría) porque Google los usa también en sus respuestas con IA y en Maps; checklist de 10 minutos para un negocio local de Valencia",
+      "por_que": "Search Console (sc-domain:levantehub.es, 3-30 nov, recolector 3-dic, estado.json sin errores): 1.737 impresiones, 4 clics, pos. media 53,5. Consultas afines: «horario ficha google» 5 impresiones, pos. 41,8 (página de horarios especiales) y «cómo controlar si apareces en chatgpt» 10 impresiones, pos. 86,5 (guía aparecer-en-chatgpt-y-ias). Muestra pequeña; volumen real y Google Trends: sin dato. Fuentes leídas hoy solo por titular (WebSearch 3-dic): ppc.land («Google Business Profile is now a data layer that feeds AI, Maps and Search»), Search Engine Journal (guía para preparar tu negocio para la IA, Ask Maps) y Search Engine Land (Ask Maps y visibilidad). SERP dominada por inglés y agencias de EE. UU.; hueco: checklist en español para dueño de negocio, sin cifras de estudios no leídas.",
+      "huecos_a_cubrir": [
+        "explicar en una frase por qué importa la coherencia: Google combina ficha y web",
+        "checklist verificable: NAP, horario (incl. festivos), categoría principal, enlaces y servicios",
+        "dónde mirar cada dato SOLO con rutas verificadas en ayuda oficial; si no se leen, no escribir menús",
+        "no prometer aparecer en respuestas de IA ni dar porcentajes sin leer el estudio",
+        "ejemplo local: peluquería o clínica de Valencia con horario distinto en ficha y web",
+        "FAQ de 4-5 dudas"
+      ],
+      "fuentes": [
+        "https://ppc.land/google-business-profile-is-now-a-data-layer-that-feeds-ai-maps-and-search/",
+        "https://searchenginejournal.com/google-ask-maps-updates-how-they-impact-your-business-profile/577542/",
+        "https://searchengineland.com/google-ask-maps-optimize-visibility-478060",
+        "https://developers.google.com/search/docs/appearance/ai-features"
+      ],
+      "enlaces_previstos": [
+        "aparecer-en-chatgpt-y-ias (guía; enlace de vuelta)",
+        "bing-webmaster-ia (recomendación publicada el 3-dic, para medir)",
+        "horarios-especiales-festivos-ficha-google-negocio",
+        "ask-maps-google-maps-gemini-que-es-y-donde-esta"
+      ],
+      "informe": "investigacion/demanda/2026-12-03.md",
+      "investigacion": "investigacion/demanda/2026-12-03.md",
+      "condicion": "Clara: leer antes la fuente oficial (developers.google.com/search/docs/appearance/ai-features) y al menos 2 de las 3 fuentes; si no se confirma que Google usa la ficha en respuestas de IA, reformular a «coherencia de datos para Maps y Búsqueda» sin mencionar IA. Reserva: Google Trends para negocio local.",
+      "hecho": "2026-12-04",
+      "slug_publicado": "datos-coherentes-ficha-web",
+      "personaje": "rumbo",
+      "nota": "Publicada como guía (checklist gratis + plantilla + servicios) en google-business.",
+      "fecha": "2026-12-04"
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "hy",
+        "ru",
+        "en"
+      ],
+      "tipo": "pagina-servicio",
+      "department": "erevanprint",
+      "area": "SEO local Ereván",
+      "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
+      "fuentes": [
+        "Search Console erevanprint.com 28 días (datos 4-dic)",
+        "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
+      ],
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
+      "fecha_objetivo": "2026-12-09",
+      "accion": "mejorar https://erevanprint.com/new-year-printing-yerevan/ (y /ru/novogodnyaya-poligrafiya-erevan/, /en/new-year-printing-yerevan/)",
+      "slug": "new-year-printing-yerevan",
+      "keyword_principal": "Ամանորյա տպագրություն / новогодняя полиграфия ереван",
+      "tema": "Mejorar la página de Año Nuevo: fecha límite de pedido, plazos de entrega, FAQ de calendarios 2027 y regalos de empresa; comprobar que entra en el sitemap",
+      "volumen": "sin dato",
+      "intencion": "compra",
+      "por_que": "La página dice «plazos por WhatsApp», sin fechas ni precios; no está en page-sitemap.xml (15 URLs, la línea base tenía 18); temporada de calendarios hasta ~20-dic.",
+      "titulo_sugerido": "Ամանորյա տպագրություն Երևանում՝ օրացույցներ 2027 և նվերներ | Erevan Print",
+      "descripcion_sugerida": "Calendarios 2027, tarjetas, tazas y embalaje con su logo. Plazos claros y presupuesto por WhatsApp (traducir a hy/ru/en).",
+      "enlaces_internos": [
+        "/sticker-label-printing-yerevan/",
+        "/#contacto"
+      ],
+      "fecha": "2026-12-09"
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "hy",
+        "ru",
+        "en"
+      ],
+      "tipo": "pagina-servicio",
+      "department": "erevanprint",
+      "area": "SEO local Ereván",
+      "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
+      "fuentes": [
+        "Search Console erevanprint.com 28 días (datos 4-dic)",
+        "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
+      ],
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
+      "fecha_objetivo": "2026-12-16",
+      "accion": "nueva",
+      "slug": "precio-tarjetas-de-visita-erevan",
+      "keyword_principal": "print price / տպագրություն գնացուցակ / цена визитки ереван",
+      "tema": "Cuánto cuesta imprimir tarjetas de visita en Ereván: de qué depende el precio, tirada y papel, plazos y cómo pedir por WhatsApp (hy, ru, en)",
+      "volumen": "sin dato",
+      "intencion": "compra/informativa",
+      "por_que": "«տպագրություն գնացուցակ» 15 impr. pos 9,4 (30-nov); «print price» 1 impr.; no existe página de precios ni de tarjetas. Volumen de mercado: sin dato.",
+      "titulo_sugerido": "Tarjetas de visita en Ereván: precios y plazos | Erevan Print",
+      "descripcion_sugerida": "Qué influye en el precio, tiradas, papel y plazo. Presupuesto en minutos por WhatsApp.",
+      "enlaces_internos": [
+        "/ru/",
+        "/en/",
+        "/new-year-printing-yerevan/"
+      ],
+      "fecha": "2026-12-16"
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "hy",
+        "ru",
+        "en"
+      ],
+      "tipo": "pagina-servicio",
+      "department": "erevanprint",
+      "area": "SEO local Ereván",
+      "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
+      "fuentes": [
+        "Search Console erevanprint.com 28 días (datos 4-dic)",
+        "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
+      ],
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
+      "fecha_objetivo": "2026-12-23",
+      "accion": "nueva (hipótesis)",
+      "slug": "menus-cartas-impresos-restaurantes-erevan",
+      "keyword_principal": "menú impreso restaurantes Ereván",
+      "tema": "Impresión de menús y cartas para restaurantes y cafés de Ereván (HoReCa): materiales, plazos y pedido por WhatsApp",
+      "volumen": "sin dato",
+      "intencion": "compra",
+      "por_que": "Servicio listado en la portada sin página propia. Hipótesis sin volumen: se confirmará con Keyword Planner/Wordstat.",
+      "titulo_sugerido": "Menús y cartas impresos para restaurantes en Ereván | Erevan Print",
+      "descripcion_sugerida": "Menús plastificados, cartas y carteles para HoReCa con entrega rápida. Pide presupuesto por WhatsApp.",
+      "enlaces_internos": [
+        "/ru/",
+        "/en/"
+      ],
+      "fecha": "2026-12-23"
+    },
+    {
+      "web": "aluacatering",
+      "fecha_objetivo": "2026-12-10",
+      "tipo": "mejorar https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
+      "tema": "Ampliar el menú de Navidad a domicilio con Nochevieja, Reyes y cenas de empresa tardías",
+      "keyword_principal": "menú navidad a domicilio valencia",
+      "volumen": "sin dato (sin Keyword Planner en esta ronda)",
+      "intencion": "compra",
+      "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
+      "por_que": "Search Console (25-nov a 1-dic): esta página tiene 18 clics, 170 impresiones, posición 6,7 y CTR 10,6 %, la mejor de la web. Demócrata (6-nov-2026): 65 % de cenas de empresa se reservó antes del verano, +15 % de peticiones, así que lo que queda es de última hora.",
+      "fuentes": [
+        "https://www.democrata.es/economia/el-65-de-las-cenas-de-empresa-de-navidad-se-cerro-antes-del-verano-y-la-demanda-sube-un-15/"
+      ],
+      "titulo_sugerido": "Menú de Navidad a domicilio en Valencia: pedidos hasta el 22 de diciembre",
+      "descripcion_sugerida": "Menús de Navidad, Nochevieja y Reyes a domicilio en Valencia, con plazos de pedido.",
+      "enlaces_internos": [
+        "/catering-para-empresas-en-valencia/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu",
+      "fecha": "2026-12-10"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-11",
+      "fecha": "2026-12-11",
+      "tipo": "mejora",
+      "tema": "Mejorar la guía «Por qué mi web no aparece en Google»",
+      "keyword_principal": "mi web no aparece en google",
+      "volumen": "sin dato de Keyword Planner; 51 impr. + 23+11+9 en variantes",
+      "intencion": "informativa",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Search Console: 4 variantes suman ~94 impresiones/28 d en posición 82-86, 0 clics. Ya existe la guía: mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google (título con la búsqueda exacta, checklist de indexación, enlaces desde la portada).",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "Mi web no aparece en Google: 7 causas y cómo comprobarlas",
+      "descripcion_sugerida": "Comprueba en minutos si Google no te indexa o no te posiciona y qué arreglar primero.",
+      "enlaces_internos": [
+        "/academia/guias/por-que-mi-web-no-aparece-en-google"
+      ],
+      "accion": "mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google",
+      "department": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-14",
+      "fecha": "2026-12-14",
+      "tipo": "mejora",
+      "tema": "Mejorar la guía de SEO local en Valencia",
+      "keyword_principal": "seo levante",
+      "volumen": "sin dato de Keyword Planner; «seo levante» 25 impr. pos. 56,7",
+      "intencion": "informativa/local",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Search Console: «seo levante» 25 impresiones, 0 clics. Guía existente: mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno (25 impr., pos. 60).",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "SEO local en Valencia para un negocio pequeño: guía 2026",
+      "descripcion_sugerida": "Pasos concretos de ficha, web y reseñas para aparecer en tu zona.",
+      "enlaces_internos": [
+        "/google-business"
+      ],
+      "accion": "mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno",
+      "department": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-16",
+      "fecha": "2026-12-16",
+      "tipo": "mejora",
+      "tema": "Mejorar la guía de aparecer en ChatGPT y respuestas de IA",
+      "keyword_principal": "cómo controlar si apareces en chatgpt",
+      "volumen": "sin dato de Keyword Planner; 12 impr. pos. 86,6",
+      "intencion": "informativa",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Existe https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias (19 impr., pos. 72). Añadir cómo medirlo con Bing Webmaster (guía del 3-dic).",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "Aparecer en ChatGPT y Gemini: qué puede hacer un negocio local",
+      "descripcion_sugerida": "Qué controlas y qué no, y cómo medirlo gratis.",
+      "enlaces_internos": [
+        "/guias/bing-webmaster-ia"
+      ],
+      "accion": "mejorar https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias",
+      "department": "seo-romu"
+    },
+    {
+      "web": "fachadaslevante",
+      "fecha_objetivo": "2026-12-07",
+      "fecha": "2026-12-07",
+      "tipo": "mejora",
+      "tema": "Mejorar la página de trabajos verticales en Valencia (primera página de Google)",
+      "keyword_principal": "trabajos verticales valencia",
+      "volumen": "sin dato de Keyword Planner; 345 impr./28 d (pos. 14,1) + 98 «en valencia» + 111 «trabajos verticales» (pos. 2,9)",
+      "intencion": "comparación/compra",
+      "competencia": "Habitissimo y Cronoshare listan empresas de trabajos verticales en Valencia (directorios, no webs de empresa). Nuestra página tiene título «Trabajos verticales en Valencia | Precio sin andamio», 1.068 palabras, sin FAQ ni datos estructurados FAQ. Ya existe además /trabajos-verticales-o-andamios-valencia/ (comparación): enlazarla.",
+      "por_que": "Search Console (28 d): «trabajos verticales valencia» 350 impr., pos. 15,1, 2 clics; la portada recibe 158+105 impr. de esa búsqueda (pos. 1-2 en la versión http y con utm = ficha de Google) pero /servicios-de-trabajos-verticales-en-valencia/ está en pos. 41,6 con 1.075 impr. y 1 clic: Google no sabe cuál de las dos es la principal. Mejorar la página de servicio con la búsqueda exacta en H1 y primer párrafo, añadir FAQ y enlazarla desde la portada con ese texto.",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+      ],
+      "titulo_sugerido": "Trabajos verticales en Valencia: fachadas sin andamio",
+      "descripcion_sugerida": "Rehabilitación y pintura de fachadas con trabajos verticales, sin andamio. Pide presupuesto.",
+      "enlaces_internos": [
+        "/trabajos-verticales-o-andamios-valencia/",
+        "/presupuesto-fachadas-valencia/",
+        "/trabajos-realizados/"
+      ],
+      "accion": "mejorar https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/",
+      "department": "seo-romu"
+    },
+    {
+      "web": "fachadaslevante",
+      "fecha_objetivo": "2026-12-14",
+      "fecha": "2026-12-14",
+      "tipo": "mejora",
+      "tema": "Mejorar la página de rehabilitación de fachadas en Valencia para comunidades: pasos, IEEV/ITE y ayudas",
+      "keyword_principal": "rehabilitación de fachadas valencia",
+      "volumen": "sin dato de Keyword Planner; 203+189+134+74+72 impr. en variantes, pos. 40-50, 0 clics",
+      "intencion": "compra/informativa",
+      "competencia": "Ya EXISTE la página (título «Rehabilitación de fachadas en Valencia | Precio online», 1.329 palabras) pero está en pos. 56,9 con 1.069 impr. y 0 clics. Cronoshare y Habitissimo tienen guías de precios (pintar fachada/comunidad); falta en ellas lo local de Valencia.",
+      "por_que": "Search Console (28 d): 1.069 impr. en pos. 56,9 en esa página; consultas relacionadas «rehabilitación edificios valencia» 22 impr. (pos. 33,8, 2 clics), «rehabilitación de fachadas» 32 (pos. 9,8), «restauración fachadas valencia» 76 (pos. 55). Mejora: añadir bloque de IEEV/ITE y de ayudas con enlace a la convocatoria vigente de la Generalitat (leerla antes; no citar importes sin verlos) y un caso real de comunidad.",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
+        "Titulares Valencia Plaza «Solo el 3,6 % de los inmuebles de más de 50 años de la Comunitat ha pasado la ITV de los edificios» y valencianews «Sanciones de hasta 6.000 € a las comunidades sin informe de evaluación»: leer y confirmar fechas antes de citar"
+      ],
+      "titulo_sugerido": "Rehabilitación de fachadas en Valencia: guía para comunidades de propietarios",
+      "descripcion_sugerida": "Pasos, plazos, ITE y ayudas, y cómo pedir presupuesto sin andamio.",
+      "enlaces_internos": [
+        "/administradores-de-fincas-valencia/",
+        "/arquitectos-rehabilitacion-valencia/",
+        "/rehabilitacion-patios-de-luces-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ],
+      "accion": "mejorar https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
+      "department": "seo-romu"
+    },
+    {
+      "web": "aluacatering",
+      "fecha_objetivo": "2026-12-17",
+      "fecha": "2026-12-17",
+      "tipo": "mejora",
+      "tema": "Mejorar la página de coffee break y añadir desayunos de empresa",
+      "keyword_principal": "desayunos de empresa valencia",
+      "volumen": "sin dato de Keyword Planner; 60+30 impr. «desayunos (de) empresa(s)», pos. 39-48; «catering coffee break» 52 impr. pos. 70,6",
+      "intencion": "compra",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Search Console: la página /coffee-break-valencia/ tiene 220 impresiones en pos. 52,8 y 2 clics. Mejorar https://aluacatering.es/coffee-break-valencia/ con desayunos de empresa y menú diario para oficinas («comida para oficinas valencia» 46 impr.). Sin precios inventados: pedir al dueño.",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "Desayunos de empresa y coffee break en Valencia",
+      "descripcion_sugerida": "Catering de desayunos y coffee break para oficinas en Valencia. Pide presupuesto por WhatsApp con fecha y comensales.",
+      "enlaces_internos": [
+        "/catering-para-empresas-en-valencia/"
+      ],
+      "accion": "mejorar https://aluacatering.es/coffee-break-valencia/",
+      "department": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-07",
+      "fecha": "2026-12-07",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "verifactu-autonomos-fecha-real-2027",
+      "keyword_principal": "verifactu autónomos 2027",
+      "tema": "Verifactu y factura electrónica para autónomos: qué es, a quién afecta y fecha real de obligatoriedad (con enlace al generador de facturas)",
+      "busqueda": "verifactu autónomos",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); Trends: sin dato",
+      "intencion": "informativa (tema de actualidad, mucha competencia de software de facturación)",
+      "competencia": "Vistos solo en titulares (5-dic): Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León. Los titulares dan fechas distintas (1-jul-2027 y octubre 2027): Monika debe confirmar la fecha en BOE/AEAT antes de escribirla. Contenido interno no leído.",
+      "por_que": "No hay ninguna página nuestra sobre Verifactu (comprobado en guías y web: 0 resultados) y la competencia fuerte es software de facturas; hueco: explicación para autónomo pequeño con herramienta gratis. Search Console propio: sin impresiones aún (tema nuevo). Potencial medio, sin cifra.",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
+        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
+      ],
+      "titulo_sugerido": "Verifactu para autónomos: qué es y desde cuándo es obligatorio",
+      "descripcion_sugerida": "Qué es Verifactu, a quién afecta y qué fecha manda de verdad. Con ejemplos y factura gratis.",
+      "enlaces_internos": [
+        "/herramientas/generador-facturas-albaranes-presupuestos",
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
+      ],
+      "accion": "nueva guía",
+      "department_romu": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-18",
+      "fecha": "2026-12-18",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "cuota-autonomos-2027-cuanto-pagar",
+      "keyword_principal": "cuota autónomos 2027",
+      "tema": "Cuota de autónomos en 2027: cuánto se paga según ingresos reales y cómo calcularla (enlaza a la calculadora de cuota)",
+      "busqueda": "cuota autónomos 2027",
+      "volumen": "sin dato de Keyword Planner; propio: «calculadora cuota autonomos» y variantes 1-3 impr. cada una, pos. 47-76 (Search Console)",
+      "intencion": "informativa/calculadora; pico previsto en enero (cambio de año)",
+      "competencia": "Vistos en titulares (5-dic): Quipu, Holded, Infoautonomos, Sage, Alegra, BOE. Contenido no leído; la tabla de 2027 debe salir de la Seguridad Social/BOE, no de memoria.",
+      "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero.",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
+        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
+      ],
+      "titulo_sugerido": "Cuota de autónomos 2027: tramos y cuánto pagarás",
+      "descripcion_sugerida": "Tramos de cotización por ingresos reales y cómo calcular tu cuota. Calculadora gratis.",
+      "enlaces_internos": [
+        "/herramientas/calculadora-cuota-autonomos"
+      ],
+      "accion": "nueva guía",
+      "department_romu": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-09",
+      "fecha": "2026-12-09",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre",
+      "keyword_principal": "cierre de año autónomos",
+      "tema": "Cierre de año para autónomos: qué revisar antes del 31 de diciembre (facturas, gastos, trimestre y plazos de enero)",
+      "busqueda": "cierre de año autónomos",
+      "volumen": "sin dato",
+      "intencion": "informativa estacional",
+      "competencia": "no analizada (sin datos reales en esta ronda)",
+      "por_que": "Época del año: el 4.º trimestre se presenta del 1 al 30 de enero (ya reflejado en nuestras guías 303 y 130). Contenido estacional que enlaza a las 3 herramientas y guías de modelos. Sin cifra de búsqueda: hipótesis de temporada.",
+      "fuentes": [
+        "Calendario fiscal (dato propio de guías 303/130)"
+      ],
+      "titulo_sugerido": "Cierre de año de autónomo: lista de 8 cosas antes del 31 de diciembre",
+      "descripcion_sugerida": "Qué revisar antes de acabar el año: facturas, gastos y el trimestre de enero.",
+      "enlaces_internos": [
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+        "/herramientas/calculadora-iva"
+      ],
+      "accion": "nueva guía",
+      "department_romu": "seo-romu",
+      "adelantada_desde": "2026-12-21",
+      "nota_romu": "5-dic: adelantada al miércoles 9 (hueco de LevanteHUB) para que Google la indexe antes del 31-dic; no repite las guías 303/130, las enlaza. 5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato»."
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "intencion": "informativa/compra",
+      "volumen": "sin dato de Keyword Planner",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+      ],
+      "fecha_objetivo": "2026-12-21",
+      "fecha": "2026-12-21",
+      "tipo": "guia",
+      "accion": "nuevo",
+      "tema": "ITE / IEEV en Valencia: qué es, a quién obliga y cuándo pasarla (con checklist para comunidades)",
+      "keyword_principal": "ITE edificios valencia",
+      "competencia": "No hay página nuestra sobre ITE/IEEV (comprobado en el sitemap del 5-dic). Fuentes con titulares: Valencia Plaza, valencianews, Consell/Decreto 53/2018.",
+      "por_que": "Hueco temático: la página de rehabilitación necesita un enlace que responda la duda previa del administrador de fincas. Search Console no muestra aún impresiones propias de ITE/IEEV (sin dato). Hipótesis a medir; usar solo datos de la fuente oficial (DOGV/Generalitat).",
+      "titulo_sugerido": "ITE e IEEV en Valencia: qué es, quién debe pasarla y cuándo",
+      "descripcion_sugerida": "Guía para comunidades de propietarios de Valencia: qué es el informe de evaluación del edificio, plazos y qué obras suelen salir de él.",
+      "enlaces_internos": [
+        "/rehabilitacion-de-edificios-valencia/",
+        "/administradores-de-fincas-valencia/",
+        "/arquitectos-rehabilitacion-valencia/"
+      ]
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "intencion": "informativa/compra",
+      "volumen": "sin dato de Keyword Planner",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+      ],
+      "fecha_objetivo": "2026-12-28",
+      "fecha": "2026-12-28",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/ (sección) o nueva página de limpieza",
+      "tema": "Limpieza de fachadas en Valencia sin andamio: precio y cuándo conviene",
+      "keyword_principal": "limpieza de fachadas valencia",
+      "competencia": "No hay página propia: la búsqueda cae en la portada (pos. 60-68). Competencia por leer.",
+      "por_que": "Search Console (28 d): «limpieza de fachadas valencia» 81 impr. (pos. 67,5) + 20 (pos. 63,5) + «limpieza fachadas sin andamios valencia» 21 (pos. 60): unas 120 impr., 0 clics, todas en la portada.",
+      "titulo_sugerido": "Limpieza de fachadas en Valencia sin andamio: cuándo y cuánto cuesta",
+      "descripcion_sugerida": "Limpieza de fachadas de edificios y comunidades en Valencia con trabajos verticales. Precio orientativo y presupuesto en 1 minuto.",
+      "enlaces_internos": [
+        "/pintura-de-fachadas-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ]
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "intencion": "informativa/compra",
+      "volumen": "sin dato de Keyword Planner",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+      ],
+      "fecha_objetivo": "2027-01-04",
+      "fecha": "2027-01-04",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/",
+      "tema": "Cambio de bajantes en Valencia sin obras: precio, cuándo y fibrocemento",
+      "keyword_principal": "cambio de bajantes valencia",
+      "competencia": "Habitissimo tiene un listado «revisar o reparar bajantes sin andamiaje». Nuestra página existe pero está en pos. 31.",
+      "por_que": "Search Console (28 d): «cambio de bajantes valencia» 67 impr. (pos. 38), «bajantes fibrocemento a pvc» 11 (pos. 30), «bajantes comunidades campanar» 7 (pos. 35), «torrefiel» 8 (pos. 23); la página suma 215 impr., 1 clic.",
+      "titulo_sugerido": "Cambio de bajantes en Valencia sin obras ni andamio",
+      "descripcion_sugerida": "Sustitución de bajantes de fibrocemento a PVC en comunidades de Valencia, sin picar fachadas. Pide presupuesto.",
+      "enlaces_internos": [
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ]
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2026-12-08",
+      "fecha": "2026-12-08",
+      "tipo": "mejora",
+      "tema": "MEJORAR la página que ya existe /navidad-y-nochevieja-en-valencia/ (no crear otra): añadir lo que el dueño confirme para Nochevieja en ÚNICO (Calle Joan Llorenç 55, Extramurs): horario, si hay que reservar, grupos por WhatsApp. No inventar precios ni entradas.",
+      "keyword_principal": "nochevieja valencia pub",
+      "volumen": "sin dato de Keyword Planner (API pendiente de permiso de Google); propio: la página tiene 38 impresiones, 4 clics, posición 5,3 en 28 días",
+      "intencion": "reserva",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Pico 31-dic. CORRECCIÓN 5-dic 21:30 (Romu): la página de Navidad y Nochevieja ya existe y ya sale en posición 5,3, así que se mejora y se enlaza desde la portada y desde grupos; una página nueva la pisaría.",
+      "fuentes": [
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+      ],
+      "titulo_sugerido": "Nochevieja en Valencia: reserva tu mesa en ÚNICO",
+      "descripcion_sugerida": "Nochevieja en ÚNICO, Extramurs (Valencia): reserva tu grupo por WhatsApp.",
+      "enlaces_internos": [
+        "/reservas-para-grupos-valencia/",
+        "/carta-nueva/",
+        "/cumpleanos-en-valencia/"
+      ],
+      "accion": "mejorar https://unicovalencia.com/navidad-y-nochevieja-en-valencia/",
+      "department": "seo-romu",
+      "nota_lumen": "5-dic (Lumen): ya existe https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ (publicada el 29-nov, título «Navidad y Nochevieja en un pub de Valencia | ÚNICO e ICONIC»). Se mejora esa página; nunca dos páginas para la misma búsqueda. Solo datos que ya publica ÚNICO."
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2026-12-15",
+      "fecha": "2026-12-15",
+      "tipo": "mejorar https://unicovalencia.com/reservas-para-grupos-valencia/",
+      "tema": "Mejorar la página de reservas para grupos y cumpleaños: ya existe, no crear otra. Añadir la búsqueda «bares para festejar cumpleaños valencia» en título y primer párrafo, pasos para reservar por WhatsApp (terraza hasta las 19:15, interior hasta las 23:15) y preguntas frecuentes.",
+      "keyword_principal": "bares para festejar cumpleaños valencia",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 38 impr. pos. 33; «bares en valencia para celebrar cumpleaños» 14 impr. pos. 9",
+      "intencion": "reserva",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Search Console: la página de grupos tiene 356 impresiones, 2 clics, posición 14,1 (CTR 0,6 %). Las búsquedas de cumpleaños aparecen pero casi sin clics: el título no responde a lo que se busca.",
+      "fuentes": [
+        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+      ],
+      "titulo_sugerido": "Cumpleaños y grupos en un pub de Valencia: reserva en ÚNICO",
+      "descripcion_sugerida": "Celebra tu cumpleaños en ÚNICO, Extramurs: terraza, futbolín y dardos. Reserva por WhatsApp.",
+      "enlaces_internos": [
+        "/pub-en-valencia-centro/",
+        "/carta-nueva/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2026-12-22",
+      "fecha": "2026-12-22",
+      "tipo": "mejorar https://unicovalencia.com/tardeo-en-valencia/",
+      "tema": "Mejorar la página de tardeo: añadir «tardeos en valencia», horarios reales del tardeo y qué ofrece ÚNICO por la tarde (solo lo confirmado).",
+      "keyword_principal": "tardeos en valencia",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 39 impr. pos. 9,5; otras: «bar de copas en valencia» 8 impr. en esta página pos. 62",
+      "intencion": "informativa y reserva",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Search Console: la página tiene 660 impresiones, 7 clics, posición 21,7; la búsqueda exacta ya está en posición 9,5 pero con 1 clic.",
+      "fuentes": [
+        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+      ],
+      "titulo_sugerido": "Tardeo en Valencia: planes de tarde en ÚNICO, Extramurs",
+      "descripcion_sugerida": "Tardeo en Valencia con terraza, cócteles y futbolín en ÚNICO. Horarios y cómo reservar.",
+      "enlaces_internos": [
+        "/reservas-para-grupos-valencia/",
+        "/cocteles/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2026-12-29",
+      "fecha": "2026-12-29",
+      "tipo": "mejorar https://unicovalencia.com/cocteles/",
+      "tema": "Mejorar la página de cócteles: es la 5ª con más impresiones pero casi sin clics. Título y primer párrafo con «bar de cócteles Valencia» / «coctelería Valencia», carta clara y enlace a reservar.",
+      "keyword_principal": "bar de cócteles valencia",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 36 impr. pos. 47 («bar de cócteles valencia»), 18 impr. pos. 52 («coctelería»)",
+      "intencion": "comparación y reserva",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Search Console: 906 impresiones, 3 clics, posición 30. Hay demanda; la página está lejos del top 10.",
+      "fuentes": [
+        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+      ],
+      "titulo_sugerido": "Bar de cócteles en Valencia: carta y precios | ÚNICO",
+      "descripcion_sugerida": "Cócteles de autor y clásicos en ÚNICO, Extramurs. Mira la carta y reserva tu mesa.",
+      "enlaces_internos": [
+        "/carta-nueva/",
+        "/reservas-para-grupos-valencia/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2027-01-05",
+      "fecha": "2027-01-05",
+      "tipo": "mejorar https://unicovalencia.com/salir-en-valencia-unico-juan-llorens/",
+      "tema": "Mejorar la página del pub con futbolín y dardos: añadir «bar con dardos cerca de mí» y «bar con futbolín» con una sección clara de juegos.",
+      "keyword_principal": "bar con dardos cerca de mi",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: «bar con dardos cerca de mi» 33 impr. pos. 25, «bares con dardos cerca de mi» 32 pos. 22, «bar con futbolín cerca de mi» 10 pos. 7",
+      "intencion": "búsqueda local",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Search Console: la página existe (790 impresiones, 9 clics, pos. 9,3). Búsquedas «cerca de mí» con 0 clics.",
+      "fuentes": [
+        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+      ],
+      "titulo_sugerido": "Bar con dardos y futbolín en Valencia | ÚNICO Extramurs",
+      "descripcion_sugerida": "Dardos, futbolín, terraza y cócteles en ÚNICO, Calle Joan Llorenç 55 (Valencia).",
+      "enlaces_internos": [
+        "/reservas-para-grupos-valencia/",
+        "/tardeo-en-valencia/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu"
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+      ],
+      "fecha_objetivo": "2026-12-24",
+      "fecha": "2026-12-24",
+      "tipo": "mejora",
+      "accion": "mejorar https://aluacatering.es/catering-para-empresas-en-valencia/",
+      "tema": "Mejorar catering para empresas: comida para oficinas y menús para eventos (enero)",
+      "keyword_principal": "catering para empresas valencia",
+      "intencion": "compra",
+      "competencia": "No analizada a fondo: la web pública no se pudo leer hoy (permiso denegado).",
+      "por_que": "La página tiene 281 impr. en pos. 42 y 1 clic. Consultas de esa página: «desayunos de empresa valencia» 41 impr. (pos. 20), «menu catering para eventos» 30 (pos. 64), «comida para oficinas valencia» 23 (pos. 65), «desayunos empresariales en valencia» 18 (pos. 24). Ya hay otra página de comida casera para oficinas que compite: aclarar cuál es cuál con enlaces. Sin precios inventados: pedir al dueño.",
+      "titulo_sugerido": "Catering para empresas en Valencia: desayunos, comidas y eventos",
+      "descripcion_sugerida": "Catering para empresas en Valencia: desayunos, comidas de oficina y eventos. Pide presupuesto por WhatsApp con fecha y comensales.",
+      "enlaces_internos": [
+        "/coffee-break-valencia/",
+        "/comida-casera-para-llevar-en-valencia/",
+        "/menu-navidad-a-domicilio-valencia/"
+      ]
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+      ],
+      "fecha_objetivo": "2026-12-31",
+      "fecha": "2026-12-31",
+      "tipo": "mejora",
+      "accion": "mejorar https://aluacatering.es/catering-para-bautizos-en-valencia/",
+      "tema": "Mejorar la página de bautizos: precio del menú y cómo pedir",
+      "keyword_principal": "precio menú bautizo valencia",
+      "intencion": "compra",
+      "competencia": "No analizada a fondo (web pública sin leer hoy).",
+      "por_que": "La página tiene 144 impr. en pos. 50 y 0 clics. «precio menu bautizo valencia» 46+8 impr. (pos. 47-56), «celebrar bautizo valencia» 39 (pos. 55), «bautizos valencia» 21 (pos. 50). Intención clara de precio: mostrar «desde» solo si el dueño lo confirma.",
+      "titulo_sugerido": "Catering para bautizos en Valencia: menús y presupuesto",
+      "descripcion_sugerida": "Menús para bautizos en Valencia a domicilio o en tu local. Pide presupuesto por WhatsApp con fecha e invitados.",
+      "enlaces_internos": [
+        "/catering-canapes-valencia/",
+        "/catering-cumpleanos-valencia/",
+        "/contacto/"
+      ]
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+      ],
+      "fecha_objetivo": "2027-01-07",
+      "fecha": "2027-01-07",
+      "tipo": "guia",
+      "accion": "nuevo (comprobar antes en el sitemap que no exista página de comuniones)",
+      "tema": "Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
+      "keyword_principal": "catering comunión valencia",
+      "intencion": "compra",
+      "competencia": "Titulares de bodas.net y directorios (trustlocal, cronoshare) salen en la búsqueda de catering en Valencia; no leído su contenido a fondo.",
+      "por_que": "Temporada fuerte según la ficha del cliente (primavera). Search Console solo muestra 2 impr. de «catering comunion valencia» (pos. 57) y 0 clics: hueco. Pico de búsquedas esperado en primavera (sin dato de Trends); preparar con 3-4 meses de antelación.",
+      "titulo_sugerido": "Catering para comuniones en Valencia: menús y presupuesto",
+      "descripcion_sugerida": "Catering para comuniones en Valencia con camareros o entrega a domicilio. Pide presupuesto por WhatsApp con fecha e invitados.",
+      "enlaces_internos": [
+        "/catering-canapes-valencia/",
+        "/catering-para-bautizos-en-valencia/",
+        "/contacto/"
+      ]
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "hy",
+        "ru",
+        "en"
+      ],
+      "department": "erevanprint",
+      "area": "SEO local Ereván",
+      "fuentes": [
+        "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)"
+      ],
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
+      "volumen": "sin dato",
+      "tipo": "pagina-servicio",
+      "fecha_objetivo": "2026-12-30",
+      "accion": "nueva (hipótesis; antes comprobar que no hay página)",
+      "slug": "print-documents-yerevan",
+      "keyword_principal": "распечатать документы ереван / print documents yerevan",
+      "tema": "Impresión de documentos, copias y encuadernación en Ereván: formatos, plazos y precio orientativo",
+      "intencion": "compra",
+      "competencia": "spyur.am y otras imprentas; sin análisis detallado (sin dato)",
+      "por_que": "«распечатать документы ереван» 12 impresiones, 1 clic, pos. 9,2 en 28 días; además aparecen consultas en inglés de encuadernación/folletos con 1-6 impresiones y pos. 27-93, sin página propia.",
+      "titulo_sugerido": "Impresión de documentos en Ereván: rápido y desde hoy | Erevan Print",
+      "descripcion_sugerida": "A4/A3 color y B/N, encuadernación y folletos. Envía el archivo por WhatsApp (traducir a hy/ru/en).",
+      "enlaces_internos": [
+        "/",
+        "/sticker-label-printing-yerevan/"
+      ],
+      "fecha": "2026-12-30"
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "hy",
+        "ru",
+        "en"
+      ],
+      "department": "erevanprint",
+      "area": "SEO local Ereván",
+      "fuentes": [
+        "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)"
+      ],
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
+      "volumen": "sin dato",
+      "tipo": "mejora",
+      "fecha_objetivo": "2027-01-13",
+      "accion": "mejorar https://erevanprint.com/en/sticker-label-printing-yerevan/",
+      "tema": "Subir la página inglesa de pegatinas: pos. 18,2 frente a pos. 5-6 en hy y ru",
+      "intencion": "compra",
+      "competencia": "sin dato",
+      "por_que": "EN: 160 impr., 10 clics, pos. 18,2; hy: 145 impr., 14 clics, pos. 6,4; ru: 130 impr., 13 clics, pos. 5,1 (28 días). 'sticker printing near me' 3 impr., 2 clics.",
+      "titulo_sugerido": "Custom Sticker & Label Printing in Yerevan | Erevan Print",
+      "descripcion_sugerida": "Vinyl stickers and labels, fast turnaround, order via WhatsApp.",
+      "enlaces_internos": [
+        "/en/",
+        "/en/new-year-printing-yerevan/"
+      ],
+      "fecha": "2027-01-13"
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2026-12-21",
+      "fecha_objetivo": "2026-12-21",
+      "tipo": "mejora",
+      "accion": "mejorar https://levantehub.es/google-business/guias/horarios-especiales-festivos-ficha-google-negocio",
+      "tema": "Mejorar la guía de horarios especiales de la ficha de Google con los festivos de Navidad, Nochevieja, Año Nuevo y Reyes (24, 25 y 31 de diciembre; 1 y 6 de enero). Mejora rápida: si cabe, adelantarla.",
+      "busqueda": "horario ficha google",
+      "volumen": "sin dato de Keyword Planner; propio: «horario ficha google» 6 impresiones pos. 38; la guía 18 impr. pos. 21,6 (es) y 22 impr. pos. 8,1 (ru)",
+      "intencion": "informativa / práctica (hacerlo ya)",
+      "competencia": "sin analizar en esta ronda",
+      "por_que": "Temporada de festivos: los negocios cambian el horario justo antes de Navidad y Reyes. Es la guía de LevanteHUB que mejor posiciona (pos. 8 en ruso, 22 en español).",
+      "fuentes": [
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+      ],
+      "titulo_sugerido": "Horario de Navidad y Reyes en tu ficha de Google: paso a paso",
+      "descripcion_sugerida": "Pon los festivos de Navidad, Nochevieja y Reyes en tu ficha de Google para que nadie se encuentre cerrado.",
+      "enlaces_internos": [
+        "/google-business/guias/publicaciones-ficha-google-black-friday-navidad",
+        "/google-business/guias/datos-coherentes-ficha-web"
+      ],
+      "department": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2027-01-08",
+      "fecha_objetivo": "2027-01-08",
+      "tipo": "mejora",
+      "accion": "mejorar https://levantehub.es/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+      "tema": "Mejorar la guía del modelo 303 para el cuarto trimestre (plazo de enero): fechas confirmadas en el calendario del contribuyente de la AEAT, paso a paso y enlace a la calculadora de IVA. Enlazar también la del modelo 130.",
+      "busqueda": "modelo 303 cuarto trimestre",
+      "volumen": "sin dato de Keyword Planner; propio: la página 42 impresiones pos. 49; «303 iva» 6 impr. pos. 72; la calculadora de IVA 67 impr. pos. 29",
+      "intencion": "informativa / trámite con fecha",
+      "competencia": "sin analizar en esta ronda (AEAT, gestorías, software de facturación)",
+      "por_que": "Pico estacional en enero por la declaración del 4T. La página ya existe: se mejora, no se duplica. Las fechas exactas, del calendario de la AEAT, no de memoria.",
+      "fuentes": [
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+      ],
+      "titulo_sugerido": "Modelo 303 del 4.º trimestre: plazo de enero y cómo rellenarlo",
+      "descripcion_sugerida": "Cuándo se presenta el 303 del cuarto trimestre, qué casillas mirar y calculadora de IVA gratis.",
+      "enlaces_internos": [
+        "/herramientas/calculadora-iva",
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
+      ],
+      "department": "seo-romu"
+    },
+    {
+      "web": "fachadaslevante",
+      "fecha": "2027-01-11",
+      "fecha_objetivo": "2027-01-11",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/pintura-de-fachadas-valencia/",
+      "tema": "Mejorar la página de pintura de fachadas en Valencia antes de la temporada de primavera: pintura de edificios para comunidades sin andamio, cuándo conviene pintar y cómo pedir presupuesto.",
+      "busqueda": "pintura de edificios valencia",
+      "volumen": "sin dato de Keyword Planner; propio: «pintura de edificios valencia» 34 impr. pos. 13; «pintar fachada en valencia» 10 impr. pos. 60; «empresa de pintura de edificios valencia» 8 impr. pos. 8",
+      "intencion": "compra / presupuesto",
+      "competencia": "sin analizar en esta ronda",
+      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales.",
+      "fuentes": [
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+      ],
+      "titulo_sugerido": "Pintura de edificios en Valencia sin andamio | Fachadas Levante",
+      "descripcion_sugerida": "Pintamos fachadas de comunidades en Valencia con trabajos verticales, sin andamio. Pide presupuesto.",
+      "enlaces_internos": [
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ],
+      "department": "seo-romu"
+    },
+    {
+      "web": "erevanprint",
+      "fecha": "2027-01-20",
+      "fecha_objetivo": "2027-01-20",
+      "tipo": "guia",
+      "accion": "nuevo (comprobar antes que no exista)",
+      "tema": "Impresión para San Valentín (14-feb) y el 8 de marzo en Ereván: tarjetas, pegatinas y packaging para tiendas y cafés, con fecha límite de pedido. En armenio, ruso e inglés.",
+      "busqueda": "sin dato (pedir volumen para «открытки 8 марта печать ереван» y equivalente armenio cuando la API funcione)",
+      "volumen": "sin dato",
+      "intencion": "compra estacional (negocios)",
+      "competencia": "sin analizar",
+      "por_que": "Fechas fijas con mucha compra de tarjetas y regalos en Armenia y Rusia; publicar 3-7 semanas antes del 14-feb y del 8-mar.",
+      "fuentes": [
+        "Calendario de fiestas (fechas fijas)"
+      ],
+      "titulo_sugerido": "Tarjetas y pegatinas para San Valentín y el 8 de marzo en Ereván",
+      "descripcion_sugerida": "Imprime tarjetas, etiquetas y packaging para el 14 de febrero y el 8 de marzo en Ereván. Pide plazo por WhatsApp.",
+      "enlaces_internos": [
+        "/sticker-label-printing-yerevan/"
+      ],
+      "department": "seo-romu"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha": "2027-01-26",
+      "fecha_objetivo": "2027-01-26",
+      "tipo": "guia",
+      "accion": "nuevo (comprobar antes que no exista; enlazar a la página de horarios de bares 2026)",
+      "tema": "Fallas 2027 cerca de Extramurs: dónde tomar algo y quedar con amigos, con lo que el dueño confirme del horario de ÚNICO en Fallas. No inventar horarios.",
+      "busqueda": "sin dato (pedir volumen de «fallas 2027 bares abiertos» y similares cuando la API funcione)",
+      "volumen": "sin dato",
+      "intencion": "plan / reserva",
+      "competencia": "sin analizar",
+      "por_que": "Fallas (15-19 de marzo) es el gran pico de ocio de Valencia; publicar unas 7 semanas antes para que Google la tenga indexada.",
+      "fuentes": [
+        "Calendario de fiestas de Valencia"
+      ],
+      "titulo_sugerido": "Fallas 2027 en Extramurs: tu pub para quedar | ÚNICO",
+      "descripcion_sugerida": "Plan para Fallas 2027 cerca de Extramurs: ÚNICO, Calle Joan Llorenç 55. Reserva tu grupo por WhatsApp.",
+      "enlaces_internos": [
+        "/horarios-bares-pubs-discotecas-valencia-2026/",
+        "/reservas-para-grupos-valencia/"
+      ],
+      "department": "seo-romu"
+    }
+  ],
+  "plan_semana_2026-12-07": {
+    "preparado": "2026-12-05 por Romu",
+    "aviso": "5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato».",
+    "lunes 7": [
+      "levantehub · verifactu-autonomos-fecha-real-2027 (guía nueva)",
+      "fachadaslevante · mejorar /servicios-de-trabajos-verticales-en-valencia/"
+    ],
+    "martes 8": [
+      "unicovalencia · Nochevieja en pub de Valencia (confirmar oferta con el dueño)"
+    ],
+    "miércoles 9": [
+      "levantehub · cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre (guía nueva)",
+      "erevanprint · mejorar new-year-printing-yerevan (hy/ru/en)"
+    ],
+    "jueves 10": [
+      "aluacatering · mejorar /menu-navidad-a-domicilio-valencia/ (Nochevieja, Reyes, cenas de empresa)"
+    ],
+    "viernes 11": [
+      "levantehub · mejorar /academia/guias/por-que-mi-web-no-aparece-en-google"
+    ]
   }
- ],
- "plan_semana_2026-12-07": {
-  "preparado": "2026-12-05 por Romu",
-  "aviso": "5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato».",
-  "lunes 7": [
-   "levantehub · verifactu-autonomos-fecha-real-2027 (guía nueva)",
-   "fachadaslevante · mejorar /servicios-de-trabajos-verticales-en-valencia/"
-  ],
-  "martes 8": [
-   "unicovalencia · Nochevieja en pub de Valencia (confirmar oferta con el dueño)"
-  ],
-  "miércoles 9": [
-   "levantehub · cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre (guía nueva)",
-   "erevanprint · mejorar new-year-printing-yerevan (hy/ru/en)"
-  ],
-  "jueves 10": [
-   "aluacatering · mejorar /menu-navidad-a-domicilio-valencia/ (Nochevieja, Reyes, cenas de empresa)"
-  ],
-  "viernes 11": [
-   "levantehub · mejorar /academia/guias/por-que-mi-web-no-aparece-en-google"
-  ]
- }
 }
