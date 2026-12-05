@@ -634,15 +634,18 @@
    "keyword_principal": "trabajos verticales valencia",
    "volumen": "sin dato de Keyword Planner; 345 impr./28 d (pos. 14,1) + 98 «en valencia» + 111 «trabajos verticales» (pos. 2,9)",
    "intencion": "comparación/compra",
-   "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-   "por_que": "Search Console: la consulta tiene 345 impresiones y solo 2 clics en posición 14; la página /servicios-de-trabajos-verticales-en-valencia/ aparece en pos. 41 con 1.057 impresiones. Mejorar https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/ (título con la búsqueda exacta, ejemplos reales, FAQ). Web pública no leída: verificar antes.",
+   "competencia": "Habitissimo y Cronoshare listan empresas de trabajos verticales en Valencia (directorios, no webs de empresa). Nuestra página tiene título «Trabajos verticales en Valencia | Precio sin andamio», 1.068 palabras, sin FAQ ni datos estructurados FAQ. Ya existe además /trabajos-verticales-o-andamios-valencia/ (comparación): enlazarla.",
+   "por_que": "Search Console (28 d): «trabajos verticales valencia» 350 impr., pos. 15,1, 2 clics; la portada recibe 158+105 impr. de esa búsqueda (pos. 1-2 en la versión http y con utm = ficha de Google) pero /servicios-de-trabajos-verticales-en-valencia/ está en pos. 41,6 con 1.075 impr. y 1 clic: Google no sabe cuál de las dos es la principal. Mejorar la página de servicio con la búsqueda exacta en H1 y primer párrafo, añadir FAQ y enlazarla desde la portada con ese texto.",
    "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
    ],
    "titulo_sugerido": "Trabajos verticales en Valencia: fachadas sin andamio",
    "descripcion_sugerida": "Rehabilitación y pintura de fachadas con trabajos verticales, sin andamio. Pide presupuesto.",
    "enlaces_internos": [
-    "/presupuesto-fachadas-valencia/"
+    "/trabajos-verticales-o-andamios-valencia/",
+    "/presupuesto-fachadas-valencia/",
+    "/trabajos-realizados/"
    ],
    "accion": "mejorar https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/",
    "department": "seo-romu"
@@ -651,23 +654,27 @@
    "web": "fachadaslevante",
    "fecha_objetivo": "2026-12-14",
    "fecha": "2026-12-14",
-   "tipo": "guia",
-   "tema": "Rehabilitación de fachadas en Valencia para comunidades: pasos, ITE y ayudas (verificar si ya existe página)",
+   "tipo": "mejora",
+   "tema": "Mejorar la página de rehabilitación de fachadas en Valencia para comunidades: pasos, IEEV/ITE y ayudas",
    "keyword_principal": "rehabilitación de fachadas valencia",
    "volumen": "sin dato de Keyword Planner; 203+189+134+74+72 impr. en variantes, pos. 40-50, 0 clics",
    "intencion": "compra/informativa",
-   "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-   "por_que": "Search Console: varias variantes de «rehabilitación de fachadas valencia» suman ~670 impresiones en pos. 40-50 sin clics; no aparece una página propia en la lista de páginas con impresiones salvo la portada. Ayudas: WebSearch 4-dic muestra convocatorias de la Generalitat (informe de evaluación de edificios) y IVACE+i; no afirmar importes sin leer la convocatoria vigente.",
+   "competencia": "Ya EXISTE la página (título «Rehabilitación de fachadas en Valencia | Precio online», 1.329 palabras) pero está en pos. 56,9 con 1.069 impr. y 0 clics. Cronoshare y Habitissimo tienen guías de precios (pintar fachada/comunidad); falta en ellas lo local de Valencia.",
+   "por_que": "Search Console (28 d): 1.069 impr. en pos. 56,9 en esa página; consultas relacionadas «rehabilitación edificios valencia» 22 impr. (pos. 33,8, 2 clics), «rehabilitación de fachadas» 32 (pos. 9,8), «restauración fachadas valencia» 76 (pos. 55). Mejora: añadir bloque de IEEV/ITE y de ayudas con enlace a la convocatoria vigente de la Generalitat (leerla antes; no citar importes sin verlos) y un caso real de comunidad.",
    "fuentes": [
-    "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
+    "Titulares Valencia Plaza «Solo el 3,6 % de los inmuebles de más de 50 años de la Comunitat ha pasado la ITV de los edificios» y valencianews «Sanciones de hasta 6.000 € a las comunidades sin informe de evaluación»: leer y confirmar fechas antes de citar"
    ],
    "titulo_sugerido": "Rehabilitación de fachadas en Valencia: guía para comunidades de propietarios",
    "descripcion_sugerida": "Pasos, plazos, ITE y ayudas, y cómo pedir presupuesto sin andamio.",
    "enlaces_internos": [
-    "/presupuesto-fachadas-valencia/",
-    "/servicios-de-trabajos-verticales-en-valencia/"
+    "/administradores-de-fincas-valencia/",
+    "/arquitectos-rehabilitacion-valencia/",
+    "/rehabilitacion-patios-de-luces-valencia/",
+    "/presupuesto-fachadas-valencia/"
    ],
-   "accion": "nuevo",
+   "accion": "mejorar https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
    "department": "seo-romu"
   },
   {
@@ -794,6 +801,79 @@
    ],
    "accion": "nueva guía",
    "department_romu": "seo-romu"
+  },
+  {
+   "web": "fachadaslevante",
+   "department": "seo-romu",
+   "intencion": "informativa/compra",
+   "volumen": "sin dato de Keyword Planner",
+   "fuentes": [
+    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+   ],
+   "fecha_objetivo": "2026-12-21",
+   "fecha": "2026-12-21",
+   "tipo": "guia",
+   "accion": "nuevo",
+   "tema": "ITE / IEEV en Valencia: qué es, a quién obliga y cuándo pasarla (con checklist para comunidades)",
+   "keyword_principal": "ITE edificios valencia",
+   "competencia": "No hay página nuestra sobre ITE/IEEV (comprobado en el sitemap del 5-dic). Fuentes con titulares: Valencia Plaza, valencianews, Consell/Decreto 53/2018.",
+   "por_que": "Hueco temático: la página de rehabilitación necesita un enlace que responda la duda previa del administrador de fincas. Search Console no muestra aún impresiones propias de ITE/IEEV (sin dato). Hipótesis a medir; usar solo datos de la fuente oficial (DOGV/Generalitat).",
+   "titulo_sugerido": "ITE e IEEV en Valencia: qué es, quién debe pasarla y cuándo",
+   "descripcion_sugerida": "Guía para comunidades de propietarios de Valencia: qué es el informe de evaluación del edificio, plazos y qué obras suelen salir de él.",
+   "enlaces_internos": [
+    "/rehabilitacion-de-edificios-valencia/",
+    "/administradores-de-fincas-valencia/",
+    "/arquitectos-rehabilitacion-valencia/"
+   ]
+  },
+  {
+   "web": "fachadaslevante",
+   "department": "seo-romu",
+   "intencion": "informativa/compra",
+   "volumen": "sin dato de Keyword Planner",
+   "fuentes": [
+    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+   ],
+   "fecha_objetivo": "2026-12-28",
+   "fecha": "2026-12-28",
+   "tipo": "mejora",
+   "accion": "mejorar https://fachadaslevante.es/ (sección) o nueva página de limpieza",
+   "tema": "Limpieza de fachadas en Valencia sin andamio: precio y cuándo conviene",
+   "keyword_principal": "limpieza de fachadas valencia",
+   "competencia": "No hay página propia: la búsqueda cae en la portada (pos. 60-68). Competencia por leer.",
+   "por_que": "Search Console (28 d): «limpieza de fachadas valencia» 81 impr. (pos. 67,5) + 20 (pos. 63,5) + «limpieza fachadas sin andamios valencia» 21 (pos. 60): unas 120 impr., 0 clics, todas en la portada.",
+   "titulo_sugerido": "Limpieza de fachadas en Valencia sin andamio: cuándo y cuánto cuesta",
+   "descripcion_sugerida": "Limpieza de fachadas de edificios y comunidades en Valencia con trabajos verticales. Precio orientativo y presupuesto en 1 minuto.",
+   "enlaces_internos": [
+    "/pintura-de-fachadas-valencia/",
+    "/presupuesto-fachadas-valencia/"
+   ]
+  },
+  {
+   "web": "fachadaslevante",
+   "department": "seo-romu",
+   "intencion": "informativa/compra",
+   "volumen": "sin dato de Keyword Planner",
+   "fuentes": [
+    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+    "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+   ],
+   "fecha_objetivo": "2027-01-04",
+   "fecha": "2027-01-04",
+   "tipo": "mejora",
+   "accion": "mejorar https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/",
+   "tema": "Cambio de bajantes en Valencia sin obras: precio, cuándo y fibrocemento",
+   "keyword_principal": "cambio de bajantes valencia",
+   "competencia": "Habitissimo tiene un listado «revisar o reparar bajantes sin andamiaje». Nuestra página existe pero está en pos. 31.",
+   "por_que": "Search Console (28 d): «cambio de bajantes valencia» 67 impr. (pos. 38), «bajantes fibrocemento a pvc» 11 (pos. 30), «bajantes comunidades campanar» 7 (pos. 35), «torrefiel» 8 (pos. 23); la página suma 215 impr., 1 clic.",
+   "titulo_sugerido": "Cambio de bajantes en Valencia sin obras ni andamio",
+   "descripcion_sugerida": "Sustitución de bajantes de fibrocemento a PVC en comunidades de Valencia, sin picar fachadas. Pide presupuesto.",
+   "enlaces_internos": [
+    "/servicios-de-trabajos-verticales-en-valencia/",
+    "/presupuesto-fachadas-valencia/"
+   ]
   }
  ]
 }
