@@ -1040,6 +1040,64 @@
     "/catering-para-bautizos-en-valencia/",
     "/contacto/"
    ]
+  },
+  {
+   "web": "erevanprint",
+   "idiomas": [
+    "hy",
+    "ru",
+    "en"
+   ],
+   "department": "erevanprint",
+   "area": "SEO local Ereván",
+   "fuentes": [
+    "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)"
+   ],
+   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
+   "volumen": "sin dato",
+   "tipo": "pagina-servicio",
+   "fecha_objetivo": "2026-12-30",
+   "accion": "nueva (hipótesis; antes comprobar que no hay página)",
+   "slug": "print-documents-yerevan",
+   "keyword_principal": "распечатать документы ереван / print documents yerevan",
+   "tema": "Impresión de documentos, copias y encuadernación en Ereván: formatos, plazos y precio orientativo",
+   "intencion": "compra",
+   "competencia": "spyur.am y otras imprentas; sin análisis detallado (sin dato)",
+   "por_que": "«распечатать документы ереван» 12 impresiones, 1 clic, pos. 9,2 en 28 días; además aparecen consultas en inglés de encuadernación/folletos con 1-6 impresiones y pos. 27-93, sin página propia.",
+   "titulo_sugerido": "Impresión de documentos en Ereván: rápido y desde hoy | Erevan Print",
+   "descripcion_sugerida": "A4/A3 color y B/N, encuadernación y folletos. Envía el archivo por WhatsApp (traducir a hy/ru/en).",
+   "enlaces_internos": [
+    "/",
+    "/sticker-label-printing-yerevan/"
+   ]
+  },
+  {
+   "web": "erevanprint",
+   "idiomas": [
+    "hy",
+    "ru",
+    "en"
+   ],
+   "department": "erevanprint",
+   "area": "SEO local Ereván",
+   "fuentes": [
+    "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)"
+   ],
+   "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
+   "volumen": "sin dato",
+   "tipo": "mejora",
+   "fecha_objetivo": "2027-01-13",
+   "accion": "mejorar https://erevanprint.com/en/sticker-label-printing-yerevan/",
+   "tema": "Subir la página inglesa de pegatinas: pos. 18,2 frente a pos. 5-6 en hy y ru",
+   "intencion": "compra",
+   "competencia": "sin dato",
+   "por_que": "EN: 160 impr., 10 clics, pos. 18,2; hy: 145 impr., 14 clics, pos. 6,4; ru: 130 impr., 13 clics, pos. 5,1 (28 días). 'sticker printing near me' 3 impr., 2 clics.",
+   "titulo_sugerido": "Custom Sticker & Label Printing in Yerevan | Erevan Print",
+   "descripcion_sugerida": "Vinyl stickers and labels, fast turnaround, order via WhatsApp.",
+   "enlaces_internos": [
+    "/en/",
+    "/en/new-year-printing-yerevan/"
+   ]
   }
  ],
  "plan_semana_2026-12-07": {
