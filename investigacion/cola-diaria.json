@@ -966,6 +966,78 @@
    ],
    "accion": "mejorar",
    "department": "seo-romu"
+  },
+  {
+   "web": "aluacatering",
+   "department": "seo-romu",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+   "fuentes": [
+    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+   ],
+   "fecha_objetivo": "2026-12-24",
+   "fecha": "2026-12-24",
+   "tipo": "mejora",
+   "accion": "mejorar https://aluacatering.es/catering-para-empresas-en-valencia/",
+   "tema": "Mejorar catering para empresas: comida para oficinas y menús para eventos (enero)",
+   "keyword_principal": "catering para empresas valencia",
+   "intencion": "compra",
+   "competencia": "No analizada a fondo: la web pública no se pudo leer hoy (permiso denegado).",
+   "por_que": "La página tiene 281 impr. en pos. 42 y 1 clic. Consultas de esa página: «desayunos de empresa valencia» 41 impr. (pos. 20), «menu catering para eventos» 30 (pos. 64), «comida para oficinas valencia» 23 (pos. 65), «desayunos empresariales en valencia» 18 (pos. 24). Ya hay otra página de comida casera para oficinas que compite: aclarar cuál es cuál con enlaces. Sin precios inventados: pedir al dueño.",
+   "titulo_sugerido": "Catering para empresas en Valencia: desayunos, comidas y eventos",
+   "descripcion_sugerida": "Catering para empresas en Valencia: desayunos, comidas de oficina y eventos. Pide presupuesto por WhatsApp con fecha y comensales.",
+   "enlaces_internos": [
+    "/coffee-break-valencia/",
+    "/comida-casera-para-llevar-en-valencia/",
+    "/menu-navidad-a-domicilio-valencia/"
+   ]
+  },
+  {
+   "web": "aluacatering",
+   "department": "seo-romu",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+   "fuentes": [
+    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+   ],
+   "fecha_objetivo": "2026-12-31",
+   "fecha": "2026-12-31",
+   "tipo": "mejora",
+   "accion": "mejorar https://aluacatering.es/catering-para-bautizos-en-valencia/",
+   "tema": "Mejorar la página de bautizos: precio del menú y cómo pedir",
+   "keyword_principal": "precio menú bautizo valencia",
+   "intencion": "compra",
+   "competencia": "No analizada a fondo (web pública sin leer hoy).",
+   "por_que": "La página tiene 144 impr. en pos. 50 y 0 clics. «precio menu bautizo valencia» 46+8 impr. (pos. 47-56), «celebrar bautizo valencia» 39 (pos. 55), «bautizos valencia» 21 (pos. 50). Intención clara de precio: mostrar «desde» solo si el dueño lo confirma.",
+   "titulo_sugerido": "Catering para bautizos en Valencia: menús y presupuesto",
+   "descripcion_sugerida": "Menús para bautizos en Valencia a domicilio o en tu local. Pide presupuesto por WhatsApp con fecha e invitados.",
+   "enlaces_internos": [
+    "/catering-canapes-valencia/",
+    "/catering-cumpleanos-valencia/",
+    "/contacto/"
+   ]
+  },
+  {
+   "web": "aluacatering",
+   "department": "seo-romu",
+   "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+   "fuentes": [
+    "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+   ],
+   "fecha_objetivo": "2027-01-07",
+   "fecha": "2027-01-07",
+   "tipo": "guia",
+   "accion": "nuevo (comprobar antes en el sitemap que no exista página de comuniones)",
+   "tema": "Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
+   "keyword_principal": "catering comunión valencia",
+   "intencion": "compra",
+   "competencia": "Titulares de bodas.net y directorios (trustlocal, cronoshare) salen en la búsqueda de catering en Valencia; no leído su contenido a fondo.",
+   "por_que": "Temporada fuerte según la ficha del cliente (primavera). Search Console solo muestra 2 impr. de «catering comunion valencia» (pos. 57) y 0 clics: hueco. Pico de búsquedas esperado en primavera (sin dato de Trends); preparar con 3-4 meses de antelación.",
+   "titulo_sugerido": "Catering para comuniones en Valencia: menús y presupuesto",
+   "descripcion_sugerida": "Catering para comuniones en Valencia con camareros o entrega a domicilio. Pide presupuesto por WhatsApp con fecha e invitados.",
+   "enlaces_internos": [
+    "/catering-canapes-valencia/",
+    "/catering-para-bautizos-en-valencia/",
+    "/contacto/"
+   ]
   }
  ]
 }
