@@ -62,3 +62,5 @@ Una línea por acción: fecha | web | acción | enlace
 2026-12-06 20:42 | aluacatering.es | /pedir-presupuesto/ noindex (aprobado por el dueño)
 2026-12-06 20:42 | erevanprint.com | lh-seo-ajustes.php v1.2 instalado solo por la cola
 2026-12-06 20:50 | unicovalencia.com | Descripción de /sabores-de-cachimba-en-valencia/ (HTML suelto) cambiada desde cPanel; copia en index.html.bak-20261206-descripcion
+2026-12-06 23:20 | charliebrownie.es | Un solo título principal (H1) en portada, Contacto, Aviso legal, Cookies y Privacidad (título de plantilla desactivado; se ve igual) | https://charliebrownie.es/
+2026-12-06 23:25 | aluacatering.es | Bautizos: «Menús desde 25 € por persona» (dato del dueño) en la entrada, en «¿Cuánto cuesta?» y en la descripción de Google | https://aluacatering.es/catering-para-bautizos-en-valencia/

@@ -7,7 +7,7 @@ Cuando `oficina/widgets/wordpress/levantehub-oficina-cola.php` (v1.1) esté subi
 
 - aluacatering.es: `meta` post 2744 (/pedir-presupuesto/) `{"_yoast_wpseo_meta-robots-noindex":"1"}`.
 - charliebrownie.es: `redireccion` /restaurante-en-extramurs-valencia-2/ → / y /charlie-brownie/ → /.
-- charliebrownie.es: `meta` `{"site-post-title":"disabled"}` en portada 218, Contacto 153, Aviso legal 190, Cookies 111 y Privacidad 103 (queda solo el título del diseño; comprobar que se ve igual).
+- charliebrownie.es: `meta` `{"site-post-title":"disabled"}` en portada 218, Contacto 153, Aviso legal 190, Cookies 111 y Privacidad 103 (queda solo el título del diseño; comprobar que se ve igual). **HECHO 6-dic 23:20.**
 - erevanprint.com: subir también `media/seo/lh-seo-ajustes.php` v1.2 (el título de /en/ lo fija ese archivo; en Yoast ya está el nuevo).
 - fachadaslevante.es: la línea pequeña «Rehabilitación y pintura de fachadas en Valencia» la mete dentro del H1 un complemento de la web (clase flsl-kicker), no el contenido: hay que cambiarlo en ese complemento.
 
