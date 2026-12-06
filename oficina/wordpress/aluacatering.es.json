@@ -95,5 +95,13 @@
     "id": "2026-12-06-v14-menus",
     "accion": "actualizar_archivo",
     "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-06-menu-navidad",
+    "accion": "menu_anadir",
+    "menu_con": "/catering-para-empresas-en-valencia/",
+    "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
+    "titulo": "Navidad",
+    "despues_de": 1
   }
 ]
