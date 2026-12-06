@@ -1,7 +1,8 @@
 <?php
 /**
  * Plugin Name: LevanteHUB · Cola de órdenes de la oficina
- * Version: 1.2 (6-dic-2026): añade «actualizar_archivo»: la oficina puede actualizar sola este archivo y los demás complementos de LevanteHUB (levantehub-*.php, lh-*.php) desde oficina/widgets/wordpress/, sin cPanel.
+ * Version: 1.3 (6-dic-2026): «reemplazar» ya no rompe Elementor: dentro de _elementor_data busca y pone el texto en formato JSON, y si el resultado no es JSON válido no lo guarda.
+ * Version 1.2: añade «actualizar_archivo»: la oficina puede actualizar sola este archivo y los demás complementos de LevanteHUB (levantehub-*.php, lh-*.php) desde oficina/widgets/wordpress/, sin cPanel.
  * Version 1.1: «meta» (ocultar de Google / ocultar el título de la plantilla) y «redireccion».
  * Description: La oficina de agentes deja órdenes (publicar artículo, arreglar un enlace, limpiar caché) en el repositorio Haruuth/levantehub-contenido, archivo oficina/wordpress/<web>.json. Esta web las lee de GitHub y las ejecuta. Sin claves: solo quien puede escribir en ese repositorio puede dar órdenes.
  */
@@ -62,7 +63,13 @@ function lh_cola_ejecutar($o) {
 		foreach ($ids as $i) {
 			$post = get_post($i); if (!$post) continue; $n = 0;
 			if (strpos($post->post_content, $b) !== false) { $n += substr_count($post->post_content, $b); wp_update_post(wp_slash(['ID' => $i, 'post_content' => str_replace($b, $p, $post->post_content)])); }
-			foreach (['_elementor_data', '_menu_item_url'] as $k) { $m = get_post_meta($i, $k, true); if (is_string($m) && strpos($m, $b) !== false) { $n++; update_post_meta($i, $k, wp_slash(str_replace($b, $p, $m))); } }
+			$m = get_post_meta($i, '_menu_item_url', true); if (is_string($m) && strpos($m, $b) !== false) { $n++; update_post_meta($i, '_menu_item_url', wp_slash(str_replace($b, $p, $m))); }
+			// Elementor guarda la página como JSON: el texto se busca y se pone escapado como JSON, y solo se guarda si sigue siendo JSON válido.
+			$m = get_post_meta($i, '_elementor_data', true);
+			if (is_string($m) && $m !== '') {
+				$bj = substr(wp_json_encode($b), 1, -1); $pj = substr(wp_json_encode($p), 1, -1);
+				if (strpos($m, $bj) !== false) { $nuevo = str_replace($bj, $pj, $m); if (json_decode($nuevo) !== null) { $n++; update_post_meta($i, '_elementor_data', wp_slash($nuevo)); } }
+			}
 			if ($n) $hechos[] = ['id' => $i, 'titulo' => $post->post_title, 'tipo' => $post->post_type, 'cambios' => $n];
 		}
 		lh_cola_purge();

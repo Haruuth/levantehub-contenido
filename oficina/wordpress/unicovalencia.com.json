@@ -136,5 +136,10 @@
     "accion": "redireccion",
     "de": "/galeria/",
     "a": "/"
+  },
+  {
+    "id": "2026-12-06-v13-elementor-seguro",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
   }
 ]
