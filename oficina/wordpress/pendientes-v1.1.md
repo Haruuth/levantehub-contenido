@@ -1,4 +1,6 @@
-# Pendiente hasta que las webs tengan la cola v1.1 (6-dic-2026)
+# Pendiente hasta que las webs tengan la cola v1.2 (6-dic-2026)
+
+v1.2 = v1.1 + «actualizar_archivo»: después de esta subida, las próximas versiones de la cola y de lh-*.php las instala la oficina sola con una orden {"accion":"actualizar_archivo","archivo":"levantehub-oficina-cola.php"}. Ya no hace falta cPanel.
 
 Aprobado por el dueño el 6-dic. La cola instalada (v1.0) no sabe cambiar «ocultar de Google», el título de la plantilla ni redirecciones.
 Cuando `oficina/widgets/wordpress/levantehub-oficina-cola.php` (v1.1) esté subido a wp-content/mu-plugins de cada web, el Ejecutor mete estas órdenes en la cola:

@@ -1,7 +1,8 @@
 <?php
 /**
  * Plugin Name: LevanteHUB · Cola de órdenes de la oficina
- * Version: 1.1 (6-dic-2026): añade «meta» (ocultar de Google / ocultar el título de la plantilla) y «redireccion».
+ * Version: 1.2 (6-dic-2026): añade «actualizar_archivo»: la oficina puede actualizar sola este archivo y los demás complementos de LevanteHUB (levantehub-*.php, lh-*.php) desde oficina/widgets/wordpress/, sin cPanel.
+ * Version 1.1: «meta» (ocultar de Google / ocultar el título de la plantilla) y «redireccion».
  * Description: La oficina de agentes deja órdenes (publicar artículo, arreglar un enlace, limpiar caché) en el repositorio Haruuth/levantehub-contenido, archivo oficina/wordpress/<web>.json. Esta web las lee de GitHub y las ejecuta. Sin claves: solo quien puede escribir en ese repositorio puede dar órdenes.
  */
 if (!defined('ABSPATH')) exit;
@@ -90,6 +91,23 @@ function lh_cola_ejecutar($o) {
 		if ($de === '//' || !$a2) return ['ok' => false, 'error' => 'Faltan de/a o el destino no es de esta web'];
 		$r[$de] = $a2; update_option('lh_cola_redirecciones', $r, false); lh_cola_purge();
 		return ['ok' => true, 'de' => $de, 'a' => $a2];
+	}
+	if ($a === 'actualizar_archivo') {
+		// Actualiza un complemento propio de LevanteHUB en wp-content/mu-plugins con la versión del repositorio.
+		// Solo nombres levantehub-*.php o lh-*.php, solo desde oficina/widgets/wordpress/, y solo si el PHP no tiene errores de sintaxis.
+		$n = basename((string) ($o['archivo'] ?? ''));
+		if (!preg_match('/^(levantehub|lh)-[a-z0-9-]+\.php$/', $n)) return ['ok' => false, 'error' => 'Nombre de archivo no permitido'];
+		$c = lh_cola_get('oficina/widgets/wordpress/' . $n);
+		if ($c === null || strpos($c, '<?php') !== 0 || strpos($c, "defined('ABSPATH')") === false) return ['ok' => false, 'error' => 'No se pudo leer el archivo o no es un complemento válido'];
+		try { token_get_all($c, TOKEN_PARSE); } catch (\Throwable $e) { return ['ok' => false, 'error' => 'El archivo tiene un error de sintaxis; no se instala: ' . $e->getMessage()]; }
+		$dir = defined('WPMU_PLUGIN_DIR') ? WPMU_PLUGIN_DIR : WP_CONTENT_DIR . '/mu-plugins';
+		if (!is_dir($dir) || !is_writable($dir)) return ['ok' => false, 'error' => 'La carpeta mu-plugins no se puede escribir'];
+		$dest = $dir . '/' . $n; $tmp = $dest . '.nuevo';
+		if (file_exists($dest)) @copy($dest, $dest . '.anterior');
+		if (file_put_contents($tmp, $c) === false || !@rename($tmp, $dest)) { @unlink($tmp); return ['ok' => false, 'error' => 'No se pudo escribir ' . $n]; }
+		if (function_exists('opcache_invalidate')) @opcache_invalidate($dest, true);
+		lh_cola_purge();
+		return ['ok' => true, 'archivo' => $n, 'bytes' => strlen($c)];
 	}
 	if ($a === 'purgar') { lh_cola_purge(); return ['ok' => true]; }
 	return ['ok' => false, 'error' => 'Acción desconocida: ' . $a];
