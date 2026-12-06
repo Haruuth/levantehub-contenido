@@ -29,5 +29,12 @@
     "post_id": 308,
     "buscar": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp rv d1\">",
     "poner": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp d1 rv\">"
+  },
+  {
+    "id": "2026-12-06-ejecutor-fachadas-h1-quitar-linea-manual",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp d1 rv\">",
+    "poner": "<h1 class=\"disp rv d1\">"
   }
 ]
