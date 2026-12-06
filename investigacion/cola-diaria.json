@@ -2,6 +2,28 @@
   "descripcion": "Cola de investigación DIARIA: cada día la tarea de las 6:00 publica la pieza de hoy y deja aquí, investigado con datos reales, el tema de mañana. Tiene prioridad sobre temas-prioritarios.json (que reescribe el domingo la tarea semanal). Interés de Google Trends = relativo (0-100), no volumen absoluto.",
   "temas": [
     {
+      "tipo": "novedad",
+      "department": "radar",
+      "slug": "google-business-profile-controla-enlaces-de-reserva",
+      "area": "SEO",
+      "keyword_principal": "google business profile reservas citas enlaces",
+      "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
+      "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
+      "huecos_a_cubrir": [
+        "distinguir lo que dice Google de consejo nuestro",
+        "no prometer disponibilidad en España",
+        "qué revisar: socios de reserva activos, enlaces correctos",
+        "ejemplo local: peluquería, clínica, restaurante"
+      ],
+      "fuentes": [
+        "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
+      ],
+      "investigacion": "investigacion/demanda/2026-11-25.md",
+      "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar.",
+      "descartada": "2026-12-01",
+      "nota_marta": "Descartada 1-dic: sin confirmación oficial ni país (SER 9 y 23-nov son observaciones). Reabrir solo si la ayuda oficial de Google lo confirma."
+    },
+    {
       "fecha_objetivo": "2026-11-23",
       "tipo": "tutorial",
       "department": "google-business",
@@ -294,62 +316,6 @@
       "fecha": "2026-12-01"
     },
     {
-      "tipo": "novedad",
-      "department": "radar",
-      "slug": "google-business-profile-controla-enlaces-de-reserva",
-      "area": "SEO",
-      "keyword_principal": "google business profile reservas citas enlaces",
-      "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
-      "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
-      "huecos_a_cubrir": [
-        "distinguir lo que dice Google de consejo nuestro",
-        "no prometer disponibilidad en España",
-        "qué revisar: socios de reserva activos, enlaces correctos",
-        "ejemplo local: peluquería, clínica, restaurante"
-      ],
-      "fuentes": [
-        "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
-      ],
-      "investigacion": "investigacion/demanda/2026-11-25.md",
-      "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar.",
-      "descartada": "2026-12-01",
-      "nota_marta": "Descartada 1-dic: sin confirmación oficial ni país (SER 9 y 23-nov son observaciones). Reabrir solo si la ayuda oficial de Google lo confirma."
-    },
-    {
-      "tipo": "guia",
-      "department": "academia",
-      "slug": "seo-gratis",
-      "area": "SEO",
-      "keyword_principal": "posicionamiento en google gratis",
-      "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
-      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
-      "huecos_a_cubrir": [
-        "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
-        "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
-        "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
-        "ejemplo local: peluquería, clínica o taller de Valencia",
-        "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
-        "enlaces a las piezas de Search Console, PageSpeed y ficha"
-      ],
-      "fuentes": [
-        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
-        "https://support.google.com/webmasters/answer/9128668?hl=es"
-      ],
-      "enlaces_previstos": [
-        "guias/search-console-herramienta-gratuita-para-tu-web",
-        "guias/pagespeed-insights-comprobar-velocidad-web",
-        "guias/verificar-ficha-google",
-        "guias/comprar-dominio-es"
-      ],
-      "investigacion": "investigacion/keywords/2026-11-29.md",
-      "fecha_objetivo": "2026-12-05",
-      "retrasada_desde": "2026-11-30",
-      "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato.",
-      "nota_marta": "1-dic: potencial bajo confirmado (8 impr., pos. 84). Mantener 3-dic solo si no hay mejor.",
-      "nota_dueno": "2-dic: el dueño pide más Radar; seo-gratis pasa al 5-dic (guía).",
-      "fecha": "2026-12-05"
-    },
-    {
       "fecha_objetivo": "2026-12-02",
       "tipo": "guia",
       "department": "servicios-web",
@@ -458,6 +424,134 @@
       "fecha": "2026-12-04"
     },
     {
+      "tipo": "guia",
+      "department": "academia",
+      "slug": "seo-gratis",
+      "area": "SEO",
+      "keyword_principal": "posicionamiento en google gratis",
+      "tema": "Cómo mejorar el posicionamiento de tu web en Google gratis: qué puedes hacer tú mismo sin pagar a nadie (ficha, contenido útil, Search Console, velocidad, enlaces internos) y qué no funciona; lección SEO nº1 del temario gratuito",
+      "por_que": "Search Console (sc-domain:levantehub.es, 28 días, Windsor, consultado 29-nov): «posicionamiento en google gratis» 8 impresiones (pos. 83,6) + «posicionamiento gratis» 1 + «como posicionarse en google gratis» 1 (pos. 86) + «seo google aprender» 1; 0 clics; no hay pieza propia sobre SEO gratis en guias/. Cifras pequeñas (base de ~10 impresiones). Otras familias ya cubiertas: alta en Maps/GMB Valencia 84 impr., verificar ficha (pieza del 27-nov), reseñas negativas (pieza del 28-nov), «google insights mobile» 51 impr. pos. 21,2 (actualizar la pieza EN de PageSpeed). Trends: sin dato (Supermetrics no usado en esta ejecución). Competencia: no se pudo leer ninguna página hoy (WebFetch sin permiso y el shell bloquea los dominios externos); revisar 3 resultados antes de redactar. Señal social: no verificada hoy.",
+      "huecos_a_cubrir": [
+        "lista priorizada de qué hacer gratis, ordenada por esfuerzo e impacto, sin prometer posiciones",
+        "qué es gratis de verdad (Search Console, ficha de Google, PageSpeed Insights) y qué no",
+        "errores típicos: palabras clave repetidas, contenido copiado, comprar enlaces",
+        "ejemplo local: peluquería, clínica o taller de Valencia",
+        "FAQ 5-6 dudas reales; solo afirmaciones verificadas en la guía oficial de Google (SEO Starter Guide)",
+        "enlaces a las piezas de Search Console, PageSpeed y ficha"
+      ],
+      "fuentes": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://support.google.com/webmasters/answer/9128668?hl=es"
+      ],
+      "enlaces_previstos": [
+        "guias/search-console-herramienta-gratuita-para-tu-web",
+        "guias/pagespeed-insights-comprobar-velocidad-web",
+        "guias/verificar-ficha-google",
+        "guias/comprar-dominio-es"
+      ],
+      "investigacion": "investigacion/keywords/2026-11-29.md",
+      "fecha_objetivo": "2026-12-05",
+      "retrasada_desde": "2026-11-30",
+      "nota_romu": "Retrasada el 29-nov: ~11 impresiones y SERP dominada por Semrush/Ahrefs/Google; potencial bajo. Mantener solo si el 3-dic no hay mejor candidato.",
+      "nota_marta": "1-dic: potencial bajo confirmado (8 impr., pos. 84). Mantener 3-dic solo si no hay mejor.",
+      "nota_dueno": "2-dic: el dueño pide más Radar; seo-gratis pasa al 5-dic (guía).",
+      "fecha": "2026-12-05"
+    },
+    {
+      "web": "fachadaslevante",
+      "fecha_objetivo": "2026-12-07",
+      "fecha": "2026-12-07",
+      "tipo": "mejora",
+      "tema": "Mejorar la página de trabajos verticales en Valencia (primera página de Google)",
+      "keyword_principal": "trabajos verticales valencia",
+      "volumen": "sin dato de Keyword Planner; 345 impr./28 d (pos. 14,1) + 98 «en valencia» + 111 «trabajos verticales» (pos. 2,9)",
+      "intencion": "comparación/compra",
+      "competencia": "Habitissimo y Cronoshare listan empresas de trabajos verticales en Valencia (directorios, no webs de empresa). Nuestra página tiene título «Trabajos verticales en Valencia | Precio sin andamio», 1.068 palabras, sin FAQ ni datos estructurados FAQ. Ya existe además /trabajos-verticales-o-andamios-valencia/ (comparación): enlazarla.",
+      "por_que": "Search Console (28 d): «trabajos verticales valencia» 350 impr., pos. 15,1, 2 clics; la portada recibe 158+105 impr. de esa búsqueda (pos. 1-2 en la versión http y con utm = ficha de Google) pero /servicios-de-trabajos-verticales-en-valencia/ está en pos. 41,6 con 1.075 impr. y 1 clic: Google no sabe cuál de las dos es la principal. Mejorar la página de servicio con la búsqueda exacta en H1 y primer párrafo, añadir FAQ y enlazarla desde la portada con ese texto.",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+      ],
+      "titulo_sugerido": "Trabajos verticales en Valencia: fachadas sin andamio",
+      "descripcion_sugerida": "Rehabilitación y pintura de fachadas con trabajos verticales, sin andamio. Pide presupuesto.",
+      "enlaces_internos": [
+        "/trabajos-verticales-o-andamios-valencia/",
+        "/presupuesto-fachadas-valencia/",
+        "/trabajos-realizados/"
+      ],
+      "accion": "mejorar https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/",
+      "department": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-07",
+      "fecha": "2026-12-07",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "verifactu-autonomos-aplazado-2028",
+      "keyword_principal": "verifactu aplazado 2028",
+      "tema": "Verifactu para autónomos: se aplaza al 6 de octubre de 2028 (Real Decreto-ley 43/2026). Qué es, a quién afecta, qué fechas ya no valen y qué hacer ahora (con enlace al generador de facturas)",
+      "busqueda": "verifactu autónomos / verifactu aplazamiento 2028",
+      "volumen": "sin dato (Keyword Planner con estado «error»: permiso de Google Ads aún sin aprobar; Trends sin acceso)",
+      "intencion": "informativa de actualidad: la gente busca «cuándo es obligatorio Verifactu» y muchas páginas siguen diciendo 2027",
+      "competencia": "Ya publican el aplazamiento: Verifacti, Flesip, Binovo, Aplimedia, Eteria, ceroone (titulares 6-dic). Siguen con fechas viejas (1-ene/1-jul-2027): Infoautonomos (actualizada 8-sep) y nedaxe. Hueco: explicación sencilla para el autónomo pequeño, sin vender software.",
+      "por_que": "CORRECCIÓN 6-dic (Romu): la fecha de 2027 ya no vale. Según 4 fuentes leídas, el RDL 43/2026 (BOE 25-nov-2026, en vigor 26-nov) aplaza Verifactu al 6-oct-2028 para autónomos y sociedades. No tenemos ninguna página sobre Verifactu (0 resultados en la web). El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
+      "fuentes": [
+        "Verifacti 27-nov-2026 (verifacti.com/blog/aplazamiento-verifactu-2028), leída 6-dic",
+        "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic",
+        "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic",
+        "angelortegacastro.com 3-dic-2026 (Verifactu antes del 6-oct-2028), leída 6-dic",
+        "Search Console levantehub.es 5-nov a 2-dic-2026 (recolector, generado 5-dic)"
+      ],
+      "titulo_sugerido": "Verifactu se aplaza a 2028: qué cambia para autónomos",
+      "descripcion_sugerida": "Verifactu ya no es obligatorio en 2027: el Real Decreto-ley 43/2026 lo pasa a octubre de 2028. Qué hacer ahora, explicado fácil.",
+      "enlaces_internos": [
+        "/herramientas/generador-facturas-albaranes-presupuestos",
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
+      ],
+      "accion": "nueva guía",
+      "department_romu": "seo-romu",
+      "h2_sugeridos": [
+        "Qué es Verifactu en dos frases",
+        "Nueva fecha: 6 de octubre de 2028 (y qué fechas ya no valen)",
+        "¿Me afecta si facturo con Excel o Word?",
+        "Qué puedo hacer ya sin pagar nada",
+        "Otras novedades del mismo decreto (IVA anual y modelo 130): enlace a la guía del 11-dic"
+      ],
+      "faqs": [
+        "¿Verifactu es obligatorio en 2027?",
+        "¿Cuándo es obligatorio Verifactu para autónomos?",
+        "¿Puedo seguir haciendo facturas en Excel?"
+      ],
+      "actualizado_romu": "2026-12-06 01:17"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2026-12-08",
+      "fecha": "2026-12-08",
+      "tipo": "mejora",
+      "tema": "MEJORAR la página que ya existe /navidad-y-nochevieja-en-valencia/ (no crear otra): añadir lo que el dueño confirme para Nochevieja en ÚNICO (Calle Joan Llorenç 55, Extramurs): horario, si hay que reservar, grupos por WhatsApp. No inventar precios ni entradas.",
+      "keyword_principal": "nochevieja valencia pub",
+      "volumen": "sin dato de Keyword Planner (API pendiente de permiso de Google); propio: la página tiene 38 impresiones, 4 clics, posición 5,3 en 28 días",
+      "intencion": "reserva",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Pico 31-dic. CORRECCIÓN 5-dic 21:30 (Romu): la página de Navidad y Nochevieja ya existe y ya sale en posición 5,3, así que se mejora y se enlaza desde la portada y desde grupos; una página nueva la pisaría.",
+      "fuentes": [
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+      ],
+      "titulo_sugerido": "Nochevieja en Valencia: reserva tu mesa en ÚNICO",
+      "descripcion_sugerida": "Nochevieja en ÚNICO, Extramurs (Valencia): reserva tu grupo por WhatsApp.",
+      "enlaces_internos": [
+        "/reservas-para-grupos-valencia/",
+        "/carta-nueva/",
+        "/cumpleanos-en-valencia/"
+      ],
+      "accion": "mejorar https://unicovalencia.com/navidad-y-nochevieja-en-valencia/",
+      "department": "seo-romu",
+      "nota_lumen": "5-dic (Lumen): ya existe https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ (publicada el 29-nov, título «Navidad y Nochevieja en un pub de Valencia | ÚNICO e ICONIC»). Se mejora esa página; nunca dos páginas para la misma búsqueda. Solo datos que ya publica ÚNICO."
+    },
+    {
       "web": "erevanprint",
       "idiomas": [
         "hy",
@@ -488,6 +582,176 @@
         "/#contacto"
       ],
       "fecha": "2026-12-09"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-09",
+      "fecha": "2026-12-09",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre",
+      "keyword_principal": "cierre de año autónomos",
+      "tema": "Cierre de año para autónomos: qué revisar antes del 31 de diciembre (facturas, gastos, trimestre y plazos de enero)",
+      "busqueda": "cierre de año autónomos",
+      "volumen": "sin dato",
+      "intencion": "informativa estacional",
+      "competencia": "no analizada (sin datos reales en esta ronda)",
+      "por_que": "Época del año: el 4.º trimestre se presenta del 1 al 30 de enero (ya reflejado en nuestras guías 303 y 130). Contenido estacional que enlaza a las 3 herramientas y guías de modelos. Sin cifra de búsqueda: hipótesis de temporada. AÑADIDO 6-dic (Romu): incluir las novedades del RDL 43/2026 con plazo este mes: renuncia o revocación a módulos y al régimen simplificado del IVA para 2027 del 26-nov al 31-dic-2026; gastos de difícil justificación al 10 % (tope 3.000 €) ya en el pago del 4.º trimestre; opción por el IVA anual (diciembre o marzo de 2027 el primer año). El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
+      "fuentes": [
+        "Calendario fiscal (dato propio de guías 303/130)",
+        "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic",
+        "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic"
+      ],
+      "titulo_sugerido": "Cierre de año de autónomo: lista de 8 cosas antes del 31 de diciembre",
+      "descripcion_sugerida": "Qué revisar antes de acabar el año: facturas, gastos y el trimestre de enero.",
+      "enlaces_internos": [
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+        "/herramientas/calculadora-iva"
+      ],
+      "accion": "nueva guía",
+      "department_romu": "seo-romu",
+      "adelantada_desde": "2026-12-21",
+      "nota_romu": "5-dic: adelantada al miércoles 9 (hueco de LevanteHUB) para que Google la indexe antes del 31-dic; no repite las guías 303/130, las enlaza. 5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato».",
+      "actualizado_romu": "2026-12-06 01:17"
+    },
+    {
+      "web": "aluacatering",
+      "fecha_objetivo": "2026-12-10",
+      "tipo": "mejorar https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
+      "tema": "Ampliar el menú de Navidad a domicilio con Nochevieja, Reyes y cenas de empresa tardías",
+      "keyword_principal": "menú navidad a domicilio valencia",
+      "volumen": "sin dato (sin Keyword Planner en esta ronda)",
+      "intencion": "compra",
+      "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
+      "por_que": "Search Console (25-nov a 1-dic): esta página tiene 18 clics, 170 impresiones, posición 6,7 y CTR 10,6 %, la mejor de la web. Demócrata (6-nov-2026): 65 % de cenas de empresa se reservó antes del verano, +15 % de peticiones, así que lo que queda es de última hora.",
+      "fuentes": [
+        "https://www.democrata.es/economia/el-65-de-las-cenas-de-empresa-de-navidad-se-cerro-antes-del-verano-y-la-demanda-sube-un-15/"
+      ],
+      "titulo_sugerido": "Menú de Navidad a domicilio en Valencia: pedidos hasta el 22 de diciembre",
+      "descripcion_sugerida": "Menús de Navidad, Nochevieja y Reyes a domicilio en Valencia, con plazos de pedido.",
+      "enlaces_internos": [
+        "/catering-para-empresas-en-valencia/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu",
+      "fecha": "2026-12-10"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-11",
+      "fecha": "2026-12-11",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "iva-anual-autonomos-2027",
+      "keyword_principal": "iva anual autónomos",
+      "tema": "IVA anual para autónomos desde 2027: quién puede (hasta 85.000 €), cómo y cuándo pedirlo, cómo son los pagos a cuenta y si te conviene (con ejemplo y enlace a la calculadora de IVA)",
+      "busqueda": "iva anual autónomos / declarar el iva una vez al año",
+      "volumen": "sin dato (Keyword Planner con estado «error»: permiso de Google Ads aún sin aprobar; Trends sin acceso)",
+      "intencion": "informativa con decisión (¿me conviene?, ¿cómo me apunto?)",
+      "competencia": "Titulares 6-dic: Genbeta, Que.es (26-nov), Infoautonomos, Quipu, Diari Més, conversoriaecnae. Casi todos son noticia; pocos explican con un ejemplo de números si conviene. Además se confunde con el «IVA franquiciado» (Holded, Wolters Kluwer): aclararlo es un hueco.",
+      "por_que": "Novedad del RDL 43/2026 (BOE 25-nov-2026): autónomos con operaciones hasta 85.000 € podrán liquidar el IVA una vez al año (voluntario), con pagos a cuenta el 20 de abril, julio y octubre (1/4 de la cuota del año anterior) y declaración en enero; se elige en diciembre o en marzo de 2027 el primer año; excluidos módulos, criterio de caja y sociedades. Las fuentes discrepan en cuándo sales si pasas de 85.000 €: decirlo y enlazar el BOE. Nuestra guía del 303 ya tiene 42 impresiones en 28 días (pos. 49): la nueva guía se enlaza con ella, no la duplica. El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
+      "fuentes": [
+        "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic",
+        "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic",
+        "Titulares WebSearch 6-dic: Genbeta, Que.es 26-nov, Infoautonomos, Quipu, Diari Més («IVA anual» autónomos ≤85.000 €)",
+        "Search Console levantehub.es 5-nov a 2-dic-2026 (recolector, generado 5-dic)"
+      ],
+      "titulo_sugerido": "IVA anual para autónomos 2027: quién puede y si te conviene",
+      "descripcion_sugerida": "Desde 2027 puedes declarar el IVA una vez al año si facturas hasta 85.000 €. Requisitos, plazos y un ejemplo con números.",
+      "enlaces_internos": [
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/herramientas/calculadora-iva",
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
+      ],
+      "h2_sugeridos": [
+        "Qué cambia: de 4 declaraciones de IVA a 1",
+        "Quién puede y quién no",
+        "Cuándo y cómo se pide",
+        "Ejemplo con números: pagos a cuenta",
+        "IVA anual no es IVA franquiciado",
+        "¿Me conviene?"
+      ],
+      "faqs": [
+        "¿Puedo declarar el IVA una vez al año?",
+        "¿Qué es el IVA franquiciado y en qué se diferencia?",
+        "¿Hasta cuándo puedo apuntarme al IVA anual?"
+      ],
+      "accion": "nueva guía",
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-06 01:17"
+    },
+    {
+      "web": "fachadaslevante",
+      "fecha_objetivo": "2026-12-14",
+      "fecha": "2026-12-14",
+      "tipo": "mejora",
+      "tema": "Mejorar la página de rehabilitación de fachadas en Valencia para comunidades: pasos, IEEV/ITE y ayudas",
+      "keyword_principal": "rehabilitación de fachadas valencia",
+      "volumen": "sin dato de Keyword Planner; 203+189+134+74+72 impr. en variantes, pos. 40-50, 0 clics",
+      "intencion": "compra/informativa",
+      "competencia": "Ya EXISTE la página (título «Rehabilitación de fachadas en Valencia | Precio online», 1.329 palabras) pero está en pos. 56,9 con 1.069 impr. y 0 clics. Cronoshare y Habitissimo tienen guías de precios (pintar fachada/comunidad); falta en ellas lo local de Valencia.",
+      "por_que": "Search Console (28 d): 1.069 impr. en pos. 56,9 en esa página; consultas relacionadas «rehabilitación edificios valencia» 22 impr. (pos. 33,8, 2 clics), «rehabilitación de fachadas» 32 (pos. 9,8), «restauración fachadas valencia» 76 (pos. 55). Mejora: añadir bloque de IEEV/ITE y de ayudas con enlace a la convocatoria vigente de la Generalitat (leerla antes; no citar importes sin verlos) y un caso real de comunidad.",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
+        "Titulares Valencia Plaza «Solo el 3,6 % de los inmuebles de más de 50 años de la Comunitat ha pasado la ITV de los edificios» y valencianews «Sanciones de hasta 6.000 € a las comunidades sin informe de evaluación»: leer y confirmar fechas antes de citar"
+      ],
+      "titulo_sugerido": "Rehabilitación de fachadas en Valencia: guía para comunidades de propietarios",
+      "descripcion_sugerida": "Pasos, plazos, ITE y ayudas, y cómo pedir presupuesto sin andamio.",
+      "enlaces_internos": [
+        "/administradores-de-fincas-valencia/",
+        "/arquitectos-rehabilitacion-valencia/",
+        "/rehabilitacion-patios-de-luces-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ],
+      "accion": "mejorar https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
+      "department": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-14",
+      "fecha": "2026-12-14",
+      "tipo": "mejora",
+      "tema": "Mejorar la guía de SEO local en Valencia",
+      "keyword_principal": "seo levante",
+      "volumen": "sin dato de Keyword Planner; «seo levante» 25 impr. pos. 56,7",
+      "intencion": "informativa/local",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Search Console: «seo levante» 25 impresiones, 0 clics. Guía existente: mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno (25 impr., pos. 60).",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "SEO local en Valencia para un negocio pequeño: guía 2026",
+      "descripcion_sugerida": "Pasos concretos de ficha, web y reseñas para aparecer en tu zona.",
+      "enlaces_internos": [
+        "/google-business"
+      ],
+      "accion": "mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno",
+      "department": "seo-romu"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2026-12-15",
+      "fecha": "2026-12-15",
+      "tipo": "mejorar https://unicovalencia.com/reservas-para-grupos-valencia/",
+      "tema": "Mejorar la página de reservas para grupos y cumpleaños: ya existe, no crear otra. Añadir la búsqueda «bares para festejar cumpleaños valencia» en título y primer párrafo, pasos para reservar por WhatsApp (terraza hasta las 19:15, interior hasta las 23:15) y preguntas frecuentes.",
+      "keyword_principal": "bares para festejar cumpleaños valencia",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 38 impr. pos. 33; «bares en valencia para celebrar cumpleaños» 14 impr. pos. 9",
+      "intencion": "reserva",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Search Console: la página de grupos tiene 356 impresiones, 2 clics, posición 14,1 (CTR 0,6 %). Las búsquedas de cumpleaños aparecen pero casi sin clics: el título no responde a lo que se busca.",
+      "fuentes": [
+        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+      ],
+      "titulo_sugerido": "Cumpleaños y grupos en un pub de Valencia: reserva en ÚNICO",
+      "descripcion_sugerida": "Celebra tu cumpleaños en ÚNICO, Extramurs: terraza, futbolín y dardos. Reserva por WhatsApp.",
+      "enlaces_internos": [
+        "/pub-en-valencia-centro/",
+        "/carta-nueva/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu"
     },
     {
       "web": "erevanprint",
@@ -523,6 +787,147 @@
       "fecha": "2026-12-16"
     },
     {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-16",
+      "fecha": "2026-12-16",
+      "tipo": "mejora",
+      "tema": "Mejorar la guía de aparecer en ChatGPT y respuestas de IA",
+      "keyword_principal": "cómo controlar si apareces en chatgpt",
+      "volumen": "sin dato de Keyword Planner; 12 impr. pos. 86,6",
+      "intencion": "informativa",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Existe https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias (19 impr., pos. 72). Añadir cómo medirlo con Bing Webmaster (guía del 3-dic).",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "Aparecer en ChatGPT y Gemini: qué puede hacer un negocio local",
+      "descripcion_sugerida": "Qué controlas y qué no, y cómo medirlo gratis.",
+      "enlaces_internos": [
+        "/guias/bing-webmaster-ia"
+      ],
+      "accion": "mejorar https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias",
+      "department": "seo-romu"
+    },
+    {
+      "web": "aluacatering",
+      "fecha_objetivo": "2026-12-17",
+      "fecha": "2026-12-17",
+      "tipo": "mejora",
+      "tema": "Mejorar la página de coffee break y añadir desayunos de empresa",
+      "keyword_principal": "desayunos de empresa valencia",
+      "volumen": "sin dato de Keyword Planner; 60+30 impr. «desayunos (de) empresa(s)», pos. 39-48; «catering coffee break» 52 impr. pos. 70,6",
+      "intencion": "compra",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Search Console: la página /coffee-break-valencia/ tiene 220 impresiones en pos. 52,8 y 2 clics. Mejorar https://aluacatering.es/coffee-break-valencia/ con desayunos de empresa y menú diario para oficinas («comida para oficinas valencia» 46 impr.). Sin precios inventados: pedir al dueño.",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "Desayunos de empresa y coffee break en Valencia",
+      "descripcion_sugerida": "Catering de desayunos y coffee break para oficinas en Valencia. Pide presupuesto por WhatsApp con fecha y comensales.",
+      "enlaces_internos": [
+        "/catering-para-empresas-en-valencia/"
+      ],
+      "accion": "mejorar https://aluacatering.es/coffee-break-valencia/",
+      "department": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-18",
+      "fecha": "2026-12-18",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "cuota-autonomos-2027-cuanto-pagar",
+      "keyword_principal": "cuota autónomos 2027",
+      "tema": "Cuota de autónomos en 2027: cuánto se paga según ingresos reales y cómo calcularla (enlaza a la calculadora de cuota)",
+      "busqueda": "cuota autónomos 2027",
+      "volumen": "sin dato de Keyword Planner; propio: «calculadora cuota autonomos» y variantes 1-3 impr. cada una, pos. 47-76 (Search Console)",
+      "intencion": "informativa/calculadora; pico previsto en enero (cambio de año)",
+      "competencia": "Vistos en titulares (5-dic): Quipu, Holded, Infoautonomos, Sage, Alegra, BOE. Contenido no leído; la tabla de 2027 debe salir de la Seguridad Social/BOE, no de memoria.",
+      "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero.",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
+        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
+      ],
+      "titulo_sugerido": "Cuota de autónomos 2027: tramos y cuánto pagarás",
+      "descripcion_sugerida": "Tramos de cotización por ingresos reales y cómo calcular tu cuota. Calculadora gratis.",
+      "enlaces_internos": [
+        "/herramientas/calculadora-cuota-autonomos"
+      ],
+      "accion": "nueva guía",
+      "department_romu": "seo-romu"
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "intencion": "informativa/compra",
+      "volumen": "sin dato de Keyword Planner",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+      ],
+      "fecha_objetivo": "2026-12-21",
+      "fecha": "2026-12-21",
+      "tipo": "guia",
+      "accion": "nuevo",
+      "tema": "ITE / IEEV en Valencia: qué es, a quién obliga y cuándo pasarla (con checklist para comunidades)",
+      "keyword_principal": "ITE edificios valencia",
+      "competencia": "No hay página nuestra sobre ITE/IEEV (comprobado en el sitemap del 5-dic). Fuentes con titulares: Valencia Plaza, valencianews, Consell/Decreto 53/2018.",
+      "por_que": "Hueco temático: la página de rehabilitación necesita un enlace que responda la duda previa del administrador de fincas. Search Console no muestra aún impresiones propias de ITE/IEEV (sin dato). Hipótesis a medir; usar solo datos de la fuente oficial (DOGV/Generalitat).",
+      "titulo_sugerido": "ITE e IEEV en Valencia: qué es, quién debe pasarla y cuándo",
+      "descripcion_sugerida": "Guía para comunidades de propietarios de Valencia: qué es el informe de evaluación del edificio, plazos y qué obras suelen salir de él.",
+      "enlaces_internos": [
+        "/rehabilitacion-de-edificios-valencia/",
+        "/administradores-de-fincas-valencia/",
+        "/arquitectos-rehabilitacion-valencia/"
+      ]
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2026-12-21",
+      "fecha_objetivo": "2026-12-21",
+      "tipo": "mejora",
+      "accion": "mejorar https://levantehub.es/google-business/guias/horarios-especiales-festivos-ficha-google-negocio",
+      "tema": "Mejorar la guía de horarios especiales de la ficha de Google con los festivos de Navidad, Nochevieja, Año Nuevo y Reyes (24, 25 y 31 de diciembre; 1 y 6 de enero). Mejora rápida: si cabe, adelantarla.",
+      "busqueda": "horario ficha google",
+      "volumen": "sin dato de Keyword Planner; propio: «horario ficha google» 6 impresiones pos. 38; la guía 18 impr. pos. 21,6 (es) y 22 impr. pos. 8,1 (ru)",
+      "intencion": "informativa / práctica (hacerlo ya)",
+      "competencia": "sin analizar en esta ronda",
+      "por_que": "Temporada de festivos: los negocios cambian el horario justo antes de Navidad y Reyes. Es la guía de LevanteHUB que mejor posiciona (pos. 8 en ruso, 22 en español).",
+      "fuentes": [
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+      ],
+      "titulo_sugerido": "Horario de Navidad y Reyes en tu ficha de Google: paso a paso",
+      "descripcion_sugerida": "Pon los festivos de Navidad, Nochevieja y Reyes en tu ficha de Google para que nadie se encuentre cerrado.",
+      "enlaces_internos": [
+        "/google-business/guias/publicaciones-ficha-google-black-friday-navidad",
+        "/google-business/guias/datos-coherentes-ficha-web"
+      ],
+      "department": "seo-romu"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2026-12-22",
+      "fecha": "2026-12-22",
+      "tipo": "mejorar https://unicovalencia.com/tardeo-en-valencia/",
+      "tema": "Mejorar la página de tardeo: añadir «tardeos en valencia», horarios reales del tardeo y qué ofrece ÚNICO por la tarde (solo lo confirmado).",
+      "keyword_principal": "tardeos en valencia",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 39 impr. pos. 9,5; otras: «bar de copas en valencia» 8 impr. en esta página pos. 62",
+      "intencion": "informativa y reserva",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Search Console: la página tiene 660 impresiones, 7 clics, posición 21,7; la búsqueda exacta ya está en posición 9,5 pero con 1 clic.",
+      "fuentes": [
+        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+      ],
+      "titulo_sugerido": "Tardeo en Valencia: planes de tarde en ÚNICO, Extramurs",
+      "descripcion_sugerida": "Tardeo en Valencia con terraza, cócteles y futbolín en ÚNICO. Horarios y cómo reservar.",
+      "enlaces_internos": [
+        "/reservas-para-grupos-valencia/",
+        "/cocteles/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu"
+    },
+    {
       "web": "erevanprint",
       "idiomas": [
         "hy",
@@ -555,31 +960,9 @@
       "fecha": "2026-12-23"
     },
     {
-      "web": "aluacatering",
-      "fecha_objetivo": "2026-12-10",
-      "tipo": "mejorar https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
-      "tema": "Ampliar el menú de Navidad a domicilio con Nochevieja, Reyes y cenas de empresa tardías",
-      "keyword_principal": "menú navidad a domicilio valencia",
-      "volumen": "sin dato (sin Keyword Planner en esta ronda)",
-      "intencion": "compra",
-      "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
-      "por_que": "Search Console (25-nov a 1-dic): esta página tiene 18 clics, 170 impresiones, posición 6,7 y CTR 10,6 %, la mejor de la web. Demócrata (6-nov-2026): 65 % de cenas de empresa se reservó antes del verano, +15 % de peticiones, así que lo que queda es de última hora.",
-      "fuentes": [
-        "https://www.democrata.es/economia/el-65-de-las-cenas-de-empresa-de-navidad-se-cerro-antes-del-verano-y-la-demanda-sube-un-15/"
-      ],
-      "titulo_sugerido": "Menú de Navidad a domicilio en Valencia: pedidos hasta el 22 de diciembre",
-      "descripcion_sugerida": "Menús de Navidad, Nochevieja y Reyes a domicilio en Valencia, con plazos de pedido.",
-      "enlaces_internos": [
-        "/catering-para-empresas-en-valencia/"
-      ],
-      "accion": "mejorar",
-      "department": "seo-romu",
-      "fecha": "2026-12-10"
-    },
-    {
       "web": "levantehub",
-      "fecha_objetivo": "2026-12-11",
-      "fecha": "2026-12-11",
+      "fecha_objetivo": "2026-12-23",
+      "fecha": "2026-12-23",
       "tipo": "mejora",
       "tema": "Mejorar la guía «Por qué mi web no aparece en Google»",
       "keyword_principal": "mi web no aparece en google",
@@ -596,231 +979,31 @@
         "/academia/guias/por-que-mi-web-no-aparece-en-google"
       ],
       "accion": "mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google",
-      "department": "seo-romu"
-    },
-    {
-      "web": "levantehub",
-      "fecha_objetivo": "2026-12-14",
-      "fecha": "2026-12-14",
-      "tipo": "mejora",
-      "tema": "Mejorar la guía de SEO local en Valencia",
-      "keyword_principal": "seo levante",
-      "volumen": "sin dato de Keyword Planner; «seo levante» 25 impr. pos. 56,7",
-      "intencion": "informativa/local",
-      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-      "por_que": "Search Console: «seo levante» 25 impresiones, 0 clics. Guía existente: mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno (25 impr., pos. 60).",
-      "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
-      ],
-      "titulo_sugerido": "SEO local en Valencia para un negocio pequeño: guía 2026",
-      "descripcion_sugerida": "Pasos concretos de ficha, web y reseñas para aparecer en tu zona.",
-      "enlaces_internos": [
-        "/google-business"
-      ],
-      "accion": "mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno",
-      "department": "seo-romu"
-    },
-    {
-      "web": "levantehub",
-      "fecha_objetivo": "2026-12-16",
-      "fecha": "2026-12-16",
-      "tipo": "mejora",
-      "tema": "Mejorar la guía de aparecer en ChatGPT y respuestas de IA",
-      "keyword_principal": "cómo controlar si apareces en chatgpt",
-      "volumen": "sin dato de Keyword Planner; 12 impr. pos. 86,6",
-      "intencion": "informativa",
-      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-      "por_que": "Existe https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias (19 impr., pos. 72). Añadir cómo medirlo con Bing Webmaster (guía del 3-dic).",
-      "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
-      ],
-      "titulo_sugerido": "Aparecer en ChatGPT y Gemini: qué puede hacer un negocio local",
-      "descripcion_sugerida": "Qué controlas y qué no, y cómo medirlo gratis.",
-      "enlaces_internos": [
-        "/guias/bing-webmaster-ia"
-      ],
-      "accion": "mejorar https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias",
-      "department": "seo-romu"
-    },
-    {
-      "web": "fachadaslevante",
-      "fecha_objetivo": "2026-12-07",
-      "fecha": "2026-12-07",
-      "tipo": "mejora",
-      "tema": "Mejorar la página de trabajos verticales en Valencia (primera página de Google)",
-      "keyword_principal": "trabajos verticales valencia",
-      "volumen": "sin dato de Keyword Planner; 345 impr./28 d (pos. 14,1) + 98 «en valencia» + 111 «trabajos verticales» (pos. 2,9)",
-      "intencion": "comparación/compra",
-      "competencia": "Habitissimo y Cronoshare listan empresas de trabajos verticales en Valencia (directorios, no webs de empresa). Nuestra página tiene título «Trabajos verticales en Valencia | Precio sin andamio», 1.068 palabras, sin FAQ ni datos estructurados FAQ. Ya existe además /trabajos-verticales-o-andamios-valencia/ (comparación): enlazarla.",
-      "por_que": "Search Console (28 d): «trabajos verticales valencia» 350 impr., pos. 15,1, 2 clics; la portada recibe 158+105 impr. de esa búsqueda (pos. 1-2 en la versión http y con utm = ficha de Google) pero /servicios-de-trabajos-verticales-en-valencia/ está en pos. 41,6 con 1.075 impr. y 1 clic: Google no sabe cuál de las dos es la principal. Mejorar la página de servicio con la búsqueda exacta en H1 y primer párrafo, añadir FAQ y enlazarla desde la portada con ese texto.",
-      "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
-      ],
-      "titulo_sugerido": "Trabajos verticales en Valencia: fachadas sin andamio",
-      "descripcion_sugerida": "Rehabilitación y pintura de fachadas con trabajos verticales, sin andamio. Pide presupuesto.",
-      "enlaces_internos": [
-        "/trabajos-verticales-o-andamios-valencia/",
-        "/presupuesto-fachadas-valencia/",
-        "/trabajos-realizados/"
-      ],
-      "accion": "mejorar https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/",
-      "department": "seo-romu"
-    },
-    {
-      "web": "fachadaslevante",
-      "fecha_objetivo": "2026-12-14",
-      "fecha": "2026-12-14",
-      "tipo": "mejora",
-      "tema": "Mejorar la página de rehabilitación de fachadas en Valencia para comunidades: pasos, IEEV/ITE y ayudas",
-      "keyword_principal": "rehabilitación de fachadas valencia",
-      "volumen": "sin dato de Keyword Planner; 203+189+134+74+72 impr. en variantes, pos. 40-50, 0 clics",
-      "intencion": "compra/informativa",
-      "competencia": "Ya EXISTE la página (título «Rehabilitación de fachadas en Valencia | Precio online», 1.329 palabras) pero está en pos. 56,9 con 1.069 impr. y 0 clics. Cronoshare y Habitissimo tienen guías de precios (pintar fachada/comunidad); falta en ellas lo local de Valencia.",
-      "por_que": "Search Console (28 d): 1.069 impr. en pos. 56,9 en esa página; consultas relacionadas «rehabilitación edificios valencia» 22 impr. (pos. 33,8, 2 clics), «rehabilitación de fachadas» 32 (pos. 9,8), «restauración fachadas valencia» 76 (pos. 55). Mejora: añadir bloque de IEEV/ITE y de ayudas con enlace a la convocatoria vigente de la Generalitat (leerla antes; no citar importes sin verlos) y un caso real de comunidad.",
-      "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
-        "Titulares Valencia Plaza «Solo el 3,6 % de los inmuebles de más de 50 años de la Comunitat ha pasado la ITV de los edificios» y valencianews «Sanciones de hasta 6.000 € a las comunidades sin informe de evaluación»: leer y confirmar fechas antes de citar"
-      ],
-      "titulo_sugerido": "Rehabilitación de fachadas en Valencia: guía para comunidades de propietarios",
-      "descripcion_sugerida": "Pasos, plazos, ITE y ayudas, y cómo pedir presupuesto sin andamio.",
-      "enlaces_internos": [
-        "/administradores-de-fincas-valencia/",
-        "/arquitectos-rehabilitacion-valencia/",
-        "/rehabilitacion-patios-de-luces-valencia/",
-        "/presupuesto-fachadas-valencia/"
-      ],
-      "accion": "mejorar https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "nota_romu": "6-dic: movida del 11 al 23-dic para dejar sitio a la guía del IVA anual (tema de actualidad con plazo). Sigue siendo mejora, no página nueva."
     },
     {
       "web": "aluacatering",
-      "fecha_objetivo": "2026-12-17",
-      "fecha": "2026-12-17",
-      "tipo": "mejora",
-      "tema": "Mejorar la página de coffee break y añadir desayunos de empresa",
-      "keyword_principal": "desayunos de empresa valencia",
-      "volumen": "sin dato de Keyword Planner; 60+30 impr. «desayunos (de) empresa(s)», pos. 39-48; «catering coffee break» 52 impr. pos. 70,6",
-      "intencion": "compra",
-      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-      "por_que": "Search Console: la página /coffee-break-valencia/ tiene 220 impresiones en pos. 52,8 y 2 clics. Mejorar https://aluacatering.es/coffee-break-valencia/ con desayunos de empresa y menú diario para oficinas («comida para oficinas valencia» 46 impr.). Sin precios inventados: pedir al dueño.",
-      "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
-      ],
-      "titulo_sugerido": "Desayunos de empresa y coffee break en Valencia",
-      "descripcion_sugerida": "Catering de desayunos y coffee break para oficinas en Valencia. Pide presupuesto por WhatsApp con fecha y comensales.",
-      "enlaces_internos": [
-        "/catering-para-empresas-en-valencia/"
-      ],
-      "accion": "mejorar https://aluacatering.es/coffee-break-valencia/",
-      "department": "seo-romu"
-    },
-    {
-      "web": "levantehub",
-      "fecha_objetivo": "2026-12-07",
-      "fecha": "2026-12-07",
-      "tipo": "guia",
-      "department": "servicios-web",
-      "slug": "verifactu-autonomos-fecha-real-2027",
-      "keyword_principal": "verifactu autónomos 2027",
-      "tema": "Verifactu y factura electrónica para autónomos: qué es, a quién afecta y fecha real de obligatoriedad (con enlace al generador de facturas)",
-      "busqueda": "verifactu autónomos",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); Trends: sin dato",
-      "intencion": "informativa (tema de actualidad, mucha competencia de software de facturación)",
-      "competencia": "Vistos solo en titulares (5-dic): Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León. Los titulares dan fechas distintas (1-jul-2027 y octubre 2027): Monika debe confirmar la fecha en BOE/AEAT antes de escribirla. Contenido interno no leído.",
-      "por_que": "No hay ninguna página nuestra sobre Verifactu (comprobado en guías y web: 0 resultados) y la competencia fuerte es software de facturas; hueco: explicación para autónomo pequeño con herramienta gratis. Search Console propio: sin impresiones aún (tema nuevo). Potencial medio, sin cifra.",
-      "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
-        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
-      ],
-      "titulo_sugerido": "Verifactu para autónomos: qué es y desde cuándo es obligatorio",
-      "descripcion_sugerida": "Qué es Verifactu, a quién afecta y qué fecha manda de verdad. Con ejemplos y factura gratis.",
-      "enlaces_internos": [
-        "/herramientas/generador-facturas-albaranes-presupuestos",
-        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
-      ],
-      "accion": "nueva guía",
-      "department_romu": "seo-romu"
-    },
-    {
-      "web": "levantehub",
-      "fecha_objetivo": "2026-12-18",
-      "fecha": "2026-12-18",
-      "tipo": "guia",
-      "department": "servicios-web",
-      "slug": "cuota-autonomos-2027-cuanto-pagar",
-      "keyword_principal": "cuota autónomos 2027",
-      "tema": "Cuota de autónomos en 2027: cuánto se paga según ingresos reales y cómo calcularla (enlaza a la calculadora de cuota)",
-      "busqueda": "cuota autónomos 2027",
-      "volumen": "sin dato de Keyword Planner; propio: «calculadora cuota autonomos» y variantes 1-3 impr. cada una, pos. 47-76 (Search Console)",
-      "intencion": "informativa/calculadora; pico previsto en enero (cambio de año)",
-      "competencia": "Vistos en titulares (5-dic): Quipu, Holded, Infoautonomos, Sage, Alegra, BOE. Contenido no leído; la tabla de 2027 debe salir de la Seguridad Social/BOE, no de memoria.",
-      "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero.",
-      "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
-        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
-      ],
-      "titulo_sugerido": "Cuota de autónomos 2027: tramos y cuánto pagarás",
-      "descripcion_sugerida": "Tramos de cotización por ingresos reales y cómo calcular tu cuota. Calculadora gratis.",
-      "enlaces_internos": [
-        "/herramientas/calculadora-cuota-autonomos"
-      ],
-      "accion": "nueva guía",
-      "department_romu": "seo-romu"
-    },
-    {
-      "web": "levantehub",
-      "fecha_objetivo": "2026-12-09",
-      "fecha": "2026-12-09",
-      "tipo": "guia",
-      "department": "servicios-web",
-      "slug": "cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre",
-      "keyword_principal": "cierre de año autónomos",
-      "tema": "Cierre de año para autónomos: qué revisar antes del 31 de diciembre (facturas, gastos, trimestre y plazos de enero)",
-      "busqueda": "cierre de año autónomos",
-      "volumen": "sin dato",
-      "intencion": "informativa estacional",
-      "competencia": "no analizada (sin datos reales en esta ronda)",
-      "por_que": "Época del año: el 4.º trimestre se presenta del 1 al 30 de enero (ya reflejado en nuestras guías 303 y 130). Contenido estacional que enlaza a las 3 herramientas y guías de modelos. Sin cifra de búsqueda: hipótesis de temporada.",
-      "fuentes": [
-        "Calendario fiscal (dato propio de guías 303/130)"
-      ],
-      "titulo_sugerido": "Cierre de año de autónomo: lista de 8 cosas antes del 31 de diciembre",
-      "descripcion_sugerida": "Qué revisar antes de acabar el año: facturas, gastos y el trimestre de enero.",
-      "enlaces_internos": [
-        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
-        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
-        "/herramientas/calculadora-iva"
-      ],
-      "accion": "nueva guía",
-      "department_romu": "seo-romu",
-      "adelantada_desde": "2026-12-21",
-      "nota_romu": "5-dic: adelantada al miércoles 9 (hueco de LevanteHUB) para que Google la indexe antes del 31-dic; no repite las guías 303/130, las enlaza. 5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato»."
-    },
-    {
-      "web": "fachadaslevante",
       "department": "seo-romu",
-      "intencion": "informativa/compra",
-      "volumen": "sin dato de Keyword Planner",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
       "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
       ],
-      "fecha_objetivo": "2026-12-21",
-      "fecha": "2026-12-21",
-      "tipo": "guia",
-      "accion": "nuevo",
-      "tema": "ITE / IEEV en Valencia: qué es, a quién obliga y cuándo pasarla (con checklist para comunidades)",
-      "keyword_principal": "ITE edificios valencia",
-      "competencia": "No hay página nuestra sobre ITE/IEEV (comprobado en el sitemap del 5-dic). Fuentes con titulares: Valencia Plaza, valencianews, Consell/Decreto 53/2018.",
-      "por_que": "Hueco temático: la página de rehabilitación necesita un enlace que responda la duda previa del administrador de fincas. Search Console no muestra aún impresiones propias de ITE/IEEV (sin dato). Hipótesis a medir; usar solo datos de la fuente oficial (DOGV/Generalitat).",
-      "titulo_sugerido": "ITE e IEEV en Valencia: qué es, quién debe pasarla y cuándo",
-      "descripcion_sugerida": "Guía para comunidades de propietarios de Valencia: qué es el informe de evaluación del edificio, plazos y qué obras suelen salir de él.",
+      "fecha_objetivo": "2026-12-24",
+      "fecha": "2026-12-24",
+      "tipo": "mejora",
+      "accion": "mejorar https://aluacatering.es/catering-para-empresas-en-valencia/",
+      "tema": "Mejorar catering para empresas: comida para oficinas y menús para eventos (enero)",
+      "keyword_principal": "catering para empresas valencia",
+      "intencion": "compra",
+      "competencia": "No analizada a fondo: la web pública no se pudo leer hoy (permiso denegado).",
+      "por_que": "La página tiene 281 impr. en pos. 42 y 1 clic. Consultas de esa página: «desayunos de empresa valencia» 41 impr. (pos. 20), «menu catering para eventos» 30 (pos. 64), «comida para oficinas valencia» 23 (pos. 65), «desayunos empresariales en valencia» 18 (pos. 24). Ya hay otra página de comida casera para oficinas que compite: aclarar cuál es cuál con enlaces. Sin precios inventados: pedir al dueño.",
+      "titulo_sugerido": "Catering para empresas en Valencia: desayunos, comidas y eventos",
+      "descripcion_sugerida": "Catering para empresas en Valencia: desayunos, comidas de oficina y eventos. Pide presupuesto por WhatsApp con fecha y comensales.",
       "enlaces_internos": [
-        "/rehabilitacion-de-edificios-valencia/",
-        "/administradores-de-fincas-valencia/",
-        "/arquitectos-rehabilitacion-valencia/"
+        "/coffee-break-valencia/",
+        "/comida-casera-para-llevar-en-valencia/",
+        "/menu-navidad-a-domicilio-valencia/"
       ]
     },
     {
@@ -848,99 +1031,31 @@
       ]
     },
     {
-      "web": "fachadaslevante",
-      "department": "seo-romu",
-      "intencion": "informativa/compra",
-      "volumen": "sin dato de Keyword Planner",
-      "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
-      ],
-      "fecha_objetivo": "2027-01-04",
-      "fecha": "2027-01-04",
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-28",
+      "fecha": "2026-12-28",
       "tipo": "mejora",
-      "accion": "mejorar https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/",
-      "tema": "Cambio de bajantes en Valencia sin obras: precio, cuándo y fibrocemento",
-      "keyword_principal": "cambio de bajantes valencia",
-      "competencia": "Habitissimo tiene un listado «revisar o reparar bajantes sin andamiaje». Nuestra página existe pero está en pos. 31.",
-      "por_que": "Search Console (28 d): «cambio de bajantes valencia» 67 impr. (pos. 38), «bajantes fibrocemento a pvc» 11 (pos. 30), «bajantes comunidades campanar» 7 (pos. 35), «torrefiel» 8 (pos. 23); la página suma 215 impr., 1 clic.",
-      "titulo_sugerido": "Cambio de bajantes en Valencia sin obras ni andamio",
-      "descripcion_sugerida": "Sustitución de bajantes de fibrocemento a PVC en comunidades de Valencia, sin picar fachadas. Pide presupuesto.",
-      "enlaces_internos": [
-        "/servicios-de-trabajos-verticales-en-valencia/",
-        "/presupuesto-fachadas-valencia/"
-      ]
-    },
-    {
-      "web": "unicovalencia",
-      "fecha_objetivo": "2026-12-08",
-      "fecha": "2026-12-08",
-      "tipo": "mejora",
-      "tema": "MEJORAR la página que ya existe /navidad-y-nochevieja-en-valencia/ (no crear otra): añadir lo que el dueño confirme para Nochevieja en ÚNICO (Calle Joan Llorenç 55, Extramurs): horario, si hay que reservar, grupos por WhatsApp. No inventar precios ni entradas.",
-      "keyword_principal": "nochevieja valencia pub",
-      "volumen": "sin dato de Keyword Planner (API pendiente de permiso de Google); propio: la página tiene 38 impresiones, 4 clics, posición 5,3 en 28 días",
-      "intencion": "reserva",
-      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-      "por_que": "Pico 31-dic. CORRECCIÓN 5-dic 21:30 (Romu): la página de Navidad y Nochevieja ya existe y ya sale en posición 5,3, así que se mejora y se enlaza desde la portada y desde grupos; una página nueva la pisaría.",
+      "tema": "Mejorar la guía del modelo 130: el 4.º trimestre de 2026 ya aplica gastos de difícil justificación del 10 % (tope 3.000 €), y desde 2027 el pago baja al 19 % (si facturas menos de 250.000 €) con posible exención por debajo de 85.000 €",
+      "url": "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+      "busqueda": "modelo 130 2027 / modelo 130 19 por ciento",
+      "volumen": "sin dato (Keyword Planner con estado «error»: permiso de Google Ads aún sin aprobar; Trends sin acceso)",
+      "intencion": "informativa/práctica (presentar el 130 de enero)",
+      "competencia": "Titulares 6-dic: Que.es, Alvamar, Japy y gestorías ya hablan del 19 %. Nuestra guía aún dice 20 % (comprobado en el código de la web).",
+      "por_que": "mejorar /servicios-web/modelo-130-pago-fraccionado-irpf-autonomos (26 impresiones en 28 días, posición 67,5): la guía dice 20 % y no menciona el RDL 43/2026. Ojo: Alvamar dice 19 % desde 1-ene-2027 y Japy lo estrena en el 1T de 2027 (abril): no cambiar el ejemplo del 4T 2026 al 19 %. Plazo del 4T 2026: la AEAT aún no ha publicado el calendario 2027 que hemos leído; confirmarlo. El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
       "fuentes": [
-        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+        "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic",
+        "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic",
+        "Search Console levantehub.es 5-nov a 2-dic-2026 (recolector, generado 5-dic)"
       ],
-      "titulo_sugerido": "Nochevieja en Valencia: reserva tu mesa en ÚNICO",
-      "descripcion_sugerida": "Nochevieja en ÚNICO, Extramurs (Valencia): reserva tu grupo por WhatsApp.",
+      "titulo_sugerido": "Modelo 130: plazos de enero 2027 y el nuevo 19 % explicado",
+      "descripcion_sugerida": "Cómo presentar el 130 del 4.º trimestre, qué cambia en 2027 (19 % y posible exención) y un ejemplo con números.",
       "enlaces_internos": [
-        "/reservas-para-grupos-valencia/",
-        "/carta-nueva/",
-        "/cumpleanos-en-valencia/"
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/herramientas/calculadora-iva"
       ],
-      "accion": "mejorar https://unicovalencia.com/navidad-y-nochevieja-en-valencia/",
-      "department": "seo-romu",
-      "nota_lumen": "5-dic (Lumen): ya existe https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ (publicada el 29-nov, título «Navidad y Nochevieja en un pub de Valencia | ÚNICO e ICONIC»). Se mejora esa página; nunca dos páginas para la misma búsqueda. Solo datos que ya publica ÚNICO."
-    },
-    {
-      "web": "unicovalencia",
-      "fecha_objetivo": "2026-12-15",
-      "fecha": "2026-12-15",
-      "tipo": "mejorar https://unicovalencia.com/reservas-para-grupos-valencia/",
-      "tema": "Mejorar la página de reservas para grupos y cumpleaños: ya existe, no crear otra. Añadir la búsqueda «bares para festejar cumpleaños valencia» en título y primer párrafo, pasos para reservar por WhatsApp (terraza hasta las 19:15, interior hasta las 23:15) y preguntas frecuentes.",
-      "keyword_principal": "bares para festejar cumpleaños valencia",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 38 impr. pos. 33; «bares en valencia para celebrar cumpleaños» 14 impr. pos. 9",
-      "intencion": "reserva",
-      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-      "por_que": "Search Console: la página de grupos tiene 356 impresiones, 2 clics, posición 14,1 (CTR 0,6 %). Las búsquedas de cumpleaños aparecen pero casi sin clics: el título no responde a lo que se busca.",
-      "fuentes": [
-        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-      ],
-      "titulo_sugerido": "Cumpleaños y grupos en un pub de Valencia: reserva en ÚNICO",
-      "descripcion_sugerida": "Celebra tu cumpleaños en ÚNICO, Extramurs: terraza, futbolín y dardos. Reserva por WhatsApp.",
-      "enlaces_internos": [
-        "/pub-en-valencia-centro/",
-        "/carta-nueva/"
-      ],
-      "accion": "mejorar",
-      "department": "seo-romu"
-    },
-    {
-      "web": "unicovalencia",
-      "fecha_objetivo": "2026-12-22",
-      "fecha": "2026-12-22",
-      "tipo": "mejorar https://unicovalencia.com/tardeo-en-valencia/",
-      "tema": "Mejorar la página de tardeo: añadir «tardeos en valencia», horarios reales del tardeo y qué ofrece ÚNICO por la tarde (solo lo confirmado).",
-      "keyword_principal": "tardeos en valencia",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 39 impr. pos. 9,5; otras: «bar de copas en valencia» 8 impr. en esta página pos. 62",
-      "intencion": "informativa y reserva",
-      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-      "por_que": "Search Console: la página tiene 660 impresiones, 7 clics, posición 21,7; la búsqueda exacta ya está en posición 9,5 pero con 1 clic.",
-      "fuentes": [
-        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-      ],
-      "titulo_sugerido": "Tardeo en Valencia: planes de tarde en ÚNICO, Extramurs",
-      "descripcion_sugerida": "Tardeo en Valencia con terraza, cócteles y futbolín en ÚNICO. Horarios y cómo reservar.",
-      "enlaces_internos": [
-        "/reservas-para-grupos-valencia/",
-        "/cocteles/"
-      ],
-      "accion": "mejorar",
-      "department": "seo-romu"
+      "accion": "mejorar /servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-06 01:17"
     },
     {
       "web": "unicovalencia",
@@ -964,101 +1079,6 @@
       ],
       "accion": "mejorar",
       "department": "seo-romu"
-    },
-    {
-      "web": "unicovalencia",
-      "fecha_objetivo": "2027-01-05",
-      "fecha": "2027-01-05",
-      "tipo": "mejorar https://unicovalencia.com/salir-en-valencia-unico-juan-llorens/",
-      "tema": "Mejorar la página del pub con futbolín y dardos: añadir «bar con dardos cerca de mí» y «bar con futbolín» con una sección clara de juegos.",
-      "keyword_principal": "bar con dardos cerca de mi",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: «bar con dardos cerca de mi» 33 impr. pos. 25, «bares con dardos cerca de mi» 32 pos. 22, «bar con futbolín cerca de mi» 10 pos. 7",
-      "intencion": "búsqueda local",
-      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-      "por_que": "Search Console: la página existe (790 impresiones, 9 clics, pos. 9,3). Búsquedas «cerca de mí» con 0 clics.",
-      "fuentes": [
-        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-      ],
-      "titulo_sugerido": "Bar con dardos y futbolín en Valencia | ÚNICO Extramurs",
-      "descripcion_sugerida": "Dardos, futbolín, terraza y cócteles en ÚNICO, Calle Joan Llorenç 55 (Valencia).",
-      "enlaces_internos": [
-        "/reservas-para-grupos-valencia/",
-        "/tardeo-en-valencia/"
-      ],
-      "accion": "mejorar",
-      "department": "seo-romu"
-    },
-    {
-      "web": "aluacatering",
-      "department": "seo-romu",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
-      "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
-      ],
-      "fecha_objetivo": "2026-12-24",
-      "fecha": "2026-12-24",
-      "tipo": "mejora",
-      "accion": "mejorar https://aluacatering.es/catering-para-empresas-en-valencia/",
-      "tema": "Mejorar catering para empresas: comida para oficinas y menús para eventos (enero)",
-      "keyword_principal": "catering para empresas valencia",
-      "intencion": "compra",
-      "competencia": "No analizada a fondo: la web pública no se pudo leer hoy (permiso denegado).",
-      "por_que": "La página tiene 281 impr. en pos. 42 y 1 clic. Consultas de esa página: «desayunos de empresa valencia» 41 impr. (pos. 20), «menu catering para eventos» 30 (pos. 64), «comida para oficinas valencia» 23 (pos. 65), «desayunos empresariales en valencia» 18 (pos. 24). Ya hay otra página de comida casera para oficinas que compite: aclarar cuál es cuál con enlaces. Sin precios inventados: pedir al dueño.",
-      "titulo_sugerido": "Catering para empresas en Valencia: desayunos, comidas y eventos",
-      "descripcion_sugerida": "Catering para empresas en Valencia: desayunos, comidas de oficina y eventos. Pide presupuesto por WhatsApp con fecha y comensales.",
-      "enlaces_internos": [
-        "/coffee-break-valencia/",
-        "/comida-casera-para-llevar-en-valencia/",
-        "/menu-navidad-a-domicilio-valencia/"
-      ]
-    },
-    {
-      "web": "aluacatering",
-      "department": "seo-romu",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
-      "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
-      ],
-      "fecha_objetivo": "2026-12-31",
-      "fecha": "2026-12-31",
-      "tipo": "mejora",
-      "accion": "mejorar https://aluacatering.es/catering-para-bautizos-en-valencia/",
-      "tema": "Mejorar la página de bautizos: precio del menú y cómo pedir",
-      "keyword_principal": "precio menú bautizo valencia",
-      "intencion": "compra",
-      "competencia": "No analizada a fondo (web pública sin leer hoy).",
-      "por_que": "La página tiene 144 impr. en pos. 50 y 0 clics. «precio menu bautizo valencia» 46+8 impr. (pos. 47-56), «celebrar bautizo valencia» 39 (pos. 55), «bautizos valencia» 21 (pos. 50). Intención clara de precio: mostrar «desde» solo si el dueño lo confirma.",
-      "titulo_sugerido": "Catering para bautizos en Valencia: menús y presupuesto",
-      "descripcion_sugerida": "Menús para bautizos en Valencia a domicilio o en tu local. Pide presupuesto por WhatsApp con fecha e invitados.",
-      "enlaces_internos": [
-        "/catering-canapes-valencia/",
-        "/catering-cumpleanos-valencia/",
-        "/contacto/"
-      ]
-    },
-    {
-      "web": "aluacatering",
-      "department": "seo-romu",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
-      "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
-      ],
-      "fecha_objetivo": "2027-01-07",
-      "fecha": "2027-01-07",
-      "tipo": "guia",
-      "accion": "nuevo (comprobar antes en el sitemap que no exista página de comuniones)",
-      "tema": "Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
-      "keyword_principal": "catering comunión valencia",
-      "intencion": "compra",
-      "competencia": "Titulares de bodas.net y directorios (trustlocal, cronoshare) salen en la búsqueda de catering en Valencia; no leído su contenido a fondo.",
-      "por_que": "Temporada fuerte según la ficha del cliente (primavera). Search Console solo muestra 2 impr. de «catering comunion valencia» (pos. 57) y 0 clics: hueco. Pico de búsquedas esperado en primavera (sin dato de Trends); preparar con 3-4 meses de antelación.",
-      "titulo_sugerido": "Catering para comuniones en Valencia: menús y presupuesto",
-      "descripcion_sugerida": "Catering para comuniones en Valencia con camareros o entrega a domicilio. Pide presupuesto por WhatsApp con fecha e invitados.",
-      "enlaces_internos": [
-        "/catering-canapes-valencia/",
-        "/catering-para-bautizos-en-valencia/",
-        "/contacto/"
-      ]
     },
     {
       "web": "erevanprint",
@@ -1092,6 +1112,148 @@
       "fecha": "2026-12-30"
     },
     {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+      ],
+      "fecha_objetivo": "2026-12-31",
+      "fecha": "2026-12-31",
+      "tipo": "mejora",
+      "accion": "mejorar https://aluacatering.es/catering-para-bautizos-en-valencia/",
+      "tema": "Mejorar la página de bautizos: precio del menú y cómo pedir",
+      "keyword_principal": "precio menú bautizo valencia",
+      "intencion": "compra",
+      "competencia": "No analizada a fondo (web pública sin leer hoy).",
+      "por_que": "La página tiene 144 impr. en pos. 50 y 0 clics. «precio menu bautizo valencia» 46+8 impr. (pos. 47-56), «celebrar bautizo valencia» 39 (pos. 55), «bautizos valencia» 21 (pos. 50). Intención clara de precio: mostrar «desde» solo si el dueño lo confirma.",
+      "titulo_sugerido": "Catering para bautizos en Valencia: menús y presupuesto",
+      "descripcion_sugerida": "Menús para bautizos en Valencia a domicilio o en tu local. Pide presupuesto por WhatsApp con fecha e invitados.",
+      "enlaces_internos": [
+        "/catering-canapes-valencia/",
+        "/catering-cumpleanos-valencia/",
+        "/contacto/"
+      ]
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "intencion": "informativa/compra",
+      "volumen": "sin dato de Keyword Planner",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)"
+      ],
+      "fecha_objetivo": "2027-01-04",
+      "fecha": "2027-01-04",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/",
+      "tema": "Cambio de bajantes en Valencia sin obras: precio, cuándo y fibrocemento",
+      "keyword_principal": "cambio de bajantes valencia",
+      "competencia": "Habitissimo tiene un listado «revisar o reparar bajantes sin andamiaje». Nuestra página existe pero está en pos. 31.",
+      "por_que": "Search Console (28 d): «cambio de bajantes valencia» 67 impr. (pos. 38), «bajantes fibrocemento a pvc» 11 (pos. 30), «bajantes comunidades campanar» 7 (pos. 35), «torrefiel» 8 (pos. 23); la página suma 215 impr., 1 clic.",
+      "titulo_sugerido": "Cambio de bajantes en Valencia sin obras ni andamio",
+      "descripcion_sugerida": "Sustitución de bajantes de fibrocemento a PVC en comunidades de Valencia, sin picar fachadas. Pide presupuesto.",
+      "enlaces_internos": [
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ]
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2027-01-05",
+      "fecha": "2027-01-05",
+      "tipo": "mejorar https://unicovalencia.com/salir-en-valencia-unico-juan-llorens/",
+      "tema": "Mejorar la página del pub con futbolín y dardos: añadir «bar con dardos cerca de mí» y «bar con futbolín» con una sección clara de juegos.",
+      "keyword_principal": "bar con dardos cerca de mi",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: «bar con dardos cerca de mi» 33 impr. pos. 25, «bares con dardos cerca de mi» 32 pos. 22, «bar con futbolín cerca de mi» 10 pos. 7",
+      "intencion": "búsqueda local",
+      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
+      "por_que": "Search Console: la página existe (790 impresiones, 9 clics, pos. 9,3). Búsquedas «cerca de mí» con 0 clics.",
+      "fuentes": [
+        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
+      ],
+      "titulo_sugerido": "Bar con dardos y futbolín en Valencia | ÚNICO Extramurs",
+      "descripcion_sugerida": "Dardos, futbolín, terraza y cócteles en ÚNICO, Calle Joan Llorenç 55 (Valencia).",
+      "enlaces_internos": [
+        "/reservas-para-grupos-valencia/",
+        "/tardeo-en-valencia/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu"
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+      ],
+      "fecha_objetivo": "2027-01-07",
+      "fecha": "2027-01-07",
+      "tipo": "guia",
+      "accion": "nuevo (comprobar antes en el sitemap que no exista página de comuniones)",
+      "tema": "Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
+      "keyword_principal": "catering comunión valencia",
+      "intencion": "compra",
+      "competencia": "Titulares de bodas.net y directorios (trustlocal, cronoshare) salen en la búsqueda de catering en Valencia; no leído su contenido a fondo.",
+      "por_que": "Temporada fuerte según la ficha del cliente (primavera). Search Console solo muestra 2 impr. de «catering comunion valencia» (pos. 57) y 0 clics: hueco. Pico de búsquedas esperado en primavera (sin dato de Trends); preparar con 3-4 meses de antelación.",
+      "titulo_sugerido": "Catering para comuniones en Valencia: menús y presupuesto",
+      "descripcion_sugerida": "Catering para comuniones en Valencia con camareros o entrega a domicilio. Pide presupuesto por WhatsApp con fecha e invitados.",
+      "enlaces_internos": [
+        "/catering-canapes-valencia/",
+        "/catering-para-bautizos-en-valencia/",
+        "/contacto/"
+      ]
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2027-01-08",
+      "fecha_objetivo": "2027-01-08",
+      "tipo": "mejora",
+      "accion": "mejorar https://levantehub.es/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+      "tema": "Mejorar la guía del modelo 303 para el cuarto trimestre (plazo de enero): fechas confirmadas en el calendario del contribuyente de la AEAT, paso a paso y enlace a la calculadora de IVA. Enlazar también la del modelo 130. Añadir un apartado corto «Desde 2027 puedes declarar el IVA una vez al año» que enlace a la guía del IVA anual (11-dic).",
+      "busqueda": "modelo 303 cuarto trimestre",
+      "volumen": "sin dato de Keyword Planner; propio: la página 42 impresiones pos. 49; «303 iva» 6 impr. pos. 72; la calculadora de IVA 67 impr. pos. 29",
+      "intencion": "informativa / trámite con fecha",
+      "competencia": "sin analizar en esta ronda (AEAT, gestorías, software de facturación)",
+      "por_que": "Pico estacional en enero por la declaración del 4T. La página ya existe: se mejora, no se duplica. Las fechas exactas, del calendario de la AEAT, no de memoria.",
+      "fuentes": [
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+      ],
+      "titulo_sugerido": "Modelo 303 del 4.º trimestre: plazo de enero y cómo rellenarlo",
+      "descripcion_sugerida": "Cuándo se presenta el 303 del cuarto trimestre, qué casillas mirar y calculadora de IVA gratis.",
+      "enlaces_internos": [
+        "/herramientas/calculadora-iva",
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
+      ],
+      "department": "seo-romu",
+      "actualizado_romu": "2026-12-06 01:17"
+    },
+    {
+      "web": "fachadaslevante",
+      "fecha": "2027-01-11",
+      "fecha_objetivo": "2027-01-11",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/pintura-de-fachadas-valencia/",
+      "tema": "Mejorar la página de pintura de fachadas en Valencia antes de la temporada de primavera: pintura de edificios para comunidades sin andamio, cuándo conviene pintar y cómo pedir presupuesto.",
+      "busqueda": "pintura de edificios valencia",
+      "volumen": "sin dato de Keyword Planner; propio: «pintura de edificios valencia» 34 impr. pos. 13; «pintar fachada en valencia» 10 impr. pos. 60; «empresa de pintura de edificios valencia» 8 impr. pos. 8",
+      "intencion": "compra / presupuesto",
+      "competencia": "sin analizar en esta ronda",
+      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales.",
+      "fuentes": [
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+      ],
+      "titulo_sugerido": "Pintura de edificios en Valencia sin andamio | Fachadas Levante",
+      "descripcion_sugerida": "Pintamos fachadas de comunidades en Valencia con trabajos verticales, sin andamio. Pide presupuesto.",
+      "enlaces_internos": [
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ],
+      "department": "seo-romu"
+    },
+    {
       "web": "erevanprint",
       "idiomas": [
         "hy",
@@ -1119,75 +1281,6 @@
         "/en/new-year-printing-yerevan/"
       ],
       "fecha": "2027-01-13"
-    },
-    {
-      "web": "levantehub",
-      "fecha": "2026-12-21",
-      "fecha_objetivo": "2026-12-21",
-      "tipo": "mejora",
-      "accion": "mejorar https://levantehub.es/google-business/guias/horarios-especiales-festivos-ficha-google-negocio",
-      "tema": "Mejorar la guía de horarios especiales de la ficha de Google con los festivos de Navidad, Nochevieja, Año Nuevo y Reyes (24, 25 y 31 de diciembre; 1 y 6 de enero). Mejora rápida: si cabe, adelantarla.",
-      "busqueda": "horario ficha google",
-      "volumen": "sin dato de Keyword Planner; propio: «horario ficha google» 6 impresiones pos. 38; la guía 18 impr. pos. 21,6 (es) y 22 impr. pos. 8,1 (ru)",
-      "intencion": "informativa / práctica (hacerlo ya)",
-      "competencia": "sin analizar en esta ronda",
-      "por_que": "Temporada de festivos: los negocios cambian el horario justo antes de Navidad y Reyes. Es la guía de LevanteHUB que mejor posiciona (pos. 8 en ruso, 22 en español).",
-      "fuentes": [
-        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
-      ],
-      "titulo_sugerido": "Horario de Navidad y Reyes en tu ficha de Google: paso a paso",
-      "descripcion_sugerida": "Pon los festivos de Navidad, Nochevieja y Reyes en tu ficha de Google para que nadie se encuentre cerrado.",
-      "enlaces_internos": [
-        "/google-business/guias/publicaciones-ficha-google-black-friday-navidad",
-        "/google-business/guias/datos-coherentes-ficha-web"
-      ],
-      "department": "seo-romu"
-    },
-    {
-      "web": "levantehub",
-      "fecha": "2027-01-08",
-      "fecha_objetivo": "2027-01-08",
-      "tipo": "mejora",
-      "accion": "mejorar https://levantehub.es/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
-      "tema": "Mejorar la guía del modelo 303 para el cuarto trimestre (plazo de enero): fechas confirmadas en el calendario del contribuyente de la AEAT, paso a paso y enlace a la calculadora de IVA. Enlazar también la del modelo 130.",
-      "busqueda": "modelo 303 cuarto trimestre",
-      "volumen": "sin dato de Keyword Planner; propio: la página 42 impresiones pos. 49; «303 iva» 6 impr. pos. 72; la calculadora de IVA 67 impr. pos. 29",
-      "intencion": "informativa / trámite con fecha",
-      "competencia": "sin analizar en esta ronda (AEAT, gestorías, software de facturación)",
-      "por_que": "Pico estacional en enero por la declaración del 4T. La página ya existe: se mejora, no se duplica. Las fechas exactas, del calendario de la AEAT, no de memoria.",
-      "fuentes": [
-        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
-      ],
-      "titulo_sugerido": "Modelo 303 del 4.º trimestre: plazo de enero y cómo rellenarlo",
-      "descripcion_sugerida": "Cuándo se presenta el 303 del cuarto trimestre, qué casillas mirar y calculadora de IVA gratis.",
-      "enlaces_internos": [
-        "/herramientas/calculadora-iva",
-        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
-      ],
-      "department": "seo-romu"
-    },
-    {
-      "web": "fachadaslevante",
-      "fecha": "2027-01-11",
-      "fecha_objetivo": "2027-01-11",
-      "tipo": "mejora",
-      "accion": "mejorar https://fachadaslevante.es/pintura-de-fachadas-valencia/",
-      "tema": "Mejorar la página de pintura de fachadas en Valencia antes de la temporada de primavera: pintura de edificios para comunidades sin andamio, cuándo conviene pintar y cómo pedir presupuesto.",
-      "busqueda": "pintura de edificios valencia",
-      "volumen": "sin dato de Keyword Planner; propio: «pintura de edificios valencia» 34 impr. pos. 13; «pintar fachada en valencia» 10 impr. pos. 60; «empresa de pintura de edificios valencia» 8 impr. pos. 8",
-      "intencion": "compra / presupuesto",
-      "competencia": "sin analizar en esta ronda",
-      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales.",
-      "fuentes": [
-        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
-      ],
-      "titulo_sugerido": "Pintura de edificios en Valencia sin andamio | Fachadas Levante",
-      "descripcion_sugerida": "Pintamos fachadas de comunidades en Valencia con trabajos verticales, sin andamio. Pide presupuesto.",
-      "enlaces_internos": [
-        "/servicios-de-trabajos-verticales-en-valencia/",
-        "/presupuesto-fachadas-valencia/"
-      ],
-      "department": "seo-romu"
     },
     {
       "web": "erevanprint",
@@ -1236,24 +1329,24 @@
     }
   ],
   "plan_semana_2026-12-07": {
-    "preparado": "2026-12-05 por Romu",
-    "aviso": "5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato».",
+    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu",
+    "aviso": "6-dic (Romu): Keyword Planner sigue en «error» (permiso de Google Ads pendiente): volúmenes «sin dato». Novedad: RDL 43/2026 (Verifactu a 2028, IVA anual, 130 al 19 %).",
     "lunes 7": [
-      "levantehub · verifactu-autonomos-fecha-real-2027 (guía nueva)",
+      "levantehub · verifactu-autonomos-aplazado-2028 (guía nueva; CORREGIDO 6-dic: Verifactu pasa a 6-oct-2028 por el RDL 43/2026)",
       "fachadaslevante · mejorar /servicios-de-trabajos-verticales-en-valencia/"
     ],
     "martes 8": [
       "unicovalencia · Nochevieja en pub de Valencia (confirmar oferta con el dueño)"
     ],
     "miércoles 9": [
-      "levantehub · cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre (guía nueva)",
+      "levantehub · cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre (guía nueva; añadir plazos del RDL 43/2026)",
       "erevanprint · mejorar new-year-printing-yerevan (hy/ru/en)"
     ],
     "jueves 10": [
       "aluacatering · mejorar /menu-navidad-a-domicilio-valencia/ (Nochevieja, Reyes, cenas de empresa)"
     ],
     "viernes 11": [
-      "levantehub · mejorar /academia/guias/por-que-mi-web-no-aparece-en-google"
+      "levantehub · iva-anual-autonomos-2027 (guía nueva; la mejora de «web no aparece en Google» pasa al 23-dic)"
     ]
   }
 }

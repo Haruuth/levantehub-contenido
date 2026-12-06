@@ -1,92 +1,93 @@
 [
- {
-  "tema": "Facturar bien como autónomo: Verifactu y factura electrónica",
-  "busqueda": "verifactu autónomos",
-  "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución)",
-  "fuente": "WebSearch 5-dic-2026 (solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es)",
-  "intencion": "informativa; tema de actualidad con fecha de obligatoriedad aún citada de forma distinta (1-jul-2027 / oct-2027): confirmar en BOE/AEAT",
-  "huecos": "Competidores son software de facturación; falta explicación gratis para autónomo pequeño con ejemplo práctico. Encaja tras la guía del 7-dic.",
-  "titulo_sugerido": "Verifactu para autónomos: qué cambia en tus facturas",
-  "descripcion_sugerida": "Curso gratis: qué es Verifactu, desde cuándo y cómo preparar tus facturas sin pagar software.",
-  "dia_dr_joan": "2026-12-07 (lunes)",
-  "por_que_ahora": "Cierre de año fiscal y misma semana que la guía Verifactu de Monika (7-dic): curso y guía se enlazan. Confirmar fecha de obligatoriedad en BOE/AEAT.",
-  "prioridad": 1
- },
- {
-  "tema": "Aparecer en Google Maps y alta de la ficha en Valencia",
-  "busqueda": "alta en google maps valencia",
-  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 79 impresiones/28 d, posición 64",
-  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-  "intencion": "informativa-práctica (local)",
-  "huecos": "Competidores no verificados (sin lectura de SERP en esta ronda). Ya existe curso 2026-11-23 y guía alta-google-maps-valencia: MEJORAR, no duplicar.",
-  "titulo_sugerido": "Alta en Google Maps en Valencia: ficha verificada paso a paso",
-  "descripcion_sugerida": "Comprueba si tu negocio ya existe, créalo y verifícalo en Google Maps. Curso gratis para negocios de Valencia.",
-  "prioridad": 2
- },
- {
-  "tema": "Por qué mi web no aparece en Google",
-  "busqueda": "mi web no aparece en google",
-  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 51+23+11+9 impresiones en 4 variantes, posición 82-86",
-  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-  "intencion": "informativa/diagnóstico",
-  "huecos": "Hay guía en academia/guias/por-que-mi-web-no-aparece-en-google (pos. 82): el curso debe ser diagnóstico guiado con Search Console y inspección de URL. SERP no leída en esta ronda.",
-  "titulo_sugerido": "Mi web no aparece en Google: diagnóstico en 5 pasos",
-  "descripcion_sugerida": "Descubre si Google no te indexa o no te posiciona y qué arreglar primero, con herramientas gratis.",
-  "prioridad": 3
- },
- {
-  "tema": "Medir tu web con Search Console y Analytics",
-  "busqueda": "search console",
-  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 20 impresiones (pos. 49) + variantes en inglés",
-  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-  "intencion": "informativa",
-  "huecos": "Ya hay curso 2026-11-30 (mide tu web y tu ficha): mejorar, no repetir.",
-  "titulo_sugerido": "Search Console para negocios locales: qué mirar cada semana",
-  "descripcion_sugerida": "Aprende a leer clics, impresiones y posiciones y a decidir qué mejorar, sin pagar herramientas.",
-  "prioridad": 4
- },
- {
-  "tema": "GEO: aparecer en ChatGPT y respuestas de IA",
-  "busqueda": "cómo controlar si apareces en chatgpt",
-  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 12 impresiones, pos. 86,6",
-  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-  "intencion": "informativa",
-  "huecos": "Guía existente aparecer-en-chatgpt-y-ias (pos. 72). Hueco potencial: cómo medirlo con Bing Webmaster (guía del 3-dic). Sin SERP leída.",
-  "titulo_sugerido": "Aparecer en ChatGPT y Gemini: qué puede hacer un negocio local",
-  "descripcion_sugerida": "Qué sí y qué no controlas para salir en respuestas de IA, con pasos medibles y gratis.",
-  "prioridad": 5
- },
- {
-  "tema": "Reseñas de Google: pedirlas y responder las negativas",
-  "busqueda": "como responder a las reseñas negativas de google",
-  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 23+16+10 impresiones, pos. 69-84; «qr reseñas google» 26 impr.",
-  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-  "intencion": "informativa/práctica",
-  "huecos": "Hay 3 guías y plantillas; falta un curso que junte enlace/QR oficial, respuestas y denuncia de falsas. SERP no leída.",
-  "titulo_sugerido": "Reseñas en Google: consíguelas y respóndelas bien",
-  "descripcion_sugerida": "Enlace y QR oficiales, plantillas de respuesta y cómo denunciar reseñas falsas, paso a paso.",
-  "prioridad": 6
- },
- {
-  "tema": "Google Ads para un negocio local (cuándo no pagar)",
-  "busqueda": "google ads negocio local",
-  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 10 impresiones de «local ads» (pos. 50)",
-  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-  "intencion": "comparación/decisión",
-  "huecos": "Guía existente google-ads-negocio-local (1 impresión). Demanda propia aún mínima: prioridad baja.",
-  "titulo_sugerido": "Google Ads para tu negocio local: cuándo merece la pena",
-  "descripcion_sugerida": "Presupuesto mínimo, errores típicos y alternativa gratuita antes de gastar en anuncios.",
-  "prioridad": 7
- },
- {
-  "tema": "Web básica para un negocio local",
-  "busqueda": "posicionamiento en google gratis / optimizar página web valencia",
-  "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 10 y 9 impresiones, pos. 84-98",
-  "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-  "intencion": "informativa",
-  "huecos": "Demanda propia muy pequeña; hay cola con guía «mejorar el posicionamiento gratis» (5-dic).",
-  "titulo_sugerido": "Posicionar tu web en Google gratis: lo que sí funciona",
-  "descripcion_sugerida": "Checklist de títulos, ficha, enlaces y velocidad para negocios locales, sin pagar.",
-  "prioridad": 8
- }
+  {
+    "tema": "Novedades fiscales 2027 para autónomos: Verifactu aplazado a 2028, IVA anual y modelo 130 al 19 %",
+    "busqueda": "verifactu autónomos / iva anual autónomos / novedades autónomos 2027",
+    "volumen": "sin dato (Keyword Planner con estado «error»: permiso de Google Ads aún sin aprobar; Trends sin acceso)",
+    "fuente": "Verifacti 27-nov-2026 (verifacti.com/blog/aplazamiento-verifactu-2028), leída 6-dic; Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic; Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic; Titulares WebSearch 6-dic: Genbeta, Que.es 26-nov, Infoautonomos, Quipu, Diari Més («IVA anual» autónomos ≤85.000 €)",
+    "intencion": "informativa práctica: el autónomo quiere saber qué cambia y qué tiene que hacer antes del 31-dic",
+    "huecos": "Muchas páginas siguen con Verifactu en 2027 (Infoautonomos, nedaxe). Las que ya lo cuentan son noticias o software. Falta un curso sencillo con calendario y ejemplo con números. Fuentes discrepan en detalles (salida del IVA anual al pasar 85.000 €; si el 19 % empieza en el 1T 2027): decirlo y enlazar el BOE.",
+    "titulo_sugerido": "Novedades para autónomos en 2027: Verifactu, IVA anual y 130",
+    "descripcion_sugerida": "Curso gratis: qué cambia con el Real Decreto-ley 43/2026, qué hacer antes del 31 de diciembre y ejemplos con números.",
+    "dia_dr_joan": "2026-12-07 (lunes)",
+    "por_que_ahora": "CORREGIDO 6-dic (Romu): el curso del lunes 7 no puede decir que Verifactu es obligatorio en 2027. El RDL 43/2026 (BOE 25-nov-2026) lo pasa al 6-oct-2028 y trae IVA anual, 130 al 19 % y plazo hasta el 31-dic para renunciar a módulos. El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
+    "prioridad": 1,
+    "actualizado_romu": "2026-12-06 01:17"
+  },
+  {
+    "tema": "Aparecer en Google Maps y alta de la ficha en Valencia",
+    "busqueda": "alta en google maps valencia",
+    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 79 impresiones/28 d, posición 64",
+    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "intencion": "informativa-práctica (local)",
+    "huecos": "Competidores no verificados (sin lectura de SERP en esta ronda). Ya existe curso 2026-11-23 y guía alta-google-maps-valencia: MEJORAR, no duplicar.",
+    "titulo_sugerido": "Alta en Google Maps en Valencia: ficha verificada paso a paso",
+    "descripcion_sugerida": "Comprueba si tu negocio ya existe, créalo y verifícalo en Google Maps. Curso gratis para negocios de Valencia.",
+    "prioridad": 2
+  },
+  {
+    "tema": "Por qué mi web no aparece en Google",
+    "busqueda": "mi web no aparece en google",
+    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 51+23+11+9 impresiones en 4 variantes, posición 82-86",
+    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "intencion": "informativa/diagnóstico",
+    "huecos": "Hay guía en academia/guias/por-que-mi-web-no-aparece-en-google (pos. 82): el curso debe ser diagnóstico guiado con Search Console y inspección de URL. SERP no leída en esta ronda.",
+    "titulo_sugerido": "Mi web no aparece en Google: diagnóstico en 5 pasos",
+    "descripcion_sugerida": "Descubre si Google no te indexa o no te posiciona y qué arreglar primero, con herramientas gratis.",
+    "prioridad": 3
+  },
+  {
+    "tema": "Medir tu web con Search Console y Analytics",
+    "busqueda": "search console",
+    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 20 impresiones (pos. 49) + variantes en inglés",
+    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "intencion": "informativa",
+    "huecos": "Ya hay curso 2026-11-30 (mide tu web y tu ficha): mejorar, no repetir.",
+    "titulo_sugerido": "Search Console para negocios locales: qué mirar cada semana",
+    "descripcion_sugerida": "Aprende a leer clics, impresiones y posiciones y a decidir qué mejorar, sin pagar herramientas.",
+    "prioridad": 4
+  },
+  {
+    "tema": "GEO: aparecer en ChatGPT y respuestas de IA",
+    "busqueda": "cómo controlar si apareces en chatgpt",
+    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 12 impresiones, pos. 86,6",
+    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "intencion": "informativa",
+    "huecos": "Guía existente aparecer-en-chatgpt-y-ias (pos. 72). Hueco potencial: cómo medirlo con Bing Webmaster (guía del 3-dic). Sin SERP leída.",
+    "titulo_sugerido": "Aparecer en ChatGPT y Gemini: qué puede hacer un negocio local",
+    "descripcion_sugerida": "Qué sí y qué no controlas para salir en respuestas de IA, con pasos medibles y gratis.",
+    "prioridad": 5
+  },
+  {
+    "tema": "Reseñas de Google: pedirlas y responder las negativas",
+    "busqueda": "como responder a las reseñas negativas de google",
+    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 23+16+10 impresiones, pos. 69-84; «qr reseñas google» 26 impr.",
+    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "intencion": "informativa/práctica",
+    "huecos": "Hay 3 guías y plantillas; falta un curso que junte enlace/QR oficial, respuestas y denuncia de falsas. SERP no leída.",
+    "titulo_sugerido": "Reseñas en Google: consíguelas y respóndelas bien",
+    "descripcion_sugerida": "Enlace y QR oficiales, plantillas de respuesta y cómo denunciar reseñas falsas, paso a paso.",
+    "prioridad": 6
+  },
+  {
+    "tema": "Google Ads para un negocio local (cuándo no pagar)",
+    "busqueda": "google ads negocio local",
+    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 10 impresiones de «local ads» (pos. 50)",
+    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "intencion": "comparación/decisión",
+    "huecos": "Guía existente google-ads-negocio-local (1 impresión). Demanda propia aún mínima: prioridad baja.",
+    "titulo_sugerido": "Google Ads para tu negocio local: cuándo merece la pena",
+    "descripcion_sugerida": "Presupuesto mínimo, errores típicos y alternativa gratuita antes de gastar en anuncios.",
+    "prioridad": 7
+  },
+  {
+    "tema": "Web básica para un negocio local",
+    "busqueda": "posicionamiento en google gratis / optimizar página web valencia",
+    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 10 y 9 impresiones, pos. 84-98",
+    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "intencion": "informativa",
+    "huecos": "Demanda propia muy pequeña; hay cola con guía «mejorar el posicionamiento gratis» (5-dic).",
+    "titulo_sugerido": "Posicionar tu web en Google gratis: lo que sí funciona",
+    "descripcion_sugerida": "Checklist de títulos, ficha, enlaces y velocidad para negocios locales, sin pagar.",
+    "prioridad": 8
+  }
 ]
