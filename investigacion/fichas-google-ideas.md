@@ -28,3 +28,8 @@
 - Publicación en la ficha: «Menú de Navidad a domicilio, 35 € por persona con IVA y transporte, desde 4 personas» con botón a WhatsApp (precio real de la web). Si el dueño confirma fecha límite de pedido y menú de Nochevieja/Reyes, añadirlos.
 - Servicios en la ficha: desayunos de empresa, coffee break, comida casera para oficinas (enero, vuelta a la oficina).
 - Hay 45 impresiones al mes de «dalua catering contemporaneo» (otro negocio): la ficha debe escribir bien «ALUA Catering» para no confundirse.
+
+## Erevan Print · Romu 6-dic-2026 (17:17)
+- Búsquedas «cerca de mí» en inglés (print / printing / print shop / photocopy / sticker printing near me): 52 variantes, 131 impresiones y 5 clics en 28 días (Search Console, posición ~10-11). Las gana el mapa: ficha con categorías «Imprenta» y «Copistería» (Print shop / Copy shop), horario claro (la web dice «07 am - 12 am»: confirmar si es 7:00-00:00) y fotos del local.
+- En Google arriba salen las fichas de otras imprentas en el directorio spyur.am (Las Print, Print It, Master Print, 1 Print, Tparan.am…). No he encontrado Erevan Print allí: dar de alta en spyur.am y Cybo con el mismo nombre, dirección (Tigran Petrosyan 45/2, Ereván 0054) y teléfono que la ficha.
+- Publicación de Año Nuevo en armenio y ruso con fecha límite de pedido (calendarios 2027, tarjetas y tazas con logo), enlazando a https://erevanprint.com/new-year-printing-yerevan/ y a la versión rusa. Horarios especiales del 31-dic al 2-ene y del 6-ene.
