@@ -42,5 +42,30 @@
     "meta": {
       "_yoast_wpseo_meta-robots-noindex": "1"
     }
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-bautizo-precio-faq",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "<p>El presupuesto depende del menú, del número de invitados,",
+    "poner": "<p>Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del menú, del número de invitados,"
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-bautizo-precio-intro",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia.</p>",
+    "poner": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia. Menús desde 25 € por persona.</p>"
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-bautizo-precio-desc",
+    "accion": "guardar",
+    "tipo": "post",
+    "post_id": 2867,
+    "seo_desc": "Catering para bautizos en Valencia con menús desde 25 € por persona: canapés, buffet o mesa dulce, con entrega y opción de montaje y camareros."
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-bautizo-purgar",
+    "accion": "purgar"
   }
 ]
