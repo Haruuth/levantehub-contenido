@@ -1,19 +1,31 @@
 <?php
 /**
  * Plugin Name: LevanteHUB · Aviso de Navidad
- * Description: Franja fina encima de la cabecera con acceso directo al menú de Navidad. Solo en aluacatering.es, hasta el 6 de enero de 2027. No toca la plantilla ni Elementor.
- * Version: 1.0 (6-dic-2026)
+ * Description: Franja fina encima de la cabecera con acceso directo a la página de Navidad / Año Nuevo. aluacatering.es (menú de Navidad) y erevanprint.com (Año Nuevo, 3 idiomas), hasta el 6 de enero de 2027. No toca la plantilla ni Elementor.
+ * Version: 1.1 (6-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
-function lh_aviso_navidad_activo() {
-	if (is_admin() || wp_doing_ajax()) return false;
+function lh_aviso_navidad_datos() {
+	if (is_admin() || wp_doing_ajax()) return null;
+	if (current_time('Y-m-d') > '2027-01-06') return null;
 	$host = preg_replace('/^www\./', '', (string) parse_url(home_url(), PHP_URL_HOST));
-	if ($host !== 'aluacatering.es') return false;
-	if (current_time('Y-m-d') > '2027-01-06') return false;
-	$path = trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/');
-	return $path !== 'menu-navidad-a-domicilio-valencia';
+	$path = '/' . trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/') . '/';
+	if ($host === 'aluacatering.es') {
+		$d = ['url' => '/menu-navidad-a-domicilio-valencia/', 'txt' => '<b>Menú de Navidad a domicilio</b> <span class="lh-nav-extra">· 35 € por persona, IVA y transporte incluidos</span>', 'btn' => 'Ver el menú', 'tema' => 'alua'];
+	} elseif ($host === 'erevanprint.com') {
+		$t = [
+			'hy' => ['url' => '/new-year-printing-yerevan/', 'txt' => '<b>Ամանոր 2027</b> <span class="lh-nav-extra">· օրացույցներ, բացիկներ և նվերներ ձեր լոգոյով</span>', 'btn' => 'Տեսնել'],
+			'ru' => ['url' => '/ru/novogodnyaya-poligrafiya-erevan/', 'txt' => '<b>Новый год 2027</b> <span class="lh-nav-extra">· календари, открытки и подарки с вашим логотипом</span>', 'btn' => 'Смотреть'],
+			'en' => ['url' => '/en/new-year-printing-yerevan/', 'txt' => '<b>New Year 2027</b> <span class="lh-nav-extra">· calendars, cards and gifts with your logo</span>', 'btn' => 'See more'],
+		];
+		$l = strpos($path, '/ru/') === 0 ? 'ru' : (strpos($path, '/en/') === 0 ? 'en' : 'hy');
+		$d = $t[$l] + ['tema' => 'erevan'];
+	} else return null;
+	if ($path === $d['url']) return null;
+	return $d;
 }
+function lh_aviso_navidad_activo() { return (bool) lh_aviso_navidad_datos(); }
 
 add_action('wp_head', function () {
 	if (!lh_aviso_navidad_activo()) return;
@@ -23,11 +35,13 @@ add_action('wp_head', function () {
 .lh-nav b{color:#f2d27e;font-weight:600}
 .lh-nav .lh-nav-btn{display:inline-block;background:#d9b45a;color:#123524;font-weight:700;padding:6px 16px;border-radius:999px;font-size:14px;white-space:nowrap}
 .lh-nav a:hover .lh-nav-btn,.lh-nav a:focus .lh-nav-btn{background:#f2d27e}
+.lh-nav.erevan{background:linear-gradient(90deg,#3a0d18,#1b2a55 55%,#3a0d18);border-bottom:1px solid rgba(255,255,255,.15);font-family:inherit}
+.lh-nav.erevan b{color:#fff}.lh-nav.erevan .lh-nav-btn{background:#fff;color:#1b2a55}
 @media(max-width:600px){.lh-nav a{gap:8px;font-size:13.5px;padding:8px 12px}.lh-nav .lh-nav-extra{display:none}}
 </style>';
 }, 99);
 
 add_action('wp_body_open', function () {
-	if (!lh_aviso_navidad_activo()) return;
-	echo '<div class="lh-nav" role="region" aria-label="Menú de Navidad"><a href="' . esc_url(home_url('/menu-navidad-a-domicilio-valencia/')) . '"><span>🎄 <b>Menú de Navidad a domicilio</b> <span class="lh-nav-extra">· 35 € por persona, IVA y transporte incluidos</span></span><span class="lh-nav-btn">Ver el menú</span></a></div>';
-}, 1);
+	$d = lh_aviso_navidad_datos(); if (!$d) return;
+	echo '<div class="lh-nav ' . esc_attr($d['tema']) . '" role="region" aria-label="Navidad"><a href="' . esc_url(home_url($d['url'])) . '"><span>🎄 ' . wp_kses($d['txt'], ['b' => [], 'span' => ['class' => []]]) . '</span><span class="lh-nav-btn">' . esc_html($d['btn']) . '</span></a></div>';
+}, 0);
