@@ -1,8 +1,8 @@
 {
  "slug": "page-speed-mobile",
- "title": "Google Insights Mobile: Check Your Website Speed",
- "h1": "How to check your website speed on mobile with PageSpeed Insights",
- "description": "How to measure your website speed on mobile with PageSpeed Insights, what LCP, INP and CLS mean and what to fix first on a local business site.",
+ "title": "Slow Website on Mobile? What to Fix First",
+ "h1": "What to fix so your website is fast on mobile",
+ "description": "Is your website slow on a phone? What to fix first on a local business site (big images, extra plugins and scripts) and how to read LCP, INP and CLS.",
  "slug_es": "velocidad-web-movil",
  "es_path": "/servicios-web/guias/velocidad-web-movil",
  "tipo": "guia",
@@ -23,6 +23,11 @@
  },
  "intro": "If your website is slow on mobile, many customers leave before seeing it. This guide shows you how to measure speed with Google's free tool (PageSpeed Insights), understand its three key figures without jargon and decide what to fix first. Verified on 2 Dec 2026 against the official PageSpeed Insights documentation.",
  "body": [
+  {
+   "type": "tip",
+   "title": "Only want to measure your speed?",
+   "text": "This guide is about what to fix. To simply measure how fast your website is on a phone in one minute, read our Radar guide «Google Insights for mobile (PageSpeed)», linked at the end of this page."
+  },
   {
    "type": "tip",
    "title": "What almost nobody knows",
@@ -179,5 +184,9 @@
    "name": "PageSpeed Insights documentation (Google)",
    "url": "https://developers.google.com/speed/docs/insights/v5/about"
   }
+ ],
+ "updated": "2026-12-06",
+ "related": [
+  "radarPagespeed"
  ]
 }

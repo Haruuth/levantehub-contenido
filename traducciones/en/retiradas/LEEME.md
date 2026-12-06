@@ -1,0 +1,2 @@
+Traducciones retiradas de la web (la web solo lee los .json de traducciones/<idioma>/, no esta carpeta).
+- pagespeed-insights-comprobar-velocidad-web.json (/en/radar/pagespeed-insights-test): 6-dic-2026, orden del dueño. Competía con /en/radar/pagespeed-insights-check-website-speed-mobile; la dirección vieja redirige ahí (next.config.ts de levantehub-web). Para deshacerlo: devolver el archivo a traducciones/en/ y quitar la redirección.
