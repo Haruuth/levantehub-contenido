@@ -103,5 +103,30 @@
     "id": "2026-12-06-v14-menus",
     "accion": "actualizar_archivo",
     "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-06-rehacer-diseno-web-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 718,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-hy.html"
+  },
+  {
+    "id": "2026-12-06-rehacer-diseno-web-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 719,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-ru.html"
+  },
+  {
+    "id": "2026-12-06-rehacer-diseno-web-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 720,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-en.html"
+  },
+  {
+    "id": "2026-12-06-rehacer-diseno-web-purgar",
+    "accion": "purgar"
   }
 ]
