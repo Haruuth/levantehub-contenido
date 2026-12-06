@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Estilo de páginas nuevas y legales
  * Description: Ajustes de estilo, solo con CSS y página por página, para que las páginas nuevas y las legales sigan el diseño de cada web (contraste, fondos y tipografía). No toca la plantilla, el contenido ni Elementor. Revisión del 6-dic-2026.
- * Version: 1.2 (7-dic-2026)
+ * Version: 1.3 (7-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -53,6 +53,11 @@ body.page-id-2607,body.page-id-2599,body.page-id-3{background:linear-gradient(18
 .page-id-2607 .legal-page p,.page-id-2607 .legal-page li,.page-id-2599 .legal-page p,.page-id-2599 .legal-page li,.page-id-3 .legal-page p,.page-id-3 .legal-page li{font-size:16px!important;line-height:1.75!important;color:#5b4a3d!important}
 .page-id-2607 .legal-page strong,.page-id-2599 .legal-page strong,.page-id-3 .legal-page strong{color:#211812}
 .page-id-2607 .legal-page a,.page-id-2599 .legal-page a,.page-id-3 .legal-page a{color:#4d7a3e!important}
+/* Pide tu presupuesto: sin título repetido, fondo cálido de ALUA */
+body.page-id-2915{background:linear-gradient(180deg,#fbf2e6 0%,#f5e5cf 100%) fixed!important}
+.page-id-2915 .site-content,.page-id-2915 .ast-container,.page-id-2915 article.page{background:transparent!important}
+.page-id-2915 .entry-header{display:none!important}
+.page-id-2915 .entry-content{padding:clamp(28px,5vw,64px) 0 clamp(48px,7vw,96px)!important}
 ',
 'charliebrownie.es' => '
 /* Cookies y privacidad con el mismo estilo que el aviso legal */
@@ -68,6 +73,14 @@ body.page-id-2607,body.page-id-2599,body.page-id-3{background:linear-gradient(18
 #cb-privacidad .cb-details,#cb-cookies-page .cb-cookie-record{background:#fff7f5!important;border-color:#f0dcd6!important;border-radius:18px!important}
 #cb-cookies-page .cb-legal-inner,#cb-privacidad .cb-inner{max-width:980px!important;margin:0 auto!important}
 @media(max-width:640px){#cb-cookies-page section{padding:24px 20px}}
+',
+'lapizcadesal.es' => '
+/* Menú del día: bloque oscuro a todo el ancho, como el resto de la web */
+body.page-id-784,.page-id-784 .site-content,.page-id-784 .ast-container,.page-id-784 article.page{background:#0d0c0a!important}
+.page-id-784 .ast-container{max-width:100%!important;padding:0!important}
+.page-id-784 .entry-header{display:none!important}
+.page-id-784 .lpzmd-live{width:100vw;margin-left:calc(50% - 50vw)!important;min-height:62vh;display:flex;align-items:center;padding:clamp(56px,8vw,110px) 18px!important;box-sizing:border-box}
+.page-id-784 .lpzmd-live-shell{width:100%}
 ',
 	];
 	if (!empty($css[$host])) echo '<style id="lh-estilo-paginas">' . $css[$host] . '</style>';

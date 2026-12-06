@@ -66,5 +66,16 @@
     "id": "2026-12-07-estilo-paginas-v12",
     "accion": "actualizar_archivo",
     "archivo": "lh-estilo-paginas.php"
+  },
+  {
+    "id": "2026-12-07-estilo-paginas-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-estilo-paginas.php"
+  },
+  {
+    "id": "2026-12-07-redir-presupuesto-whatsapp",
+    "accion": "redireccion",
+    "de": "/presupuesto-whatsapp/",
+    "a": "/presupuesto-fachadas-valencia/"
   }
 ]
