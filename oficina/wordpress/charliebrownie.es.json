@@ -1,1 +1,18 @@
-[{"id":"2026-12-05-prueba-instalacion","accion":"purgar"}]
+[
+  {
+    "id": "2026-12-05-prueba-instalacion",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor-charlie-redir-charlie-brownie",
+    "accion": "redireccion",
+    "de": "/charlie-brownie/",
+    "a": "/"
+  },
+  {
+    "id": "2026-12-06-ejecutor-charlie-redir-extramurs-2",
+    "accion": "redireccion",
+    "de": "/restaurante-en-extramurs-valencia-2/",
+    "a": "/"
+  }
+]
