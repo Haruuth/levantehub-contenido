@@ -12,3 +12,8 @@ Cuando `oficina/widgets/wordpress/levantehub-oficina-cola.php` (v1.1) esté subi
 - fachadaslevante.es: la línea pequeña «Rehabilitación y pintura de fachadas en Valencia» la mete dentro del H1 un complemento de la web (clase flsl-kicker), no el contenido: hay que cambiarlo en ese complemento.
 
 Ya hechos el 6-dic: /presupuesto-whatsapp/ de ALUA y de Fachadas ya estaban ocultas de Google (noindex).
+
+Añadido el 6-dic (20:25) por el Ejecutor (órdenes del panel de métricas; las webs siguen en v1.0: la cola contestó «Acción desconocida: redireccion» en charliebrownie.es y unicovalencia.com):
+- charliebrownie.es: repetir las 2 redirecciones con ids nuevos (los ids 2026-12-06-ejecutor-charlie-redir-* ya se gastaron).
+- unicovalencia.com: `redireccion` /eventos/ → /reservas-para-grupos-valencia/, /galeria/ → /, /dardos/ → /dardos-en-valencia/ (ids nuevos; los 2026-12-06-ejecutor-unico-redir-* ya se gastaron).
+- unicovalencia.com: página «Dardos en Valencia» creada en BORRADOR (post 20096). Falta: `meta` 20096 {"site-post-title":"disabled"} y luego `guardar` con post_id 20096 y estado publish; comprobar que se ve como la de Navidad (sin título de WordPress). El enlace desde la portada no se puede poner con la cola: la portada de ÚNICO es un archivo estático (index.html) fuera de WordPress.
