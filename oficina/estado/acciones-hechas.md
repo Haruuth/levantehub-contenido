@@ -64,3 +64,6 @@ Una línea por acción: fecha | web | acción | enlace
 2026-12-06 20:50 | unicovalencia.com | Descripción de /sabores-de-cachimba-en-valencia/ (HTML suelto) cambiada desde cPanel; copia en index.html.bak-20261206-descripcion
 2026-12-06 23:20 | charliebrownie.es | Un solo título principal (H1) en portada, Contacto, Aviso legal, Cookies y Privacidad (título de plantilla desactivado; se ve igual) | https://charliebrownie.es/
 2026-12-06 23:25 | aluacatering.es | Bautizos: «Menús desde 25 € por persona» (dato del dueño) en la entrada, en «¿Cuánto cuesta?» y en la descripción de Google | https://aluacatering.es/catering-para-bautizos-en-valencia/
+2026-12-06 21:25 | unicovalencia.com | Lumen (orden del dueño, Nuri): página «Dardos en Valencia» publicada por la cola v1.2 (sin título de WordPress, comprobada en móvil); el enlace desde la portada sigue pendiente (portada estática) | https://unicovalencia.com/dardos-en-valencia/
+2026-12-06 21:25 | unicovalencia.com | Lumen: las 3 redirecciones de ÚNICO (/eventos, /galeria, /dardos) vuelven a «pendiente» para el Ejecutor (ya hay cola v1.2) | https://claude.ai/artifact/JCtb69TJ8NvqN2MBK1VVrV
+2026-12-06 21:25 | panel | Lumen comprueba y cierra: redirecciones de Charlie Brownie (301), descripción de cachimbas de ÚNICO y precio de bautizos de ALUA ya en la web | https://aluacatering.es/catering-para-bautizos-en-valencia/
