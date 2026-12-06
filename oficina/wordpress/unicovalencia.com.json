@@ -95,5 +95,10 @@
     "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/dardos-en-valencia.html",
     "seo_titulo": "Bar con dardos en Valencia: dardos y futbolines | ÚNICO",
     "seo_desc": "Pub con dardos y dos futbolines en Juan Llorens 55 (Extramurs), cerca del centro de Valencia. De martes a domingo, 18:00-02:00. Reserva por WhatsApp."
+  },
+  {
+    "id": "2026-12-06-v12-comprobar",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
   }
 ]

@@ -17,5 +17,10 @@
     "post_id": 455,
     "seo_titulo": "Cenas y comidas de empresa de Navidad en Valencia | La Pizca de Sal",
     "seo_desc": "Menú de empresa para Navidad junto a las Torres de Quart: desde 42 € por persona, o 52 € con bebida incluida. Consulta disponibilidad para vuestra fecha."
+  },
+  {
+    "id": "2026-12-06-v12-comprobar",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
   }
 ]

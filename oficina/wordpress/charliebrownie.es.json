@@ -14,5 +14,22 @@
     "accion": "redireccion",
     "de": "/restaurante-en-extramurs-valencia-2/",
     "a": "/"
+  },
+  {
+    "id": "2026-12-06-v12-comprobar",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-06-charlie-redir-1",
+    "accion": "redireccion",
+    "de": "/restaurante-en-extramurs-valencia-2/",
+    "a": "/"
+  },
+  {
+    "id": "2026-12-06-charlie-redir-2",
+    "accion": "redireccion",
+    "de": "/charlie-brownie/",
+    "a": "/"
   }
 ]
