@@ -124,5 +124,17 @@
   {
     "id": "2026-12-06-lumen-unico-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor2-unico-redir-eventos",
+    "accion": "redireccion",
+    "de": "/eventos/",
+    "a": "/reservas-para-grupos-valencia/"
+  },
+  {
+    "id": "2026-12-06-ejecutor2-unico-redir-galeria",
+    "accion": "redireccion",
+    "de": "/galeria/",
+    "a": "/"
   }
 ]
