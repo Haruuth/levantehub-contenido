@@ -31,5 +31,49 @@
     "accion": "redireccion",
     "de": "/charlie-brownie/",
     "a": "/"
+  },
+  {
+    "id": "2026-12-06-ejecutor-charlie-un-h1-portada",
+    "accion": "meta",
+    "post_id": 218,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-06-ejecutor-charlie-un-h1-contacto",
+    "accion": "meta",
+    "post_id": 153,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-06-ejecutor-charlie-un-h1-aviso-legal",
+    "accion": "meta",
+    "post_id": 190,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-06-ejecutor-charlie-un-h1-cookies",
+    "accion": "meta",
+    "post_id": 111,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-06-ejecutor-charlie-un-h1-privacidad",
+    "accion": "meta",
+    "post_id": 103,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-06-ejecutor-charlie-un-h1-purgar",
+    "accion": "purgar"
   }
 ]
