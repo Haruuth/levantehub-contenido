@@ -128,5 +128,10 @@
   {
     "id": "2026-12-06-rehacer-diseno-web-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-anuncio-web",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-anuncio-web.php"
   }
 ]
