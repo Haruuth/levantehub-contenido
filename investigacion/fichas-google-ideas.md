@@ -17,3 +17,9 @@
 ## Fachadas Levante · 6-dic-2026 (Romu)
 - La ficha sale en posición 1-2 en búsquedas por pueblos del área: «pintura de fachadas mediante trabajos verticales en Paiporta / Rocafort / El Perellonet», «aplicación de revestimientos en altura sin andamios en Sedaví / Paiporta» (Search Console, 28 días hasta 2-dic; son los servicios de la ficha). Mantener esos servicios y su zona de servicio con estos pueblos (Paiporta, Sedaví, Benetússer, Alfafar, Massanassa, Alboraya, Rocafort); añadir «Alzira» si se trabaja allí (42 impresiones de «precio de restauración de fachadas sin andamios en alzira»).
 - Ninguna búsqueda de la ficha pide «ayudas» ni «IEEV» todavía (sin dato): no hace falta publicación de ficha sobre eso hasta confirmar la convocatoria.
+
+## ÚNICO + ICONIC · Romu 6-dic-2026 (09:17)
+- Confusión de barrio: en Search Console salen «unico events benimaclet» (8 impresiones) y «pub unico benimaclet» (9). Repetir en la ficha y en publicaciones «Juan Llorens 55, Extramurs» (nunca Benimaclet).
+- Navidad: la web ya anuncia mesa de Nochevieja con cachimba, cava y chupitos desde 50 €. Publicar en la ficha el horario especial de Nochebuena y Nochevieja (si el dueño lo confirma) y una publicación con enlace a https://unicovalencia.com/navidad-y-nochevieja-en-valencia/
+- Cumpleaños: publicación «Celebra tu cumpleaños» enlazando a https://unicovalencia.com/cumpleanos-en-valencia/ (búsquedas de cumpleaños en 28 días: 66 impresiones, 0 clics).
+- Búsquedas «cerca de mí» con juegos: «bar con dardos cerca de mi» y «bares con dardos cerca de mi» (65 impresiones), «bar con futbolín cerca de mi» (10): poner dardos y futbolín en los atributos y en fotos de la ficha.
