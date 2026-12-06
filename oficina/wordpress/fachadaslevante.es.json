@@ -1,19 +1,26 @@
 [
- {
-  "id": "2026-12-05-prueba-instalacion",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-05-prueba-borrador",
-  "accion": "guardar",
-  "tipo": "post",
-  "estado": "draft",
-  "titulo": "Prueba de la oficina (borrador, se borra solo)",
-  "contenido": "<p>Prueba</p>"
- },
- {
-  "id": "2026-12-05-prueba-borrador-papelera",
-  "accion": "papelera",
-  "post_id": 2282
- }
+  {
+    "id": "2026-12-05-prueba-instalacion",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-05-prueba-borrador",
+    "accion": "guardar",
+    "tipo": "post",
+    "estado": "draft",
+    "titulo": "Prueba de la oficina (borrador, se borra solo)",
+    "contenido": "<p>Prueba</p>"
+  },
+  {
+    "id": "2026-12-05-prueba-borrador-papelera",
+    "accion": "papelera",
+    "post_id": 2282
+  },
+  {
+    "id": "2026-12-06-ejecutor-fachadas-h1-limpio",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "<h1 class=\"disp rv d1\">Rehabilitación y pintura de <style>#fl27rot span[data-w]::before{content:attr(data-w)}#fl27rot{margin-left:.24em}</style>",
+    "poner": "<style>#fl27rot span[data-w]::before{content:attr(data-w)}#fl27rot{margin-left:.24em}</style><span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp rv d1\">Rehabilitación y pintura de "
+  }
 ]

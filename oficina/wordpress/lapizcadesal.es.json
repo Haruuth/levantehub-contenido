@@ -1,1 +1,21 @@
-[{"id":"2026-12-05-prueba-instalacion","accion":"purgar"}]
+[
+  {
+    "id": "2026-12-05-prueba-instalacion",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor-pizca-desc-portada",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 331,
+    "seo_desc": "Restaurante en Valencia centro, junto a las Torres de Quart: arroces, cocina mediterránea y terraza en Ciutat Vella. Reserva tu mesa y te confirmamos por WhatsApp."
+  },
+  {
+    "id": "2026-12-06-ejecutor-pizca-navidad-empresas",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 455,
+    "seo_titulo": "Cenas y comidas de empresa de Navidad en Valencia | La Pizca de Sal",
+    "seo_desc": "Menú de empresa para Navidad junto a las Torres de Quart: desde 42 € por persona, o 52 € con bebida incluida. Consulta disponibilidad para vuestra fecha."
+  }
+]

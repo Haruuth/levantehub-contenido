@@ -1,1 +1,76 @@
-[{"id":"2026-12-05-prueba-instalacion","accion":"purgar"}]
+[
+  {
+    "id": "2026-12-05-prueba-instalacion",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-desc-actualidad",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 19895,
+    "seo_desc": "Horarios de bares y pubs en Valencia 2026, terrazas, licencias, alérgenos y derecho de admisión: la actualidad de la hostelería en Valencia."
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-desc-reserva-unico",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 20024,
+    "seo_desc": "Reserva en ÚNICO Valencia por WhatsApp al 637 030 809: cócteles, cachimbas y futbolín en C/ Joan Llorenç 55."
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-desc-reserva-iconic",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 20025,
+    "seo_desc": "Reserva en ICONIC Club Valencia por WhatsApp al 637 030 809: pub de música de los 80 y 90."
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-desc-trabaja",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 507,
+    "seo_desc": "Trabaja con nosotros en ÚNICO Valencia: recibimos candidaturas para barra, sala y apoyo de servicio. Completa tu candidatura o envía tu CV por email."
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-h1-actualidad-abre",
+    "accion": "reemplazar",
+    "post_id": 19895,
+    "buscar": "<h1>Valencia: hosteler",
+    "poner": "<h2 class=uv-h1 style=font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px>Valencia: hosteler"
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-h1-actualidad-cierra",
+    "accion": "reemplazar",
+    "post_id": 19895,
+    "buscar": "normativa.</h1>",
+    "poner": "normativa.</h2>"
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-h1-actualidad-cierra-json",
+    "accion": "reemplazar",
+    "post_id": 19895,
+    "buscar": "normativa.<\\/h1>",
+    "poner": "normativa.<\\/h2>"
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-h1-bar-abre",
+    "accion": "reemplazar",
+    "post_id": 19898,
+    "buscar": "<h1>Abrir un bar en Valencia",
+    "poner": "<h2 class=uv-h1 style=font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px>Abrir un bar en Valencia"
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-h1-bar-cierra",
+    "accion": "reemplazar",
+    "post_id": 19898,
+    "buscar": "y pasos</h1>",
+    "poner": "y pasos</h2>"
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-h1-bar-cierra-json",
+    "accion": "reemplazar",
+    "post_id": 19898,
+    "buscar": "y pasos<\\/h1>",
+    "poner": "y pasos<\\/h2>"
+  }
+]

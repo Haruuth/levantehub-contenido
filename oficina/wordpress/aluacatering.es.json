@@ -15,5 +15,19 @@
   {
     "id": "2026-12-05-lumen-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-desc-contacto",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 662,
+    "seo_desc": "Contacta con ALUA Catering en Valencia: pide presupuesto de catering por WhatsApp al 653 058 456 o escribe a contacto@aluacatering.es."
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-navidad-empresas",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "<section class=\\\"alua-section alua-final\\\">",
+    "poner": "<section class=\\\"alua-section alua-section--food\\\" id=\\\"navidad-empresas\\\"><div class=\\\"alua-container\\\" style=\\\"max-width:900px;text-align:center\\\"><span class=\\\"alua-kicker\\\">Navidad 2026</span><h2>Catering de Navidad para tu empresa</h2><p>\\u00bfComida de Navidad con el equipo sin salir de la oficina? Nuestro <strong>men\\u00fa de Navidad a domicilio</strong> cuesta <strong>35 \\u20ac por persona, con IVA y transporte incluidos</strong>, desde 4 personas: entrantes, un segundo a elegir por persona, guarniciones y postre.</p><div class=\\\"alua-actions\\\" style=\\\"justify-content:center\\\"><a class=\\\"alua-btn alua-btn--primary\\\" href=\\\"/menu-navidad-a-domicilio-valencia/\\\">Ver el men\\u00fa de Navidad</a><a class=\\\"alua-btn alua-btn--wa\\\" href=\\\"https://wa.me/34653058456?text=Hola%2C%20quiero%20el%20men%C3%BA%20de%20Navidad%20para%20mi%20empresa\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Pedir fecha por WhatsApp</a></div></div></section>\\n<section class=\\\"alua-section alua-final\\\">"
   }
 ]

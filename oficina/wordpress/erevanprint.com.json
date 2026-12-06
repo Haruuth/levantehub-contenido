@@ -1,1 +1,37 @@
-[{"id":"2026-12-05-prueba-instalacion","accion":"purgar"}]
+[
+  {
+    "id": "2026-12-05-prueba-instalacion",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-titulo-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 108,
+    "seo_titulo": "Printing in Yerevan: cards, booklets, stickers | Erevan Print"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-web-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 720,
+    "seo_titulo": "Website Design and Management in Yerevan | LevanteHUB",
+    "seo_desc": "We build and run your website so it shows up on Google and brings in orders. Special price for Armenia: 1000 € + VAT. Order on WhatsApp."
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-web-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 719,
+    "seo_titulo": "Создание и обслуживание сайтов в Ереване | LevanteHUB",
+    "seo_desc": "Мы создаём и ведём ваш сайт так, чтобы его находили в Google и он приносил заказы. Специальная цена для Армении: 1000 € + НДС. Закажите в WhatsApp."
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-web-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 718,
+    "seo_titulo": "Կայքերի ստեղծում և սպասարկում Երևանում | LevanteHUB",
+    "seo_desc": "Ստեղծում և վարում ենք ձեր կայքը այնպես, որ այն երևա Google-ում և բերի պատվերներ: Հատուկ գին Հայաստանի համար՝ 1000 € + ԱԱՀ: Պատվիրեք WhatsApp-ով:"
+  }
+]
