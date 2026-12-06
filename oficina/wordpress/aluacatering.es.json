@@ -129,5 +129,23 @@
     "id": "2026-12-07-estilo-paginas-v1",
     "accion": "actualizar_archivo",
     "archivo": "lh-estilo-paginas.php"
+  },
+  {
+    "id": "2026-12-07-ejecutor-casera-boton",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "https://aluacatering.es/catering-canapes-valencia/",
+    "poner": "https://wa.me/34653058456?text=Hola%2C%20quiero%20pedir%20comida%20casera%20para%20llevar"
+  },
+  {
+    "id": "2026-12-07-ejecutor-casera-subtitulo",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "FORMULARIO",
+    "poner": "Pide tu comida casera para llevar"
+  },
+  {
+    "id": "2026-12-07-ejecutor-casera-purgar",
+    "accion": "purgar"
   }
 ]
