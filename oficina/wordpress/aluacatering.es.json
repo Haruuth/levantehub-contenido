@@ -103,5 +103,11 @@
     "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
     "titulo": "Navidad",
     "despues_de": 1
+  },
+  {
+    "id": "2026-12-06-menu-navidad-quitar",
+    "accion": "menu_quitar",
+    "menu_con": "/catering-para-empresas-en-valencia/",
+    "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/"
   }
 ]
