@@ -33,5 +33,30 @@
     "post_id": 718,
     "seo_titulo": "Կայքերի ստեղծում և սպասարկում Երևանում | LevanteHUB",
     "seo_desc": "Ստեղծում և վարում ենք ձեր կայքը այնպես, որ այն երևա Google-ում և բերի պատվերներ: Հատուկ գին Հայաստանի համար՝ 1000 € + ԱԱՀ: Պատվիրեք WhatsApp-ով:"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<!-- SERVICES -->",
+    "poner": "<section aria-label=\"New Year printing\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/en/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 New Year 2027 for companies</b><span style=\"color:#dfe6ff\">2027 calendars, greeting cards, mugs with your logo and gift packaging.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">See New Year printing →</span></a></section>\n<!-- SERVICES -->"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<!-- SERVICIOS -->",
+    "poner": "<section aria-label=\"Новогодняя полиграфия\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Новый год 2027 для компаний</b><span style=\"color:#dfe6ff\">Календари на 2027 год, новогодние открытки, кружки с логотипом и подарочная упаковка.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Новогодняя полиграфия →</span></a></section>\n<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<!-- SERVICIOS -->",
+    "poner": "<section aria-label=\"Ամանորյա տպագրություն\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Ամանոր 2027 ընկերությունների համար</b><span style=\"color:#dfe6ff\">2027 թվականի օրացույցներ, շնորհավորական բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր լոգոյով։</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Ամանորյա տպագրություն →</span></a></section>\n<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-purgar-ano-nuevo",
+    "accion": "purgar"
   }
 ]
