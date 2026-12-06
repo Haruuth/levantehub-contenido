@@ -23,3 +23,8 @@
 - Navidad: la web ya anuncia mesa de Nochevieja con cachimba, cava y chupitos desde 50 €. Publicar en la ficha el horario especial de Nochebuena y Nochevieja (si el dueño lo confirma) y una publicación con enlace a https://unicovalencia.com/navidad-y-nochevieja-en-valencia/
 - Cumpleaños: publicación «Celebra tu cumpleaños» enlazando a https://unicovalencia.com/cumpleanos-en-valencia/ (búsquedas de cumpleaños en 28 días: 66 impresiones, 0 clics).
 - Búsquedas «cerca de mí» con juegos: «bar con dardos cerca de mi» y «bares con dardos cerca de mi» (65 impresiones), «bar con futbolín cerca de mi» (10): poner dardos y futbolín en los atributos y en fotos de la ficha.
+
+## ALUA Catering · Romu 6-dic-2026 (13:17)
+- Publicación en la ficha: «Menú de Navidad a domicilio, 35 € por persona con IVA y transporte, desde 4 personas» con botón a WhatsApp (precio real de la web). Si el dueño confirma fecha límite de pedido y menú de Nochevieja/Reyes, añadirlos.
+- Servicios en la ficha: desayunos de empresa, coffee break, comida casera para oficinas (enero, vuelta a la oficina).
+- Hay 45 impresiones al mes de «dalua catering contemporaneo» (otro negocio): la ficha debe escribir bien «ALUA Catering» para no confundirse.
