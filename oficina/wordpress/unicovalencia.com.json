@@ -72,5 +72,17 @@
     "post_id": 19898,
     "buscar": "y pasos<\\/h1>",
     "poner": "y pasos<\\/h2>"
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-redir-eventos",
+    "accion": "redireccion",
+    "de": "/eventos/",
+    "a": "/reservas-para-grupos-valencia/"
+  },
+  {
+    "id": "2026-12-06-ejecutor-unico-redir-galeria",
+    "accion": "redireccion",
+    "de": "/galeria/",
+    "a": "/"
   }
 ]
