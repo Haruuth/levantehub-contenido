@@ -1,7 +1,8 @@
 <?php
 /**
  * Plugin Name: LevanteHUB · Cola de órdenes de la oficina
- * Version: 1.3 (6-dic-2026): «reemplazar» ya no rompe Elementor: dentro de _elementor_data busca y pone el texto en formato JSON, y si el resultado no es JSON válido no lo guarda.
+ * Version: 1.4 (6-dic-2026): añade «menu_anadir» (un enlace nuevo en los menús, sin tocar el resto) y «menu_quitar».
+ * Version 1.3: «reemplazar» ya no rompe Elementor: dentro de _elementor_data busca y pone el texto en formato JSON, y si el resultado no es JSON válido no lo guarda.
  * Version 1.2: añade «actualizar_archivo»: la oficina puede actualizar sola este archivo y los demás complementos de LevanteHUB (levantehub-*.php, lh-*.php) desde oficina/widgets/wordpress/, sin cPanel.
  * Version 1.1: «meta» (ocultar de Google / ocultar el título de la plantilla) y «redireccion».
  * Description: La oficina de agentes deja órdenes (publicar artículo, arreglar un enlace, limpiar caché) en el repositorio Haruuth/levantehub-contenido, archivo oficina/wordpress/<web>.json. Esta web las lee de GitHub y las ejecuta. Sin claves: solo quien puede escribir en ese repositorio puede dar órdenes.
@@ -115,6 +116,29 @@ function lh_cola_ejecutar($o) {
 		if (function_exists('opcache_invalidate')) @opcache_invalidate($dest, true);
 		lh_cola_purge();
 		return ['ok' => true, 'archivo' => $n, 'bytes' => strlen($c)];
+	}
+	if ($a === 'menu_anadir' || $a === 'menu_quitar') {
+		// Menús donde ya hay un enlace que contiene «menu_con» (p. ej. la portada de un idioma). Añade un enlace propio después de la posición «despues_de» (1 = tras el primero) o lo quita.
+		$con = (string) ($o['menu_con'] ?? ''); $url = (string) ($o['url'] ?? ''); $tit = sanitize_text_field((string) ($o['titulo'] ?? ''));
+		if ($con === '' || $url === '' || ($a === 'menu_anadir' && $tit === '')) return ['ok' => false, 'error' => 'Faltan menu_con, url o titulo'];
+		$hechos = [];
+		foreach (wp_get_nav_menus() as $menu) {
+			$items = wp_get_nav_menu_items($menu->term_id, ['post_status' => 'any']); if (!$items) continue;
+			$top = array_values(array_filter($items, function ($it) { return (int) $it->menu_item_parent === 0; }));
+			$tiene = false; foreach ($top as $it) { if (strpos((string) $it->url, $con) !== false) { $tiene = true; break; } }
+			if (!$tiene) continue;
+			$ya = null; foreach ($items as $it) { if (untrailingslashit((string) $it->url) === untrailingslashit($url)) { $ya = $it; break; } }
+			if ($a === 'menu_quitar') { if ($ya) { wp_delete_post($ya->ID, true); $hechos[] = ['menu' => $menu->name, 'quitado' => $url]; } continue; }
+			if ($ya) { $hechos[] = ['menu' => $menu->name, 'ya_estaba' => true]; continue; }
+			$pos = max(0, min(count($top), (int) ($o['despues_de'] ?? 1)));
+			usort($top, function ($x, $y) { return $x->menu_order - $y->menu_order; });
+			$orden = $pos ? (int) $top[$pos - 1]->menu_order + 1 : 1;
+			foreach ($items as $it) { if ((int) $it->menu_order >= $orden) wp_update_post(['ID' => $it->ID, 'menu_order' => (int) $it->menu_order + 1]); }
+			$id = wp_update_nav_menu_item($menu->term_id, 0, ['menu-item-title' => $tit, 'menu-item-url' => esc_url_raw($url), 'menu-item-type' => 'custom', 'menu-item-status' => 'publish', 'menu-item-position' => $orden]);
+			$hechos[] = ['menu' => $menu->name, 'anadido' => !is_wp_error($id), 'posicion' => $orden];
+		}
+		lh_cola_purge();
+		return ['ok' => (bool) $hechos, 'menus' => $hechos] + ($hechos ? [] : ['error' => 'Ningún menú contiene ' . $con]);
 	}
 	if ($a === 'purgar') { lh_cola_purge(); return ['ok' => true]; }
 	return ['ok' => false, 'error' => 'Acción desconocida: ' . $a];
