@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Estilo de páginas nuevas y legales
  * Description: Ajustes de estilo, solo con CSS y página por página, para que las páginas nuevas y las legales sigan el diseño de cada web (contraste, fondos y tipografía). No toca la plantilla, el contenido ni Elementor. Revisión del 6-dic-2026.
- * Version: 1.0 (7-dic-2026)
+ * Version: 1.1 (7-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -12,7 +12,7 @@ add_action('wp_head', function () {
 	$css = [
 'fachadaslevante.es' => '
 /* Aviso legal, cookies y privacidad: el texto era claro sobre fondo claro */
-.page-id-1591 article.fl-content,.page-id-1607 article.fl-content,.page-id-1599 article.fl-content{background:transparent!important;max-width:980px;margin:0 auto;padding:clamp(40px,6vw,88px) 22px clamp(56px,7vw,100px)!important}
+.page-id-1591 article.fl-content,.page-id-1607 article.fl-content,.page-id-1599 article.fl-content{background:transparent!important;max-width:980px!important;width:100%!important;margin:0 auto!important;box-sizing:border-box;padding:clamp(40px,6vw,88px) 22px clamp(56px,7vw,100px)!important}
 .page-id-1591 .fl-content h1,.page-id-1607 .fl-content h1,.page-id-1599 .fl-content h1{color:#fff!important;font-size:clamp(40px,5.5vw,68px)!important;line-height:1.02!important;margin:0 0 30px!important}
 .page-id-1591 .fl-content h2,.page-id-1607 .fl-content h2,.page-id-1599 .fl-content h2{color:#fff!important;font-size:clamp(22px,2.4vw,30px)!important;line-height:1.2!important;margin:44px 0 14px!important;padding-top:30px;border-top:1px solid rgba(255,255,255,.09)}
 .page-id-1591 .fl-content h3,.page-id-1607 .fl-content h3,.page-id-1599 .fl-content h3{color:#ff8a3d!important;font-size:18px!important;margin:24px 0 8px!important}
