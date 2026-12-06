@@ -18,3 +18,4 @@ fecha | ficha | tema | enlace del botón
 2026-12-03 | Vahe Photo | Sesiones de pedida, preboda y postboda + reportaje, vídeo y dron; pedir disponibilidad por WhatsApp | https://wa.me/34633878699?text=Hola%20Vahe%2C%20quiero%20pedir%20presupuesto%20para%20mi%20boda
 2026-12-04 | LevanteHUB | Guía: datos iguales en tu ficha de Google y en tu web (plantilla + checklist) | https://levantehub.es/google-business/guias/datos-coherentes-ficha-web
 2026-12-05 | LevanteHUB | Herramienta gratis: generador de facturas, albaranes y presupuestos (logo, numeración, mensuales automáticas) | https://levantehub.es/herramientas/generador-facturas-albaranes-presupuestos
+2026-12-06 | LevanteHUB | Herramienta gratis: enlace de WhatsApp con mensaje (plantillas, botón para la web y QR) | https://levantehub.es/herramientas/generador-enlace-whatsapp
