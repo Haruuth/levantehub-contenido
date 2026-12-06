@@ -13,3 +13,7 @@
 - ÚNICO: la web ya tiene /navidad-y-nochevieja-en-valencia/ (posición 5,3): enlazarla en una publicación de Nochevieja de la ficha, con lo que el dueño confirme.
 - ALUA: publicación del menú de Navidad a domicilio con fecha límite de pedido (la página está en posición 6,8, la mejor de ALUA).
 - Erevan Print: publicación de Año Nuevo con fecha límite de pedido en armenio y ruso.
+
+## Fachadas Levante · 6-dic-2026 (Romu)
+- La ficha sale en posición 1-2 en búsquedas por pueblos del área: «pintura de fachadas mediante trabajos verticales en Paiporta / Rocafort / El Perellonet», «aplicación de revestimientos en altura sin andamios en Sedaví / Paiporta» (Search Console, 28 días hasta 2-dic; son los servicios de la ficha). Mantener esos servicios y su zona de servicio con estos pueblos (Paiporta, Sedaví, Benetússer, Alfafar, Massanassa, Alboraya, Rocafort); añadir «Alzira» si se trabaja allí (42 impresiones de «precio de restauración de fachadas sin andamios en alzira»).
+- Ninguna búsqueda de la ficha pide «ayudas» ni «IEEV» todavía (sin dato): no hace falta publicación de ficha sobre eso hasta confirmar la convocatoria.

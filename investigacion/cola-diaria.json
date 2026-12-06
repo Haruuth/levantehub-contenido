@@ -690,12 +690,16 @@
       "keyword_principal": "rehabilitación de fachadas valencia",
       "volumen": "sin dato de Keyword Planner; 203+189+134+74+72 impr. en variantes, pos. 40-50, 0 clics",
       "intencion": "compra/informativa",
-      "competencia": "Ya EXISTE la página (título «Rehabilitación de fachadas en Valencia | Precio online», 1.329 palabras) pero está en pos. 56,9 con 1.069 impr. y 0 clics. Cronoshare y Habitissimo tienen guías de precios (pintar fachada/comunidad); falta en ellas lo local de Valencia.",
-      "por_que": "Search Console (28 d): 1.069 impr. en pos. 56,9 en esa página; consultas relacionadas «rehabilitación edificios valencia» 22 impr. (pos. 33,8, 2 clics), «rehabilitación de fachadas» 32 (pos. 9,8), «restauración fachadas valencia» 76 (pos. 55). Mejora: añadir bloque de IEEV/ITE y de ayudas con enlace a la convocatoria vigente de la Generalitat (leerla antes; no citar importes sin verlos) y un caso real de comunidad.",
+      "competencia": "Página nuestra EXISTE (/rehabilitacion-de-edificios-valencia/). 6-dic: Google prefiere la PORTADA para esta búsqueda: «rehabilitación de fachadas valencia» portada pos. 35,8 (113 impr.) frente a la página pos. 67,9 (107 impr.); «rehabilitacion de fachadas valencia» portada 31,8 vs página 62,2. Arriba salen directorios: Habitissimo (listado de 99 empresas, precio medio 3.418 €, sin guía, sin IEEV ni ayudas) y Cronoshare/Habitissimo con guías de precio nacionales (12-35 €/m²) que no hablan de trabajos verticales, IEEV ni ayudas de la Generalitat.",
+      "por_que": "Grupo «rehabilitación» = 1.666 impresiones en 28 días y 0 clics (Search Console). Es la búsqueda con más impresiones de la web. La página tiene la misma plantilla de títulos H2 que pintura y restauración («Qué conviene revisar», «Antes de decidir»…): parece casi igual para Google. Mejora: H2 propios (IEEV paso a paso, ayudas, cuánto cuesta en Valencia, caso real), bloque FAQ con datos estructurados y enlace desde la portada con el texto «rehabilitación de fachadas para comunidades». Ayudas: la Generalitat tiene en 2026 una ayuda para hacer el IEEV.CV y la convocatoria Next Generation 2024-2026 de rehabilitación de edificios; sus páginas no se pudieron leer hoy (bloqueo a robots): Monika debe confirmar plazos e importes en gva.es antes de citarlos.",
       "fuentes": [
         "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
         "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
-        "Titulares Valencia Plaza «Solo el 3,6 % de los inmuebles de más de 50 años de la Comunitat ha pasado la ITV de los edificios» y valencianews «Sanciones de hasta 6.000 € a las comunidades sin informe de evaluación»: leer y confirmar fechas antes de citar"
+        "Titulares Valencia Plaza «Solo el 3,6 % de los inmuebles de más de 50 años de la Comunitat ha pasado la ITV de los edificios» y valencianews «Sanciones de hasta 6.000 € a las comunidades sin informe de evaluación»: leer y confirmar fechas antes de citar",
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web), releído 6-dic 05:17",
+        "habitissimo.es/empresas/rehabilitacion-fachadas/valencia (leída 6-dic)",
+        "cronoshare.com/cuanto-cuesta/pintar-comunidad-vecinos (11-may-2026) y habitissimo.es/presupuestos/pintar-fachada (act. 10-jun-2026), leídas 6-dic",
+        "Titulares sin leer: habitatge.gva.es «Ayudas realización IEEV.CV» (2026) y gva.es procedimiento G96365 (Next Generation 2024-2026)"
       ],
       "titulo_sugerido": "Rehabilitación de fachadas en Valencia: guía para comunidades de propietarios",
       "descripcion_sugerida": "Pasos, plazos, ITE y ayudas, y cómo pedir presupuesto sin andamio.",
@@ -1240,10 +1244,12 @@
       "busqueda": "pintura de edificios valencia",
       "volumen": "sin dato de Keyword Planner; propio: «pintura de edificios valencia» 34 impr. pos. 13; «pintar fachada en valencia» 10 impr. pos. 60; «empresa de pintura de edificios valencia» 8 impr. pos. 8",
       "intencion": "compra / presupuesto",
-      "competencia": "sin analizar en esta ronda",
-      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales.",
+      "competencia": "Cronoshare (pintar comunidad, 11-may-2026: 12-35 €/m², nacional) y Habitissimo (pintar fachada, act. 10-jun-2026: 14-35 €/m²; Valencia 8-25 €/m²). Ninguna explica trabajos verticales sin andamio ni ayudas. Leídas 6-dic.",
+      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales. 6-dic: la portada NO enlaza a /pintura-de-fachadas-valencia/ (sí a otras 6 páginas de servicio) y Google usa la portada/ficha para «pintura de edificios valencia» (pos. 3-4) mientras la página de pintura está en pos. 41-54 («pintura de fachadas valencia» 25 impr., pos. 53,6). Añadir enlace desde la portada y H2 propios (la plantilla se repite con rehabilitación y restauración).",
       "fuentes": [
-        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)",
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web), releído 6-dic 05:17",
+        "Portada fachadaslevante.es leída 6-dic (enlaces internos)"
       ],
       "titulo_sugerido": "Pintura de edificios en Valencia sin andamio | Fachadas Levante",
       "descripcion_sugerida": "Pintamos fachadas de comunidades en Valencia con trabajos verticales, sin andamio. Pide presupuesto.",
@@ -1326,6 +1332,35 @@
         "/reservas-para-grupos-valencia/"
       ],
       "department": "seo-romu"
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "fecha": "2027-01-18",
+      "fecha_objetivo": "2027-01-18",
+      "tipo": "guia",
+      "accion": "nuevo (enlaza a la calculadora /presupuesto-fachadas-valencia/, que es la página de presupuesto y no se duplica)",
+      "tema": "Cuánto cuesta pintar o rehabilitar la fachada de una comunidad en Valencia: con andamio o con trabajos verticales sin andamio",
+      "busqueda": "precio pintar fachada comunidad valencia",
+      "keyword_principal": "precio pintar fachada comunidad valencia",
+      "volumen": "sin dato de Keyword Planner (API en error, permiso de Google pendiente); propio: consultas con «precio» 73 impr./28 d, p. ej. «limpieza de fachadas precio valencia» 29 impr. pos. 55, «precio de restauración de fachadas sin andamios en alzira» 42 impr.",
+      "intencion": "informativa con intención de compra (presupuesto)",
+      "competencia": "Cronoshare «¿Cuánto cuesta pintar una comunidad de vecinos? Precios en 2026» (12-35 €/m², nacional, con andamio 250-600 €/semana) y Habitissimo «¿Cuánto cuesta pintar una fachada?» (14-35 €/m²; tabla Valencia 8-25 €/m²; andamio ~1.800 € montaje para 250 m²). Les falta: trabajos verticales sin andamio, IEEV, ayudas, licencia en Valencia y casos reales.",
+      "por_que": "Hueco claro: las guías que salen arriba son nacionales y todas asumen andamio. Fachadas Levante trabaja sin andamio, así que puede explicar el ahorro con su propia calculadora. Las comunidades preparan en invierno las obras de primavera. Precios: usar SOLO los de la calculadora propia o rangos citando la fuente; nunca inventar.",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web), releído 6-dic 05:17",
+        "cronoshare.com/cuanto-cuesta/pintar-comunidad-vecinos (leída 6-dic)",
+        "habitissimo.es/presupuestos/pintar-fachada (leída 6-dic)"
+      ],
+      "titulo_sugerido": "Precio de pintar la fachada de una comunidad en Valencia (2027): con y sin andamio",
+      "descripcion_sugerida": "Qué entra en el precio, cuánto se ahorra sin andamio con trabajos verticales, licencias y ayudas en Valencia. Calcula tu precio en 1 minuto.",
+      "enlaces_internos": [
+        "/presupuesto-fachadas-valencia/",
+        "/pintura-de-fachadas-valencia/",
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/rehabilitacion-de-edificios-valencia/",
+        "/administradores-de-fincas-valencia/"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {
