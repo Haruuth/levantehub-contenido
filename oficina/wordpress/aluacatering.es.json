@@ -67,5 +67,23 @@
   {
     "id": "2026-12-06-ejecutor-alua-bautizo-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-bautizo-precio-faq-el",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "El presupuesto depende del men",
+    "poner": "Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del men"
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-bautizo-precio-intro-el",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "local de Valencia.<\\/p>",
+    "poner": "local de Valencia. Menús desde 25 € por persona.<\\/p>"
+  },
+  {
+    "id": "2026-12-06-ejecutor-alua-bautizo-purgar-2",
+    "accion": "purgar"
   }
 ]
