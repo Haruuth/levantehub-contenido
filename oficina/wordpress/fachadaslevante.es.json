@@ -51,5 +51,10 @@
     "id": "2026-12-06-v14-menus",
     "accion": "actualizar_archivo",
     "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-07-estilo-paginas-v1",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-estilo-paginas.php"
   }
 ]

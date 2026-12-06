@@ -173,5 +173,10 @@
   {
     "id": "2026-12-06-diseno-web-v2-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-07-estilo-paginas-v1",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-estilo-paginas.php"
   }
 ]

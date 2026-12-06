@@ -124,5 +124,10 @@
     "id": "2026-12-06-aviso-navidad-v12",
     "accion": "actualizar_archivo",
     "archivo": "lh-aviso-navidad.php"
+  },
+  {
+    "id": "2026-12-07-estilo-paginas-v1",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-estilo-paginas.php"
   }
 ]
