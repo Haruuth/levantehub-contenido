@@ -549,7 +549,8 @@
       ],
       "accion": "mejorar https://unicovalencia.com/navidad-y-nochevieja-en-valencia/",
       "department": "seo-romu",
-      "nota_lumen": "5-dic (Lumen): ya existe https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ (publicada el 29-nov, título «Navidad y Nochevieja en un pub de Valencia | ÚNICO e ICONIC»). Se mejora esa página; nunca dos páginas para la misma búsqueda. Solo datos que ya publica ÚNICO."
+      "nota_lumen": "5-dic (Lumen): ya existe https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ (publicada el 29-nov, título «Navidad y Nochevieja en un pub de Valencia | ÚNICO e ICONIC»). Se mejora esa página; nunca dos páginas para la misma búsqueda. Solo datos que ya publica ÚNICO.",
+      "nota_romu_6dic": "Al leer la página hoy: no tiene ningún subtítulo H2, la portada no la enlaza y no está en sitemap-nuevo.xml. Añadir H2 «Nochebuena en ÚNICO e ICONIC», «Nochevieja en Valencia: mesa con cachimba, cava y chupitos» (oferta ya publicada en la web: desde 50 €; no inventar más), «Cómo reservar por WhatsApp» y «Preguntas frecuentes». Pedir a Lumen/Tuerca el enlace desde portada. Visit València (4-dic) lista 30 planes de Nochevieja de 16 a 400 € y no nos incluye."
     },
     {
       "web": "erevanprint",
@@ -738,24 +739,25 @@
       "web": "unicovalencia",
       "fecha_objetivo": "2026-12-15",
       "fecha": "2026-12-15",
-      "tipo": "mejorar https://unicovalencia.com/reservas-para-grupos-valencia/",
-      "tema": "Mejorar la página de reservas para grupos y cumpleaños: ya existe, no crear otra. Añadir la búsqueda «bares para festejar cumpleaños valencia» en título y primer párrafo, pasos para reservar por WhatsApp (terraza hasta las 19:15, interior hasta las 23:15) y preguntas frecuentes.",
+      "tipo": "mejorar https://unicovalencia.com/cumpleanos-en-valencia/",
+      "tema": "Mejorar la página de cumpleaños (ya existe, no crear otra) para que sea LA página de cumpleaños: H2 con «dónde celebrar un cumpleaños en Valencia para adultos», sección «30, 40 y 50 cumpleaños», pasos para reservar por WhatsApp (terraza hasta las 19:15, interior hasta las 23:15) y preguntas. La página de reservas para grupos debe enlazar aquí con el texto «celebrar tu cumpleaños en Valencia» en vez de competir.",
       "keyword_principal": "bares para festejar cumpleaños valencia",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); 28 días: 38 impr. pos. 33; «bares en valencia para celebrar cumpleaños» 14 impr. pos. 9",
+      "volumen": "sin dato de Keyword Planner; propio 28 días: «bares para festejar cumpleaños valencia» 40 impr. (portada pos. 33,6 y esta página pos. 49,5), «bares en valencia para celebrar cumpleaños» 14 impr. pos. 9,4, «donde celebrar cumpleaños en valencia para adultos» 6 impr. pos. 13,3",
       "intencion": "reserva",
-      "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
-      "por_que": "Search Console: la página de grupos tiene 356 impresiones, 2 clics, posición 14,1 (CTR 0,6 %). Las búsquedas de cumpleaños aparecen pero casi sin clics: el título no responde a lo que se busca.",
-      "fuentes": [
-        "Search Console unicovalencia.com, 28 días hasta 2-dic-2026 (levantehub-web, repo privado)"
-      ],
-      "titulo_sugerido": "Cumpleaños y grupos en un pub de Valencia: reserva en ÚNICO",
-      "descripcion_sugerida": "Celebra tu cumpleaños en ÚNICO, Extramurs: terraza, futbolín y dardos. Reserva por WhatsApp.",
+      "competencia": "Venuu (listados sin fecha ni direcciones, precios «desde») y Salir.com (11 sitios, actualizado abril 2025, sin precios ni aforos). Ninguno es un bar de copas con juegos ni explica cómo reservar.",
+      "por_que": "Dos páginas nuestras (cumpleaños y reservas para grupos) compiten y Google no elige ninguna: ninguna pasa de la posición 33 para la búsqueda principal.",
+      "fuentes": "Search Console 28 días (6-nov a 3-dic), Analytics 28 días, lectura de unicovalencia.com el 6-dic; competencia: salir.com, venuu.com, visitvalencia.com; Keyword Planner: sin dato (permiso de la API pendiente)",
+      "titulo_sugerido": "Bares para celebrar cumpleaños en Valencia (adultos) | ÚNICO",
+      "descripcion_sugerida": "Celebra tu cumpleaños en un bar de copas en Juan Llorens 55 (Extramurs): zona para tu grupo, cócteles, futbolín y dardos. Reserva por WhatsApp.",
       "enlaces_internos": [
-        "/pub-en-valencia-centro/",
-        "/carta-nueva/"
+        "https://unicovalencia.com/reservas-para-grupos-valencia/ (que enlace a esta)",
+        "https://unicovalencia.com/cocteles/",
+        "https://unicovalencia.com/torneo-futbolin-valencia/",
+        "https://unicovalencia.com/ (bloque de cumpleaños en portada)"
       ],
       "accion": "mejorar",
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "busqueda": "bares para festejar cumpleaños valencia"
     },
     {
       "web": "erevanprint",
@@ -1360,6 +1362,48 @@
         "/servicios-de-trabajos-verticales-en-valencia/",
         "/rehabilitacion-de-edificios-valencia/",
         "/administradores-de-fincas-valencia/"
+      ]
+    },
+    {
+      "web": "unicovalencia",
+      "fecha": "2027-01-12",
+      "fecha_objetivo": "2027-01-12",
+      "tipo": "mejorar https://unicovalencia.com/pub-en-valencia-centro/",
+      "tema": "Mejorar la página de ICONIC Club (pub de música de los 80 y 90): H2 «Pub de los 80 y 90 en Valencia», qué música suena, ambiente, cómo reservar, y que la portada y la carta enlacen con el texto «ICONIC Club».",
+      "keyword_principal": "iconic club valencia",
+      "busqueda": "iconic club / pub musica 80 90 valencia",
+      "volumen": "sin dato de Keyword Planner; propio 28 días: «iconic» 66 impr. pos. 4,8-8,9, «iconic club» 41 impr., «club de nuit iconic» 20 impr. (3 clics en total), «pubs valencia años 90» 15 impr. pos. 5,8",
+      "intencion": "marca y comparación",
+      "competencia": "Salir.com «discotecas con música de los 80 en Valencia» (actualizado junio 2024, mezcla locales de techno y 90, sin horarios ni precios)",
+      "por_que": "Google reparte las búsquedas de ICONIC entre portada, carta y su página; pocas llegan a la página de ICONIC y casi no hay clics.",
+      "fuentes": "Search Console 28 días (6-nov a 3-dic), Analytics 28 días, lectura de unicovalencia.com el 6-dic; competencia: salir.com, venuu.com, visitvalencia.com; Keyword Planner: sin dato (permiso de la API pendiente)",
+      "titulo_sugerido": "ICONIC Club Valencia | Pub de música de los 80 y 90",
+      "descripcion_sugerida": "ICONIC Club, pub de los 80 y 90 en Juan Llorens (Valencia): pop-rock español, copas, dardos y terraza. Reserva tu mesa por WhatsApp.",
+      "enlaces_internos": [
+        "https://unicovalencia.com/",
+        "https://unicovalencia.com/carta-nueva/",
+        "https://unicovalencia.com/cumpleanos-en-valencia/"
+      ]
+    },
+    {
+      "web": "unicovalencia",
+      "fecha": "2027-01-19",
+      "fecha_objetivo": "2027-01-19",
+      "tipo": "mejorar https://unicovalencia.com/sabores-de-cachimba-en-valencia/",
+      "tema": "Mejorar la página de cachimbas: H2 con «cachimbas en Valencia» y «dónde fumar cachimba en Valencia», precios solo si el dueño los da, y enlace a reservar mesa.",
+      "keyword_principal": "cachimbas valencia",
+      "busqueda": "cachimbas valencia",
+      "volumen": "sin dato de Keyword Planner; propio 28 días: «cachimbas valencia» 34 impr. pos. 28,8, «cachimba valencia» 28 impr. pos. 23,7; la página tiene 690 impr. y 59 usuarios (3.ª más visitada)",
+      "intencion": "local / reserva",
+      "competencia": "sin analizar a fondo hoy",
+      "por_que": "Es la 3.ª página más visitada pero sale en la posición 24-29 para la búsqueda principal: subir a primera página es posible.",
+      "fuentes": "Search Console 28 días (6-nov a 3-dic), Analytics 28 días, lectura de unicovalencia.com el 6-dic; competencia: salir.com, venuu.com, visitvalencia.com; Keyword Planner: sin dato (permiso de la API pendiente)",
+      "titulo_sugerido": "Cachimbas en Valencia: +70 sabores en Juan Llorens | ÚNICO",
+      "descripcion_sugerida": "Fuma cachimba en Valencia en ÚNICO (Juan Llorens 55): más de 70 sabores y mezclas de la casa, terraza y futbolín. Reserva tu mesa por WhatsApp.",
+      "enlaces_internos": [
+        "https://unicovalencia.com/",
+        "https://unicovalencia.com/cocteles/",
+        "https://unicovalencia.com/shisha-flavours-en/"
       ]
     }
   ],
