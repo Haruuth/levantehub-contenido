@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: LevanteHUB · Cola de órdenes de la oficina
+ * Version: 1.1 (6-dic-2026): añade «meta» (ocultar de Google / ocultar el título de la plantilla) y «redireccion».
  * Description: La oficina de agentes deja órdenes (publicar artículo, arreglar un enlace, limpiar caché) en el repositorio Haruuth/levantehub-contenido, archivo oficina/wordpress/<web>.json. Esta web las lee de GitHub y las ejecuta. Sin claves: solo quien puede escribir en ese repositorio puede dar órdenes.
  */
 if (!defined('ABSPATH')) exit;
@@ -67,6 +68,29 @@ function lh_cola_ejecutar($o) {
 		return ['ok' => (bool) $hechos, 'cambiado_en' => $hechos] + ($hechos ? [] : ['error' => 'Texto no encontrado']);
 	}
 	if ($a === 'papelera') { $r = wp_trash_post((int) ($o['post_id'] ?? 0)); lh_cola_purge(); return ['ok' => (bool) $r]; }
+	if ($a === 'meta') {
+		// Solo ajustes de SEO y de mostrar/ocultar el título de la plantilla (sin cambiar el diseño).
+		$permitidas = ['_yoast_wpseo_meta-robots-noindex', '_yoast_wpseo_meta-robots-nofollow', 'site-post-title', 'ast-title-bar-display', 'ast-banner-title-visibility'];
+		$id = (int) ($o['post_id'] ?? 0); if (!$id || !get_post($id)) return ['ok' => false, 'error' => 'Falta post_id'];
+		$hechos = [];
+		foreach ((array) ($o['meta'] ?? []) as $k => $v) {
+			if (!in_array($k, $permitidas, true)) return ['ok' => false, 'error' => 'Ajuste no permitido: ' . $k];
+			if ($v === null || $v === '') delete_post_meta($id, $k); else update_post_meta($id, $k, sanitize_text_field((string) $v));
+			$hechos[$k] = $v;
+		}
+		lh_cola_purge();
+		return ['ok' => true, 'meta' => $hechos] + lh_cola_out(get_post($id));
+	}
+	if ($a === 'redireccion') {
+		// Redirección 301 de una dirección que da «página no encontrada» a otra de la misma web. Se deshace con "quitar": true.
+		$de = '/' . trim((string) parse_url((string) ($o['de'] ?? ''), PHP_URL_PATH), '/') . '/';
+		$r = get_option('lh_cola_redirecciones', []);
+		if (!empty($o['quitar'])) { unset($r[$de]); update_option('lh_cola_redirecciones', $r, false); lh_cola_purge(); return ['ok' => true, 'quitada' => $de]; }
+		$a2 = wp_validate_redirect(home_url((string) ($o['a'] ?? '/')), '');
+		if ($de === '//' || !$a2) return ['ok' => false, 'error' => 'Faltan de/a o el destino no es de esta web'];
+		$r[$de] = $a2; update_option('lh_cola_redirecciones', $r, false); lh_cola_purge();
+		return ['ok' => true, 'de' => $de, 'a' => $a2];
+	}
 	if ($a === 'purgar') { lh_cola_purge(); return ['ok' => true]; }
 	return ['ok' => false, 'error' => 'Acción desconocida: ' . $a];
 }
@@ -98,6 +122,14 @@ function lh_cola_procesar() {
 	}
 	return ['web' => lh_cola_host(), 'leida' => (bool) $json, 'nuevas' => $nuevas];
 }
+
+// Redirecciones 301 guardadas por la cola (solo si la dirección da «página no encontrada»)
+add_action('template_redirect', function () {
+	if (!is_404()) return;
+	$r = get_option('lh_cola_redirecciones', []); if (!$r) return;
+	$p = '/' . trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/') . '/';
+	if (isset($r[$p])) { wp_safe_redirect($r[$p], 301); exit; }
+}, 1);
 
 // Cada 5 minutos con el cron de WordPress
 add_filter('cron_schedules', function ($s) { $s['lh_5min'] = ['interval' => 300, 'display' => 'Cada 5 minutos']; return $s; });

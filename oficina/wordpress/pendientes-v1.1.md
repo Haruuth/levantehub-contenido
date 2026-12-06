@@ -1,0 +1,12 @@
+# Pendiente hasta que las webs tengan la cola v1.1 (6-dic-2026)
+
+Aprobado por el dueño el 6-dic. La cola instalada (v1.0) no sabe cambiar «ocultar de Google», el título de la plantilla ni redirecciones.
+Cuando `oficina/widgets/wordpress/levantehub-oficina-cola.php` (v1.1) esté subido a wp-content/mu-plugins de cada web, el Ejecutor mete estas órdenes en la cola:
+
+- aluacatering.es: `meta` post 2744 (/pedir-presupuesto/) `{"_yoast_wpseo_meta-robots-noindex":"1"}`.
+- charliebrownie.es: `redireccion` /restaurante-en-extramurs-valencia-2/ → / y /charlie-brownie/ → /.
+- charliebrownie.es: `meta` `{"site-post-title":"disabled"}` en portada 218, Contacto 153, Aviso legal 190, Cookies 111 y Privacidad 103 (queda solo el título del diseño; comprobar que se ve igual).
+- erevanprint.com: subir también `media/seo/lh-seo-ajustes.php` v1.2 (el título de /en/ lo fija ese archivo; en Yoast ya está el nuevo).
+- fachadaslevante.es: la línea pequeña «Rehabilitación y pintura de fachadas en Valencia» la mete dentro del H1 un complemento de la web (clase flsl-kicker), no el contenido: hay que cambiarlo en ese complemento.
+
+Ya hechos el 6-dic: /presupuesto-whatsapp/ de ALUA y de Fachadas ya estaban ocultas de Google (noindex).

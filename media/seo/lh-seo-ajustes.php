@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.1 (2-dic-2026)
+ * Version: 1.2 (6-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -45,7 +45,7 @@ function lh_seo_ajuste() {
                 'd' => 'Типография в Ереване для компаний и частных клиентов: визитки, буклеты, наклейки и этикетки, рекламная и широкоформатная печать. Напишите нам в WhatsApp.',
             ],
             '/en/' => [
-                't' => 'Printing in Yerevan: business cards, booklets, stickers | Erevan Print',
+                't' => 'Printing in Yerevan: cards, booklets, stickers | Erevan Print',
                 'd' => 'Print shop in Yerevan for companies and individuals: business cards, booklets, stickers and labels, advertising and large-format printing. Message us on WhatsApp.',
             ],
         ],

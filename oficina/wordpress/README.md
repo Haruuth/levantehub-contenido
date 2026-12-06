@@ -19,6 +19,9 @@ Nunca repitas un `id`: cada id se ejecuta una sola vez. No borres órdenes antig
 - **reemplazar** (arreglar un enlace o texto exacto; si no das `post_id`, lo cambia en todas las entradas, páginas, plantillas de Elementor —cabecera/pie— y menús donde aparezca):
   `{"id":"…","accion":"reemplazar","buscar":"https://web.es/pagina-rota/","poner":"https://web.es/pagina-buena/"}`
 - **papelera** (reversible): `{"id":"…","accion":"papelera","post_id":123}`
+- **meta** (solo con la versión 1.1 del plugin instalada; si no, se gasta el id con «Acción desconocida»): ocultar de Google o el título de la plantilla, sin tocar el diseño:
+  `{"id":"…","accion":"meta","post_id":123,"meta":{"_yoast_wpseo_meta-robots-noindex":"1"}}` · título de la plantilla oculto: `{"site-post-title":"disabled"}` · `""` lo deshace.
+- **redireccion** (solo con la versión 1.1): `{"id":"…","accion":"redireccion","de":"/pagina-vieja/","a":"/"}` (301 solo si la vieja da 404; `"quitar":true` la deshace).
 - **purgar** (limpiar caché): `{"id":"…","accion":"purgar"}`
 
 ## Para leer (sin cola)
