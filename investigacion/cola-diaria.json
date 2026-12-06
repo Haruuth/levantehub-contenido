@@ -622,21 +622,27 @@
       "tipo": "mejorar https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
       "tema": "Ampliar el menú de Navidad a domicilio con Nochevieja, Reyes y cenas de empresa tardías",
       "keyword_principal": "menú navidad a domicilio valencia",
-      "volumen": "sin dato (sin Keyword Planner en esta ronda)",
+      "volumen": "sin dato (Keyword Planner aún sin permiso de Google; pedidos el 6-dic). Impresiones propias 28 d: «menú navidad 2026 valencia» 27 (pos. 5,3), «menu navidad valencia 2026» 19 (pos. 6,8), «menú navidad a domicilio valencia» 18 (pos. 6,6)",
       "intencion": "compra",
-      "competencia": "sin analizar a fondo (tendencia detectada en ronda 21:17; se profundiza en la ronda de esa web)",
-      "por_que": "Search Console (25-nov a 1-dic): esta página tiene 18 clics, 170 impresiones, posición 6,7 y CTR 10,6 %, la mejor de la web. Demócrata (6-nov-2026): 65 % de cenas de empresa se reservó antes del verano, +15 % de peticiones, así que lo que queda es de última hora.",
+      "competencia": "Leído 6-dic: arriba salen las listas de restaurantes de Visit València (comer fuera, no a domicilio) y el reportaje «Estas Navidades mamá no cocina» de Valencia Plaza. Ningún catering local con una página de Navidad + Nochevieja + Reyes a domicilio con precio y plazos: hueco claro.",
+      "por_que": "La página es la mejor de ALUA (233 impresiones y 19 clics en 28 d, pos. 7,7), pero las búsquedas con «2026» (53 impresiones en pos. 5-7) no dan ningún clic. La página leída hoy no dice plazo de pedido, ni Nochevieja ni Reyes, y no tiene preguntas frecuentes. Precio real publicado: 35 €/persona con IVA y transporte, desde 4 personas.",
       "fuentes": [
-        "https://www.democrata.es/economia/el-65-de-las-cenas-de-empresa-de-navidad-se-cerro-antes-del-verano-y-la-demanda-sube-un-15/"
+        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)",
+        "https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
+        "https://valenciaplaza.com/estas-navidades-mama-no-cocina",
+        "https://www.visitvalencia.com/agenda-valencia/restaurantes-para-celebrar-la-navidad-de-2026-en-valencia"
       ],
-      "titulo_sugerido": "Menú de Navidad a domicilio en Valencia: pedidos hasta el 22 de diciembre",
-      "descripcion_sugerida": "Menús de Navidad, Nochevieja y Reyes a domicilio en Valencia, con plazos de pedido.",
+      "titulo_sugerido": "Menú de Navidad 2026 a domicilio en Valencia: 35 €/persona, también Nochevieja",
+      "descripcion_sugerida": "Menú de Navidad, Nochevieja y Reyes a domicilio en Valencia: 35 € por persona con IVA y transporte, desde 4 personas. Pide tu fecha por WhatsApp.",
       "enlaces_internos": [
-        "/catering-para-empresas-en-valencia/"
+        "/catering-para-empresas-en-valencia/#navidad-empresas",
+        "/catering-a-domicilio-en-valencia/",
+        "/contacto/"
       ],
       "accion": "mejorar",
       "department": "seo-romu",
-      "fecha": "2026-12-10"
+      "fecha": "2026-12-10",
+      "nota_romu": "Añadir: fecha límite de pedido (CONFIRMAR con el dueño, no inventar; el título antiguo decía 22-dic sin confirmar), si hay menú de Nochevieja y Reyes, y 4-5 preguntas frecuentes (mínimo de personas, entrega, cómo se calienta, alérgenos, pago)."
     },
     {
       "web": "levantehub",
@@ -819,22 +825,27 @@
       "fecha_objetivo": "2026-12-17",
       "fecha": "2026-12-17",
       "tipo": "mejora",
-      "tema": "Mejorar la página de coffee break y añadir desayunos de empresa",
-      "keyword_principal": "desayunos de empresa valencia",
-      "volumen": "sin dato de Keyword Planner; 60+30 impr. «desayunos (de) empresa(s)», pos. 39-48; «catering coffee break» 52 impr. pos. 70,6",
+      "tema": "Mejorar la página de coffee break: qué incluye, para cuántos y precio orientativo",
+      "keyword_principal": "catering coffee break valencia",
+      "volumen": "sin dato (Keyword Planner sin permiso). Impresiones propias 28 d: «catering coffee break» 52 (pos. 69), «coffee break para empresas» 17 (pos. 52), «catering para coffee break» 8 (pos. 73)",
       "intencion": "compra",
-      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-      "por_que": "Search Console: la página /coffee-break-valencia/ tiene 220 impresiones en pos. 52,8 y 2 clics. Mejorar https://aluacatering.es/coffee-break-valencia/ con desayunos de empresa y menú diario para oficinas («comida para oficinas valencia» 46 impr.). Sin precios inventados: pedir al dueño.",
+      "competencia": "Leído 6-dic: para desayunos y coffee break en Valencia salen directorios (Trustlocal, Fixando) y PDF de cartas; casi nadie da precio. Nuestra página tampoco da precio (su pregunta «¿Cuánto cuesta?» no da cifra).",
+      "por_que": "CAMBIO 6-dic: «desayunos de empresa valencia» Google ya lo asocia a la página de empresas (pos. 21,9) y no a coffee break (pos. 86,6); el título de empresas ya dice «desayunos de empresa». Para no pisarse, coffee break se queda con «coffee break» y enlaza a empresas para desayunos. Página: 229 impresiones, pos. 51, 2 clics.",
       "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)",
+        "https://aluacatering.es/coffee-break-valencia/",
+        "https://trustlocal.es/valencia/valencia/empresas-catering/"
       ],
-      "titulo_sugerido": "Desayunos de empresa y coffee break en Valencia",
-      "descripcion_sugerida": "Catering de desayunos y coffee break para oficinas en Valencia. Pide presupuesto por WhatsApp con fecha y comensales.",
+      "titulo_sugerido": "Coffee break en Valencia para empresas: qué incluye y precio",
+      "descripcion_sugerida": "Coffee break para reuniones, formaciones y congresos en Valencia: dulce, salado o saludable, con montaje. Pide presupuesto por WhatsApp con fecha y asistentes.",
       "enlaces_internos": [
-        "/catering-para-empresas-en-valencia/"
+        "/catering-para-empresas-en-valencia/",
+        "/canapes-para-eventos-valencia/",
+        "/contacto/"
       ],
       "accion": "mejorar https://aluacatering.es/coffee-break-valencia/",
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "nota_romu": "Precio «desde» solo si el dueño lo da; si no, ejemplo de lo que incluye para 10, 25 y 50 personas."
     },
     {
       "web": "levantehub",
@@ -991,25 +1002,26 @@
     {
       "web": "aluacatering",
       "department": "seo-romu",
-      "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
+      "volumen": "sin dato (Keyword Planner sin permiso). Impresiones propias 28 d: «desayunos de empresa valencia» 42 en esta página (pos. 21,9), «desayunos empresariales en valencia» 18 (pos. 24), «menu catering para eventos» 27 (pos. 62)",
       "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)",
+        "https://aluacatering.es/catering-para-empresas-en-valencia/"
       ],
       "fecha_objetivo": "2026-12-24",
       "fecha": "2026-12-24",
       "tipo": "mejora",
       "accion": "mejorar https://aluacatering.es/catering-para-empresas-en-valencia/",
-      "tema": "Mejorar catering para empresas: comida para oficinas y menús para eventos (enero)",
-      "keyword_principal": "catering para empresas valencia",
+      "tema": "Mejorar catering para empresas: desayunos de empresa y menús para eventos de enero",
+      "keyword_principal": "desayunos de empresa valencia",
       "intencion": "compra",
-      "competencia": "No analizada a fondo: la web pública no se pudo leer hoy (permiso denegado).",
-      "por_que": "La página tiene 281 impr. en pos. 42 y 1 clic. Consultas de esa página: «desayunos de empresa valencia» 41 impr. (pos. 20), «menu catering para eventos» 30 (pos. 64), «comida para oficinas valencia» 23 (pos. 65), «desayunos empresariales en valencia» 18 (pos. 24). Ya hay otra página de comida casera para oficinas que compite: aclarar cuál es cuál con enlaces. Sin precios inventados: pedir al dueño.",
-      "titulo_sugerido": "Catering para empresas en Valencia: desayunos, comidas y eventos",
-      "descripcion_sugerida": "Catering para empresas en Valencia: desayunos, comidas de oficina y eventos. Pide presupuesto por WhatsApp con fecha y comensales.",
+      "competencia": "Directorios (Trustlocal, Fixando) y cartas en PDF; ninguna página local clara de «desayunos de empresa» con ejemplos y precio.",
+      "por_que": "CAMBIO 6-dic: «comida para oficinas valencia» la responde mejor la página de comida casera (pos. 20,5) que esta (pos. 66,5): se deja a esa página (tema 14-ene). Esta página: 286 impresiones, pos. 42, 1 clic; ya tiene título con «desayunos de empresa», 8 preguntas frecuentes y el bloque de Navidad (6-dic). Falta un apartado de desayunos con ejemplos y que el H1 lo diga.",
+      "titulo_sugerido": "Catering y desayunos de empresa en Valencia | ALUA",
+      "descripcion_sugerida": "Desayunos de empresa, coffee breaks y menús para reuniones y eventos en Valencia. Factura para empresas. Pide presupuesto por WhatsApp.",
       "enlaces_internos": [
         "/coffee-break-valencia/",
         "/comida-casera-para-llevar-en-valencia/",
-        "/menu-navidad-a-domicilio-valencia/"
+        "/eventos-corporativos-valencia/"
       ]
     },
     {
@@ -1193,7 +1205,9 @@
       "department": "seo-romu",
       "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
       "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)"
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "https://www.onlyyouhotels.com/downloads/mice-comuniones-2026",
+        "https://www.bodas.net/catering/velama-catering--e282681"
       ],
       "fecha_objetivo": "2027-01-07",
       "fecha": "2027-01-07",
@@ -1202,7 +1216,7 @@
       "tema": "Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
       "keyword_principal": "catering comunión valencia",
       "intencion": "compra",
-      "competencia": "Titulares de bodas.net y directorios (trustlocal, cronoshare) salen en la búsqueda de catering en Valencia; no leído su contenido a fondo.",
+      "competencia": "Leído 6-dic: salen PDF de menús de comunión de hoteles (Only You 2026), fichas de bodas.net y Airbnb Services; ninguna guía de catering con cantidades por invitado y precio: hueco.",
       "por_que": "Temporada fuerte según la ficha del cliente (primavera). Search Console solo muestra 2 impr. de «catering comunion valencia» (pos. 57) y 0 clics: hueco. Pico de búsquedas esperado en primavera (sin dato de Trends); preparar con 3-4 meses de antelación.",
       "titulo_sugerido": "Catering para comuniones en Valencia: menús y presupuesto",
       "descripcion_sugerida": "Catering para comuniones en Valencia con camareros o entrega a domicilio. Pide presupuesto por WhatsApp con fecha e invitados.",
@@ -1404,6 +1418,54 @@
         "https://unicovalencia.com/",
         "https://unicovalencia.com/cocteles/",
         "https://unicovalencia.com/shisha-flavours-en/"
+      ]
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "fecha": "2027-01-14",
+      "fecha_objetivo": "2027-01-14",
+      "tipo": "mejora",
+      "accion": "mejorar https://aluacatering.es/comida-casera-para-llevar-en-valencia/",
+      "tema": "Mejorar comida casera a domicilio: menú del día para oficinas y equipos",
+      "keyword_principal": "comida para oficinas valencia",
+      "volumen": "sin dato (Keyword Planner sin permiso). Impresiones propias 28 d: «comida casera para llevar» 114 (pos. 39), «comida casera a domicilio para empresas» 54 (pos. 28), «comida casera a domicilio valencia» 50 (pos. 19), «comida para oficinas valencia» 32 (pos. 20,5), «comida para empresas a domicilio» 21 (pos. 11,7)",
+      "intencion": "compra (pedido diario)",
+      "competencia": "sin analizar a fondo hoy (directorios y comida a domicilio genérica)",
+      "por_que": "Es la página con más impresiones de ALUA (1.345 en 28 d) y solo 6 clics (0,4 %). Leída hoy: su único subtítulo grande es «FORMULARIO», no da precio del menú y el botón «Pedir menú hoy» lleva a la página de canapés (error). Enero es vuelta a la oficina.",
+      "titulo_sugerido": "Comida casera a domicilio para oficinas en Valencia | ALUA",
+      "descripcion_sugerida": "Menú del día casero para oficinas y equipos en Valencia, a domicilio o para llevar. Pide hoy por WhatsApp.",
+      "enlaces_internos": [
+        "/catering-para-empresas-en-valencia/",
+        "/presupuesto-whatsapp/"
+      ],
+      "fuentes": [
+        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)",
+        "https://aluacatering.es/comida-casera-para-llevar-en-valencia/"
+      ]
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "fecha": "2027-01-21",
+      "fecha_objetivo": "2027-01-21",
+      "tipo": "guia",
+      "accion": "nuevo (comprobar antes que no exista una página de bodas)",
+      "tema": "Catering para bodas en Valencia: tipos de servicio, cantidades y cómo pedir presupuesto",
+      "keyword_principal": "catering bodas valencia",
+      "volumen": "sin dato (Keyword Planner sin permiso). Impresiones propias 28 d: «catering bodas valencia» 22 (pos. 41, sale la portada), «catering boda valencia» 4 (pos. 29)",
+      "intencion": "compra",
+      "competencia": "bodas.net y sus fichas de caterings dominan; sin analizar a fondo hoy",
+      "por_que": "Google ya enseña la portada para bodas sin tener página propia. Las bodas se contratan en invierno para la primavera-verano: publicar en enero.",
+      "titulo_sugerido": "Catering para bodas en Valencia: menús, servicio y presupuesto",
+      "descripcion_sugerida": "Catering para bodas en Valencia: cóctel, menú servido o buffet, con camareros. Pide presupuesto por WhatsApp con fecha e invitados.",
+      "enlaces_internos": [
+        "/canapes-para-eventos-valencia/",
+        "/catering-a-domicilio-en-valencia/",
+        "/contacto/"
+      ],
+      "fuentes": [
+        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)"
       ]
     }
   ],
