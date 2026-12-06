@@ -57,3 +57,8 @@ Una línea por acción: fecha | web | acción | enlace
 2026-12-06 20:25 | unicovalencia.com | Orden panel (Romu): redirecciones de /eventos, /galeria y /dardos pendientes de la cola v1.2 (web en v1.0) (tu-ok, no duplicar) | https://github.com/Haruuth/levantehub-contenido/blob/main/oficina/wordpress/pendientes-v1.1.md
 2026-12-06 20:25 | unicovalencia.com | Orden panel (Nuri): página «Dardos en Valencia» hecha en BORRADOR (post 20096); se publica cuando la web tenga la cola v1.2; enlace en la portada estática pendiente (tu-ok, no duplicar) | https://unicovalencia.com/?page_id=20096
 2026-12-06 20:25 | aluacatering.es | Orden panel (Romu): precio orientativo por persona en bautizos NO puesto: ALUA no ha publicado precios de canapés, buffet ni mesa dulce; se pide el dato al dueño (tu-ok, no duplicar) | https://aluacatering.es/catering-para-bautizos-en-valencia/
+2026-12-06 20:43 | 6 webs WordPress | Cola v1.2 subida por el dueño (ALUA, ÚNICO, Fachadas, Erevan, Charlie, La Pizca). Ya se actualiza sola con «actualizar_archivo»: NO volver a pedir subidas por cPanel de levantehub-*.php ni lh-*.php
+2026-12-06 20:41 | charliebrownie.es | 2 redirecciones 301 hechas (/restaurante-en-extramurs-valencia-2/ y /charlie-brownie/ → portada)
+2026-12-06 20:42 | aluacatering.es | /pedir-presupuesto/ noindex (aprobado por el dueño)
+2026-12-06 20:42 | erevanprint.com | lh-seo-ajustes.php v1.2 instalado solo por la cola
+2026-12-06 20:50 | unicovalencia.com | Descripción de /sabores-de-cachimba-en-valencia/ (HTML suelto) cambiada desde cPanel; copia en index.html.bak-20261206-descripcion
