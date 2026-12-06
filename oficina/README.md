@@ -68,3 +68,9 @@ Cada jefe revisa a diario que su departamento no tenga fallos y, si algo no se h
 - **Mismo formato que el resto de artículos de esa web**, nada de texto plano: cabecera grande con foto, datos clave en tarjetas, bloques con fondo de color, platos/servicios en tarjetas, botones de reservar/contactar, preguntas frecuentes desplegables y la misma tipografía y colores de la web.
 - Modelo de referencia: Charlie Brownie «Menú para grupos en Valencia» (charliebrownie.es/menu-grupos-valencia/, clases `.cba` + `.cbx`). Copia su estructura y adáptala a los colores de cada web.
 - Antes de publicar, míralo en ordenador y en móvil. No inventes datos (platos, precios, horarios): solo lo que dé el negocio.
+
+## REGLA DEL DUEÑO (6-dic-2026): diseño de artículos y páginas nuevas en las webs WordPress
+- Todo artículo o página nueva va a PANTALLA COMPLETA (de borde a borde, sin márgenes blancos a los lados ni cajas encajonadas) y con el MISMO diseño de la web donde se publica: mismos colores, letras, botones y estilo que su portada y sus páginas de servicio. Nada de diseños de otra web (ni el de LevanteHUB en Erevan Print, ni temas navideños distintos al estilo de la web).
+- Nunca se mete HTML con «reemplazar» dentro de páginas de Elementor sin comprobar después la página pública (el 6-dic se rompieron las 3 portadas de Erevan Print).
+- Toda página nueva tiene que tener acceso visible desde la web (menú, portada o la página de servicio que le corresponde), no solo desde la campanita. Si para eso hay que tocar menú o portada, se propone al dueño con captura de cómo quedaría.
+- Después de publicar o cambiar cualquier página: abrirla en el navegador a pantalla completa y en móvil, y comprobar que se ve bien antes de dar la tarjeta por hecha.
