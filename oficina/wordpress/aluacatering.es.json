@@ -109,5 +109,10 @@
     "accion": "menu_quitar",
     "menu_con": "/catering-para-empresas-en-valencia/",
     "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/"
+  },
+  {
+    "id": "2026-12-06-aviso-navidad",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-aviso-navidad.php"
   }
 ]
