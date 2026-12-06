@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Aviso de Navidad
  * Description: Franja fina encima de la cabecera con acceso directo a la página de Navidad / Año Nuevo. aluacatering.es (menú de Navidad) y erevanprint.com (Año Nuevo, 3 idiomas), hasta el 6 de enero de 2027. No toca la plantilla ni Elementor.
- * Version: 1.1 (6-dic-2026)
+ * Version: 1.2 (6-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -13,7 +13,7 @@ function lh_aviso_navidad_datos() {
 	$path = '/' . trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/') . '/';
 	if ($host === 'aluacatering.es') {
 		$d = ['url' => '/menu-navidad-a-domicilio-valencia/', 'txt' => '<b>Menú de Navidad a domicilio</b> <span class="lh-nav-extra">· 35 € por persona, IVA y transporte incluidos</span>', 'btn' => 'Ver el menú', 'tema' => 'alua'];
-	} elseif ($host === 'erevanprint.com') {
+	} elseif ($host === 'erevanprint.com' && false) { // Erevan: el Año Nuevo va en la franja única de lh-anuncio-web.php
 		$t = [
 			'hy' => ['url' => '/new-year-printing-yerevan/', 'txt' => '<b>Ամանոր 2027</b> <span class="lh-nav-extra">· օրացույցներ, բացիկներ և նվերներ ձեր լոգոյով</span>', 'btn' => 'Տեսնել'],
 			'ru' => ['url' => '/ru/novogodnyaya-poligrafiya-erevan/', 'txt' => '<b>Новый год 2027</b> <span class="lh-nav-extra">· календари, открытки и подарки с вашим логотипом</span>', 'btn' => 'Смотреть'],

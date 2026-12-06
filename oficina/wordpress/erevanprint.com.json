@@ -138,5 +138,40 @@
     "id": "2026-12-06-aviso-navidad-v11",
     "accion": "actualizar_archivo",
     "archivo": "lh-aviso-navidad.php"
+  },
+  {
+    "id": "2026-12-06-diseno-web-v2-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 718,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-hy.html"
+  },
+  {
+    "id": "2026-12-06-diseno-web-v2-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 719,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-ru.html"
+  },
+  {
+    "id": "2026-12-06-diseno-web-v2-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 720,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-en.html"
+  },
+  {
+    "id": "2026-12-06-franja-unica-a",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-aviso-navidad.php"
+  },
+  {
+    "id": "2026-12-06-franja-unica-b",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-anuncio-web.php"
+  },
+  {
+    "id": "2026-12-06-diseno-web-v2-purgar",
+    "accion": "purgar"
   }
 ]
