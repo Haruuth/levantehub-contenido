@@ -77,5 +77,10 @@
     "accion": "redireccion",
     "de": "/presupuesto-whatsapp/",
     "a": "/presupuesto-fachadas-valencia/"
+  },
+  {
+    "id": "2026-12-07-papelera-presupuesto-whatsapp-viejo",
+    "accion": "papelera",
+    "post_id": 2265
   }
 ]
