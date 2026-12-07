@@ -1,11 +1,9 @@
-Fecha: 2026-11-30 (hora Madrid 05:11)
-Título: Mide tu web y tu ficha de Google gratis: Search Console, PageSpeed y estadísticas del perfil
-URL: https://levantehub.es/cursos/mide-tu-web-y-tu-ficha-de-google-gratis (curl: 200)
-Tema: el de Marta (informe S48); los datos de hoy (Search Console propio) no lo contradicen.
-Temario: 1 Qué medir y con qué herramienta · 2 Search Console: añade y verifica tu web · 3 Informe de Rendimiento · 4 PageSpeed Insights · 5 Rendimiento de tu ficha de Google · 6 Rutina de 15 minutos y decisiones.
-Ejercicios: 6 (uno por lección) · FAQ: 6 · Fuentes: 7 (https)
-Vídeos: 6 lecciones con voz de Tuerca (media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/leccion-N.mp4) + reel y short.
-Reel: https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/reel-curso.mp4
-Short: https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/short-curso.mp4
-Textos para copiar: https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-11-30_mide-tu-web-y-tu-ficha-de-google-gratis/LEEME-DEL-DIA.md
-Faltan: nada. Notas: el estudio no pudo extraer «la gente también pregunta» ni autocompletado (WebSearch solo devuelve títulos); preguntas derivadas de SERP y Search Console. Voz: una sola generación ElevenLabs (3.687 créditos) partida en 27 escenas. El generador avisa de personaje grande en el gancho fuera de zona segura (diseño propio de r-hook, igual que otros reels).
+Fecha: 2026-12-07 (hora Madrid 05:10)
+Título: Curso gratis de SEO para IA: que ChatGPT y Google recomienden tu negocio
+URL: https://levantehub.es/cursos/seo-para-ia-negocio-local (curl: 200, título de la página comprobado)
+Tema: «seo para ia» 320/mes (Keyword Planner, España, 12 meses a oct-2026) + «como aparecer en chatgpt» 50/mes. Prioridad 2 de Romu. No se eligió la prioridad 1 (Verifactu/autónomos): fuera del nicho (SEO, SEM, GEO, Google Business, web) y asunto fiscal pendiente de convalidación; queda para decisión de Romu/dirección. El curso GEO estaba previsto para el 14-dic.
+Temario: 1 Qué es SEO para IA y qué no · 2 Robots de la IA (OAI-SearchBot, GPTBot) · 3 Elegible en Google: indexación y fragmentos · 4 Páginas que una IA quiera citar · 5 Ficha, reseñas y directorios · 6 Medir: prueba mensual y fuentes de visitas.
+Ejercicios: 6 (uno por lección) · FAQ: 7 · Fuentes: 6 (https)
+Vídeos: 6 lecciones con voz de Nuri (media/2026-12-07_seo-para-ia-negocio-local/leccion-N.mp4). Una sola generación ElevenLabs (2.347 créditos). Sin reel ni Short (Instagram y YouTube pausados).
+Faltan: nada.
+Notas: la FAQ de OpenAI para publishers no se pudo leer (permiso) y la guía de controles de IA de Google no se leyó: utm_source=chatgpt.com se presenta como «compruébalo en tu GA4» y no se afirman controles como Google-Extended. Parte final de las páginas oficiales leída solo como resumen. WebSearch no da «la gente también pregunta»; preguntas tomadas de las FAQ de las páginas de la SERP. Search Console propio (search_console.json) no existe aún en seguimiento/datos/ultimo.

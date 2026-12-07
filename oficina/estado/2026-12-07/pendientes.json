@@ -1,0 +1,28 @@
+[
+ {
+  "fecha": "2026-12-07",
+  "hora": "05:12",
+  "depto": "contenido",
+  "agente": "teo",
+  "web": "levantehub",
+  "tipo": "curso",
+  "estado": "hecho",
+  "tarea": "Curso: SEO para IA, que ChatGPT y Google te recomienden",
+  "resumen": "Curso gratis nuevo de 6 lecciones con ejercicios, 7 preguntas frecuentes y 6 vídeos con la voz de Nuri (todos hechos). Publicado, enlace comprobado con código 200.",
+  "enlaces": [
+   {
+    "t": "Ver el curso",
+    "u": "https://levantehub.es/cursos/seo-para-ia-negocio-local"
+   },
+   {
+    "t": "Estudio previo",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/cursos/2026-12-07_seo-para-ia-negocio-local.md"
+   },
+   {
+    "t": "Vídeo lección 1",
+    "u": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/media/2026-12-07_seo-para-ia-negocio-local/leccion-1.mp4"
+   }
+  ],
+  "nota_oficina": "No se pudo escribir en el panel: la herramienta db_write no estaba disponible en esta sesión. Dirección debe subir esta tarjeta. Tema elegido: prioridad 2 de Romu (SEO para IA); la 1 (Verifactu) queda fuera del nicho del curso."
+ }
+]
