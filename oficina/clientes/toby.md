@@ -8,3 +8,7 @@
 - **Ventas:** pendiente de conectar el banco (todavía no hay datos de ventas).
 - **Medición:** toby.am está añadida al recolector de Google, a las métricas, a los informes mensuales y al directo (repo levantehub-web), con el mismo formato que Erevan Print. Search Console y Analytics se dan de alta al publicar la web (orden «toby-publicar»).
 - **Pendiente de confirmar con el dueño:** si quiere una ficha de Google de «zona de servicio» en Ereván; redes sociales de la tienda.
+
+## Correo (7-dic-2026)
+- hello@toby.am es un reenvío: todo lo que llega va a secretaria@levantehub.es, así que Laurik lo ve con el resto del correo de la oficina (pedidos, preguntas de clientes). No es un buzón aparte.
+- Pedidos mientras no haya vPOS: por WhatsApp +374 41 620002 (número de Erevan Print).
