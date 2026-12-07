@@ -107,5 +107,16 @@
   {
     "id": "2026-12-07-ejecutor-tv-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-07-ejecutor-tv-h1-deshacer",
+    "accion": "reemplazar",
+    "post_id": 1664,
+    "buscar": "Trabajos verticales<br>en Valencia, sin andamio.",
+    "poner": "Un edificio.<br>Distintas soluciones."
+  },
+  {
+    "id": "2026-12-07-ejecutor-tv-purgar2",
+    "accion": "purgar"
   }
 ]
