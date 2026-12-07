@@ -579,24 +579,26 @@
         "Search Console erevanprint.com 28 días (datos 4-dic)",
         "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md",
         "Search Console y Analytics 28 días (datos del 6-dic)",
-        "web pública leída el 6-dic"
+        "web pública leída el 6-dic",
+        "Search Console y Analytics 28 días (datos del 7-dic)",
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026",
+        "web pública leída el 7-dic"
       ],
-      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-06.md (repo privado levantehub-web)",
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-07.md (repo privado levantehub-web)",
       "fecha_objetivo": "2026-12-09",
       "accion": "mejorar https://erevanprint.com/new-year-printing-yerevan/ (y /ru/novogodnyaya-poligrafiya-erevan/, /en/new-year-printing-yerevan/)",
       "slug": "new-year-printing-yerevan",
       "keyword_principal": "Ամանորյա տպագրություն / новогодняя полиграфия ереван",
-      "tema": "Mejorar la página de Año Nuevo: enlazarla desde portada y menú (3 idiomas), fecha límite real de pedido, H2 por producto (calendarios 2027, tarjetas, tazas, packaging) y 3-4 preguntas frecuentes",
-      "volumen": "sin dato",
+      "tema": "Mejorar la página de Año Nuevo: el enlace desde la portada ya está hecho (comprobado 7-dic en hy, ru y en); falta fecha límite real de pedido, un H2 por producto (calendarios 2027, tarjetas, tazas y camisetas con logo, packaging) y 3-4 preguntas frecuentes",
+      "volumen": "pequeño: «печать календарей» 10/mes, «calendar printing» 10/mes, «календари на 2027» 0 (Keyword Planner, Ereván)",
       "intencion": "compra",
-      "por_que": "0 impresiones en Search Console en 28 días (6-nov a 3-dic) y 5 sesiones en Analytics: la página no está enlazada desde la portada ni desde el menú (solo desde el selector de idioma). Ya está en el sitemap. Dice «plazos por WhatsApp», sin fecha límite, sin H2 ni FAQ. Temporada de calendarios hasta ~20-dic.",
+      "por_que": "Desde que la portada la enlaza ya aparece en Google (2 impresiones, puesto 4,5, Search Console hasta 4-dic) y 6 sesiones en Analytics. Sigue sin H2 de contenido, sin fecha límite y con «plazos por WhatsApp». El volumen de búsqueda es pequeño: su valor es para clientes de empresa que ya llegan por «типография ереван» (90/mes) y la portada.",
       "titulo_sugerido": "Ամանորյա տպագրություն Երևանում՝ օրացույցներ 2027 և նվերներ | Erevan Print",
       "descripcion_sugerida": "Calendarios 2027, tarjetas, tazas y embalaje con su logo. Plazos claros y presupuesto por WhatsApp (traducir a hy/ru/en).",
       "enlaces_internos": [
-        "desde / (bloque Ամենապահանջված պատվերները) y menú → /new-year-printing-yerevan/",
-        "desde /ru/ → /ru/novogodnyaya-poligrafiya-erevan/",
-        "desde /en/ → /en/new-year-printing-yerevan/",
-        "/sticker-label-printing-yerevan/"
+        "ya hecho: / , /ru/ y /en/ enlazan a su página de Año Nuevo",
+        "/sticker-label-printing-yerevan/ (pegatinas para regalos)",
+        "/ (portada)"
       ],
       "fecha": "2026-12-09"
     },
@@ -815,7 +817,8 @@
       "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
       "fuentes": [
         "Search Console erevanprint.com 28 días (datos 4-dic)",
-        "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
+        "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md",
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-06.md (repo privado levantehub-web)",
       "fecha_objetivo": "2026-12-16",
@@ -823,9 +826,9 @@
       "slug": "precio-tarjetas-de-visita-erevan",
       "keyword_principal": "print price / տպագրություն գնացուցակ / цена визитки ереван",
       "tema": "Cuánto cuesta imprimir tarjetas de visita en Ereván: de qué depende el precio, tirada y papel, plazos y cómo pedir por WhatsApp (hy, ru, en)",
-      "volumen": "sin dato",
+      "volumen": "«визитки» 50/mes, «печать визиток» 10, «business card printing» 10, «визитки ереван» 0 (Keyword Planner, Ereván)",
       "intencion": "compra/informativa",
-      "por_que": "«տպագրություն գնացուցակ» (lista de precios) 14 impr., 0 clics, pos. 9,3; «типография» 48 impr., pos. 4,6, 0 clics; no hay página de precios ni de tarjetas. Arriba salen fichas de spyur.am. Volumen de mercado: sin dato (pedido a Keyword Planner).",
+      "por_que": "«տպագրություն գնացուցակ» (lista de precios) 14 impr., 0 clics, pos. 9,3; «типография» 48 impr., pos. 4,6, 0 clics; no hay página de precios ni de tarjetas. Arriba salen fichas de spyur.am. Volumen real: «визитки» 50/mes y «печать визиток» 10/mes en Ereván (Keyword Planner 7-dic).",
       "titulo_sugerido": "Tarjetas de visita en Ereván: precios y plazos | Erevan Print",
       "descripcion_sugerida": "Qué influye en el precio, tiradas, papel y plazo. Presupuesto en minutos por WhatsApp.",
       "enlaces_internos": [
@@ -1016,38 +1019,6 @@
       "nota_romu_7dic": "Prioridad ALTA (1.000 búsquedas/mes). Ampliar a ~1.200 palabras: «Tardeo hoy en Valencia: horario», «Qué tomar en el tardeo (con precios publicados)», «Tardeo en grupo», «Tardeo en Navidad» y preguntas frecuentes. Solo datos ya publicados o confirmados por el dueño."
     },
     {
-      "web": "erevanprint",
-      "idiomas": [
-        "hy",
-        "ru",
-        "en"
-      ],
-      "tipo": "pagina-servicio",
-      "department": "erevanprint",
-      "area": "SEO local Ereván",
-      "competencia": "spyur.am y otras imprentas locales (resultados de búsqueda vistos 4-dic)",
-      "fuentes": [
-        "Search Console erevanprint.com 28 días (datos 4-dic)",
-        "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md"
-      ],
-      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-04.md (repo privado levantehub-web)",
-      "fecha_objetivo": "2026-12-23",
-      "accion": "nueva (hipótesis)",
-      "slug": "menus-cartas-impresos-restaurantes-erevan",
-      "keyword_principal": "menú impreso restaurantes Ereván",
-      "tema": "Impresión de menús y cartas para restaurantes y cafés de Ereván (HoReCa): materiales, plazos y pedido por WhatsApp",
-      "volumen": "sin dato",
-      "intencion": "compra",
-      "por_que": "Servicio listado en la portada sin página propia. Hipótesis sin volumen: se confirmará con Keyword Planner/Wordstat.",
-      "titulo_sugerido": "Menús y cartas impresos para restaurantes en Ereván | Erevan Print",
-      "descripcion_sugerida": "Menús plastificados, cartas y carteles para HoReCa con entrega rápida. Pide presupuesto por WhatsApp.",
-      "enlaces_internos": [
-        "/ru/",
-        "/en/"
-      ],
-      "fecha": "2026-12-23"
-    },
-    {
       "web": "levantehub",
       "fecha_objetivo": "2026-12-23",
       "fecha": "2026-12-23",
@@ -1072,6 +1043,39 @@
       "department": "seo-romu",
       "nota_romu": "6-dic: movida del 11 al 23-dic para dejar sitio a la guía del IVA anual (tema de actualidad con plazo). Sigue siendo mejora, no página nueva.",
       "actualizado_romu": "2026-12-07 01:17"
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "hy",
+        "ru",
+        "en"
+      ],
+      "department": "erevanprint",
+      "area": "SEO local Ereván",
+      "fuentes": [
+        "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)",
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026"
+      ],
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
+      "volumen": "«ксерокс» 170/mes, «печать документов» 50/mes (110 en diciembre de 2025), «распечатать документы ереван» 30, «ксерокопия ереван» 10 (Keyword Planner, Ereván)",
+      "tipo": "pagina-servicio",
+      "fecha_objetivo": "2026-12-23",
+      "accion": "nueva (comprobado 6-dic: no existe página)",
+      "slug": "print-documents-yerevan",
+      "keyword_principal": "распечатать документы ереван / print documents yerevan",
+      "tema": "Impresión de documentos, copias y encuadernación en Ereván: formatos, plazos y precio orientativo",
+      "intencion": "compra",
+      "competencia": "spyur.am y otras imprentas; sin análisis detallado (sin dato)",
+      "por_que": "Es lo que más se busca después de «типография»: «ксерокс» 170/mes y «печать документов» 50/mes con pico de 110 en diciembre. En Search Console ya salimos para «распечатать документы ереван» (12 impresiones, puesto 9,3, 1 clic) sin tener página. Se adelanta del 30 al 23-dic para llegar antes de fin de año.",
+      "titulo_sugerido": "Impresión de documentos en Ereván: rápido y desde hoy | Erevan Print",
+      "descripcion_sugerida": "A4/A3 color y B/N, encuadernación y folletos. Envía el archivo por WhatsApp (traducir a hy/ru/en).",
+      "enlaces_internos": [
+        "/",
+        "/sticker-label-printing-yerevan/"
+      ],
+      "fecha": "2026-12-23",
+      "cambio": "7-dic (Romu): adelantado del 30-dic al 23-dic por volumen real y pico de diciembre"
     },
     {
       "web": "aluacatering",
@@ -1220,29 +1224,33 @@
         "ru",
         "en"
       ],
+      "tipo": "pagina-servicio",
       "department": "erevanprint",
       "area": "SEO local Ereván",
+      "competencia": "sin dato (sin revisar hoy)",
       "fuentes": [
-        "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)"
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026",
+        "web pública leída el 7-dic (página de Año Nuevo: «շապիկներ»)"
       ],
-      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
-      "volumen": "sin dato",
-      "tipo": "pagina-servicio",
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-07.md (repo privado levantehub-web)",
       "fecha_objetivo": "2026-12-30",
-      "accion": "nueva (comprobado 6-dic: no existe página)",
-      "slug": "print-documents-yerevan",
-      "keyword_principal": "распечатать документы ереван / print documents yerevan",
-      "tema": "Impresión de documentos, copias y encuadernación en Ereván: formatos, plazos y precio orientativo",
+      "accion": "nueva (comprobar antes que no exista)",
+      "slug": "t-shirt-printing-yerevan",
+      "keyword_principal": "печать на футболках ереван / t shirt printing yerevan",
+      "tema": "Camisetas con logo en Ereván: impresión en camisetas para empresas, equipos y eventos (pocas unidades y tiradas grandes), plazos y pedido por WhatsApp (hy, ru, en)",
+      "volumen": "40 + 20 + 10 + 10 al mes (Keyword Planner, Ereván)",
       "intencion": "compra",
-      "competencia": "spyur.am y otras imprentas; sin análisis detallado (sin dato)",
-      "por_que": "«распечатать документы ереван» 14 impr., 1 clic, pos. 9,2; «распечатка документов» 4 y «печать документов» 3 (pos. 8,7-9,5); «photocopy shop near me» 3. Sin página propia (comprobado en el sitemap del 6-dic).",
-      "titulo_sugerido": "Impresión de documentos en Ereván: rápido y desde hoy | Erevan Print",
-      "descripcion_sugerida": "A4/A3 color y B/N, encuadernación y folletos. Envía el archivo por WhatsApp (traducir a hy/ru/en).",
+      "por_que": "Erevan Print ya ofrece camisetas con logo (lo dice su página de Año Nuevo) y no tiene página. 80 búsquedas al mes entre las 4 variantes, frente a 10 de «печать меню» (el tema que había antes en esta fecha, que se descarta por volumen).",
+      "titulo_sugerido": "Печать на футболках в Ереване с логотипом | Erevan Print",
+      "descripcion_sugerida": "Футболки с вашим логотипом для компании, команды или мероприятия. Малые и большие тиражи, расчёт в WhatsApp.",
       "enlaces_internos": [
-        "/",
-        "/sticker-label-printing-yerevan/"
+        "/ru/",
+        "/ru/novogodnyaya-poligrafiya-erevan/",
+        "/ru/pechat-nakleek-etiketok-erevan/"
       ],
-      "fecha": "2026-12-30"
+      "fecha": "2026-12-30",
+      "busqueda": "печать на футболках ереван / t shirt printing / печать на футболках / t shirt printing yerevan",
+      "cambio": "7-dic (Romu): sustituye a «menús impresos para restaurantes» (печать меню 10/mes)"
     },
     {
       "web": "levantehub",
@@ -1395,13 +1403,14 @@
       "keyword_principal": "booklet printing yerevan / печать буклетов ереван / spiral binding",
       "tema": "Impresión de folletos, catálogos y encuadernación en espiral en Ereván: formatos (A5, A4), papel, tiradas pequeñas, plazos y pedido por WhatsApp (hy, ru, en)",
       "busqueda": "booklet printing / spiral binding (+ «in armenian»)",
-      "volumen": "sin dato (pedido a Keyword Planner el 6-dic)",
+      "volumen": "pequeño: «брошюровка» 10/mes; «печать буклетов ереван», «booklet printing yerevan» y «spiral binding yerevan» 0 (Keyword Planner, Ereván)",
       "intencion": "compra",
       "competencia": "no sale nadie local fuerte en estas consultas en inglés; en ruso/armenio, fichas de spyur.am",
       "por_que": "En 28 días: 8 búsquedas de «booklet» (31 impr.), 6 de «spiral» (30) y 10 de «binding» (23), todas con 0 clics y posición 30-75 porque no hay página. La portada lista folletos sin página propia.",
       "fuentes": [
         "Search Console erevanprint.com 28 días (6-nov a 3-dic)",
-        "sitemap leído el 6-dic"
+        "sitemap leído el 6-dic",
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-06.md (repo privado levantehub-web)",
       "titulo_sugerido": "Booklet & Catalogue Printing and Spiral Binding in Yerevan | Erevan Print",
@@ -1526,10 +1535,11 @@
       "department": "erevanprint",
       "area": "SEO local Ereván",
       "fuentes": [
-        "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)"
+        "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)",
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
-      "volumen": "sin dato",
+      "volumen": "«наклейки» 70/mes, «sticker printing» 10, «печать наклеек» 10, «наклейки на заказ» 10 (Keyword Planner, Ereván)",
       "tipo": "mejora",
       "fecha_objetivo": "2027-01-13",
       "accion": "mejorar https://erevanprint.com/en/sticker-label-printing-yerevan/",
@@ -1813,7 +1823,7 @@
     }
   ],
   "plan_semana_2026-12-07": {
-    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales; Fachadas revisado 7-dic 05:17 por Romu con volúmenes reales; ÚNICO revisado 7-dic 09:17 por Romu con volúmenes reales",
+    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales; Fachadas revisado 7-dic 05:17 por Romu con volúmenes reales; ÚNICO revisado 7-dic 09:17 por Romu con volúmenes reales; Erevan Print revisado 7-dic 17:17 por Romu con volúmenes reales",
     "aviso": "7-dic (Romu): Keyword Planner ya da volúmenes reales (estado «ok»). LevanteHUB: el 11-dic pasa a «modelo 390» (12.100/mes, 90.500 en enero) y el IVA anual va dentro como apartado (10/mes); la mejora del 303 se adelanta al 14-dic (135.000 búsquedas en enero).",
     "lunes 7": [
       "levantehub · verifactu-autonomos-aplazado-2028 (guía nueva; CORREGIDO 6-dic: Verifactu pasa a 6-oct-2028 por el RDL 43/2026)",
@@ -1824,7 +1834,7 @@
     ],
     "miércoles 9": [
       "levantehub · cierre-de-ano-autonomos-que-hacer-antes-del-31-diciembre (guía nueva; añadir plazos del RDL 43/2026)",
-      "erevanprint · mejorar new-year-printing-yerevan (hy/ru/en)"
+      "erevanprint · mejorar new-year-printing-yerevan (hy/ru/en): el enlace desde la portada ya está; faltan fecha límite, H2 y FAQ"
     ],
     "jueves 10": [
       "aluacatering · mejorar /menu-navidad-a-domicilio-valencia/ (Nochevieja, Reyes, cenas de empresa)"

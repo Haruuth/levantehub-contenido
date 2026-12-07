@@ -1,0 +1,328 @@
+{
+  "descripcion": "Temas SEO propuestos por Romu para toby.am (no van en la cola de Monika: el dueño los encarga). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
+  "actualizado": "2026-12-07 17:40 (Madrid)",
+  "temas": [
+    {
+      "tema": "Mejorar la portada rusa para «зоомагазин» y «зоомагазин ереван»",
+      "idioma": "ru",
+      "busqueda": "зоомагазин / зоо магазин / зоомагазин ереван / зоомагазин рядом / зоомагазин ереван доставка",
+      "volumen": "480 + 480 + 320 + 90 + 30 al mes",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "compra (tienda)",
+      "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
+      "accion": "mejorar https://toby.am/ru/",
+      "titulo_sugerido": "Зоомагазин в Ереване: корм для собак и кошек | Toby.am",
+      "descripcion_sugerida": "Интернет-зоомагазин Toby.am: корм Brit, Carnilove, Ontario и Vincent для собак и кошек. Доставка по Еревану в день заказа, бесплатно от 15 000 ֏.",
+      "slug_sugerido": "/ru/",
+      "h2": [
+        "Зоомагазин в Ереване с доставкой в день заказа",
+        "Корм для собак",
+        "Корм для кошек",
+        "Toby Box: корм каждый месяц без заказа",
+        "Доставка и оплата",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-sobak/",
+        "/ru/korm-dlya-koshek/",
+        "/ru/suhoj-korm/",
+        "/ru/vlazhnyj-korm/",
+        "/ru/brit/",
+        "/ru/carnilove/",
+        "/ru/blog/"
+      ],
+      "faqs": [
+        "Можно ли заказать корм с доставкой сегодня?",
+        "Сколько стоит доставка по Еревану?",
+        "Toby.am — это магазин на проспекте Гая? (ya existe: mantener)",
+        "Как работает подписка Toby Box?"
+      ],
+      "prioridad": 1,
+      "por_que": "Hoy el título tiene 66 caracteres (Google corta hacia 60) y la descripción 189 (máx. ~155). Es la búsqueda con más volumen del sector en ruso.",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Mejorar la portada en armenio para «kendanineri xanut»",
+      "idioma": "hy",
+      "busqueda": "kendanineri xanut / zoo xanut / kendanineri xanut yerevan",
+      "volumen": "260 + 20 + 10 al mes (en letras armenias «կենդանիների խանութ»: sin dato, Keyword Planner no da datos)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "compra (tienda)",
+      "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
+      "accion": "mejorar https://toby.am/",
+      "titulo_sugerido": "Կենդանիների խանութ Երևանում՝ շան և կատվի կեր | Toby.am",
+      "descripcion_sugerida": "Toby.am՝ առցանց կենդանիների խանութ (kendanineri xanut) Երևանում։ Brit, Carnilove, Ontario կեր շների և կատուների համար, առաքում նույն օրը։",
+      "slug_sugerido": "/",
+      "h2": [
+        "Կենդանիների խանութ Երևանում՝ առաքումով",
+        "Շան կեր (shan ker)",
+        "Կատվի կեր (katvi ker)",
+        "Toby Box",
+        "Առաքում և վճարում",
+        "Հաճախ տրվող հարցեր"
+      ],
+      "enlaces_internos": [
+        "/shan-ker/",
+        "/katvi-ker/",
+        "/chor-ker/",
+        "/tats-ker/",
+        "/brit/",
+        "/carnilove/",
+        "/blog/"
+      ],
+      "faqs": [
+        "Որքա՞ն է առաքումը Երևանում",
+        "Կարո՞ղ եմ պատվիրել այսօր",
+        "Toby.am-ը Գայի պողոտայի խանութն է՞"
+      ],
+      "prioridad": 1,
+      "por_que": "El título ya está bien (54). La descripción tiene 209 caracteres: Google la corta y se pierde la promesa de entrega. Mantener la versión latina «kendanineri xanut», que es como busca la gente.",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Mejorar la portada inglesa para «pet shop» y «pet shop near me»",
+      "idioma": "en",
+      "busqueda": "pet shop / petshop / pet shop near me / zoo shop / pet shop yerevan / pet store yerevan",
+      "volumen": "390 + 390 + 320 + 140 + 110 + 40 al mes",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "compra local",
+      "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
+      "accion": "mejorar https://toby.am/en/",
+      "titulo_sugerido": "Pet Shop in Yerevan: Dog & Cat Food Delivery | Toby.am",
+      "descripcion_sugerida": "Toby.am, online pet shop in Yerevan: Brit, Carnilove, Ontario and Vincent food for dogs and cats. Same-day delivery, free from 15,000 AMD.",
+      "slug_sugerido": "/en/",
+      "h2": [
+        "Pet shop in Yerevan with same-day delivery",
+        "Dog food",
+        "Cat food",
+        "Toby Box monthly delivery",
+        "Delivery and payment",
+        "FAQ"
+      ],
+      "enlaces_internos": [
+        "/en/dog-food/",
+        "/en/cat-food/",
+        "/en/dry-food/",
+        "/en/wet-food/",
+        "/en/brit/",
+        "/en/carnilove/",
+        "/en/blog/"
+      ],
+      "faqs": [
+        "Do you deliver pet food today in Yerevan?",
+        "How much is delivery?",
+        "Is Toby.am the shop on Gai Avenue?"
+      ],
+      "prioridad": 1,
+      "por_que": "Título correcto (54); descripción de 204 caracteres: recortar. «pet shop near me» (320) es búsqueda de mapa: sin ficha de Google (decisión del dueño) solo podemos competir con la web.",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Guía: Чем кормить гампра и алабая (корм для крупных собак)",
+      "idioma": "ru (después hy y en)",
+      "busqueda": "алабай / gampr / гампр / alabai / корм для собак крупных пород",
+      "volumen": "880 + 480 + 390 + 260 + 10 al mes («корм для гампра»: 0)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "informativa con camino a compra (dueños de perros grandes)",
+      "competencia": "En Google para «чем кормить гампра щенка» salen guías generales de Royal Canin y t-j.ru; ninguna tienda armenia tiene una guía del gampr (búsqueda del 7-dic). Toby.am solo nombra «Корм для гампра» en el pie, sin página.",
+      "accion": "nueva",
+      "titulo_sugerido": "Корм для гампра и алабая: чем кормить | Toby.am",
+      "descripcion_sugerida": "Сколько корма нужно гампру и алабаю, щенку и взрослой собаке, и какой корм для крупных пород выбрать. Доставка по Еревану.",
+      "slug_sugerido": "/ru/blog/korm-dlya-gampra-i-alabaya/",
+      "h2": [
+        "Сколько ест гампр и алабай",
+        "Корм для щенка крупной породы",
+        "Корм для взрослой собаки",
+        "Сухой или влажный корм",
+        "Какой корм выбрать в Toby.am",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-sobak/",
+        "/ru/suhoj-korm/",
+        "/ru/blog/korm-dlya-shchenkov/",
+        "/ru/brit/",
+        "/ru/"
+      ],
+      "faqs": [
+        "Сколько раз в день кормить щенка гампра?",
+        "Сколько кг корма в месяц нужно алабаю?",
+        "Можно ли кормить гампра сухим кормом?"
+      ],
+      "prioridad": 2,
+      "por_que": "Son las búsquedas de perro con más volumen de Armenia que hemos medido y nadie del sector las responde. Raza nacional armenia: encaja con la marca. Las cantidades y productos concretos deben salir del catálogo real de Toby, sin inventar.",
+      "nota": "Versión armenia «Գամփռի կեր» y slug /blog/gampri-ker/ en una segunda fase.",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Mejorar la categoría rusa «корм для собак»",
+      "idioma": "ru",
+      "busqueda": "корм для собак / собачий корм / сухой корм для собак / влажный корм для собак",
+      "volumen": "70 + 20 + 10 + 10 al mes",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "compra",
+      "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
+      "accion": "mejorar https://toby.am/ru/korm-dlya-sobak/",
+      "titulo_sugerido": "Корм для собак в Ереване с доставкой | Toby.am",
+      "descripcion_sugerida": "Сухой и влажный корм для собак Brit, Carnilove, Ontario и Vincent: для щенков, мелких и крупных пород. Доставка по Еревану в день заказа.",
+      "slug_sugerido": "/ru/korm-dlya-sobak/",
+      "h2": [
+        "Сухой корм для собак",
+        "Влажный корм и консервы",
+        "Корм для щенков",
+        "Корм для мелких и крупных пород",
+        "Доставка и цены"
+      ],
+      "enlaces_internos": [
+        "/ru/suhoj-korm/",
+        "/ru/vlazhnyj-korm/",
+        "/ru/blog/korm-dlya-shchenkov/",
+        "/ru/blog/korm-dlya-melkih-porod/",
+        "/ru/brit/"
+      ],
+      "faqs": [
+        "Сколько стоит доставка корма?",
+        "Какой корм выбрать для щенка?",
+        "Есть ли большие мешки 12–15 кг?"
+      ],
+      "prioridad": 2,
+      "por_que": "Título de 63 caracteres (recortar). Los productos se pintan con JavaScript y no están en el código de la página: Yandex (muy usado en ruso) puede no verlos. Hay que dejar la lista de productos con nombre y precio escrita en la página y llegar a unas 500 palabras (hoy ~280).",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Mejorar la categoría rusa «корм для кошек»",
+      "idioma": "ru",
+      "busqueda": "корм для кошек / кошачий корм / сухой корм для кошек / влажный корм для кошек / корм для котят",
+      "volumen": "40 + 20 + 10 + 10 + 10 al mes",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "compra",
+      "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
+      "accion": "mejorar https://toby.am/ru/korm-dlya-koshek/",
+      "titulo_sugerido": "Корм для кошек в Ереване с доставкой | Toby.am",
+      "descripcion_sugerida": "Сухой и влажный корм для кошек и котят Brit, Carnilove, Ontario и Vincent, также для стерилизованных. Доставка по Еревану в день заказа.",
+      "slug_sugerido": "/ru/korm-dlya-koshek/",
+      "h2": [
+        "Сухой корм для кошек",
+        "Влажный корм и паучи",
+        "Корм для котят",
+        "Корм для стерилизованных кошек",
+        "Доставка и цены"
+      ],
+      "enlaces_internos": [
+        "/ru/blog/korm-dlya-sterilizovannyh-koshek/",
+        "/ru/suhoj-korm/",
+        "/ru/vlazhnyj-korm/",
+        "/ru/carnilove/"
+      ],
+      "faqs": [
+        "Какой корм лучше для стерилизованной кошки?",
+        "Чем кормить котёнка?",
+        "Сколько стоит доставка?"
+      ],
+      "prioridad": 2,
+      "por_que": "Mismo problema que perros: título de 63 caracteres y productos solo con JavaScript.",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Mejorar la página de marca Brit (ruso, armenio e inglés)",
+      "idioma": "ru",
+      "busqueda": "brit / brit корм / brit care / brit premium / brit fresh / brit care dog / brit care cat",
+      "volumen": "50 + 10 + 10 + 10 + 10 + 10 + 10 al mes",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "compra de marca",
+      "competencia": "joli.am vende Brit con precio (Brit Mono Protein 400 g: 1.800 ֏; Brit GF Veterinary Diets 1 kg: 5.700 ֏, leído 7-dic).",
+      "accion": "mejorar https://toby.am/ru/brit/ (y /brit/, /en/brit/)",
+      "titulo_sugerido": "Корм Brit в Ереване: Brit Care, Premium, Fresh | Toby.am",
+      "descripcion_sugerida": "Корм Brit Care, Brit Premium by Nature и Brit Fresh для собак и кошек в Ереване: сухой и влажный, с доставкой в день заказа.",
+      "slug_sugerido": "/ru/brit/",
+      "h2": [
+        "Brit Care",
+        "Brit Premium by Nature",
+        "Brit Fresh",
+        "Чем отличаются линейки Brit",
+        "Доставка"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-sobak/",
+        "/ru/korm-dlya-koshek/",
+        "/ru/blog/bezzernovoj-korm/"
+      ],
+      "faqs": [
+        "Чем Brit Care отличается от Brit Premium?",
+        "Есть ли беззерновой Brit?"
+      ],
+      "prioridad": 3,
+      "por_que": "Toby es la tienda de Brit: la marca es suya. Hoy 2 H2 y ~250 palabras; falta explicar las líneas con productos y precios visibles.",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Comparativa: Brit или Royal Canin — что выбрать",
+      "idioma": "ru",
+      "busqueda": "royal canin / royal canin armenia / brit или royal canin / royal canin gastrointestinal",
+      "volumen": "260 + 110 + 10 + 30 al mes",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "comparación",
+      "competencia": "Las tiendas venden Royal Canin con ficha de producto; ninguna compara marcas (revisado 7-dic).",
+      "accion": "nueva",
+      "titulo_sugerido": "Brit или Royal Canin: какой корм выбрать | Toby.am",
+      "descripcion_sugerida": "Сравниваем Brit и Royal Canin: состав, линейки для щенков и стерилизованных кошек и цена за кг в Ереване.",
+      "slug_sugerido": "/ru/blog/brit-ili-royal-canin/",
+      "h2": [
+        "Состав",
+        "Линейки для щенков и котят",
+        "Для стерилизованных кошек",
+        "Цена за килограмм в Ереване",
+        "Что выбрать"
+      ],
+      "enlaces_internos": [
+        "/ru/brit/",
+        "/ru/blog/korm-dlya-sterilizovannyh-koshek/",
+        "/ru/blog/korm-dlya-shchenkov/"
+      ],
+      "faqs": [
+        "Можно ли перевести собаку с Royal Canin на Brit?",
+        "Что дешевле за килограмм?"
+      ],
+      "prioridad": 4,
+      "por_que": "Captaría parte de la gente que busca Royal Canin (marca muy buscada que Toby no vende). Prioridad baja: Google premia a quien vende la marca y hay que comparar con datos reales de etiqueta y precio.",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Arena para gatos (solo si Toby la vende)",
+      "idioma": "ru",
+      "busqueda": "наполнитель / наполнитель для кошек / комкующийся наполнитель / наполнитель для кошачьего туалета",
+      "volumen": "20 + 20 + 10 + 10 al mes",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
+      "intencion": "compra",
+      "competencia": "zoovet.am, zoomarket.am y petmall.am tienen categoría de arena (leído 7-dic).",
+      "accion": "nueva (pendiente: confirmar que Toby vende arena)",
+      "titulo_sugerido": "Наполнитель для кошачьего туалета в Ереване | Toby.am",
+      "descripcion_sugerida": "Комкующийся и древесный наполнитель для кошек с доставкой по Еревану. Добавьте к заказу корма.",
+      "slug_sugerido": "/ru/napolnitel-dlya-koshek/",
+      "h2": [
+        "Комкующийся наполнитель",
+        "Сколько нужно в месяц",
+        "Доставка вместе с кормом"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-koshek/",
+        "/ru/"
+      ],
+      "faqs": [
+        "Можно ли добавить наполнитель в Toby Box?"
+      ],
+      "prioridad": 5,
+      "por_que": "Volumen pequeño pero compra repetida que encaja con Toby Box. No hacer si no está en el catálogo.",
+      "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    }
+  ]
+}
