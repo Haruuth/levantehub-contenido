@@ -33,3 +33,8 @@
 - Búsquedas «cerca de mí» en inglés (print / printing / print shop / photocopy / sticker printing near me): 52 variantes, 131 impresiones y 5 clics en 28 días (Search Console, posición ~10-11). Las gana el mapa: ficha con categorías «Imprenta» y «Copistería» (Print shop / Copy shop), horario claro (la web dice «07 am - 12 am»: confirmar si es 7:00-00:00) y fotos del local.
 - En Google arriba salen las fichas de otras imprentas en el directorio spyur.am (Las Print, Print It, Master Print, 1 Print, Tparan.am…). No he encontrado Erevan Print allí: dar de alta en spyur.am y Cybo con el mismo nombre, dirección (Tigran Petrosyan 45/2, Ereván 0054) y teléfono que la ficha.
 - Publicación de Año Nuevo en armenio y ruso con fecha límite de pedido (calendarios 2027, tarjetas y tazas con logo), enlazando a https://erevanprint.com/new-year-printing-yerevan/ y a la versión rusa. Horarios especiales del 31-dic al 2-ene y del 6-ene.
+
+## Fachadas Levante · 7-dic-2026 (Romu, 05:17)
+- Volumen real (Keyword Planner, zona Valencia): «trabajos verticales valencia» 320/mes. La ficha ya sale 1-2 para esa búsqueda y la web orgánica no (pos. 52-67): la ficha es hoy lo que trae los contactos; mantener «Trabajos verticales» como servicio principal.
+- «ite valencia» e «inspeccion tecnica de edificios valencia» 320/mes cada una (pico 590 en oct-2026): cuando Monika publique la guía ITE/IEEV (14-dic), publicación en la ficha «¿Tu edificio tiene más de 50 años? Te explicamos el IEEV» con enlace a la guía.
+- Ojo: «administradores de fincas valencia» tiene 590/mes, pero quien lo busca quiere contratar un administrador, no una empresa de fachadas: no usarlo como servicio de la ficha.
