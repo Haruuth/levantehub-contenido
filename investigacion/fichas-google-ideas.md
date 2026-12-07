@@ -38,3 +38,10 @@
 - Volumen real (Keyword Planner, zona Valencia): «trabajos verticales valencia» 320/mes. La ficha ya sale 1-2 para esa búsqueda y la web orgánica no (pos. 52-67): la ficha es hoy lo que trae los contactos; mantener «Trabajos verticales» como servicio principal.
 - «ite valencia» e «inspeccion tecnica de edificios valencia» 320/mes cada una (pico 590 en oct-2026): cuando Monika publique la guía ITE/IEEV (14-dic), publicación en la ficha «¿Tu edificio tiene más de 50 años? Te explicamos el IEEV» con enlace a la guía.
 - Ojo: «administradores de fincas valencia» tiene 590/mes, pero quien lo busca quiere contratar un administrador, no una empresa de fachadas: no usarlo como servicio de la ficha.
+
+## ÚNICO + ICONIC · 7-dic-2026 (Romu, 09:17)
+- Volúmenes reales (Keyword Planner, zona Valencia): «pubs cerca de mi» 1.600/mes y «bares de copas cerca de mi» 880/mes. Estas búsquedas las gana el mapa, no la web: ficha con categoría «Pub» + «Bar de copas», horario al día y fotos de noche y de la terraza.
+- «nochevieja valencia» llega a 2.900 búsquedas en diciembre (880 en noviembre) y «fin de año valencia» a 720: publicar ya en la ficha la mesa de Nochevieja (cachimba, cava y chupitos desde 50 €, oferta de la web) con enlace a https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ y poner el horario especial del 24 y el 31-dic si el dueño lo confirma.
+- «tardeo valencia» 1.000/mes (1.300 en diciembre y enero): publicación «Tardeo en la terraza desde las 18:00» con enlace a https://unicovalencia.com/tardeo-en-valencia/
+- «karaoke valencia» 2.400/mes: solo si ÚNICO o ICONIC tienen karaoke (no lo dice la web); si no, ignorar.
+- «pub benimaclet» 90/mes: sigue la confusión de barrio; la ficha siempre «Juan Llorens 55, Extramurs».
