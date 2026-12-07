@@ -4,7 +4,7 @@
   "character": "nuri",
   "title": "Verifactu se aplaza a 2028: qué cambia para autónomos",
   "description": "Verifactu ya no es obligatorio en 2027: el Real Decreto-ley 43/2026 lo pasa al 6 de octubre de 2028. Qué fechas ya no valen y qué hacer ahora, fácil.",
-  "intro": "Si has leído que Verifactu es obligatorio para autónomos en julio de 2027, esa fecha ya no vale. El Real Decreto-ley 43/2026, publicado en el BOE el 25 de noviembre de 2026, la mueve al 6 de octubre de 2028. Aquí tienes qué es Verifactu, a quién afecta, qué hacer mientras tanto y cómo seguir facturando gratis. Revisado el 7-dic-2026; el decreto estaba pendiente de convalidación, así que conviene volver a mirar antes de tomar decisiones.",
+  "intro": "Si has leído que Verifactu es obligatorio para autónomos en julio de 2027, esa fecha ya no vale mientras siga en vigor el Real Decreto-ley 43/2026, publicado en el BOE el 25 de noviembre de 2026. Ese decreto une Verifactu al último plazo de la factura electrónica entre empresas, lo que lleva la obligación al 6 de octubre de 2028. Aquí tienes qué es Verifactu, a quién afecta, qué hacer mientras tanto y cómo seguir facturando gratis. Actualizado el 7-dic-2026: el decreto sigue pendiente de convalidación en el Congreso.",
   "department": "servicios-web",
   "date": "2026-12-07",
   "tags": [
@@ -24,7 +24,7 @@
     {
       "type": "answer",
       "question": "¿Cuándo es obligatorio Verifactu para autónomos?",
-      "text": "Según el Real Decreto-ley 43/2026 (BOE del 25 de noviembre de 2026), el 6 de octubre de 2028. Las fechas anteriores, 1 de enero de 2027 para entidades y 1 de julio de 2027 para personas físicas y resto de usuarios, han dejado de valer. Ese decreto estaba pendiente de convalidación cuando escribimos esta guía, así que la fecha puede cambiar."
+      "text": "Según el Real Decreto-ley 43/2026 (BOE del 25 de noviembre de 2026), el 6 de octubre de 2028. El decreto no escribe el día: dice que Verifactu será obligatorio cuando termine el último plazo de la factura electrónica entre empresas, y los despachos que lo han analizado lo sitúan en el 6 de octubre de 2028. Las fechas anteriores (1 de enero de 2027 para sociedades y 1 de julio de 2027 para autónomos) han dejado de valer, salvo que el Congreso no convalide el decreto."
     },
     {
       "type": "h2",
@@ -50,7 +50,7 @@
     {
       "type": "tip",
       "title": "Atención al «pendiente de convalidación»",
-      "text": "Un real decreto-ley entra en vigor al publicarse, pero el Congreso debe convalidarlo después. Hasta entonces se considera pendiente. Antes de comprar o cambiar de programa de facturación, comprueba la fecha en la sede de la Agencia Tributaria (sede.agenciatributaria.gob.es, sección de Verifactu) y en el BOE (boe.es)."
+      "text": "Un real decreto-ley entra en vigor al publicarse (este, el 26 de noviembre de 2026), pero el Congreso debe convalidarlo en 30 días hábiles; con las Cortes disueltas, lo vota la Diputación Permanente. Si no se convalidara, volverían las fechas de 2027. Antes de comprar o cambiar de programa de facturación, comprueba la fecha en la sede de la Agencia Tributaria (sede.agenciatributaria.gob.es, sección de Verifactu) y en el BOE (boe.es)."
     },
     {
       "type": "h2",
@@ -97,7 +97,7 @@
     },
     {
       "type": "p",
-      "text": "Fuentes: Real Decreto-ley 43/2026, BOE de 25 de noviembre de 2026; análisis de Cuatrecasas sobre el RDL 43/2026; Agencia Tributaria, sistemas informáticos de facturación (Verifactu). Nota: el día de la revisión no pudimos abrir el texto íntegro del BOE, así que te recomendamos comprobarlo tú."
+      "text": "Fuentes: Real Decreto-ley 43/2026, BOE de 25 de noviembre de 2026; análisis de Cuatrecasas, Rigol&Co y Verifacti sobre el RDL 43/2026 (actualizados hasta el 27-nov-2026); Agencia Tributaria, sistemas informáticos de facturación (Verifactu). Nota: el 7-dic-2026 no pudimos abrir el texto íntegro del BOE, así que te recomendamos comprobarlo tú."
     },
     {
       "type": "h2",
@@ -111,7 +111,7 @@
   "faq": [
     {
       "q": "¿Verifactu es obligatorio en 2027?",
-      "a": "No: según el Real Decreto-ley 43/2026 la obligación se aplaza al 6 de octubre de 2028. Está pendiente de convalidación, así que conviene revisarlo."
+      "a": "No, mientras siga en vigor el Real Decreto-ley 43/2026: la obligación pasa al 6 de octubre de 2028. Está pendiente de convalidación en el Congreso; si no se convalidara, volverían las fechas de 2027."
     },
     {
       "q": "¿Cuándo es obligatorio Verifactu para autónomos?",
@@ -129,5 +129,6 @@
       "q": "¿Tengo que hacer algo ahora?",
       "a": "Solo anotar la nueva fecha, ordenar tus facturas y preguntar a tu gestor o proveedor. No hace falta comprar nada hoy."
     }
-  ]
+  ],
+  "updated": "2026-12-07"
 }
