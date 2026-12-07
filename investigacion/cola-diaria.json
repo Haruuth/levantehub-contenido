@@ -1019,32 +1019,6 @@
       "nota_romu_7dic": "Prioridad ALTA (1.000 búsquedas/mes). Ampliar a ~1.200 palabras: «Tardeo hoy en Valencia: horario», «Qué tomar en el tardeo (con precios publicados)», «Tardeo en grupo», «Tardeo en Navidad» y preguntas frecuentes. Solo datos ya publicados o confirmados por el dueño."
     },
     {
-      "web": "levantehub",
-      "fecha_objetivo": "2026-12-23",
-      "fecha": "2026-12-23",
-      "tipo": "mejora",
-      "tema": "Mejorar la guía «Por qué mi web no aparece en Google»",
-      "keyword_principal": "mi web no aparece en google",
-      "volumen": "sin dato exacto de Keyword Planner para la frase; propio: 59 impresiones de «mi web no aparece en google» (pos. 82) + 27+13+11 en variantes. Relacionada: «search console» 49.500/mes (sobre todo gente que busca entrar en la herramienta)",
-      "intencion": "informativa",
-      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-      "por_que": "Search Console: 4 variantes suman ~94 impresiones/28 d en posición 82-86, 0 clics. Ya existe la guía: mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google (título con la búsqueda exacta, checklist de indexación, enlaces desde la portada).",
-      "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026",
-        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)"
-      ],
-      "titulo_sugerido": "Mi web no aparece en Google: 7 causas y cómo comprobarlas",
-      "descripcion_sugerida": "Comprueba en minutos si Google no te indexa o no te posiciona y qué arreglar primero.",
-      "enlaces_internos": [
-        "/academia/guias/por-que-mi-web-no-aparece-en-google"
-      ],
-      "accion": "mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google",
-      "department": "seo-romu",
-      "nota_romu": "6-dic: movida del 11 al 23-dic para dejar sitio a la guía del IVA anual (tema de actualidad con plazo). Sigue siendo mejora, no página nueva.",
-      "actualizado_romu": "2026-12-07 01:17"
-    },
-    {
       "web": "erevanprint",
       "idiomas": [
         "hy",
@@ -1076,6 +1050,32 @@
       ],
       "fecha": "2026-12-23",
       "cambio": "7-dic (Romu): adelantado del 30-dic al 23-dic por volumen real y pico de diciembre"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2026-12-23",
+      "fecha": "2026-12-23",
+      "tipo": "mejora",
+      "tema": "Mejorar la guía «Por qué mi web no aparece en Google»",
+      "keyword_principal": "mi web no aparece en google",
+      "volumen": "sin dato exacto de Keyword Planner para la frase; propio: 59 impresiones de «mi web no aparece en google» (pos. 82) + 27+13+11 en variantes. Relacionada: «search console» 49.500/mes (sobre todo gente que busca entrar en la herramienta)",
+      "intencion": "informativa",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Search Console: 4 variantes suman ~94 impresiones/28 d en posición 82-86, 0 clics. Ya existe la guía: mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google (título con la búsqueda exacta, checklist de indexación, enlaces desde la portada).",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026",
+        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "Mi web no aparece en Google: 7 causas y cómo comprobarlas",
+      "descripcion_sugerida": "Comprueba en minutos si Google no te indexa o no te posiciona y qué arreglar primero.",
+      "enlaces_internos": [
+        "/academia/guias/por-que-mi-web-no-aparece-en-google"
+      ],
+      "accion": "mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google",
+      "department": "seo-romu",
+      "nota_romu": "6-dic: movida del 11 al 23-dic para dejar sitio a la guía del IVA anual (tema de actualidad con plazo). Sigue siendo mejora, no página nueva.",
+      "actualizado_romu": "2026-12-07 01:17"
     },
     {
       "web": "aluacatering",
@@ -1310,6 +1310,34 @@
         "/contacto/"
       ],
       "busqueda": "catering bautizo valencia"
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2027-01-01",
+      "fecha_objetivo": "2027-01-01",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "gastos-deducibles-autonomos-2027",
+      "keyword_principal": "gastos deducibles autonomos",
+      "busqueda": "gastos deducibles autónomos / gastos deducibles autónomos 2027",
+      "tema": "Gastos deducibles para autónomos en 2027: lista clara de qué puedes desgravar (IVA e IRPF), con qué factura y errores que Hacienda no acepta",
+      "volumen": "gastos deducibles autonomos: 320/mes de media; 590 en enero de 2026 (pico del año); calculadora irpf autonomos 480/mes (880 en enero)",
+      "intencion": "informativa con intención de ahorro (antes de presentar el 130 y el 303 de enero)",
+      "competencia": "sin analizar en esta ronda (lo normal: Infoautonomos, Holded, Quipu, Taxdown)",
+      "por_que": "Tendencia de enero (Keyword Planner): el pico es en enero (590) y no tenemos ninguna página de gastos deducibles. Publicada el 1-ene llega a tiempo del plazo del 30-ene y se enlaza con las guías del 130 y el 303.",
+      "titulo_sugerido": "Gastos deducibles de autónomos en 2027: lista y requisitos",
+      "descripcion_sugerida": "Qué gastos puedes desgravar como autónomo en 2027 (IVA e IRPF), qué factura necesitas para cada uno y los errores que Hacienda no acepta.",
+      "enlaces_internos": [
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/herramientas/generador-facturas-albaranes-presupuestos",
+        "/servicios-web/calendario-fiscal-autonomos-2027"
+      ],
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, seguimiento/datos/keywords/ultimo.json (levantehub-web), consultado 7-dic-2026; últimos 12 meses nov-2025 a oct-2026"
+      ],
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-07 21:17 (tendencias)"
     },
     {
       "web": "fachadaslevante",
