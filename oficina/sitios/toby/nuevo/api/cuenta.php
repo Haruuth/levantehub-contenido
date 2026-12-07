@@ -14,6 +14,9 @@ const AVISO = 'hello@toby.am';
 const WEB = 'https://toby.am';
 const DUR_VERIF = 86400;          // el enlace del correo vale 24 h
 const DUR_SESION = 15552000;      // la sesión dura 180 días
+const DUR_ADMIN = 2592000;        // la sesión del panel dura 30 días
+/* correos que pueden entrar en el panel de administración (toby.am/admin/) */
+const ADMINS = ['hello@toby.am', 'secretaria@levantehub.es', 'haruuth@gmail.com'];
 
 $BASE = dirname(__DIR__, 3) . '/toby-datos';
 foreach (['usuarios', 'tokens', 'limites'] as $d) {
@@ -165,6 +168,59 @@ if ($accion === 'verificar') {
     $u['verified'] = true; $u['updated'] = date('c'); escribir($f, $u);
     if ($nueva) aviso_nueva($u);
     out(['ok' => true, 'nueva' => $nueva, 'sesion' => nuevo_token('sesion', $u['email'], DUR_SESION), 'cuenta' => publico($u)]);
+}
+
+
+/* ---------- panel de administración ---------- */
+function correo_admin(string $email, string $tok): bool {
+    $url = WEB . '/admin/?t=' . urlencode($tok);
+    $e = fn($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
+    $html = '<!doctype html><html lang="es"><body style="margin:0;background:#fff7ec;font-family:Nunito,Arial,sans-serif;color:#22192e">'
+      . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff7ec;padding:28px 12px"><tr><td align="center">'
+      . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#fff;border:3px solid #22192e;border-radius:28px;overflow:hidden">'
+      . '<tr><td style="background:#22192e;padding:20px 24px 0" align="center"><img src="' . WEB . '/img/toby-cachorro.png" width="110" height="110" alt="Toby" style="display:block;border:0"></td></tr>'
+      . '<tr><td style="padding:24px 28px"><h1 style="margin:0 0 10px;font-size:24px;font-weight:900">Panel de Toby</h1>'
+      . '<p style="margin:0 0 20px;font-size:16px;line-height:1.5;color:#4a3f55">Pulsa el botón para entrar en el panel de administración de toby.am. El enlace vale 24 horas y una sola vez.</p>'
+      . '<table role="presentation" cellpadding="0" cellspacing="0"><tr><td style="background:#22192e;border-radius:999px"><a href="' . $e($url) . '" style="display:inline-block;padding:14px 28px;color:#fff;font-size:16px;font-weight:900;text-decoration:none">Entrar en el panel</a></td></tr></table>'
+      . '<p style="margin:18px 0 0;font-size:13px;color:#7a6f85">Si no has pedido este correo, ignóralo: nadie puede entrar sin este enlace.</p></td></tr></table></td></tr></table></body></html>';
+    return enviar($email, 'Entrar en el panel · Toby', $html, "Entrar en el panel de Toby:\n$url\n\nEl enlace vale 24 horas y una sola vez.");
+}
+function sesion_admin(): ?string {
+    $tok = (string)($_SERVER['HTTP_X_TOBY_ADMIN'] ?? '');
+    if (!preg_match('/^[A-Za-z0-9_-]{40,60}$/', $tok)) return null;
+    $t = leer(ftoken($tok));
+    if (!$t || $t['tipo'] !== 'admin' || $t['exp'] < time() || !in_array($t['email'], ADMINS, true)) return null;
+    return $t['email'];
+}
+if (strncmp($accion, 'admin_', 6) === 0) {
+    if ($accion === 'admin_acceso') {
+        $email = mb_strtolower(limpiar((string)($in['email'] ?? ''), 120));
+        if (!limite("ip:$ip", 15, 3600)) out(['ok' => false, 'error' => 'espera'], 429);
+        if (in_array($email, ADMINS, true) && limite("adm:$email", 5, 3600)) correo_admin($email, nuevo_token('adminverif', $email, DUR_VERIF));
+        out(['ok' => true]);
+    }
+    if ($accion === 'admin_verificar') {
+        $tok = (string)($in['token'] ?? '');
+        if (!preg_match('/^[A-Za-z0-9_-]{40,60}$/', $tok)) out(['ok' => false, 'error' => 'enlace'], 400);
+        $ft = ftoken($tok); $t = leer($ft); if ($t) @unlink($ft);
+        if (!$t || $t['tipo'] !== 'adminverif' || $t['exp'] < time() || !in_array($t['email'], ADMINS, true)) out(['ok' => false, 'error' => 'caducado'], 410);
+        out(['ok' => true, 'sesion' => nuevo_token('admin', $t['email'], DUR_ADMIN), 'email' => $t['email']]);
+    }
+    $adm = sesion_admin();
+    if (!$adm) out(['ok' => false, 'error' => 'sesion'], 401);
+    if ($accion === 'admin_lista') {
+        $l = [];
+        foreach (glob("$BASE/usuarios/*.json") ?: [] as $f) { $u = leer($f); if ($u) $l[] = $u + ['verified' => false]; }
+        usort($l, fn($a, $b) => strcmp($b['created'] ?? '', $a['created'] ?? ''));
+        out(['ok' => true, 'yo' => $adm, 'clientes' => $l]);
+    }
+    if ($accion === 'admin_borrar') {
+        $email = mb_strtolower(limpiar((string)($in['email'] ?? ''), 120));
+        $f = fusuario($email); if (is_file($f)) @unlink($f);
+        out(['ok' => true]);
+    }
+    if ($accion === 'admin_salir') { @unlink(ftoken((string)$_SERVER['HTTP_X_TOBY_ADMIN'])); out(['ok' => true]); }
+    out(['ok' => false, 'error' => 'accion'], 400);
 }
 
 $s = sesion();

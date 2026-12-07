@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Panel · Toby</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%2322192e'/%3E%3Cg fill='%23f7a23b'%3E%3Cellipse cx='18' cy='25' rx='5.5' ry='7'/%3E%3Cellipse cx='27' cy='17' rx='5.5' ry='7.5'/%3E%3Cellipse cx='38' cy='17' rx='5.5' ry='7.5'/%3E%3Cellipse cx='47' cy='25' rx='5.5' ry='7'/%3E%3C/g%3E%3Cpath d='M32 52c-9-6-15-10-15-17a7 7 0 0 1 15-3 7 7 0 0 1 15 3c0 7-6 11-15 17z' fill='%23c8283f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#22192e;--mut:#5d5269;--apr:#f7a23b;--apr2:#ffeed6;--pom:#c8283f;--line:#eadfd2;--card:#fff;--ok:#1f9d55}
+*{box-sizing:border-box}[hidden]{display:none!important}html,body{margin:0}body{min-height:100vh;font:600 16px/1.5 Nunito,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,var(--apr2),#fff 420px)}
+button,input{font:inherit}
+.top{background:var(--apr);border-bottom:3px solid var(--ink);padding:12px max(4vw,16px);display:flex;align-items:center;gap:14px;position:sticky;top:0;z-index:5}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}.logo b{font-size:24px;font-weight:900;line-height:1}.logo small{display:block;font-size:12px;font-weight:800;opacity:.75}
+.top .sp{flex:1}.who{font-weight:800;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:0;font-weight:900;cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}.btn.pri{background:var(--pom);color:#fff}.btn.dark{background:var(--ink);color:#fff}.btn.sec{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.btn.sm{min-height:38px;padding:0 14px;font-size:14px}
+.btn[disabled]{opacity:.6;cursor:wait}
+main{padding:28px max(4vw,16px) 60px;max-width:1400px;margin:0 auto}
+h1{font-size:clamp(28px,3.4vw,42px);font-weight:900;line-height:1.1;margin:0 0 6px}.lead{color:var(--mut);margin:0 0 22px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:22px}
+.stat{background:var(--card);border:3px solid var(--ink);border-radius:22px;padding:14px 18px}.stat b{display:block;font-size:34px;font-weight:900;line-height:1.1}.stat span{color:var(--mut);font-size:14px;font-weight:800}
+.stat.hl{background:var(--ink);color:#fff}.stat.hl span{color:#d8cfe3}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.inp{min-height:46px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink);padding:0 14px;font-size:16px}.inp:focus-visible{outline:3px solid var(--apr);border-color:var(--ink)}
+.tools .inp{flex:1 1 260px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}.chip{border:2px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;min-height:40px;padding:0 14px;font-weight:800;font-size:14px;cursor:pointer}.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.list{display:grid;gap:12px}
+.cli{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:16px 18px;display:grid;grid-template-columns:minmax(200px,1.2fr) minmax(220px,1.6fr) auto;gap:14px;align-items:center}
+.cli:hover{border-color:var(--ink)}
+.cli h3{margin:0;font-size:19px;font-weight:900}.cli .m{color:var(--mut);font-size:14px;word-break:break-all}
+.tag{display:inline-flex;align-items:center;gap:4px;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:900}.tag.ok{background:var(--ok);color:#fff}.tag.wait{background:var(--apr);color:var(--ink)}.tag.l{background:var(--apr2);color:var(--ink)}
+.pets{display:flex;gap:8px;flex-wrap:wrap}.pet{background:var(--apr2);border-radius:16px;padding:8px 12px;font-size:14px;line-height:1.35}.pet b{font-size:15px}.pet small{display:block;color:var(--mut)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.wa{background:#25d366;color:#0b3b1f}
+.empty{text-align:center;padding:50px 16px;color:var(--mut);border:2px dashed var(--line);border-radius:22px}
+.login{max-width:460px;margin:8vh auto 0;width:calc(100% - 32px);background:#fff;border:3px solid var(--ink);border-radius:28px;overflow:hidden}
+.login .hd{background:var(--ink);padding:22px 24px 0;text-align:center}.login .hd img{width:120px;height:120px;display:block;margin:0 auto}
+.login .bd{padding:22px 26px 26px}.login h1{font-size:28px}.login label{display:block;font-weight:900;margin:14px 0 6px}.login .inp{width:100%}.login .btn{width:100%;margin-top:16px}
+.msg{margin:12px 0 0;font-weight:800}.msg.err{color:var(--pom)}.msg.ok{color:var(--ok)}
+.conf{position:fixed;inset:0;background:#0009;display:none;place-items:center;padding:16px;z-index:9}.conf.on{display:grid}.conf>div{background:#fff;border:3px solid var(--ink);border-radius:24px;padding:22px;max-width:420px;width:100%}.conf h3{margin:0 0 8px;font-size:22px}.conf p{margin:0 0 16px;color:var(--mut)}.conf .row{display:flex;gap:10px;flex-wrap:wrap}.conf .btn{flex:1}
+@media(max-width:900px){.cli{grid-template-columns:1fr}.acts{justify-content:flex-start}}
+@media(max-width:520px){.who{display:none}.logo small{display:none}}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="/"><svg width="44" height="44" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#22192e"/><g fill="#f7a23b"><ellipse cx="18" cy="25" rx="5.5" ry="7"/><ellipse cx="27" cy="17" rx="5.5" ry="7.5"/><ellipse cx="38" cy="17" rx="5.5" ry="7.5"/><ellipse cx="47" cy="25" rx="5.5" ry="7"/></g><path d="M32 52c-9-6-15-10-15-17a7 7 0 0 1 15-3 7 7 0 0 1 15 3c0 7-6 11-15 17z" fill="#c8283f"/></svg><span><b>Toby</b><small>Panel de administración</small></span></a>
+<span class="sp"></span><span class="who" id="who"></span><button class="btn sec sm" id="out" hidden>Salir</button></header>
+
+<section id="vLogin" hidden><div class="login"><div class="hd"><img src="/img/toby-cachorro.png" alt=""></div><form class="bd" id="fLogin">
+<h1>Panel de Toby</h1><p class="lead" style="margin:0">Escribe tu correo de administrador y te enviaremos un enlace para entrar. Sin contraseñas.</p>
+<label for="em">Correo</label><input class="inp" id="em" type="email" autocomplete="email" required placeholder="hello@toby.am">
+<button class="btn dark" id="go">Enviar enlace</button><p class="msg" id="lMsg" role="status"></p></form></div></section>
+
+<main id="vPanel" hidden>
+<h1>Clientes</h1><p class="lead" id="sub">Cuentas creadas en toby.am</p>
+<div class="stats" id="stats"></div>
+<div class="tools"><input class="inp" id="q" type="search" placeholder="Buscar por nombre, correo, teléfono o mascota" aria-label="Buscar">
+<div class="chips" id="fil"><button class="chip" data-f="all" aria-pressed="true">Todos</button><button class="chip" data-f="ok" aria-pressed="false">Verificados</button><button class="chip" data-f="wait" aria-pressed="false">Sin verificar</button></div>
+<button class="btn sec sm" id="reload">Actualizar</button><button class="btn dark sm" id="csv">Descargar Excel (CSV)</button></div>
+<div class="list" id="list"></div>
+</main>
+
+<div class="conf" id="conf" role="dialog" aria-modal="true"><div><h3>¿Borrar este cliente?</h3><p id="confP"></p><div class="row"><button class="btn sec" id="cNo">Cancelar</button><button class="btn pri" id="cYes">Borrar</button></div></div></div>
+
+<script>
+const API='/api/cuenta.php',RAZA={"gampr": "Armenian Gampr", "gsd": "German Shepherd", "lab": "Labrador", "golden": "Golden Retriever", "husky": "Husky", "frenchie": "French Bulldog", "pom": "Pomeranian", "chi": "Chihuahua", "yorkie": "Yorkshire Terrier", "shihtzu": "Shih Tzu", "mixdog": "Mixed breed", "british": "British Shorthair", "scottish": "Scottish Fold", "persian": "Persian", "mainecoon": "Maine Coon", "siamese": "Siamese", "sphynx": "Sphynx", "bengal": "Bengal", "mixcat": "Mixed breed"},NEED={sens:'Estómago sensible',allergy:'Alergia',coat:'Pelo largo',joints:'Articulaciones',steril:'Esterilizado',indoor:'De interior'},LANG={hy:'Armenio',ru:'Ruso',en:'Inglés'};
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let ses=null,all=[],fil='all';try{ses=localStorage.getItem('tobyAdmin')}catch(e){}
+async function api(accion,d={}){const h={'Content-Type':'application/json'};if(ses)h['X-Toby-Admin']=ses;const r=await fetch(API,{method:'POST',headers:h,body:JSON.stringify({accion,...d})});let j={};try{j=await r.json()}catch(e){}if(!r.ok||!j.ok){const e=new Error(j.error||'red');e.status=r.status;throw e}return j}
+const show=v=>{$('vLogin').hidden=v!=='login';$('vPanel').hidden=v!=='panel';$('out').hidden=v!=='panel'};
+const fecha=s=>s?new Date(s).toLocaleDateString('es-ES',{day:'numeric',month:'short',year:'numeric'}):'';
+const edad=b=>{if(!b)return'';const[y,m]=b.split('-').map(Number),n=new Date(),mo=(n.getFullYear()-y)*12+n.getMonth()+1-m;return mo<12?Math.max(1,mo)+' meses':Math.floor(mo/12)+' años'};
+const tel=p=>String(p||'').replace(/[^0-9]/g,'');
+function render(){const q=$('q').value.trim().toLowerCase();
+ const l=all.filter(c=>(fil==='all'||(fil==='ok'?c.verified:!c.verified))&&(!q||JSON.stringify([c.name,c.email,c.phone,(c.pets||[]).map(p=>p.name)]).toLowerCase().includes(q)));
+ const pets=all.flatMap(c=>c.pets||[]),wk=Date.now()-7*864e5;
+ $('stats').innerHTML=[['Clientes',all.length,'hl'],['Verificados',all.filter(c=>c.verified).length],['Nuevos 7 días',all.filter(c=>new Date(c.created)>wk).length],['Perros',pets.filter(p=>p.k==='dog').length],['Gatos',pets.filter(p=>p.k==='cat').length]].map(([a,b,c])=>`<div class="stat ${c||''}"><b>${b}</b><span>${a}</span></div>`).join('');
+ $('list').innerHTML=l.length?l.map(c=>`<article class="cli"><div><h3>${esc(c.name)}</h3><div class="m">${esc(c.email)}</div><div class="m">${esc(c.phone||'Sin teléfono')}</div>
+  <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:6px">${c.verified?'<span class="tag ok">✓ Verificado</span>':'<span class="tag wait">Sin verificar</span>'}<span class="tag l">${LANG[c.lang]||c.lang}</span><span class="tag l">Alta: ${fecha(c.created)}</span></div></div>
+  <div class="pets">${(c.pets||[]).map(p=>`<div class="pet"><b>${p.k==='cat'?'🐱':'🐶'} ${esc(p.name)}</b><small>${[RAZA[p.breed]||(p.breed?esc(p.breed):'Raza sin indicar'),edad(p.birth),p.w?p.w+' kg':''].filter(Boolean).join(' · ')}</small>${(p.needs||[]).length?'<small>'+p.needs.map(n=>NEED[n]||n).join(', ')+'</small>':''}</div>`).join('')}</div>
+  <div class="acts">${tel(c.phone)?`<a class="btn wa sm" href="https://wa.me/${tel(c.phone)}" target="_blank" rel="noopener">WhatsApp</a>`:''}<a class="btn sec sm" href="mailto:${esc(c.email)}">Correo</a><button class="btn sec sm" data-del="${esc(c.email)}" data-n="${esc(c.name)}">Borrar</button></div></article>`).join('')
+  :'<div class="empty">'+(all.length?'Ningún cliente coincide con la búsqueda.':'Todavía no hay clientes registrados. Aparecerán aquí en cuanto alguien cree su cuenta.')+'</div>'}
+async function load(){try{const r=await api('admin_lista');all=r.clientes;$('who').textContent=r.yo;show('panel');render()}catch(e){if(e.status===401){ses=null;try{localStorage.removeItem('tobyAdmin')}catch(x){}show('login')}else{$('list').innerHTML='<div class="empty">No se pudo cargar. Pulsa Actualizar.</div>';show('panel')}}}
+$('fLogin').onsubmit=async e=>{e.preventDefault();const b=$('go');b.disabled=true;$('lMsg').className='msg';$('lMsg').textContent='Enviando…';
+ try{await api('admin_acceso',{email:$('em').value.trim().toLowerCase()});$('lMsg').className='msg ok';$('lMsg').textContent='Si ese correo es de administrador, ya tienes el enlace en tu bandeja (mira también en Spam).'}
+ catch(x){$('lMsg').className='msg err';$('lMsg').textContent=x.message==='espera'?'Demasiados intentos. Prueba en un rato.':'No se pudo enviar. Inténtalo de nuevo.'}finally{b.disabled=false}};
+$('q').oninput=render;$('fil').onclick=e=>{const b=e.target.closest('button');if(!b)return;fil=b.dataset.f;$('fil').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));render()};
+$('reload').onclick=load;
+$('csv').onclick=()=>{const rows=[['Nombre','Correo','Teléfono','Verificado','Idioma','Alta','Mascotas']].concat(all.map(c=>[c.name,c.email,c.phone,c.verified?'Sí':'No',LANG[c.lang]||c.lang,fecha(c.created),(c.pets||[]).map(p=>`${p.name} (${p.k==='cat'?'gato':'perro'}${RAZA[p.breed]?', '+RAZA[p.breed]:''}${p.w?', '+p.w+' kg':''})`).join('; ')]));
+ const csv='﻿'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='Clientes Toby.csv';a.click()};
+let del=null;$('list').onclick=e=>{const b=e.target.closest('[data-del]');if(!b)return;del=b.dataset.del;$('confP').textContent=b.dataset.n+' ('+del+') y sus mascotas se borrarán para siempre.';$('conf').classList.add('on')};
+$('cNo').onclick=()=>$('conf').classList.remove('on');$('cYes').onclick=async()=>{try{await api('admin_borrar',{email:del})}catch(e){}$('conf').classList.remove('on');load()};
+$('out').onclick=async()=>{try{await api('admin_salir')}catch(e){}ses=null;try{localStorage.removeItem('tobyAdmin')}catch(e){}show('login')};
+(async()=>{const q=new URLSearchParams(location.search),t=q.get('t');
+ if(t){history.replaceState(null,'','/admin/');try{const r=await api('admin_verificar',{token:t});ses=r.sesion;try{localStorage.setItem('tobyAdmin',ses)}catch(e){}}catch(e){show('login');$('lMsg').className='msg err';$('lMsg').textContent='Ese enlace ya no vale (dura 24 h y solo sirve una vez). Pide otro.';return}}
+ if(ses)load();else show('login')})();
+</script>
+</body>
+</html>
