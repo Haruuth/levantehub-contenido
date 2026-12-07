@@ -2,28 +2,6 @@
   "descripcion": "Cola de investigación DIARIA: cada día la tarea de las 6:00 publica la pieza de hoy y deja aquí, investigado con datos reales, el tema de mañana. Tiene prioridad sobre temas-prioritarios.json (que reescribe el domingo la tarea semanal). Interés de Google Trends = relativo (0-100), no volumen absoluto.",
   "temas": [
     {
-      "tipo": "novedad",
-      "department": "radar",
-      "slug": "google-business-profile-controla-enlaces-de-reserva",
-      "area": "SEO",
-      "keyword_principal": "google business profile reservas citas enlaces",
-      "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
-      "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
-      "huecos_a_cubrir": [
-        "distinguir lo que dice Google de consejo nuestro",
-        "no prometer disponibilidad en España",
-        "qué revisar: socios de reserva activos, enlaces correctos",
-        "ejemplo local: peluquería, clínica, restaurante"
-      ],
-      "fuentes": [
-        "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
-      ],
-      "investigacion": "investigacion/demanda/2026-11-25.md",
-      "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar.",
-      "descartada": "2026-12-01",
-      "nota_marta": "Descartada 1-dic: sin confirmación oficial ni país (SER 9 y 23-nov son observaciones). Reabrir solo si la ayuda oficial de Google lo confirma."
-    },
-    {
       "fecha_objetivo": "2026-11-23",
       "tipo": "tutorial",
       "department": "google-business",
@@ -492,7 +470,7 @@
       "keyword_principal": "verifactu aplazado 2028",
       "tema": "Verifactu para autónomos: se aplaza al 6 de octubre de 2028 (Real Decreto-ley 43/2026). Qué es, a quién afecta, qué fechas ya no valen y qué hacer ahora (con enlace al generador de facturas)",
       "busqueda": "verifactu autónomos / verifactu aplazamiento 2028",
-      "volumen": "sin dato (Keyword Planner con estado «error»: permiso de Google Ads aún sin aprobar; Trends sin acceso)",
+      "volumen": "verifactu 60.500/mes (pico 246.000 en dic-2025); verifactu autónomos 2.400/mes; verifactu 2028 1.900/mes (22.200 en oct-2026); verifactu 2027 1.900/mes",
       "intencion": "informativa de actualidad: la gente busca «cuándo es obligatorio Verifactu» y muchas páginas siguen diciendo 2027",
       "competencia": "Ya publican el aplazamiento: Verifacti, Flesip, Binovo, Aplimedia, Eteria, ceroone (titulares 6-dic). Siguen con fechas viejas (1-ene/1-jul-2027): Infoautonomos (actualizada 8-sep) y nedaxe. Hueco: explicación sencilla para el autónomo pequeño, sin vender software.",
       "por_que": "CORRECCIÓN 6-dic (Romu): la fecha de 2027 ya no vale. Según 4 fuentes leídas, el RDL 43/2026 (BOE 25-nov-2026, en vigor 26-nov) aplaza Verifactu al 6-oct-2028 para autónomos y sociedades. No tenemos ninguna página sobre Verifactu (0 resultados en la web). El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
@@ -501,7 +479,8 @@
         "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic",
         "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic",
         "angelortegacastro.com 3-dic-2026 (Verifactu antes del 6-oct-2028), leída 6-dic",
-        "Search Console levantehub.es 5-nov a 2-dic-2026 (recolector, generado 5-dic)"
+        "Search Console levantehub.es 5-nov a 2-dic-2026 (recolector, generado 5-dic)",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
       ],
       "titulo_sugerido": "Verifactu se aplaza a 2028: qué cambia para autónomos",
       "descripcion_sugerida": "Verifactu ya no es obligatorio en 2027: el Real Decreto-ley 43/2026 lo pasa a octubre de 2028. Qué hacer ahora, explicado fácil.",
@@ -524,7 +503,7 @@
         "¿Cuándo es obligatorio Verifactu para autónomos?",
         "¿Puedo seguir haciendo facturas en Excel?"
       ],
-      "actualizado_romu": "2026-12-06 01:17"
+      "actualizado_romu": "2026-12-07 01:17"
     },
     {
       "web": "unicovalencia",
@@ -598,16 +577,17 @@
       "keyword_principal": "cierre de año autónomos",
       "tema": "Cierre de año para autónomos: qué revisar antes del 31 de diciembre (facturas, gastos, trimestre y plazos de enero)",
       "busqueda": "cierre de año autónomos",
-      "volumen": "sin dato",
+      "volumen": "«cierre fiscal autónomos» sin búsquedas medibles (Keyword Planner 0); el interés real está en los modelos de enero: modelo 303 49.500/mes (135.000 en ene-2026), modelo 130 22.200 (60.500 en ene), modelo 390 12.100 (90.500 en ene), modelo 111 27.100 (90.500 en ene)",
       "intencion": "informativa estacional",
       "competencia": "no analizada (sin datos reales en esta ronda)",
       "por_que": "Época del año: el 4.º trimestre se presenta del 1 al 30 de enero (ya reflejado en nuestras guías 303 y 130). Contenido estacional que enlaza a las 3 herramientas y guías de modelos. Sin cifra de búsqueda: hipótesis de temporada. AÑADIDO 6-dic (Romu): incluir las novedades del RDL 43/2026 con plazo este mes: renuncia o revocación a módulos y al régimen simplificado del IVA para 2027 del 26-nov al 31-dic-2026; gastos de difícil justificación al 10 % (tope 3.000 €) ya en el pago del 4.º trimestre; opción por el IVA anual (diciembre o marzo de 2027 el primer año). El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
       "fuentes": [
         "Calendario fiscal (dato propio de guías 303/130)",
         "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic",
-        "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic"
+        "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
       ],
-      "titulo_sugerido": "Cierre de año de autónomo: lista de 8 cosas antes del 31 de diciembre",
+      "titulo_sugerido": "Cierre de año para autónomos: qué hacer antes del 31 de diciembre y qué presentar en enero",
       "descripcion_sugerida": "Qué revisar antes de acabar el año: facturas, gastos y el trimestre de enero.",
       "enlaces_internos": [
         "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
@@ -618,7 +598,8 @@
       "department_romu": "seo-romu",
       "adelantada_desde": "2026-12-21",
       "nota_romu": "5-dic: adelantada al miércoles 9 (hueco de LevanteHUB) para que Google la indexe antes del 31-dic; no repite las guías 303/130, las enlaza. 5-dic (Romu): sin acceso a Google Ads Keyword Planner en esta ejecución (no había Chrome conectado ni cuenta de Google Ads en Supermetrics/Windsor); volumen sigue «sin dato».",
-      "actualizado_romu": "2026-12-06 01:17"
+      "actualizado_romu": "2026-12-07 01:17",
+      "nota_romu_7dic": "Mantener el tema pero orientar el título y los H2 a lo que se busca: «qué presentar en enero» (303, 130, 390, 111) y enlazar las guías del 303 y el 130 y la nueva del 390 (11-dic). Volumen de «cierre fiscal» casi nulo: no lo pongas como palabra principal."
     },
     {
       "web": "aluacatering",
@@ -654,43 +635,42 @@
       "fecha": "2026-12-11",
       "tipo": "guia",
       "department": "servicios-web",
-      "slug": "iva-anual-autonomos-2027",
-      "keyword_principal": "iva anual autónomos",
-      "tema": "IVA anual para autónomos desde 2027: quién puede (hasta 85.000 €), cómo y cuándo pedirlo, cómo son los pagos a cuenta y si te conviene (con ejemplo y enlace a la calculadora de IVA)",
-      "busqueda": "iva anual autónomos / declarar el iva una vez al año",
-      "volumen": "sin dato (Keyword Planner con estado «error»: permiso de Google Ads aún sin aprobar; Trends sin acceso)",
-      "intencion": "informativa con decisión (¿me conviene?, ¿cómo me apunto?)",
-      "competencia": "Titulares 6-dic: Genbeta, Que.es (26-nov), Infoautonomos, Quipu, Diari Més, conversoriaecnae. Casi todos son noticia; pocos explican con un ejemplo de números si conviene. Además se confunde con el «IVA franquiciado» (Holded, Wolters Kluwer): aclararlo es un hueco.",
-      "por_que": "Novedad del RDL 43/2026 (BOE 25-nov-2026): autónomos con operaciones hasta 85.000 € podrán liquidar el IVA una vez al año (voluntario), con pagos a cuenta el 20 de abril, julio y octubre (1/4 de la cuota del año anterior) y declaración en enero; se elige en diciembre o en marzo de 2027 el primer año; excluidos módulos, criterio de caja y sociedades. Las fuentes discrepan en cuándo sales si pasas de 85.000 €: decirlo y enlazar el BOE. Nuestra guía del 303 ya tiene 42 impresiones en 28 días (pos. 49): la nueva guía se enlaza con ella, no la duplica. El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
+      "slug": "modelo-390-resumen-anual-iva",
+      "keyword_principal": "modelo 390",
+      "tema": "Modelo 390 (resumen anual del IVA): qué es, quién está exento, plazo del 1 al 30 de enero de 2027 y relación con el 303 del 4.º trimestre. Incluye un apartado «Novedad: IVA una vez al año desde 2027 (RDL 43/2026)» con lo que antes iba en una guía aparte.",
+      "busqueda": "modelo 390 / modelo 390 plazo / resumen anual iva",
+      "volumen": "modelo 390: 12.100/mes de media; 90.500 en enero de 2026 (pico del año). «iva anual autonomos» solo 10/mes y «declaracion anual iva autonomos» 10/mes (datos hasta oct-2026, antes del decreto)",
+      "intencion": "informativa / trámite con fecha (enero)",
+      "competencia": "Arriba (búsqueda web 7-dic): Taxdown, Declarando, Sparkreceipt, Billeo, Quipu, Infoautonomos y la propia AEAT. Son guías largas de software de facturación; casi ninguna conecta el 390 con la novedad del IVA anual de 2027. Competencia fuerte: nuestra baza es una guía corta, clara y enlazada a la calculadora de IVA y a la guía del 303.",
+      "por_que": "Cambio con datos reales: la guía del IVA anual sola tenía 10 búsquedas al mes; el modelo 390 tiene 12.100 de media y 90.500 en enero. No tenemos página del 390 (solo una frase en la guía del 303). Publicarla el 11-dic deja 3 semanas para que Google la encuentre antes del pico de enero. El IVA anual se explica dentro, como novedad, sin cifras que no estén en el BOE.",
       "fuentes": [
-        "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic",
-        "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic",
-        "Titulares WebSearch 6-dic: Genbeta, Que.es 26-nov, Infoautonomos, Quipu, Diari Més («IVA anual» autónomos ≤85.000 €)",
-        "Search Console levantehub.es 5-nov a 2-dic-2026 (recolector, generado 5-dic)"
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026",
+        "Búsqueda web 7-dic: taxdown.es/informacion-autonomos/modelo-390, declarando.es/modelo-390, sede.agenciatributaria.gob.es (calendario del contribuyente). Fechas exactas y exenciones: Monika debe copiarlas del calendario de la AEAT, no de estas páginas."
       ],
-      "titulo_sugerido": "IVA anual para autónomos 2027: quién puede y si te conviene",
-      "descripcion_sugerida": "Desde 2027 puedes declarar el IVA una vez al año si facturas hasta 85.000 €. Requisitos, plazos y un ejemplo con números.",
+      "titulo_sugerido": "Modelo 390: qué es, quién lo presenta y plazo (1-30 de enero de 2027)",
+      "descripcion_sugerida": "El resumen anual del IVA se presenta del 1 al 30 de enero. Quién está exento, cómo cuadra con el 303 y qué cambia con el IVA anual de 2027.",
       "enlaces_internos": [
         "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
-        "/herramientas/calculadora-iva",
-        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+        "/herramientas/calculadora-iva"
       ],
       "h2_sugeridos": [
-        "Qué cambia: de 4 declaraciones de IVA a 1",
-        "Quién puede y quién no",
-        "Cuándo y cómo se pide",
-        "Ejemplo con números: pagos a cuenta",
-        "IVA anual no es IVA franquiciado",
-        "¿Me conviene?"
+        "¿Qué es el modelo 390?",
+        "¿Quién está exento de presentarlo?",
+        "Plazo: del 1 al 30 de enero de 2027",
+        "Cómo cuadra con el 303 del cuarto trimestre",
+        "Novedad 2027: declarar el IVA una vez al año",
+        "Preguntas frecuentes"
       ],
       "faqs": [
-        "¿Puedo declarar el IVA una vez al año?",
-        "¿Qué es el IVA franquiciado y en qué se diferencia?",
-        "¿Hasta cuándo puedo apuntarme al IVA anual?"
+        "¿Tengo que presentar el 390 si solo hago el 303?",
+        "¿Qué pasa si presento el 390 fuera de plazo?",
+        "¿El IVA anual de 2027 sustituye al 390?"
       ],
       "accion": "nueva guía",
       "department_romu": "seo-romu",
-      "actualizado_romu": "2026-12-06 01:17"
+      "actualizado_romu": "2026-12-07 01:17",
+      "nota_romu_7dic": "Antes era «iva-anual-autonomos-2027». Ahora el IVA anual es un apartado de esta guía (10 búsquedas/mes no justifican una guía aparte)."
     },
     {
       "web": "fachadaslevante",
@@ -725,25 +705,30 @@
     },
     {
       "web": "levantehub",
-      "fecha_objetivo": "2026-12-14",
       "fecha": "2026-12-14",
+      "fecha_objetivo": "2026-12-14",
       "tipo": "mejora",
-      "tema": "Mejorar la guía de SEO local en Valencia",
-      "keyword_principal": "seo levante",
-      "volumen": "sin dato de Keyword Planner; «seo levante» 25 impr. pos. 56,7",
-      "intencion": "informativa/local",
-      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-      "por_que": "Search Console: «seo levante» 25 impresiones, 0 clics. Guía existente: mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno (25 impr., pos. 60).",
+      "accion": "mejorar https://levantehub.es/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+      "tema": "Mejorar la guía del modelo 303 para el plazo de enero: fechas del 4.º trimestre confirmadas en la AEAT, paso a paso con casillas, enlace a la calculadora de IVA, a la guía del 130 y a la nueva del 390 (11-dic), y un párrafo corto sobre el IVA anual de 2027.",
+      "busqueda": "modelo 303 cuarto trimestre",
+      "volumen": "modelo 303: 49.500/mes de media; 135.000 en enero de 2026 (y 110.000 en abril, 90.500 en julio, 110.000 en octubre). Nuestra guía: 42 impresiones en 28 días, pos. 49",
+      "intencion": "informativa / trámite con fecha",
+      "competencia": "sin analizar en esta ronda (AEAT, gestorías, software de facturación)",
+      "por_que": "El pico del 303 es en ENERO (135.000 búsquedas en ene-2026). Mejorarla el 8 de enero era tarde: el 14-dic deja 2-3 semanas para que Google la suba antes del plazo (1-30 ene). La página existe: se mejora, no se duplica. Fechas exactas del calendario de la AEAT.",
       "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
       ],
-      "titulo_sugerido": "SEO local en Valencia para un negocio pequeño: guía 2026",
-      "descripcion_sugerida": "Pasos concretos de ficha, web y reseñas para aparecer en tu zona.",
+      "titulo_sugerido": "Modelo 303 del 4.º trimestre: plazo de enero y cómo rellenarlo",
+      "descripcion_sugerida": "Cuándo se presenta el 303 del cuarto trimestre, qué casillas mirar y calculadora de IVA gratis.",
       "enlaces_internos": [
-        "/google-business"
+        "/herramientas/calculadora-iva",
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+        "/servicios-web/modelo-390-resumen-anual-iva"
       ],
-      "accion": "mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno",
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "actualizado_romu": "2026-12-07 01:17",
+      "adelantada_desde": "2027-01-08"
     },
     {
       "web": "unicovalencia",
@@ -809,20 +794,23 @@
       "tipo": "mejora",
       "tema": "Mejorar la guía de aparecer en ChatGPT y respuestas de IA",
       "keyword_principal": "cómo controlar si apareces en chatgpt",
-      "volumen": "sin dato de Keyword Planner; 12 impr. pos. 86,6",
+      "volumen": "seo para ia 320/mes; como aparecer en chatgpt 50/mes; curso geo seo 10/mes (España)",
       "intencion": "informativa",
       "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
       "por_que": "Existe https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias (19 impr., pos. 72). Añadir cómo medirlo con Bing Webmaster (guía del 3-dic).",
       "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
       ],
-      "titulo_sugerido": "Aparecer en ChatGPT y Gemini: qué puede hacer un negocio local",
+      "titulo_sugerido": "SEO para IA: cómo aparecer en ChatGPT y en las respuestas de Google",
       "descripcion_sugerida": "Qué controlas y qué no, y cómo medirlo gratis.",
       "enlaces_internos": [
         "/guias/bing-webmaster-ia"
       ],
       "accion": "mejorar https://levantehub.es/academia/guias/aparecer-en-chatgpt-y-ias",
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "actualizado_romu": "2026-12-07 01:17",
+      "nota_romu_7dic": "Usar «SEO para IA» como palabra principal en título y H1 (320/mes frente a 50 de «aparecer en ChatGPT»)."
     },
     {
       "web": "aluacatering",
@@ -861,21 +849,23 @@
       "keyword_principal": "cuota autónomos 2027",
       "tema": "Cuota de autónomos en 2027: cuánto se paga según ingresos reales y cómo calcularla (enlaza a la calculadora de cuota)",
       "busqueda": "cuota autónomos 2027",
-      "volumen": "sin dato de Keyword Planner; propio: «calculadora cuota autonomos» y variantes 1-3 impr. cada una, pos. 47-76 (Search Console)",
+      "volumen": "cuota autonomos 2026 8.100/mes (14.800 en ene-2026); cuota autonomos 6.600/mes; cuota autonomos 2027 50/mes pero subiendo (10 → 170 entre nov-2025 y oct-2026); calculadora cuota autonomos 1.900/mes",
       "intencion": "informativa/calculadora; pico previsto en enero (cambio de año)",
       "competencia": "Vistos en titulares (5-dic): Quipu, Holded, Infoautonomos, Sage, Alegra, BOE. Contenido no leído; la tabla de 2027 debe salir de la Seguridad Social/BOE, no de memoria.",
-      "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero.",
+      "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero. 7-dic (Romu): el pico es en enero; la gente aún busca «2026»: poner 2026 y 2027 en el título. Sin cifras de 2027 hasta que salgan en el BOE.",
       "fuentes": [
         "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
-        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León"
+        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
       ],
-      "titulo_sugerido": "Cuota de autónomos 2027: tramos y cuánto pagarás",
+      "titulo_sugerido": "Cuota de autónomos 2027 (y 2026): cuánto pagas según tus ingresos y cómo calcularla",
       "descripcion_sugerida": "Tramos de cotización por ingresos reales y cómo calcular tu cuota. Calculadora gratis.",
       "enlaces_internos": [
         "/herramientas/calculadora-cuota-autonomos"
       ],
       "accion": "nueva guía",
-      "department_romu": "seo-romu"
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-07 01:17"
     },
     {
       "web": "fachadaslevante",
@@ -987,12 +977,14 @@
       "tipo": "mejora",
       "tema": "Mejorar la guía «Por qué mi web no aparece en Google»",
       "keyword_principal": "mi web no aparece en google",
-      "volumen": "sin dato de Keyword Planner; 51 impr. + 23+11+9 en variantes",
+      "volumen": "sin dato exacto de Keyword Planner para la frase; propio: 59 impresiones de «mi web no aparece en google» (pos. 82) + 27+13+11 en variantes. Relacionada: «search console» 49.500/mes (sobre todo gente que busca entrar en la herramienta)",
       "intencion": "informativa",
       "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
       "por_que": "Search Console: 4 variantes suman ~94 impresiones/28 d en posición 82-86, 0 clics. Ya existe la guía: mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google (título con la búsqueda exacta, checklist de indexación, enlaces desde la portada).",
       "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)"
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026",
+        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)"
       ],
       "titulo_sugerido": "Mi web no aparece en Google: 7 causas y cómo comprobarlas",
       "descripcion_sugerida": "Comprueba en minutos si Google no te indexa o no te posiciona y qué arreglar primero.",
@@ -1001,7 +993,8 @@
       ],
       "accion": "mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google",
       "department": "seo-romu",
-      "nota_romu": "6-dic: movida del 11 al 23-dic para dejar sitio a la guía del IVA anual (tema de actualidad con plazo). Sigue siendo mejora, no página nueva."
+      "nota_romu": "6-dic: movida del 11 al 23-dic para dejar sitio a la guía del IVA anual (tema de actualidad con plazo). Sigue siendo mejora, no página nueva.",
+      "actualizado_romu": "2026-12-07 01:17"
     },
     {
       "web": "aluacatering",
@@ -1027,6 +1020,39 @@
         "/comida-casera-para-llevar-en-valencia/",
         "/eventos-corporativos-valencia/"
       ]
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2026-12-25",
+      "fecha_objetivo": "2026-12-25",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "modelo-111-retenciones-autonomos",
+      "keyword_principal": "modelo 111",
+      "busqueda": "modelo 111 / modelo 111 autónomos / modelo 111 plazo",
+      "tema": "Modelo 111 para autónomos: cuándo te toca (si tienes trabajadores o pagas facturas con retención a profesionales), plazo del 4.º trimestre (hasta el 20 de enero) y diferencia con el 190",
+      "volumen": "modelo 111: 27.100/mes de media; 90.500 en enero de 2026 (y 60.500 en abril, julio y octubre)",
+      "intencion": "informativa / trámite con fecha",
+      "competencia": "Arriba (búsqueda web 7-dic): Infoautonomos, Taxdown, Sparkreceipt, Declarando, Quipu y AEAT. Guías largas; falta una explicación corta de «¿me toca a mí?» con ejemplo.",
+      "por_que": "No tenemos página del 111. Tiene más búsquedas que el 130 y su plazo de enero acaba antes (día 20). Publicada el 25-dic llega justo; si Monika puede adelantarla, mejor.",
+      "titulo_sugerido": "Modelo 111: ¿te toca como autónomo? Plazo de enero y ejemplo",
+      "descripcion_sugerida": "Quién presenta el modelo 111 (trabajadores, profesionales con retención), plazo del 1 al 20 de enero y en qué se diferencia del 190.",
+      "enlaces_internos": [
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/herramientas/calculadora-iva"
+      ],
+      "faqs": [
+        "¿Tengo que presentar el 111 si no tengo trabajadores?",
+        "¿Qué pasa si no he retenido nada este trimestre?",
+        "¿Qué diferencia hay entre el 111 y el 190?"
+      ],
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026",
+        "Búsqueda web 7-dic (infoautonomos.com, taxdown.es/blog/modelo-111-plazos, sede.agenciatributaria.gob.es). Fechas exactas: del calendario de la AEAT."
+      ],
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-07 01:17"
     },
     {
       "web": "fachadaslevante",
@@ -1060,14 +1086,15 @@
       "tema": "Mejorar la guía del modelo 130: el 4.º trimestre de 2026 ya aplica gastos de difícil justificación del 10 % (tope 3.000 €), y desde 2027 el pago baja al 19 % (si facturas menos de 250.000 €) con posible exención por debajo de 85.000 €",
       "url": "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
       "busqueda": "modelo 130 2027 / modelo 130 19 por ciento",
-      "volumen": "sin dato (Keyword Planner con estado «error»: permiso de Google Ads aún sin aprobar; Trends sin acceso)",
+      "volumen": "modelo 130: 22.200/mes de media; 60.500 en enero de 2026. Nuestra guía: 30 impresiones, pos. 67",
       "intencion": "informativa/práctica (presentar el 130 de enero)",
       "competencia": "Titulares 6-dic: Que.es, Alvamar, Japy y gestorías ya hablan del 19 %. Nuestra guía aún dice 20 % (comprobado en el código de la web).",
       "por_que": "mejorar /servicios-web/modelo-130-pago-fraccionado-irpf-autonomos (26 impresiones en 28 días, posición 67,5): la guía dice 20 % y no menciona el RDL 43/2026. Ojo: Alvamar dice 19 % desde 1-ene-2027 y Japy lo estrena en el 1T de 2027 (abril): no cambiar el ejemplo del 4T 2026 al 19 %. Plazo del 4T 2026: la AEAT aún no ha publicado el calendario 2027 que hemos leído; confirmarlo. El RDL 43/2026 está pendiente de convalidación (Diputación Permanente, 30 días hábiles según Japy): escribir «aplazado por el Real Decreto-ley 43/2026, pendiente de convalidación» y revisar si cambia. BOE y AEAT no leídos directamente: Monika debe enlazar el BOE del 25-nov-2026.",
       "fuentes": [
         "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic",
         "Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic",
-        "Search Console levantehub.es 5-nov a 2-dic-2026 (recolector, generado 5-dic)"
+        "Search Console levantehub.es 5-nov a 2-dic-2026 (recolector, generado 5-dic)",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
       ],
       "titulo_sugerido": "Modelo 130: plazos de enero 2027 y el nuevo 19 % explicado",
       "descripcion_sugerida": "Cómo presentar el 130 del 4.º trimestre, qué cambia en 2027 (19 % y posible exención) y un ejemplo con números.",
@@ -1077,7 +1104,7 @@
       ],
       "accion": "mejorar /servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
       "department_romu": "seo-romu",
-      "actualizado_romu": "2026-12-06 01:17"
+      "actualizado_romu": "2026-12-07 01:17"
     },
     {
       "web": "unicovalencia",
@@ -1134,6 +1161,36 @@
       "fecha": "2026-12-30"
     },
     {
+      "web": "levantehub",
+      "fecha": "2026-12-30",
+      "fecha_objetivo": "2026-12-30",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "calendario-fiscal-autonomos-2027",
+      "keyword_principal": "calendario fiscal 2027",
+      "busqueda": "calendario fiscal 2027 / calendario fiscal autónomos",
+      "tema": "Calendario fiscal 2027 para autónomos: todas las fechas de 303, 130, 111, 390, 347 y renta, mes a mes, con enlace a cada guía",
+      "volumen": "calendario fiscal 2027: 30/mes de media pero creciendo (0 hasta abril, 90 en sep, 170 en oct-2026); calendario fiscal autónomos 50/mes (170 en ene)",
+      "intencion": "informativa / consulta recurrente",
+      "competencia": "Infoautonomos, Billin, Sparkreceipt e INEAF ya tienen «calendario 2027». Hueco: un calendario corto que enlace a guías propias de cada modelo.",
+      "por_que": "Volumen aún pequeño pero sube cada mes y es la página que une todas las guías fiscales (enlazado interno). En /herramientas aparece «calendario fiscal personalizado» como «Próximamente»: esta guía puede ser su primera versión.",
+      "titulo_sugerido": "Calendario fiscal 2027 para autónomos: fechas mes a mes",
+      "descripcion_sugerida": "Todas las fechas de 2027 del 303, 130, 111, 390, 347 y la renta, explicadas en un minuto y con enlace a cada guía.",
+      "enlaces_internos": [
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+        "/servicios-web/modelo-390-resumen-anual-iva",
+        "/servicios-web/modelo-111-retenciones-autonomos",
+        "/herramientas"
+      ],
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026",
+        "Fechas: calendario del contribuyente 2027 de la AEAT (si aún no está publicado, decirlo y usar solo las fechas legales fijas)."
+      ],
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-07 01:17"
+    },
+    {
       "web": "aluacatering",
       "department": "seo-romu",
       "volumen": "sin dato de Keyword Planner (sin Chrome en esta ejecución); cifras = impresiones propias 28 d",
@@ -1156,6 +1213,31 @@
         "/catering-cumpleanos-valencia/",
         "/contacto/"
       ]
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-04",
+      "fecha": "2027-01-04",
+      "tipo": "mejora",
+      "tema": "Mejorar la guía de SEO local en Valencia",
+      "keyword_principal": "seo levante",
+      "volumen": "«seo levante» y «seo local valencia» muy bajos (seo local valencia 110/mes en Valencia; 8 impresiones nuestras, pos. 74)",
+      "intencion": "informativa/local",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Search Console: «seo levante» 25 impresiones, 0 clics. Guía existente: mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno (25 impr., pos. 60).",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
+      ],
+      "titulo_sugerido": "SEO local en Valencia para un negocio pequeño: guía 2026",
+      "descripcion_sugerida": "Pasos concretos de ficha, web y reseñas para aparecer en tu zona.",
+      "enlaces_internos": [
+        "/google-business"
+      ],
+      "accion": "mejorar https://levantehub.es/academia/guias/seo-local-valencia-negocio-pequeno",
+      "department": "seo-romu",
+      "retrasada_desde": "2026-12-14",
+      "actualizado_romu": "2026-12-07 01:17"
     },
     {
       "web": "fachadaslevante",
@@ -1268,25 +1350,27 @@
       "web": "levantehub",
       "fecha": "2027-01-08",
       "fecha_objetivo": "2027-01-08",
-      "tipo": "mejora",
-      "accion": "mejorar https://levantehub.es/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
-      "tema": "Mejorar la guía del modelo 303 para el cuarto trimestre (plazo de enero): fechas confirmadas en el calendario del contribuyente de la AEAT, paso a paso y enlace a la calculadora de IVA. Enlazar también la del modelo 130. Añadir un apartado corto «Desde 2027 puedes declarar el IVA una vez al año» que enlace a la guía del IVA anual (11-dic).",
-      "busqueda": "modelo 303 cuarto trimestre",
-      "volumen": "sin dato de Keyword Planner; propio: la página 42 impresiones pos. 49; «303 iva» 6 impr. pos. 72; la calculadora de IVA 67 impr. pos. 29",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "modelo-347-operaciones-con-terceros",
+      "keyword_principal": "modelo 347",
+      "busqueda": "modelo 347 / modelo 347 plazo / quién presenta el 347",
+      "tema": "Modelo 347 (operaciones con terceros de más de 3.005,06 €): quién lo presenta, plazo de febrero de 2027 y cómo sacarlo de tus facturas",
+      "volumen": "modelo 347: 22.200/mes de media; 165.000 en febrero de 2026 y 33.100 en enero (pico en febrero)",
       "intencion": "informativa / trámite con fecha",
-      "competencia": "sin analizar en esta ronda (AEAT, gestorías, software de facturación)",
-      "por_que": "Pico estacional en enero por la declaración del 4T. La página ya existe: se mejora, no se duplica. Las fechas exactas, del calendario de la AEAT, no de memoria.",
-      "fuentes": [
-        "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)"
-      ],
-      "titulo_sugerido": "Modelo 303 del 4.º trimestre: plazo de enero y cómo rellenarlo",
-      "descripcion_sugerida": "Cuándo se presenta el 303 del cuarto trimestre, qué casillas mirar y calculadora de IVA gratis.",
+      "competencia": "sin analizar en esta ronda (lo normal: AEAT, Infoautonomos, Taxdown, Quipu)",
+      "por_que": "Pico de 165.000 búsquedas en febrero; publicada el 8-ene tiene 3-7 semanas para posicionarse. No tenemos página del 347. Importe y plazo exactos de la AEAT.",
+      "titulo_sugerido": "Modelo 347: quién lo presenta y plazo de febrero de 2027",
+      "descripcion_sugerida": "Si has facturado o comprado más de 3.005,06 € a un mismo cliente o proveedor, te toca. Plazo, ejemplos y cómo sacarlo de tus facturas.",
       "enlaces_internos": [
-        "/herramientas/calculadora-iva",
-        "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
+        "/herramientas/generador-facturas-albaranes-presupuestos",
+        "/servicios-web/calendario-fiscal-autonomos-2027"
       ],
-      "department": "seo-romu",
-      "actualizado_romu": "2026-12-06 01:17"
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
+      ],
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-07 01:17"
     },
     {
       "web": "fachadaslevante",
@@ -1529,11 +1613,33 @@
         "/reservas-para-grupos-valencia/"
       ],
       "department": "seo-romu"
+    },
+    {
+      "tipo": "novedad",
+      "department": "radar",
+      "slug": "google-business-profile-controla-enlaces-de-reserva",
+      "area": "SEO",
+      "keyword_principal": "google business profile reservas citas enlaces",
+      "tema": "Google Business Profile permite elegir qué enlaces de reserva de citas y restaurante aparecen en tu ficha (sección «Booking»); qué revisar si tu negocio de Valencia usa reservas",
+      "por_que": "Search Engine Roundtable (23-nov-2026) lo cuenta citando una publicación de Lisa Landsman (Google) en LinkedIn; sin cifras ni países; es lo mismo que Google añadió hace un mes para pedidos de restaurante. Una sola fuente leída hoy; interés de búsqueda sin dato.",
+      "huecos_a_cubrir": [
+        "distinguir lo que dice Google de consejo nuestro",
+        "no prometer disponibilidad en España",
+        "qué revisar: socios de reserva activos, enlaces correctos",
+        "ejemplo local: peluquería, clínica, restaurante"
+      ],
+      "fuentes": [
+        "https://www.seroundtable.com/google-business-profiles-appt-book-dinner-reserve-42605.html"
+      ],
+      "investigacion": "investigacion/demanda/2026-11-25.md",
+      "condicion": "Revisado 30-nov: SER 9-nov (Google «puede» añadir enlaces de reserva, observación) y SER 23-nov; ninguna confirmación oficial ni país. Publicar solo si lo confirma la ayuda oficial de Google; si no, descartar.",
+      "descartada": "2026-12-01",
+      "nota_marta": "Descartada 1-dic: sin confirmación oficial ni país (SER 9 y 23-nov son observaciones). Reabrir solo si la ayuda oficial de Google lo confirma."
     }
   ],
   "plan_semana_2026-12-07": {
-    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu",
-    "aviso": "6-dic (Romu): Keyword Planner sigue en «error» (permiso de Google Ads pendiente): volúmenes «sin dato». Novedad: RDL 43/2026 (Verifactu a 2028, IVA anual, 130 al 19 %).",
+    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales",
+    "aviso": "7-dic (Romu): Keyword Planner ya da volúmenes reales (estado «ok»). LevanteHUB: el 11-dic pasa a «modelo 390» (12.100/mes, 90.500 en enero) y el IVA anual va dentro como apartado (10/mes); la mejora del 303 se adelanta al 14-dic (135.000 búsquedas en enero).",
     "lunes 7": [
       "levantehub · verifactu-autonomos-aplazado-2028 (guía nueva; CORREGIDO 6-dic: Verifactu pasa a 6-oct-2028 por el RDL 43/2026)",
       "fachadaslevante · mejorar /servicios-de-trabajos-verticales-en-valencia/"
@@ -1549,7 +1655,7 @@
       "aluacatering · mejorar /menu-navidad-a-domicilio-valencia/ (Nochevieja, Reyes, cenas de empresa)"
     ],
     "viernes 11": [
-      "levantehub · iva-anual-autonomos-2027 (guía nueva; la mejora de «web no aparece en Google» pasa al 23-dic)"
+      "levantehub · modelo-390-resumen-anual-iva (guía nueva; incluye el IVA anual de 2027 como apartado)"
     ]
   }
 }

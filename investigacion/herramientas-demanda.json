@@ -1,9 +1,62 @@
 [
   {
+    "herramienta": "Calculadora de IVA (sumar/quitar, IRPF)",
+    "busqueda": "calculadora iva / calcular iva / quitar iva / calcular iva 21 / sumar iva",
+    "volumen": "calculadora iva 49.500/mes; calcular iva 49.500/mes (60.500 en ene y mar); calcular iva 21 1.900; quitar iva 1.600; sumar iva 590; calcular iva inverso 110. Nuestra página: 70 impresiones en 28 días, pos. 29; «quitar iva a una cantidad» pos. 16",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
+    "tendencia": "Estable todo el año con picos en enero y marzo (60.500).",
+    "competencia": "Arriba (búsqueda web 7-dic): Banco Santander, Bankinter, Billin, Qonto, Taxdown, Holded, Omni Calculator. Herramientas simples; pocas explican el caso del autónomo con IRPF y recargo en la misma pantalla (la nuestra sí).",
+    "huecos": "Nuestra herramienta ya es más completa que la de los bancos; le falta que Google lo vea: título con «Calculadora de IVA» delante y las palabras «quitar» y «sumar»; un bloque de texto con ejemplos (100 € con IVA → base 82,64 €) y una tabla de tipos; enlaces desde guías 303, 390 y 130; datos estructurados de herramienta (SoftwareApplication) y de preguntas frecuentes.",
+    "titulo_sugerido": "Calculadora de IVA: quitar o sumar el IVA (21 %, 10 %, 4 %) gratis",
+    "descripcion_sugerida": "Calcula el IVA al momento: quita o suma el 21 %, 10 % o 4 % y ve base, cuota y total. Con IRPF para autónomos. Gratis y sin registro.",
+    "slug_sugerido": "calculadora-iva (mantener)",
+    "enlaces_internos": [
+      "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+      "/servicios-web/modelo-390-resumen-anual-iva",
+      "/herramientas/generador-facturas-albaranes-presupuestos",
+      "/herramientas/calculadora-porcentajes"
+    ],
+    "faqs": [
+      "¿Cómo quito el IVA a un precio?",
+      "¿Cómo calculo el 21 % de IVA?",
+      "¿Qué tipos de IVA hay en España?",
+      "¿Cómo se calcula la factura de un autónomo con IRPF?"
+    ],
+    "prioridad": 1,
+    "dia_mher": "2026-12-12 (sábado)",
+    "por_que_ahora": "Es la mayor oportunidad de toda la web: ~100.000 búsquedas al mes entre las dos frases y ya estamos en la página 3 (pos. 29). Pasar a la primera página antes del pico de enero puede traer más visitas que todas las guías juntas.",
+    "actualizado_romu": "2026-12-07 01:17"
+  },
+  {
+    "herramienta": "Calculadora de porcentajes y descuentos",
+    "busqueda": "calculadora porcentajes / calcular porcentaje / calculadora descuento / calcular descuento",
+    "volumen": "calculadora porcentajes 40.500/mes; calculadora descuento 5.400/mes (9.900 en nov-2025: rebajas y Black Friday). Nuestra página: 49 impresiones, pos. 40",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
+    "tendencia": "Estable, con subida en noviembre y enero (rebajas).",
+    "competencia": "Arriba (búsqueda web 7-dic): Omni Calculator, Bankinter, miniwebtool, hacecuentas y muchas webs de calculadoras. Nadie la orienta a tiendas y autónomos (descuentos de rebajas, subida de precios).",
+    "huecos": "Título con «Calculadora de porcentajes» al principio; ejemplos de rebajas (−20 %, −30 %) pensados para enero; enlace a la de margen y a la de IVA; preguntas frecuentes con datos estructurados.",
+    "titulo_sugerido": "Calculadora de porcentajes y descuentos online (rebajas, subidas, % de un número)",
+    "descripcion_sugerida": "Calcula porcentajes al momento: descuentos de rebajas, cuánto ha subido un precio y qué % es un número de otro. Gratis.",
+    "slug_sugerido": "calculadora-porcentajes (mantener)",
+    "enlaces_internos": [
+      "/herramientas/calculadora-margen-precio-venta",
+      "/herramientas/calculadora-iva"
+    ],
+    "faqs": [
+      "¿Cómo se calcula un 20 % de descuento?",
+      "¿Cómo saber qué porcentaje es un número de otro?",
+      "¿Cómo calculo cuánto ha subido un precio?"
+    ],
+    "prioridad": 2,
+    "dia_mher": "2026-12-16 (miércoles)",
+    "por_que_ahora": "40.500 búsquedas/mes y ya salimos (pos. 40). Rebajas de enero: tenerla mejorada antes del 7 de enero.",
+    "actualizado_romu": "2026-12-07 01:17"
+  },
+  {
     "herramienta": "Calculadora de cuota de autónomos",
     "busqueda": "calculadora cuota autonomos 2026 / 2027",
-    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 12 impr., pos. 53 (6 variantes 2022-2026)",
-    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "volumen": "cuota autonomos 2026 8.100/mes (14.800 en ene-2026); cuota autonomos 6.600; calculadora cuota autonomos 1.900 (3.600 en feb); cuota autonomos 2027 50 pero subiendo; tarifa plana autonomos 1.900",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
     "tendencia": "Cambio de pensión de autónomos el 1-ene-2027 (Merca2, 27-may-2026): probable repunte en dic-ene; sin cifra",
     "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
     "huecos": "Las consultas piden año: titular y contenido deben decir 2027 si los tramos están publicados (verificar en BOE antes de cambiar cifras). 6-dic (Romu): según La Nube Fiscal (datos a 5-nov-2026) la tabla de tramos de 2027 aún no está aprobada (2026 prorrogó la de 2025; solo el MEI sube del 0,9 % al 1 %). No poner cifras 2027 sin BOE: título «2026 (y lo que se sabe de 2027)».",
@@ -11,25 +64,28 @@
     "descripcion_sugerida": "Calcula tu cuota de autónomo según tus ingresos netos. Gratis, con los tramos vigentes.",
     "slug_sugerido": "calculadora-cuota-autonomos (mantener)",
     "enlaces_internos": [
-      "/herramientas/calculadora-iva"
+      "/herramientas/calculadora-iva",
+      "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+      "/servicios-web/cuota-autonomos-2027-cuanto-pagar"
     ],
     "faqs": [
       "¿Cuánto paga un autónomo en 2027?",
       "¿Cómo se calcula el rendimiento neto?"
     ],
-    "prioridad": 1,
+    "prioridad": 3,
     "dia_mher": "2026-12-09 (miércoles)",
-    "por_que_ahora": "Cambio de año: las búsquedas piden «2027» y las guías de cierre de año (9-dic) y cuota (18-dic) enlazarán aquí. Solo poner cifras 2027 si están publicadas en BOE."
+    "por_que_ahora": "Sigue el miércoles 9-dic. Pico en enero-febrero. Además, la página no tiene ningún enlace interno en el texto: añadir enlaces a la calculadora de IVA, al modelo 130 y a la guía de cuota del 18-dic.",
+    "actualizado_romu": "2026-12-07 01:17"
   },
   {
     "herramienta": "Generador de facturas, albaranes y presupuestos",
     "busqueda": "albaranes gratis / generador de facturas gratis",
-    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: «albaranes gratis» 3 impr., pos. 32,7",
-    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "volumen": "modelo de factura 1.900/mes; plantilla presupuesto 1.600; factura gratis 720; hacer factura online gratis 590; plantilla albaran 590; plantilla factura autonomo 320; generador de facturas 210; factura rectificativa 1.900",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
     "tendencia": "Verifactu y factura electrónica con fechas aún confusas (Diario de León, 6-oct-2026): tema de actualidad, sin cifra",
     "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
     "huecos": "Aviso Verifactu: si la herramienta genera facturas, explicar si cumple Verifactu (confirmar en AEAT antes de afirmarlo).",
-    "titulo_sugerido": "Generador de facturas gratis online (PDF) para autónomos",
+    "titulo_sugerido": "Modelo de factura gratis: crea facturas, presupuestos y albaranes online",
     "descripcion_sugerida": "Crea facturas, presupuestos y albaranes en PDF, guarda clientes y numera sola. Gratis hasta 3 clientes.",
     "slug_sugerido": "generador-facturas-albaranes-presupuestos (mantener)",
     "enlaces_internos": [
@@ -39,57 +95,66 @@
       "¿Qué debe llevar una factura?",
       "¿Verifactu es obligatorio en 2027? (No: aplazado a octubre de 2028)"
     ],
-    "prioridad": 2,
-    "dia_mher": "2026-12-12 (sábado)",
-    "por_que_ahora": "CORREGIDO 6-dic (Romu): Verifactu se aplaza al 6-oct-2028 (RDL 43/2026, pendiente de convalidación). El aviso de la herramienta debe decir eso, no 2027, y enlazar la guía del lunes 7."
+    "prioridad": 4,
+    "dia_mher": "2026-12-19 (sábado)",
+    "por_que_ahora": "Movido del 12 al 19-dic: el sábado 12 va la calculadora de IVA, que tiene 50 veces más búsquedas. Para Google, la página tiene que decir «plantilla» y «modelo de factura» (es como lo busca la gente), además de «generador».",
+    "actualizado_romu": "2026-12-07 01:17"
   },
   {
-    "herramienta": "Calculadora de IVA (sumar/quitar, IRPF)",
-    "busqueda": "calculadora de iva",
-    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 54 impresiones/28 d, pos. 29,6 (+ «calculadora de iva e irpf» 2 impr.)",
-    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web) + WebSearch",
-    "tendencia": "sin dato (sin Google Trends)",
-    "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
-    "huecos": "Competidores combinan IVA+IRPF (Billin, Infoautonomos) y recargo de equivalencia (Infoautonomos). Revisar si la nuestra lo cubre (página no leída en esta ronda). Comprobado 5-dic en la web pública (200): la página ya lleva retención de IRPF y título/descripción con 21, 10 y 4 %; falta confirmar recargo de equivalencia.",
-    "titulo_sugerido": "Calculadora de IVA e IRPF online: suma o quita el IVA (21, 10, 4 %)",
-    "descripcion_sugerida": "Calcula el IVA y el IRPF de una factura al momento: base, cuota y total. Gratis, sin registro.",
-    "slug_sugerido": "calculadora-iva (mantener)",
+    "herramienta": "Calculadora de IRPF y sueldo neto",
+    "busqueda": "calculadora sueldo neto / calculadora irpf / calculadora irpf autonomos",
+    "volumen": "calculadora sueldo neto 135.000/mes; calculadora irpf 49.500/mes (74.000 en ene); calculadora irpf autonomos 480/mes",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Muy alta todo el año; pico en enero (cambio de nómina) y en primavera (renta)",
+    "competencia": "Arriba (búsqueda web 7-dic): Taxdown, Coverflex, cuestioneslaborales, nettocalc, gestoria247, oie.es. Competencia fuerte y muchas calculadoras; es para asalariados más que para autónomos.",
+    "huecos": "Una versión para autónomos (cuánto me queda neto al mes después de cuota, IRPF del 130 e IVA) apenas existe: la nuestra uniría cuota + IRPF + precio por hora.",
+    "titulo_sugerido": "Calculadora de sueldo neto para autónomos: cuánto te queda limpio al mes",
+    "descripcion_sugerida": "Mete lo que facturas y tus gastos y mira cuánto te queda limpio tras cuota de autónomos e IRPF. Gratis y sin registro.",
+    "slug_sugerido": "calculadora-sueldo-neto-autonomos",
     "enlaces_internos": [
-      "/herramientas/generador-facturas-albaranes-presupuestos",
-      "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
+      "/herramientas/calculadora-cuota-autonomos",
+      "/herramientas/calculadora-iva",
+      "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
     ],
     "faqs": [
-      "¿Cómo se quita el IVA de un precio?",
-      "¿Qué tipos de IVA hay en España?",
-      "¿Cuánto IRPF se retiene en una factura?"
+      "¿Cuánto me queda limpio si facturo 2.000 € al mes?",
+      "¿Cuánto IRPF paga un autónomo?",
+      "¿Cómo se calcula el sueldo neto de un autónomo?"
     ],
-    "prioridad": 3
+    "prioridad": 5,
+    "dia_mher": "2026-12-23 (miércoles)",
+    "por_que_ahora": "Herramienta NUEVA con mucha demanda. Ir a por «sueldo neto autónomo» (nuestro público) y no a por la frase general de asalariados, donde la competencia es enorme. Pico en enero.",
+    "actualizado_romu": "2026-12-07 01:17"
   },
   {
-    "herramienta": "Calculadora de porcentajes y descuentos",
-    "busqueda": "calculadora de porcentaje de descuento",
-    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 25 impr., pos. 28,6; consultas: calculadora con porcentaje, de descuento(s)",
-    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-    "tendencia": "sin dato",
-    "competencia": "no analizada en esta ronda",
-    "huecos": "Pendiente leer SERP.",
-    "titulo_sugerido": "Calculadora de descuentos y porcentajes: precio final y ahorro",
-    "descripcion_sugerida": "Calcula un descuento, un aumento o qué porcentaje es una cantidad. Gratis y sin registro.",
-    "slug_sugerido": "calculadora-porcentajes (mantener)",
+    "herramienta": "Generador de código QR",
+    "busqueda": "crear qr / generador codigo qr / generador qr gratis",
+    "volumen": "crear qr 12.100/mes; generador codigo qr 8.100/mes; generador qr gratis 4.400/mes (competencia de anuncios ALTA)",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Estable",
+    "competencia": "sin analizar hoy (suelen salir QR Code Generator, QR Monkey, Canva y Adobe)",
+    "huecos": "Muchos generadores «gratis» caducan el QR o piden registro: decir claro «QR que no caduca, sin registro» en título y primer párrafo.",
+    "titulo_sugerido": "Generador de código QR gratis: crea tu QR sin registro y que no caduca",
+    "descripcion_sugerida": "Crea un código QR gratis para tu web, WhatsApp, menú o reseñas de Google. Sin registro y sin caducidad.",
+    "slug_sugerido": "generador-codigo-qr (mantener)",
     "enlaces_internos": [
-      "/herramientas/calculadora-margen-precio-venta"
+      "/herramientas/qr-resenas-google",
+      "/herramientas/generador-enlace-whatsapp"
     ],
     "faqs": [
-      "¿Cómo calculo un descuento del 20 %?",
-      "¿Cómo sé qué porcentaje es X de Y?"
+      "¿El código QR caduca?",
+      "¿Cómo hago un QR para mi menú?"
     ],
-    "prioridad": 4
+    "prioridad": 6,
+    "dia_mher": "2026-12-26 (sábado)",
+    "por_que_ahora": "La herramienta ya existe: mejorar título y texto. ~24.000 búsquedas/mes entre las 3 frases.",
+    "actualizado_romu": "2026-12-07 01:17"
   },
   {
     "herramienta": "Calculadora de margen y precio de venta",
     "busqueda": "calculadora de margen de beneficio",
-    "volumen": "sin dato de Keyword Planner (sin sesión de Chrome en esta ejecución); propio: 1 impresión, pos. 6",
-    "fuente": "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+    "volumen": "calcular margen de beneficio 260/mes; calculadora margen 210; calcular precio de venta 40",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
     "tendencia": "sin dato",
     "competencia": "no analizada",
     "huecos": "Pendiente SERP. Recomendación: no priorizar hasta ver demanda.",
@@ -102,13 +167,14 @@
     "faqs": [
       "¿Margen y beneficio son lo mismo?"
     ],
-    "prioridad": 5
+    "prioridad": 7,
+    "actualizado_romu": "2026-12-07 01:17"
   },
   {
     "herramienta": "Simulador de IVA anual o trimestral (pagos a cuenta)",
     "busqueda": "iva anual autónomos / calculadora iva anual",
-    "volumen": "sin dato (Keyword Planner con estado «error»: permiso de Google Ads aún sin aprobar; Trends sin acceso)",
-    "fuente": "Alvamar Consultores 25-nov-2026 (alvamarconsultores.com/real-decreto-ley-43-2026-autonomos/), leída 6-dic; Japy Asociados 28-nov-2026 (japyasociados.com/guia-del-real-decreto-ley-43-2026/), leída 6-dic; Titulares WebSearch 6-dic: Genbeta, Que.es 26-nov, Infoautonomos, Quipu, Diari Més («IVA anual» autónomos ≤85.000 €)",
+    "volumen": "iva anual autonomos 10/mes; declaracion anual iva autonomos 10/mes (dato hasta oct-2026, antes del decreto del 25-nov)",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
     "tendencia": "Tema nuevo desde el 24-nov-2026 (Consejo de Ministros); decisión en diciembre o marzo de 2027: interés previsto dic-mar, sin cifra",
     "competencia": "Titulares 6-dic: Quipu tiene artículo «IVA anual para autónomos: ¿cuánto pagarías…?»; Genbeta, Que.es, Infoautonomos son noticias. No vimos ningún simulador gratis en los titulares.",
     "huecos": "Nadie da una calculadora sencilla: metes el IVA del año pasado y te dice cuánto pagarías el 20 de abril, julio y octubre y cuánto en enero. Aviso: régimen voluntario, hasta 85.000 €, excluidos módulos y criterio de caja; pendiente de orden ministerial y de convalidación.",
@@ -125,9 +191,9 @@
       "¿Cuánto se paga en cada pago a cuenta?",
       "¿Cuándo hay que pedirlo?"
     ],
-    "prioridad": 1,
-    "dia_mher": "2026-12-16 (miércoles)",
-    "por_que_ahora": "Sale 5 días después de la guía del IVA anual (11-dic) y antes de que acabe el plazo de diciembre para elegirlo. Herramienta nueva, no duplica la calculadora de IVA.",
-    "actualizado_romu": "2026-12-06 01:17"
+    "prioridad": 8,
+    "dia_mher": null,
+    "por_que_ahora": "BAJADO de prioridad (7-dic): con datos reales casi nadie lo busca todavía. Se explica dentro de la guía del modelo 390 (11-dic). Volver a medir en febrero.",
+    "actualizado_romu": "2026-12-07 01:17"
   }
 ]
