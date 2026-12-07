@@ -45,3 +45,7 @@
 - «tardeo valencia» 1.000/mes (1.300 en diciembre y enero): publicación «Tardeo en la terraza desde las 18:00» con enlace a https://unicovalencia.com/tardeo-en-valencia/
 - «karaoke valencia» 2.400/mes: solo si ÚNICO o ICONIC tienen karaoke (no lo dice la web); si no, ignorar.
 - «pub benimaclet» 90/mes: sigue la confusión de barrio; la ficha siempre «Juan Llorens 55, Extramurs».
+
+## ALUA Catering · Romu 7-dic-2026
+- «comida para llevar valencia» se busca 1.900 veces al mes (Keyword Planner, Valencia): en la ficha, publicar el menú del día / comida casera para llevar con foto y botón de pedir, y revisar que la categoría incluya comida para llevar si existe.
+- Navidad: «menu navidad valencia» 390 en diciembre y «catering nochevieja valencia» 170 en diciembre: publicación de ficha con el menú de Navidad (35 €/persona, IVA y transporte incluidos, desde 4) y el último día para pedir cuando el dueño lo confirme.
