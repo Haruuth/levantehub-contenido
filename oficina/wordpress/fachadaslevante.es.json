@@ -82,5 +82,30 @@
     "id": "2026-12-07-papelera-presupuesto-whatsapp-viejo",
     "accion": "papelera",
     "post_id": 2265
+  },
+  {
+    "id": "2026-12-07-ejecutor-tv-h1",
+    "accion": "reemplazar",
+    "post_id": 1664,
+    "buscar": "Un edificio.<br>Distintas soluciones.",
+    "poner": "Trabajos verticales<br>en Valencia, sin andamio."
+  },
+  {
+    "id": "2026-12-07-ejecutor-tv-lead",
+    "accion": "reemplazar",
+    "post_id": 1664,
+    "buscar": "Trabajos verticales, rehabilitación, impermeabilización y mantenimiento en Valencia.",
+    "poner": "Empresa de trabajos verticales en Valencia: rehabilitación, impermeabilización y mantenimiento de fachadas sin andamio."
+  },
+  {
+    "id": "2026-12-07-ejecutor-tv-enlace-guia",
+    "accion": "reemplazar",
+    "post_id": 1994,
+    "buscar": "¿qué medio permite realizar correctamente esta intervención y por qué?",
+    "poner": "¿qué medio permite realizar correctamente esta intervención y por qué? Si tu comunidad busca una <a href=\"https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/\">empresa de trabajos verticales en Valencia</a>, aquí tienes lo que conviene comparar."
+  },
+  {
+    "id": "2026-12-07-ejecutor-tv-purgar",
+    "accion": "purgar"
   }
 ]
