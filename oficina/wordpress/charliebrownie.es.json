@@ -90,5 +90,11 @@
     "id": "2026-12-07-estilo-paginas-v1",
     "accion": "actualizar_archivo",
     "archivo": "lh-estilo-paginas.php"
+  },
+  {
+    "id": "2026-12-07-claude-clarity-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php",
+    "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
   }
 ]
