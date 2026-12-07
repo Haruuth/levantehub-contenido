@@ -85,3 +85,11 @@ Una línea por acción: fecha | web | acción | enlace
 2026-12-07 14:25 | fachadaslevante.es | Ejecutor (orden del dueño, mejora de Clara/Romu, sin navegador con la cola): página de trabajos verticales con la búsqueda exacta en el primer párrafo («Empresa de trabajos verticales en Valencia: …»; el H1 ya la lleva en el antetítulo) y enlace desde la guía /trabajos-verticales-o-andamios-valencia/ con el texto «empresa de trabajos verticales en Valencia». FAQPage no: la página no tiene preguntas frecuentes | https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/
 2026-12-07 14:25 | levantehub.es | Ejecutor (orden del dueño «actualizar»): guía Verifactu revisada con Rigol&Co y Verifacti: el decreto no escribe el día (6-oct-2028 sale del último plazo de la factura B2B), sigue pendiente de convalidación y, si no se convalida, vuelven las fechas de 2027 | https://levantehub.es/servicios-web/verifactu-autonomos-aplazado-2028
 2026-12-07 14:35 | toby.am | Correo hello@toby.am creado como reenvío a secretaria@levantehub.es (Laurik lo ve); DNS de correo en Cloudflare (mail.toby.am gris, MX, SPF); correo puesto en el pie de la web en los 3 idiomas | https://toby.am
+
+## 2026-12-07 · toby.am: cuentas reales, buzón hello@toby.am y Toby cachorro
+- Buzón real hello@toby.am creado en cPanel con invitación a secretaria@levantehub.es para poner la contraseña (se sigue reenviando a secretaria@).
+- Registro con correo + enlace de verificación (24 h, un solo uso) y acceso sin contraseña con enlace mágico. API: /api/cuenta.php; datos fuera de la web en /home/levantehub/toby-datos (0700).
+- Cada cuenta confirmada manda un aviso a hello@toby.am con nombre, correo, teléfono y mascotas.
+- Pantallas nuevas en hy/ru/en: crear cuenta, entrar, "revisa tu correo", bienvenida, enlace caducado, mis datos. En móvil la ventana sale desde abajo.
+- Toby redibujado como cachorro (también en el correo: img/toby-cachorro.png).
+- Keyword Planner: espera entre llamadas y reintentos si Google pide esperar. Los fallos del 5-6 dic eran el 403 de antes de la aprobación.
