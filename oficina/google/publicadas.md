@@ -19,3 +19,6 @@ fecha | ficha | tema | enlace del botón
 2026-12-04 | LevanteHUB | Guía: datos iguales en tu ficha de Google y en tu web (plantilla + checklist) | https://levantehub.es/google-business/guias/datos-coherentes-ficha-web
 2026-12-05 | LevanteHUB | Herramienta gratis: generador de facturas, albaranes y presupuestos (logo, numeración, mensuales automáticas) | https://levantehub.es/herramientas/generador-facturas-albaranes-presupuestos
 2026-12-06 | LevanteHUB | Herramienta gratis: enlace de WhatsApp con mensaje (plantillas, botón para la web y QR) | https://levantehub.es/herramientas/generador-enlace-whatsapp
+2026-12-07 | LevanteHUB | Radar: Verifactu se aplaza al 6-oct-2028 (RDL 43/2026) | https://levantehub.es/servicios-web/verifactu-autonomos-aplazado-2028
+2026-12-07 | Reformanova SL | Cambio y reparación de bajantes (humedades, ruido, olor en patio de luces) con trabajos verticales | Llamar 642 58 00 70
+2026-12-07 | Fachadas Levante | Trabajos verticales sin andamio: sin licencia de vía pública ni redes, obra en días; área metropolitana | https://fachadaslevante.es/presupuesto-fachadas-valencia/
