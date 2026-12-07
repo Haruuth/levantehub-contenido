@@ -1,0 +1,133 @@
+{
+  "slug": "verifactu-autonomos-aplazado-2028",
+  "tipo": "guia",
+  "character": "nuri",
+  "title": "Verifactu se aplaza a 2028: qué cambia para autónomos",
+  "description": "Verifactu ya no es obligatorio en 2027: el Real Decreto-ley 43/2026 lo pasa al 6 de octubre de 2028. Qué fechas ya no valen y qué hacer ahora, fácil.",
+  "intro": "Si has leído que Verifactu es obligatorio para autónomos en julio de 2027, esa fecha ya no vale. El Real Decreto-ley 43/2026, publicado en el BOE el 25 de noviembre de 2026, la mueve al 6 de octubre de 2028. Aquí tienes qué es Verifactu, a quién afecta, qué hacer mientras tanto y cómo seguir facturando gratis. Revisado el 7-dic-2026; el decreto estaba pendiente de convalidación, así que conviene volver a mirar antes de tomar decisiones.",
+  "department": "servicios-web",
+  "date": "2026-12-07",
+  "tags": [
+    "verifactu",
+    "autónomos",
+    "facturas",
+    "factura electrónica",
+    "Hacienda",
+    "Real Decreto-ley 43/2026",
+    "aplazamiento 2028"
+  ],
+  "related": [
+    "modelo-303-iva-que-es-y-cuando-se-presenta",
+    "modelo-130-pago-fraccionado-irpf-autonomos"
+  ],
+  "body": [
+    {
+      "type": "answer",
+      "question": "¿Cuándo es obligatorio Verifactu para autónomos?",
+      "text": "Según el Real Decreto-ley 43/2026 (BOE del 25 de noviembre de 2026), el 6 de octubre de 2028. Las fechas anteriores, 1 de enero de 2027 para entidades y 1 de julio de 2027 para personas físicas y resto de usuarios, han dejado de valer. Ese decreto estaba pendiente de convalidación cuando escribimos esta guía, así que la fecha puede cambiar."
+    },
+    {
+      "type": "h2",
+      "text": "Qué es Verifactu en dos frases"
+    },
+    {
+      "type": "p",
+      "text": "Verifactu es el sistema con el que los programas de facturación deben guardar cada factura de forma que no se pueda alterar y, si el negocio lo elige, enviarla a la Agencia Tributaria (AEAT) al emitirla. La regla va dirigida sobre todo a los programas de facturación y a quien los usa para emitir facturas, con el objetivo de evitar facturas manipuladas."
+    },
+    {
+      "type": "h2",
+      "text": "Nueva fecha: 6 de octubre de 2028 (y qué fechas ya no valen)"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Antes: 1 de enero de 2027 para entidades y 1 de julio de 2027 para personas físicas y resto de usuarios. Estas dos fechas han dejado de valer.",
+        "Ahora: 6 de octubre de 2028 para ambos grupos, según el Real Decreto-ley 43/2026 (BOE, 25 de noviembre de 2026).",
+        "La nueva fecha se enlaza con la prevista para la factura electrónica obligatoria entre empresas (B2B): si esa fecha se mueve, la de Verifactu se movería con ella.",
+        "Lo que no cambia: la fecha del 29 de julio de 2025 para que fabricantes y desarrolladores de programas de facturación adapten sus sistemas se mantiene."
+      ]
+    },
+    {
+      "type": "tip",
+      "title": "Atención al «pendiente de convalidación»",
+      "text": "Un real decreto-ley entra en vigor al publicarse, pero el Congreso debe convalidarlo después. Hasta entonces se considera pendiente. Antes de comprar o cambiar de programa de facturación, comprueba la fecha en la sede de la Agencia Tributaria (sede.agenciatributaria.gob.es, sección de Verifactu) y en el BOE (boe.es)."
+    },
+    {
+      "type": "h2",
+      "text": "¿Me afecta si facturo con Excel o Word?"
+    },
+    {
+      "type": "p",
+      "text": "Verifactu está pensado para los sistemas informáticos que se usan para facturar. Si emites facturas con un programa o aplicación, fíjate en si tu proveedor lo adapta. Si usas plantillas manuales, consulta tu caso con tu gestor o con la AEAT, porque el detalle depende de cómo emitas y guardes cada factura. En cualquier caso, según la norma actual, hasta octubre de 2028 no hay obligación de Verifactu."
+    },
+    {
+      "type": "h2",
+      "text": "Qué puedes hacer ya sin pagar nada"
+    },
+    {
+      "type": "checklist",
+      "title": "Lista para esta semana",
+      "items": [
+        "Apunta la nueva fecha (6-oct-2028) y quita la antigua de tu calendario.",
+        "Pregunta a tu gestor o a tu proveedor de facturación si ya han actualizado sus plazos.",
+        "Numera tus facturas en orden y no borres ninguna: es buena práctica con o sin Verifactu.",
+        "Guarda copia de todas las facturas emitidas y recibidas, en PDF y con fecha.",
+        "Crea tus facturas con el generador gratuito de LevanteHUB: PDF con tu logo, numeración automática y clientes guardados."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "El generador de facturas, albaranes y presupuestos de LevanteHUB está en /herramientas/generador-facturas-albaranes-presupuestos y es gratis para empezar. Sirve para ordenar tu facturación; no es un programa homologado de Verifactu ni lo sustituye, así que cuando se acerque la fecha tendrás que comprobar con tu gestor qué programa usar."
+    },
+    {
+      "type": "h2",
+      "text": "Pide a una IA una lista de preguntas para tu gestor"
+    },
+    {
+      "type": "p",
+      "text": "Puedes copiar este mensaje en ChatGPT, Gemini o Claude: «Soy autónomo en España y emito unas 20 facturas al mes con una plantilla de Excel. Hazme una lista de preguntas para hacerle a mi gestor sobre Verifactu y la factura electrónica, con el plazo del 6 de octubre de 2028». Revisa siempre las fechas con fuentes oficiales: una IA puede equivocarse."
+    },
+    {
+      "type": "h2",
+      "text": "Otras novedades del mismo decreto"
+    },
+    {
+      "type": "p",
+      "text": "Ese mismo decreto trae más cambios que afectan a autónomos, como el IVA y el modelo 130. Los repasaremos en guías aparte; mientras tanto, si te toca presentar en enero, tienes enlazadas las guías del modelo 303 y del modelo 130."
+    },
+    {
+      "type": "p",
+      "text": "Fuentes: Real Decreto-ley 43/2026, BOE de 25 de noviembre de 2026; análisis de Cuatrecasas sobre el RDL 43/2026; Agencia Tributaria, sistemas informáticos de facturación (Verifactu). Nota: el día de la revisión no pudimos abrir el texto íntegro del BOE, así que te recomendamos comprobarlo tú."
+    },
+    {
+      "type": "h2",
+      "text": "¿Prefieres que lo hagamos por ti?"
+    },
+    {
+      "type": "p",
+      "text": "En LevanteHUB diseñamos webs para negocios y las posicionamos en Google. Mira nuestros servicios en /servicios-web o escríbenos desde /contacto."
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿Verifactu es obligatorio en 2027?",
+      "a": "No: según el Real Decreto-ley 43/2026 la obligación se aplaza al 6 de octubre de 2028. Está pendiente de convalidación, así que conviene revisarlo."
+    },
+    {
+      "q": "¿Cuándo es obligatorio Verifactu para autónomos?",
+      "a": "El 6 de octubre de 2028, según la norma publicada el 25 de noviembre de 2026."
+    },
+    {
+      "q": "¿Puedo seguir haciendo facturas en Excel?",
+      "a": "Hasta octubre de 2028 no hay obligación de Verifactu según la norma actual. Antes de esa fecha, consulta con tu gestor qué te conviene."
+    },
+    {
+      "q": "¿Qué pasa con los fabricantes de programas de facturación?",
+      "a": "La fecha del 29 de julio de 2025 para adaptar sus sistemas se mantiene, según el análisis de Cuatrecasas."
+    },
+    {
+      "q": "¿Tengo que hacer algo ahora?",
+      "a": "Solo anotar la nueva fecha, ordenar tus facturas y preguntar a tu gestor o proveedor. No hace falta comprar nada hoy."
+    }
+  ]
+}
