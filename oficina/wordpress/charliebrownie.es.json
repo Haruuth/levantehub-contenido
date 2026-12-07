@@ -96,5 +96,15 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-clarity.php",
     "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v14",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 7-dic): pastrami en la descripción de la carta y noindex de categoría y autor"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v14-purgar",
+    "accion": "purgar"
   }
 ]

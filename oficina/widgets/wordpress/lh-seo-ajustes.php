@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.3 (7-dic-2026)
+ * Version: 1.4 (7-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -28,7 +28,15 @@ function lh_seo_ajuste() {
                 'd' => 'Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp.',
             ],
         ],
+        'charliebrownie.es' => [
+            '/carta/' => [
+                'd' => 'Carta de Charlie Brownie en Valencia: entrantes para compartir, sándwich de pastrami casero, carnes, pescados, postres y arroces por encargo (24 h antes).',
+            ],
+        ],
         'lapizcadesal.es' => [
+            '/arroces-valencia-centro/' => [
+                't' => 'Arroces en Valencia centro desde 16 €: paella y Senyoret | La Pizca de Sal',
+            ],
             '/comidas-y-cenas-de-empresa/' => [
                 't' => 'Cenas y comidas de empresa de Navidad en Valencia | La Pizca de Sal',
                 'd' => 'Menú de empresa para Navidad junto a las Torres de Quart: desde 42 € por persona, o 52 € con bebida incluida. Consulta disponibilidad para vuestra fecha.',
@@ -63,3 +71,10 @@ foreach (['pre_get_document_title', 'wpseo_title', 'wpseo_opengraph_title', 'wps
 foreach (['wpseo_metadesc', 'wpseo_opengraph_desc', 'wpseo_twitter_description'] as $f) {
     add_filter($f, function ($v) { $a = lh_seo_ajuste(); return ($a && !empty($a['d'])) ? $a['d'] : $v; }, 999);
 }
+
+// Charlie Brownie (aprobado por el dueño, 7-dic-2026): las páginas vacías de categoría y de autor, fuera de Google.
+add_filter('wpseo_robots', function ($v) {
+    $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
+    if ($host === 'charliebrownie.es' && (is_category() || is_author())) return 'noindex, follow';
+    return $v;
+}, 999);

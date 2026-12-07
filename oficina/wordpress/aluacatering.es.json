@@ -173,5 +173,21 @@
   {
     "id": "2026-12-07-lumen-seo-ajustes-v13-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-07-ejecutor-casera-h1",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "Comida casera para llevar en Valencia - menu diario",
+    "poner": "Comida casera para llevar, a domicilio y para oficinas en Valencia"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v14",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php"
+  },
+  {
+    "id": "2026-12-07-ejecutor-casera-h1-purgar",
+    "accion": "purgar"
   }
 ]
