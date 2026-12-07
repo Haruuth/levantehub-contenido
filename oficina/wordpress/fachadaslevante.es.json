@@ -118,5 +118,10 @@
   {
     "id": "2026-12-07-ejecutor-tv-purgar2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-07-claude-clarity",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php"
   }
 ]
