@@ -156,5 +156,9 @@
     "id": "2026-12-07-claude-clarity",
     "accion": "actualizar_archivo",
     "archivo": "lh-clarity.php"
+  },
+  {
+    "id": "2026-12-07-claude-clarity-purgar",
+    "accion": "purgar"
   }
 ]
