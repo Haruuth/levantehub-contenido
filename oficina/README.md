@@ -25,6 +25,9 @@ El dueño (Haruuth) habla español y no es programador. Lo mira cada mañana: qu
 | unicovalencia.com | [clientes/unicovalencia.md](clientes/unicovalencia.md) | Alta |
 | aluacatering.es | [clientes/aluacatering.md](clientes/aluacatering.md) | Alta |
 | fachadaslevante.es | [clientes/fachadaslevante.md](clientes/fachadaslevante.md) | Alta (ticket alto) |
+| toby.am | clientes/toby.md (la crea el Ejecutor con la orden «toby-publicar») | Alta (tienda online nueva, 7-dic-2026) |
+
+**Toby (toby.am): cómo se cambia y se publica (decisión del dueño, 7-dic-2026: todo en la nube, sin ordenadores).** La web buena está en el repo Haruuth/levantehub-web, carpeta `sitios/toby/web/` (léete `sitios/toby/LEEME.md`). Cualquier cambio de Toby se hace ahí, commit y push a main: el flujo «Toby: publicar y dominio» (`.github/workflows/toby.yml`) lo sube solo al hosting con la API de cPanel. NUNCA edites los archivos de Toby directamente en cPanel ni con Chrome: la siguiente publicación los pisaría. `products.js` e `img/` solo están en el hosting y el flujo no los toca. Comprobar dominio, DNS y web: Actions → «Toby: publicar y dominio» → `estado`. Lo único que sigue necesitando Chrome son Search Console y Analytics (alta una sola vez).
 
 **Fuera de la oficina por ahora:** charliebrownie.es y lapizcadesal.es (pagan poco y los dueños no quieren ciertos cambios). Ningún agente las toca ni las incluye en informes. Única excepción (27-nov-2026): Lucía publica una novedad semanal en sus fichas de Google, y nada más.
 
