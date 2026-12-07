@@ -1,0 +1,214 @@
+{
+ "slug": "seo-para-ia-negocio-local",
+ "title": "Curso gratis de SEO para IA: que ChatGPT y Google recomienden tu negocio",
+ "description": "Curso gratis y práctico: qué miran ChatGPT, Gemini y Google para recomendar un negocio y qué puedes hacer tú esta semana, con ejemplos de Valencia.",
+ "date": "2026-12-07",
+ "area": "GEO",
+ "character": "nuri",
+ "nivel": "Inicial",
+ "duracion": "1 h en total",
+ "busqueda": "seo para ia / cómo aparecer en chatgpt",
+ "resultado": "Tendrás tus robots y tu indexación revisados, una página de servicio reescrita para ser citable, tus datos coherentes en ficha y directorios y una hoja con pruebas en ChatGPT, Gemini y Google para medir el avance mes a mes.",
+ "intro": "Cada vez más clientes preguntan a ChatGPT, Gemini o a las respuestas de IA de Google «¿qué fisioterapeuta, taller o restaurante me recomiendas en mi barrio?». Nadie puede prometerte que te nombren. Pero sí puedes asegurarte de que los rastreadores pueden leerte, de que Google puede mostrarte, de que tu información es clara y coherente y de que tienes reseñas reales. En este curso lo haces paso a paso, apoyándote en la documentación oficial de Google y OpenAI y separando lo comprobado de lo que son modas.",
+ "para_quien": [
+  "Dueños de negocios locales y autónomos con web y ficha de Google",
+  "Quien oye hablar de «SEO para IA» o «GEO» y no sabe qué es humo y qué es real",
+  "Responsables de marketing de pymes que quieren pasos concretos y medibles"
+ ],
+ "materiales": [
+  "Una cuenta de Google",
+  "Acceso a tu web (o a quien la gestiona) y a tu ficha de Google",
+  "Search Console (gratis)",
+  "Google Sheets (gratis)",
+  "ChatGPT, Gemini o Claude en su versión gratuita"
+ ],
+ "lecciones": [
+  {
+   "titulo": "Qué es SEO para IA y qué no (los mitos que te hacen perder tiempo)",
+   "resumen": "Entiende qué piden de verdad Google y OpenAI para que una IA pueda mostrar tu negocio, y qué es humo.",
+   "minutos": 8,
+   "pasos": [
+    "Quédate con la idea clave: según la guía de Google (actualizada el 2-dic-2026), optimizar para las respuestas de IA «sigue siendo SEO». No existe una disciplina aparte con trucos secretos.",
+    "Apunta el único requisito que Google da por escrito: la página debe estar indexada y poder mostrarse en Google con un fragmento (snippet). Aun cumpliéndolo, Google avisa de que rastrear, indexar y mostrar «no está garantizado».",
+    "Tacha de tu lista lo que Google dice que NO hace falta: un archivo llms.txt, un marcado especial para IA, trocear el texto en trozos mini o reescribir todo «para la IA». Los datos estructurados son útiles, pero no obligatorios.",
+    "Distingue las tres cosas que la gente mezcla: SEO (aparecer en Google), AEO/GEO (que una respuesta de IA te nombre o cite) y publicidad. En este curso trabajamos las dos primeras, sin pagar.",
+    "Haz tu prueba de partida: abre ChatGPT, Gemini y Google y escribe 3 preguntas como las haría un cliente (ejemplo: «mejor fisioterapeuta deportivo en Ruzafa, Valencia»). Copia en una hoja qué negocios salen y si sales tú.",
+    "Anota la fecha: es tu punto de partida para comparar dentro de un mes."
+   ],
+   "aplicacion": "Una clínica de fisioterapia de Valencia ha oído que «hay que salir en ChatGPT». Antes de gastar nada, prueba 3 preguntas reales de pacientes en tres sitios y comprueba si aparece. Eso le dice dónde está hoy, no una promesa de nadie.",
+   "tarea": "Crea la hoja «Pruebas IA» con 3 preguntas, 3 columnas (ChatGPT, Gemini, Google) y la fecha de hoy. Comprobable: la hoja existe y tiene 9 casillas rellenadas.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-07_seo-para-ia-negocio-local/leccion-1.mp4",
+    "titulo": "Qué es SEO para IA y qué no (los mitos que te hacen perder tiempo)"
+   }
+  },
+  {
+   "titulo": "Deja entrar a los robots de la IA (robots.txt en 10 minutos)",
+   "resumen": "Comprueba que ninguno de los rastreadores que alimentan la búsqueda de ChatGPT y de Google esté bloqueado por error.",
+   "minutos": 10,
+   "pasos": [
+    "Abre tudominio.es/robots.txt en el navegador. Si te da 404 no pasa nada: sin archivo, nadie está bloqueado. Si ves líneas «Disallow: /», sigue leyendo.",
+    "Aprende los tres nombres de OpenAI según su documentación: OAI-SearchBot (la búsqueda de ChatGPT: es el que te interesa permitir), GPTBot (entrena modelos: bloquearlo no te quita de la búsqueda) y ChatGPT-User (acciones que pide un usuario en concreto).",
+    "Busca en tu robots.txt reglas para OAI-SearchBot. Si no hay ninguna y no hay un «User-agent: *» con «Disallow: /», está permitido. Para dejarlo explícito (sintaxis estándar de robots.txt) añade: «User-agent: OAI-SearchBot» y debajo «Allow: /».",
+    "Decide con tranquilidad sobre GPTBot: permitirlo o no solo afecta al entrenamiento de modelos, no a que ChatGPT te muestre en búsquedas. Es una decisión tuya, no un requisito.",
+    "Revisa los bloqueos que no ves en robots.txt: plugins de seguridad, cortafuegos o servicios tipo Cloudflare. OpenAI pide permitir las solicitudes desde las IP que publica en openai.com/searchbot.json; si alguien gestiona tu web, pídele que lo compruebe.",
+    "Comprueba que tus páginas importantes responden con código 200, no llevan «noindex» olvidado y que el texto está en el HTML y no solo cargado con JavaScript (abre la página, pulsa Ctrl+U y busca una frase tuya).",
+    "Cuando cambies robots.txt, OpenAI indica que puede tardar unas 24 horas en reflejarse. Apunta la fecha del cambio."
+   ],
+   "aplicacion": "Una floristería de Valencia estrenó web hace un año y su plugin de seguridad bloquea rastreadores desconocidos. Al abrir su robots.txt y revisar el cortafuegos descubre que ningún robot de IA puede entrar. Es un fallo de 10 minutos que lo cambia todo.",
+   "tarea": "Anota en tu hoja: URL de tu robots.txt, si OAI-SearchBot está permitido (sí/no) y si tus 3 páginas clave dan 200 y muestran el texto en Ctrl+U.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-07_seo-para-ia-negocio-local/leccion-2.mp4",
+    "titulo": "Deja entrar a los robots de la IA (robots.txt en 10 minutos)"
+   }
+  },
+  {
+   "titulo": "Sé elegible en Google: indexación y fragmentos (Search Console)",
+   "resumen": "Comprueba con herramientas gratuitas que Google puede indexar y mostrar tus páginas con fragmento, la condición de partida para sus funciones de IA.",
+   "minutos": 9,
+   "pasos": [
+    "Entra en Search Console (search.google.com/search-console) con tu web verificada. Si aún no la tienes, sigue antes nuestro curso «Mide tu web y tu ficha de Google gratis».",
+    "Pega en la barra superior la URL de tu página de servicio principal y lee el resultado de «Inspección de URL»: debe decir que la URL está en Google.",
+    "Si no está, pulsa «Solicitar indexación» (ver nuestra guía de sitemap e indexación). Pedirlo no garantiza que Google la indexe: es un aviso, no una orden.",
+    "Comprueba que no impides los fragmentos: busca en el código de tu página una etiqueta «nosnippet» o «max-snippet:0». Según la guía de Google, una página que no puede mostrarse con fragmento no es elegible para las funciones de IA.",
+    "Busca en Google «site:tudominio.es» y mira si aparecen tus páginas de servicio. Es una comprobación rápida, no un recuento exacto.",
+    "Revisa el informe de Rendimiento de Search Console y apunta las consultas por las que ya apareces: son las preguntas sobre las que Google ya te relaciona, y las mejores candidatas para mejorar."
+   ],
+   "aplicacion": "Un taller de bicicletas de Benimaclet tiene 12 páginas en su web, pero solo 4 están indexadas. Las de «reparación de bicicletas eléctricas» no, y justo esa es la que le interesa.",
+   "tarea": "Inspecciona 3 URLs de tu web en Search Console y anota para cada una: indexada sí/no y si lleva nosnippet.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-07_seo-para-ia-negocio-local/leccion-3.mp4",
+    "titulo": "Sé elegible en Google: indexación y fragmentos (Search Console)"
+   }
+  },
+  {
+   "titulo": "Crea páginas que una IA (y un cliente) quiera citar",
+   "resumen": "Una página por servicio, con respuesta directa arriba y datos propios que no se encuentran copiando a la competencia.",
+   "minutos": 12,
+   "pasos": [
+    "Haz una página por cada servicio importante, no una sola «Servicios» con todo mezclado. Es un consejo que repiten las guías que analizamos y encaja con la pauta de Google de contenido útil para personas.",
+    "Escribe en la primera frase de la página la respuesta directa: qué haces, para quién, en qué zona y cuánto tarda o cuesta de forma orientativa. Ejemplo: «Reparamos bicicletas eléctricas en Benimaclet (Valencia): revisión en 48 horas y presupuesto antes de empezar».",
+    "Usa como títulos las preguntas reales de tus clientes («¿Cuánto cuesta cambiar la batería?»). Para encontrarlas, mira las consultas de Search Console y lo que te preguntan por WhatsApp.",
+    "Añade lo que solo tú puedes decir: tus plazos reales, fotos propias, casos de clientes (con permiso), tu zona y tus precios orientativos. Google pide un «punto de vista propio» y desaconseja el contenido que solo repite lo que ya hay en otras webs.",
+    "Mantén los datos exactos y al día: horario, teléfono, precios y plazos. Google lo recomienda expresamente y una IA que repite un dato viejo te deja mal.",
+    "Usa la IA como ayudante, no como autora. Prompt para copiar en ChatGPT, Gemini o Claude: «Soy [tu negocio] en [barrio, ciudad]. Estos son mis servicios y precios: [lista]. Dame 10 preguntas reales que haría un cliente antes de contratarme, ordenadas de más a menos importante». Responde tú con tus datos.",
+    "No hagas cientos de páginas casi iguales para cada barrio o variante: Google lo considera contenido a escala para manipular y puede ser spam.",
+    "Si quieres, añade datos estructurados (LocalBusiness, FAQ) y valídalos con la prueba de resultados enriquecidos de Google. Útil, pero no hace falta para salir en IA."
+   ],
+   "aplicacion": "Un estudio de fisioterapia en Valencia reescribe su página «Fisioterapia deportiva»: respuesta directa arriba, 6 preguntas reales de pacientes (precio de la sesión, bono, plazo para citas), fotos propias de la sala y el nombre del fisio con su colegiado.",
+   "tarea": "Reescribe UNA página de servicio con respuesta directa en la primera frase y al menos 5 preguntas reales como títulos. Comprobable: publicada y con la fecha de hoy.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-07_seo-para-ia-negocio-local/leccion-4.mp4",
+    "titulo": "Crea páginas que una IA (y un cliente) quiera citar"
+   }
+  },
+  {
+   "titulo": "Ficha de Google, reseñas y directorios: lo que refuerza tu presencia",
+   "resumen": "Haz que tu negocio diga lo mismo en todas partes y consigue reseñas reales que describan qué haces y dónde.",
+   "minutos": 12,
+   "pasos": [
+    "Google indica en su guía que el Perfil de Empresa puede ayudar a que tus servicios sean visibles en respuestas de IA y en otros resultados de Google. Completa tu ficha: categoría principal, servicios, descripción, horario, fotos y enlace a tu web.",
+    "Haz una tabla con nombre, dirección, teléfono, horario y web tal y como están en tu web, tu ficha de Google, Bing Places y cada directorio donde estés. Corrige cualquier diferencia: la coherencia es un consejo repetido en todas las guías que analizamos.",
+    "Da de alta o revisa tu negocio en Bing Places (gratuito) y en 2-3 directorios que use la gente de tu sector en España (por ejemplo, TripAdvisor o TheFork en restauración, Doctoralia en salud, portales de tu gremio). Busca en Google «categoría + tu ciudad» y mira qué directorios salen.",
+    "Pide reseñas reales con el enlace y el QR oficiales de tu ficha, sin regalar nada a cambio y sin elegir a quién se lo pides (ver nuestra guía «pedir reseñas de Google con enlace y QR»). Pide con naturalidad que cuenten qué servicio recibieron.",
+    "Responde a todas las reseñas con tu nombre, el servicio y la zona de forma natural, sin repetir frases ni meter palabras clave a la fuerza (ver nuestra guía de reseñas negativas).",
+    "Mira las menciones: una nota en la web de tu asociación de comerciantes, un reportaje local o una lista «mejores de tu barrio» con tu nombre. Son opinión de las guías, no un requisito demostrado; úsalas si salen de forma legítima.",
+    "Importante: nadie ha publicado una fuente oficial que explique cómo elige ChatGPT a los negocios locales. Las guías de terceros se contradicen (Bing, Google, Maps). Haz lo que te beneficia igualmente con clientes y deja de buscar atajos."
+   ],
+   "aplicacion": "Un restaurante de Russafa figura como «Av. del Reino de Valencia 12» en su web y «Reino de Valencia, 12 bajo» en TripAdvisor, con dos teléfonos distintos. Unifica los datos, completa la ficha y pide a sus clientes del fin de semana que cuenten qué plato pidieron.",
+   "tarea": "Rellena la tabla de coherencia (web, Google, Bing, 2 directorios) y corrige al menos 2 diferencias. Comprobable: tabla con fecha.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-07_seo-para-ia-negocio-local/leccion-5.mp4",
+    "titulo": "Ficha de Google, reseñas y directorios: lo que refuerza tu presencia"
+   }
+  },
+  {
+   "titulo": "Mide si funciona: prueba mensual y fuentes de visitas",
+   "resumen": "Un sistema sencillo y gratuito para saber si las IAs empiezan a nombrarte y si llegan clientes, sin fiarte de cifras inventadas.",
+   "minutos": 9,
+   "pasos": [
+    "Repite cada mes tus 10 preguntas de cliente en ChatGPT, Gemini y Google y apunta si apareces, en qué posición de la lista y qué fuentes citan. Las respuestas de IA varían, así que mira la tendencia, no un día suelto.",
+    "Si tienes Google Analytics 4, mira en Adquisición > Tráfico las visitas que vienen de chatgpt.com, gemini.google.com o perplexity.ai. Algunas guías indican que ChatGPT añade utm_source=chatgpt.com a sus enlaces: compruébalo en tu GA4, porque no lo hemos podido confirmar en la documentación oficial.",
+    "En Search Console compara los últimos 28 días con el periodo anterior (impresiones, clics, posición de la página que mejoraste). Google recomienda este tipo de comparación para entender el rendimiento.",
+    "Pregunta a cada cliente nuevo «¿cómo nos has encontrado?» y apunta la respuesta en la hoja. Es la medición más fiable para un negocio pequeño.",
+    "Cuenta resultados reales (llamadas, citas, reservas), no solo visitas o apariciones.",
+    "Anota cada cambio con su fecha en la hoja. Así sabrás cuál funcionó, en lugar de cambiar cinco cosas a la vez y no saber la causa."
+   ],
+   "aplicacion": "La clínica de fisioterapia repite sus 10 preguntas el día 7 y el día 30. En la primera prueba no salía; al mes aparece en una respuesta de Gemini y en el recepcionista nota que 2 pacientes dicen «te vi en una respuesta de IA». Es una señal, no una garantía.",
+   "tarea": "Haz la segunda ronda de pruebas dentro de 7 días y compara con la hoja de partida. Comprobable: columna con la fecha nueva y las 3 señales anotadas.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-07_seo-para-ia-negocio-local/leccion-6.mp4",
+    "titulo": "Mide si funciona: prueba mensual y fuentes de visitas"
+   }
+  }
+ ],
+ "seguimiento": [
+  "A los 7 días: repite tus 3 preguntas de partida, revisa que robots.txt sigue permitiendo OAI-SearchBot, que tus 3 páginas clave siguen indexadas y que la página reescrita está publicada. Anota qué ha cambiado.",
+  "A los 30 días: repite las 10 preguntas en ChatGPT, Gemini y Google; compara en Search Console 28 días contra el periodo anterior; mira en GA4 las visitas de chatgpt.com y gemini.google.com y pregunta a tus clientes nuevos cómo te encontraron. Decide el siguiente cambio."
+ ],
+ "faq": [
+  {
+   "q": "¿Se puede pagar para salir en ChatGPT?",
+   "a": "Las recomendaciones orgánicas no se compran: las guías que hemos analizado coinciden en que no hay forma de pagar por salir en una respuesta. OpenAI tiene un rastreador específico para anuncios (OAI-AdsBot), que es otra cosa y no se trata en este curso."
+  },
+  {
+   "q": "¿Si bloqueo GPTBot desaparezco de ChatGPT?",
+   "a": "Según la documentación de OpenAI, GPTBot es el rastreador de entrenamiento de modelos y OAI-SearchBot es el de la búsqueda. Se pueden gestionar por separado: bloquear GPTBot no te quita de la búsqueda, pero bloquear OAI-SearchBot sí puede impedir que salgas en ella."
+  },
+  {
+   "q": "¿Cuánto tarda en verse el efecto?",
+   "a": "OpenAI indica que un cambio en robots.txt puede tardar unas 24 horas en reflejarse. El resto (reseñas, mejoras de página, menciones) no tiene un plazo garantizado: mide cada mes y no esperes resultados inmediatos."
+  },
+  {
+   "q": "¿El SEO para IA es distinto del SEO normal?",
+   "a": "Google afirma que optimizar para sus funciones de IA sigue siendo SEO y que no hacen falta archivos ni marcados especiales. Para ChatGPT añade una comprobación concreta: no bloquear OAI-SearchBot."
+  },
+  {
+   "q": "¿Necesito un archivo llms.txt?",
+   "a": "Para Google no: su guía dice que no hace falta. No hay una fuente oficial que demuestre que sea necesario en otros sistemas, así que no lo pagues ni lo conviertas en prioridad."
+  },
+  {
+   "q": "¿Puede salir un negocio pequeño?",
+   "a": "Nadie puede garantizarlo. Lo que sí puedes hacer es ser más claro y específico que los demás sobre tu servicio y tu zona, con datos propios, ficha completa y reseñas reales. No hace falta tener una web grande."
+  },
+  {
+   "q": "¿De dónde saca ChatGPT las recomendaciones de negocios locales?",
+   "a": "No hay una fuente oficial que lo detalle y las guías de terceros se contradicen (Bing, Google, Maps, directorios). Por eso el curso se centra en lo que beneficia en cualquier caso: ser accesible, coherente y recomendado por clientes reales."
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Google Search Central: Optimizing your website for generative AI features on Google Search (act. 2-dic-2026)",
+   "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  },
+  {
+   "nombre": "Google Search Central: AI features and your website",
+   "url": "https://developers.google.com/search/docs/appearance/ai-features"
+  },
+  {
+   "nombre": "OpenAI: documentación de rastreadores (OAI-SearchBot, GPTBot, ChatGPT-User)",
+   "url": "https://developers.openai.com/api/docs/bots"
+  },
+  {
+   "nombre": "Vértigo Marketing: SEO para IA, guía y prueba (29-oct-2026), contrastada",
+   "url": "https://vertigomkt.com/guias/seo-para-ia/"
+  },
+  {
+   "nombre": "SEO Málaga: cómo aparecer en ChatGPT con un negocio local (13-nov-2026), contrastada",
+   "url": "https://seomalaga.com/como-aparecer-en-chatgpt-si-tienes-un-negocio-local/"
+  },
+  {
+   "nombre": "Maxgueta: cómo aparecer en ChatGPT, Gemini y Perplexity (13-nov-2026), contrastada",
+   "url": "https://maxgueta.com/como-aparecer-en-chatgpt-gemini-perplexity-negocios-locales/"
+  }
+ ],
+ "tags": [
+  "seo para ia",
+  "geo",
+  "chatgpt",
+  "gemini",
+  "ai overviews",
+  "negocio local",
+  "valencia"
+ ]
+}
