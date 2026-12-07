@@ -106,5 +106,15 @@
   {
     "id": "2026-12-07-ejecutor-seo-ajustes-v14-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v14b",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Repetido: la primera vez GitHub aún servía la v1.3"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v14b-purgar",
+    "accion": "purgar"
   }
 ]
