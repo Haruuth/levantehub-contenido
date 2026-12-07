@@ -93,3 +93,4 @@ Una línea por acción: fecha | web | acción | enlace
 - Pantallas nuevas en hy/ru/en: crear cuenta, entrar, "revisa tu correo", bienvenida, enlace caducado, mis datos. En móvil la ventana sale desde abajo.
 - Toby redibujado como cachorro (también en el correo: img/toby-cachorro.png).
 - Keyword Planner: espera entre llamadas y reintentos si Google pide esperar. Los fallos del 5-6 dic eran el 403 de antes de la aprobación.
+- 7-dic 17:05 · Corrección: otra sesión ya estaba publicando toby.am desde levantehub-web/sitios/toby/web (cuentas con contraseña, panel /admin/, blog, Toby gris y blanco como en la foto). Las subidas a mano desde oficina/sitios/toby/nuevo la pisaron un rato; ya está otra vez la versión buena y se ha borrado /home/levantehub/toby-datos. A partir de ahora, solo se cambia toby.am en levantehub-web.
