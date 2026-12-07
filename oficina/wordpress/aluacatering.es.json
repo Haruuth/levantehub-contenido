@@ -163,5 +163,15 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-clarity.php",
     "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+  },
+  {
+    "id": "2026-12-07-lumen-seo-ajustes-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Lumen: recomendaciones de Álex (título Navidad ALUA con 35 €; descripción EN/RU de Erevan con dirección y horario)"
+  },
+  {
+    "id": "2026-12-07-lumen-seo-ajustes-v13-purgar",
+    "accion": "purgar"
   }
 ]

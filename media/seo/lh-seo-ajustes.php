@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.2 (6-dic-2026)
+ * Version: 1.3 (7-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -19,6 +19,9 @@ function lh_seo_ajuste() {
             '/comida-casera-para-llevar-en-valencia/' => [
                 't' => 'Comida casera para llevar y a domicilio en Valencia | ALUA',
                 'd' => 'Comida casera para llevar y a domicilio en Valencia: menú del día para oficinas, casa y equipos, sin depender del delivery. Pide hoy por WhatsApp con ALUA Catering.',
+            ],
+            '/menu-navidad-a-domicilio-valencia/' => [
+                't' => 'Menú de Navidad 2026 a domicilio en Valencia por 35 €/persona',
             ],
             '/catering-a-domicilio-en-valencia/' => [
                 't' => 'Catering a domicilio en Valencia: menús, montaje y camareros | ALUA',
@@ -42,11 +45,11 @@ function lh_seo_ajuste() {
             ],
             '/ru/' => [
                 't' => 'Типография в Ереване: визитки, буклеты, наклейки | Erevan Print',
-                'd' => 'Типография в Ереване для компаний и частных клиентов: визитки, буклеты, наклейки и этикетки, рекламная и широкоформатная печать. Напишите нам в WhatsApp.',
+                'd' => 'Типография в Ереване, ул. Тиграна Петросяна 45/2, с 07:00 до 00:00: визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.',
             ],
             '/en/' => [
                 't' => 'Printing in Yerevan: cards, booklets, stickers | Erevan Print',
-                'd' => 'Print shop in Yerevan for companies and individuals: business cards, booklets, stickers and labels, advertising and large-format printing. Message us on WhatsApp.',
+                'd' => 'Print shop in Yerevan at 45/2 Tigran Petrosyan St, open 07:00–00:00: business cards, booklets, stickers, labels and large-format printing. Message us on WhatsApp.',
             ],
         ],
     ];

@@ -199,5 +199,15 @@
  {
   "id": "2026-12-07-anuncio-v21-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-lumen-seo-ajustes-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen: recomendaciones de Álex (título Navidad ALUA con 35 €; descripción EN/RU de Erevan con dirección y horario)"
+ },
+ {
+  "id": "2026-12-07-lumen-seo-ajustes-v13-purgar",
+  "accion": "purgar"
  }
 ]
