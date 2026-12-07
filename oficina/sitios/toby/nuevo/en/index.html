@@ -802,7 +802,7 @@ function boxR(){
  $('bList').innerHTML=t('inc')[bx.plan].map(s=>`<li>${esc(s)}</li>`).join('');
  const nd=nextSame();
  $('hDate')&&($('hDate').textContent=dfmt(nd));$('bDate').textContent=dfmt(nd);}
-$('sub').onclick=()=>{const H={hy:'Բարև Toby։ Ուզում եմ պատվիրել Toby Box՝',ru:'Здравствуйте, Toby! Хочу оформить Toby Box:',en:'Hi Toby! I would like the Toby Box:'}[lang];const m=[t(bx.pet)+(bx.pet==='dog'?' · '+t(bx.size):''),t('plan')+': '+t(bx.plan),t('month')+': '+$('bPrice').textContent,t('next')+': '+$('bDate').textContent];window.open('https://wa.me/37441620002?text='+encodeURIComponent(H+'\n'+m.join('\n')),'_blank');$('sub').textContent=t('subOk');setTimeout(()=>$('sub').textContent=t('subB'),4000)};
+$('sub').onclick=()=>{const H={hy:'Բարև Toby։ Ուզում եմ պատվիրել Toby Box՝',ru:'Здравствуйте, Toby! Хочу оформить Toby Box:',en:'Hi Toby! I would like the Toby Box:'}[lang];const m=[t(bx.pet)+(bx.pet==='dog'?' · '+t(bx.size):''),t('plan')+': '+t(bx.plan),t('month')+': '+$('bPrice').textContent,(typeof t('next')==='function'?t('next')($('bDate').textContent):t('next')+': '+$('bDate').textContent)];window.open('https://wa.me/37441620002?text='+encodeURIComponent(H+'\n'+m.join('\n')),'_blank');$('sub').textContent=t('subOk');setTimeout(()=>$('sub').textContent=t('subB'),4000)};
 
 /* ---------- Toby chat ---------- */
 let hist=[],sample=null,busy=false;
