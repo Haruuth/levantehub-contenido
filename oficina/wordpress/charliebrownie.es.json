@@ -116,5 +116,15 @@
   {
     "id": "2026-12-07-ejecutor-seo-ajustes-v14b-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v15",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "noindex de categoría y autor también con el filtro nuevo de Yoast"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v15-purgar",
+    "accion": "purgar"
   }
 ]

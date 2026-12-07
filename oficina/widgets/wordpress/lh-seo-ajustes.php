@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.4 (7-dic-2026)
+ * Version: 1.5 (7-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -77,4 +77,18 @@ add_filter('wpseo_robots', function ($v) {
     $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
     if ($host === 'charliebrownie.es' && (is_category() || is_author())) return 'noindex, follow';
     return $v;
+}, 999);
+function lh_seo_charlie_noindex() {
+    $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
+    return $host === 'charliebrownie.es' && (is_category() || is_author());
+}
+add_filter('wpseo_robots_array', function ($r) {
+    if (!lh_seo_charlie_noindex()) return $r;
+    $r['index'] = 'noindex'; $r['follow'] = 'follow';
+    return $r;
+}, 999);
+add_filter('wp_robots', function ($r) {
+    if (!lh_seo_charlie_noindex()) return $r;
+    unset($r['index']); $r['noindex'] = true; $r['follow'] = true;
+    return $r;
 }, 999);
