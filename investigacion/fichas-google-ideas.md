@@ -62,3 +62,8 @@
 - Navidad por la noche: «que hacer en navidad en valencia» 1.000 y «planes navidad valencia» 720 búsquedas en diciembre (Keyword Planner, Valencia). Publicación de ficha esta semana: «Plan de Navidad en Juan Llorens: tardeo en terraza y noche de cócteles» con enlace a https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ y los horarios del 24, 25 y 31-dic cuando el dueño los confirme.
 - El enlace de reservar de la ficha (https://unicovalencia.com/reserva-unico/?utm_source=google&utm_medium=perfil&utm_campaign=reservar) sale 375 veces en Google en posición 2,9 y 0 clics en 28 días: la ficha funciona; el arreglo está en la web (esa página no tiene «canonical»), no en la ficha.
 - Despedidas: «despedidas valencia» 1.000 búsquedas en febrero. Si el dueño acepta despedidas, añadir «Despedidas de soltero/a» en los servicios o atributos de la ficha a mediados de enero.
+
+## 8-dic-2026 · ALUA Catering (Romu)
+- «comida para llevar cerca de mi»: 12.100 búsquedas/mes en Valencia (Keyword Planner, 8-dic; 40.500 en España). Es una búsqueda de mapa: se gana con la ficha. Idea: que la ficha de ALUA muestre «comida para llevar / a domicilio» (categoría secundaria si Google la ofrece, servicios y productos con el menú casero) y una publicación semanal con el menú de la semana.
+- «comida a domicilio valencia» 590/mes; «paella para llevar valencia» 390/mes (720 en marzo, Fallas): solo si ALUA hace paellas (confirmar con el dueño).
+- Navidad: «bandejas de canapes a domicilio» 1.900 en diciembre (España) y «menu nochevieja para llevar» 1.000 en diciembre (España): publicación en la ficha con canapés y menú de Navidad (35 €/persona, ya en la web).
