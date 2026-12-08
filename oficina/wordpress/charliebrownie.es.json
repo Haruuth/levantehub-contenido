@@ -1,140 +1,150 @@
 [
-  {
-    "id": "2026-12-05-prueba-instalacion",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-06-ejecutor-charlie-redir-charlie-brownie",
-    "accion": "redireccion",
-    "de": "/charlie-brownie/",
-    "a": "/"
-  },
-  {
-    "id": "2026-12-06-ejecutor-charlie-redir-extramurs-2",
-    "accion": "redireccion",
-    "de": "/restaurante-en-extramurs-valencia-2/",
-    "a": "/"
-  },
-  {
-    "id": "2026-12-06-v12-comprobar",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-charlie-redir-1",
-    "accion": "redireccion",
-    "de": "/restaurante-en-extramurs-valencia-2/",
-    "a": "/"
-  },
-  {
-    "id": "2026-12-06-charlie-redir-2",
-    "accion": "redireccion",
-    "de": "/charlie-brownie/",
-    "a": "/"
-  },
-  {
-    "id": "2026-12-06-ejecutor-charlie-un-h1-portada",
-    "accion": "meta",
-    "post_id": 218,
-    "meta": {
-      "site-post-title": "disabled"
-    }
-  },
-  {
-    "id": "2026-12-06-ejecutor-charlie-un-h1-contacto",
-    "accion": "meta",
-    "post_id": 153,
-    "meta": {
-      "site-post-title": "disabled"
-    }
-  },
-  {
-    "id": "2026-12-06-ejecutor-charlie-un-h1-aviso-legal",
-    "accion": "meta",
-    "post_id": 190,
-    "meta": {
-      "site-post-title": "disabled"
-    }
-  },
-  {
-    "id": "2026-12-06-ejecutor-charlie-un-h1-cookies",
-    "accion": "meta",
-    "post_id": 111,
-    "meta": {
-      "site-post-title": "disabled"
-    }
-  },
-  {
-    "id": "2026-12-06-ejecutor-charlie-un-h1-privacidad",
-    "accion": "meta",
-    "post_id": 103,
-    "meta": {
-      "site-post-title": "disabled"
-    }
-  },
-  {
-    "id": "2026-12-06-ejecutor-charlie-un-h1-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-06-v13-elementor-seguro",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-v14-menus",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v1",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-claude-clarity-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v14",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 7-dic): pastrami en la descripción de la carta y noindex de categoría y autor"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v14-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v14b",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Repetido: la primera vez GitHub aún servía la v1.3"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v14b-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v15",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "noindex de categoría y autor también con el filtro nuevo de Yoast"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v15-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-08-ejecutor-seo-ajustes-v16",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 8-dic): pastrami en la descripción de la portada"
-  },
-  {
-    "id": "2026-12-08-ejecutor-charlie-purgar",
-    "accion": "purgar"
+ {
+  "id": "2026-12-05-prueba-instalacion",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-ejecutor-charlie-redir-charlie-brownie",
+  "accion": "redireccion",
+  "de": "/charlie-brownie/",
+  "a": "/"
+ },
+ {
+  "id": "2026-12-06-ejecutor-charlie-redir-extramurs-2",
+  "accion": "redireccion",
+  "de": "/restaurante-en-extramurs-valencia-2/",
+  "a": "/"
+ },
+ {
+  "id": "2026-12-06-v12-comprobar",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-charlie-redir-1",
+  "accion": "redireccion",
+  "de": "/restaurante-en-extramurs-valencia-2/",
+  "a": "/"
+ },
+ {
+  "id": "2026-12-06-charlie-redir-2",
+  "accion": "redireccion",
+  "de": "/charlie-brownie/",
+  "a": "/"
+ },
+ {
+  "id": "2026-12-06-ejecutor-charlie-un-h1-portada",
+  "accion": "meta",
+  "post_id": 218,
+  "meta": {
+   "site-post-title": "disabled"
   }
+ },
+ {
+  "id": "2026-12-06-ejecutor-charlie-un-h1-contacto",
+  "accion": "meta",
+  "post_id": 153,
+  "meta": {
+   "site-post-title": "disabled"
+  }
+ },
+ {
+  "id": "2026-12-06-ejecutor-charlie-un-h1-aviso-legal",
+  "accion": "meta",
+  "post_id": 190,
+  "meta": {
+   "site-post-title": "disabled"
+  }
+ },
+ {
+  "id": "2026-12-06-ejecutor-charlie-un-h1-cookies",
+  "accion": "meta",
+  "post_id": 111,
+  "meta": {
+   "site-post-title": "disabled"
+  }
+ },
+ {
+  "id": "2026-12-06-ejecutor-charlie-un-h1-privacidad",
+  "accion": "meta",
+  "post_id": 103,
+  "meta": {
+   "site-post-title": "disabled"
+  }
+ },
+ {
+  "id": "2026-12-06-ejecutor-charlie-un-h1-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-v13-elementor-seguro",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-v14-menus",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v1",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v14",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 7-dic): pastrami en la descripción de la carta y noindex de categoría y autor"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v14-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v14b",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Repetido: la primera vez GitHub aún servía la v1.3"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v14b-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v15",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "noindex de categoría y autor también con el filtro nuevo de Yoast"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v15-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-ejecutor-seo-ajustes-v16",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 8-dic): pastrami en la descripción de la portada"
+ },
+ {
+  "id": "2026-12-08-ejecutor-charlie-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-purgar",
+  "accion": "purgar"
+ }
 ]

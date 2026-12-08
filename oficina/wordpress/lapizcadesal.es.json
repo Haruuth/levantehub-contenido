@@ -1,62 +1,72 @@
 [
-  {
-    "id": "2026-12-05-prueba-instalacion",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-06-ejecutor-pizca-desc-portada",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 331,
-    "seo_desc": "Restaurante en Valencia centro, junto a las Torres de Quart: arroces, cocina mediterránea y terraza en Ciutat Vella. Reserva tu mesa y te confirmamos por WhatsApp."
-  },
-  {
-    "id": "2026-12-06-ejecutor-pizca-navidad-empresas",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 455,
-    "seo_titulo": "Cenas y comidas de empresa de Navidad en Valencia | La Pizca de Sal",
-    "seo_desc": "Menú de empresa para Navidad junto a las Torres de Quart: desde 42 € por persona, o 52 € con bebida incluida. Consulta disponibilidad para vuestra fecha."
-  },
-  {
-    "id": "2026-12-06-v12-comprobar",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-v13-elementor-seguro",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-v14-menus",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v13",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v13b",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-claude-clarity-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v14",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 7-dic): títulos de portada (Torres de Quart) y de arroces (desde 16 €)"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v14-purgar",
-    "accion": "purgar"
-  }
+ {
+  "id": "2026-12-05-prueba-instalacion",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-ejecutor-pizca-desc-portada",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 331,
+  "seo_desc": "Restaurante en Valencia centro, junto a las Torres de Quart: arroces, cocina mediterránea y terraza en Ciutat Vella. Reserva tu mesa y te confirmamos por WhatsApp."
+ },
+ {
+  "id": "2026-12-06-ejecutor-pizca-navidad-empresas",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 455,
+  "seo_titulo": "Cenas y comidas de empresa de Navidad en Valencia | La Pizca de Sal",
+  "seo_desc": "Menú de empresa para Navidad junto a las Torres de Quart: desde 42 € por persona, o 52 € con bebida incluida. Consulta disponibilidad para vuestra fecha."
+ },
+ {
+  "id": "2026-12-06-v12-comprobar",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-v13-elementor-seguro",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-v14-menus",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v13b",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v14",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 7-dic): títulos de portada (Torres de Quart) y de arroces (desde 16 €)"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v14-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-purgar",
+  "accion": "purgar"
+ }
 ]

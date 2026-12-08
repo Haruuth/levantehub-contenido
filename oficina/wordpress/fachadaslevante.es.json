@@ -1,133 +1,143 @@
 [
-  {
-    "id": "2026-12-05-prueba-instalacion",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-05-prueba-borrador",
-    "accion": "guardar",
-    "tipo": "post",
-    "estado": "draft",
-    "titulo": "Prueba de la oficina (borrador, se borra solo)",
-    "contenido": "<p>Prueba</p>"
-  },
-  {
-    "id": "2026-12-05-prueba-borrador-papelera",
-    "accion": "papelera",
-    "post_id": 2282
-  },
-  {
-    "id": "2026-12-06-ejecutor-fachadas-h1-limpio",
-    "accion": "reemplazar",
-    "post_id": 308,
-    "buscar": "<h1 class=\"disp rv d1\">Rehabilitación y pintura de <style>#fl27rot span[data-w]::before{content:attr(data-w)}#fl27rot{margin-left:.24em}</style>",
-    "poner": "<style>#fl27rot span[data-w]::before{content:attr(data-w)}#fl27rot{margin-left:.24em}</style><span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp rv d1\">Rehabilitación y pintura de "
-  },
-  {
-    "id": "2026-12-06-ejecutor-fachadas-h1-sin-doble",
-    "accion": "reemplazar",
-    "post_id": 308,
-    "buscar": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp rv d1\">",
-    "poner": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp d1 rv\">"
-  },
-  {
-    "id": "2026-12-06-ejecutor-fachadas-h1-quitar-linea-manual",
-    "accion": "reemplazar",
-    "post_id": 308,
-    "buscar": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp d1 rv\">",
-    "poner": "<h1 class=\"disp rv d1\">"
-  },
-  {
-    "id": "2026-12-06-v12-comprobar",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-v13-elementor-seguro",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-v14-menus",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v1",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v12",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v13",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-redir-presupuesto-whatsapp",
-    "accion": "redireccion",
-    "de": "/presupuesto-whatsapp/",
-    "a": "/presupuesto-fachadas-valencia/"
-  },
-  {
-    "id": "2026-12-07-papelera-presupuesto-whatsapp-viejo",
-    "accion": "papelera",
-    "post_id": 2265
-  },
-  {
-    "id": "2026-12-07-ejecutor-tv-h1",
-    "accion": "reemplazar",
-    "post_id": 1664,
-    "buscar": "Un edificio.<br>Distintas soluciones.",
-    "poner": "Trabajos verticales<br>en Valencia, sin andamio."
-  },
-  {
-    "id": "2026-12-07-ejecutor-tv-lead",
-    "accion": "reemplazar",
-    "post_id": 1664,
-    "buscar": "Trabajos verticales, rehabilitación, impermeabilización y mantenimiento en Valencia.",
-    "poner": "Empresa de trabajos verticales en Valencia: rehabilitación, impermeabilización y mantenimiento de fachadas sin andamio."
-  },
-  {
-    "id": "2026-12-07-ejecutor-tv-enlace-guia",
-    "accion": "reemplazar",
-    "post_id": 1994,
-    "buscar": "¿qué medio permite realizar correctamente esta intervención y por qué?",
-    "poner": "¿qué medio permite realizar correctamente esta intervención y por qué? Si tu comunidad busca una <a href=\"https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/\">empresa de trabajos verticales en Valencia</a>, aquí tienes lo que conviene comparar."
-  },
-  {
-    "id": "2026-12-07-ejecutor-tv-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-07-ejecutor-tv-h1-deshacer",
-    "accion": "reemplazar",
-    "post_id": 1664,
-    "buscar": "Trabajos verticales<br>en Valencia, sin andamio.",
-    "poner": "Un edificio.<br>Distintas soluciones."
-  },
-  {
-    "id": "2026-12-07-ejecutor-tv-purgar2",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-07-claude-clarity",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php"
-  },
-  {
-    "id": "2026-12-07-claude-clarity-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
-  }
+ {
+  "id": "2026-12-05-prueba-instalacion",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-05-prueba-borrador",
+  "accion": "guardar",
+  "tipo": "post",
+  "estado": "draft",
+  "titulo": "Prueba de la oficina (borrador, se borra solo)",
+  "contenido": "<p>Prueba</p>"
+ },
+ {
+  "id": "2026-12-05-prueba-borrador-papelera",
+  "accion": "papelera",
+  "post_id": 2282
+ },
+ {
+  "id": "2026-12-06-ejecutor-fachadas-h1-limpio",
+  "accion": "reemplazar",
+  "post_id": 308,
+  "buscar": "<h1 class=\"disp rv d1\">Rehabilitación y pintura de <style>#fl27rot span[data-w]::before{content:attr(data-w)}#fl27rot{margin-left:.24em}</style>",
+  "poner": "<style>#fl27rot span[data-w]::before{content:attr(data-w)}#fl27rot{margin-left:.24em}</style><span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp rv d1\">Rehabilitación y pintura de "
+ },
+ {
+  "id": "2026-12-06-ejecutor-fachadas-h1-sin-doble",
+  "accion": "reemplazar",
+  "post_id": 308,
+  "buscar": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp rv d1\">",
+  "poner": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp d1 rv\">"
+ },
+ {
+  "id": "2026-12-06-ejecutor-fachadas-h1-quitar-linea-manual",
+  "accion": "reemplazar",
+  "post_id": 308,
+  "buscar": "<span class=\"flsl-kicker\">Rehabilitación y pintura de fachadas en Valencia</span><h1 class=\"disp d1 rv\">",
+  "poner": "<h1 class=\"disp rv d1\">"
+ },
+ {
+  "id": "2026-12-06-v12-comprobar",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-v13-elementor-seguro",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-v14-menus",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v1",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-redir-presupuesto-whatsapp",
+  "accion": "redireccion",
+  "de": "/presupuesto-whatsapp/",
+  "a": "/presupuesto-fachadas-valencia/"
+ },
+ {
+  "id": "2026-12-07-papelera-presupuesto-whatsapp-viejo",
+  "accion": "papelera",
+  "post_id": 2265
+ },
+ {
+  "id": "2026-12-07-ejecutor-tv-h1",
+  "accion": "reemplazar",
+  "post_id": 1664,
+  "buscar": "Un edificio.<br>Distintas soluciones.",
+  "poner": "Trabajos verticales<br>en Valencia, sin andamio."
+ },
+ {
+  "id": "2026-12-07-ejecutor-tv-lead",
+  "accion": "reemplazar",
+  "post_id": 1664,
+  "buscar": "Trabajos verticales, rehabilitación, impermeabilización y mantenimiento en Valencia.",
+  "poner": "Empresa de trabajos verticales en Valencia: rehabilitación, impermeabilización y mantenimiento de fachadas sin andamio."
+ },
+ {
+  "id": "2026-12-07-ejecutor-tv-enlace-guia",
+  "accion": "reemplazar",
+  "post_id": 1994,
+  "buscar": "¿qué medio permite realizar correctamente esta intervención y por qué?",
+  "poner": "¿qué medio permite realizar correctamente esta intervención y por qué? Si tu comunidad busca una <a href=\"https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/\">empresa de trabajos verticales en Valencia</a>, aquí tienes lo que conviene comparar."
+ },
+ {
+  "id": "2026-12-07-ejecutor-tv-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-tv-h1-deshacer",
+  "accion": "reemplazar",
+  "post_id": 1664,
+  "buscar": "Trabajos verticales<br>en Valencia, sin andamio.",
+  "poner": "Un edificio.<br>Distintas soluciones."
+ },
+ {
+  "id": "2026-12-07-ejecutor-tv-purgar2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-claude-clarity",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-purgar",
+  "accion": "purgar"
+ }
 ]
