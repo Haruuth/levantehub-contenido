@@ -1152,26 +1152,45 @@
     {
       "web": "fachadaslevante",
       "department": "seo-romu",
-      "intencion": "informativa/compra",
-      "volumen": "10/mes «limpieza de fachadas valencia» y 20/mes «limpieza de fachadas» en zona Valencia; España 210/mes (Keyword Planner). Propio: 98 impr./28 d, pos. 61",
-      "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
-        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España"
-      ],
-      "fecha_objetivo": "2026-12-28",
       "fecha": "2026-12-28",
-      "tipo": "mejora",
-      "accion": "mejorar https://fachadaslevante.es/ (sección) o nueva página de limpieza",
-      "tema": "Limpieza de fachadas en Valencia sin andamio: precio y cuándo conviene",
-      "keyword_principal": "limpieza de fachadas valencia",
-      "competencia": "No hay página propia: la búsqueda cae en la portada (pos. 60-68). Competencia por leer.",
-      "por_que": "Search Console (28 d): «limpieza de fachadas valencia» 81 impr. (pos. 67,5) + 20 (pos. 63,5) + «limpieza fachadas sin andamios valencia» 21 (pos. 60): unas 120 impr., 0 clics, todas en la portada.",
-      "titulo_sugerido": "Limpieza de fachadas en Valencia sin andamio: cuándo y cuánto cuesta",
-      "descripcion_sugerida": "Limpieza de fachadas de edificios y comunidades en Valencia con trabajos verticales. Precio orientativo y presupuesto en 1 minuto.",
+      "fecha_objetivo": "2026-12-28",
+      "tipo": "guia",
+      "accion": "guía nueva (no hay página nuestra sobre aluminosis)",
+      "tema": "Aluminosis en Valencia: cómo saber si tu edificio la tiene, qué hacer y qué obra viene después (guía para comunidades)",
+      "busqueda": "aluminosis",
+      "keyword_principal": "aluminosis valencia",
+      "volumen": "720/mes «aluminosis» en zona Valencia (590-1.000 según el mes; pico 1.000 en abril) y 5.400/mes en España (pico 9.900 en abril); «aluminosis valencia» 70/mes (pico 320 en mayo-2026). Fuente: Keyword Planner 8-dic",
+      "intencion": "informativa con miedo (vecinos que temen por su edificio) → compra de revisión y reparación",
+      "competencia": "Baja (competencia LOW en Keyword Planner). Búsqueda web 8-dic: salen trabajos de la UPV, prensa, Consumer y Certicalia (definiciones); ninguna empresa de Valencia explica qué hacer y qué obra viene después. Las grandes del sector no lo trabajan.",
+      "por_que": "Es la búsqueda con más volumen del nicho que aún no tenemos: 720/mes en Valencia, más que «ite valencia» (320) y que todas las de rehabilitación juntas. Sube en primavera (abril-mayo): publicar el 28-dic deja 3-4 meses para que Google la posicione antes del pico. Conecta con la guía ITE/IEEV (14-dic), grietas (25-ene) y frentes de forjado. Ojo: la aluminosis la diagnostica un técnico (arquitecto o aparejador con ensayos); la guía no debe prometer diagnóstico, sino explicar señales, pasos y derivar a la revisión.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 8-dic-2026 04:19 (pedida de Romu), zona Valencia salvo que se diga España",
+        "Búsqueda web 8-dic-2026 «aluminosis Valencia edificios comunidad» (riunet.upv.es, consumer.es, certicalia.com)",
+        "Web pública fachadaslevante.es leída 8-dic (sin página de aluminosis)"
+      ],
+      "titulo_sugerido": "Aluminosis en Valencia: señales, qué hacer y cuánto cuesta",
+      "descripcion_sugerida": "¿Tu edificio puede tener aluminosis? Señales para detectarla, quién la diagnostica, qué obra hace falta y qué ayudas hay en Valencia. Guía para comunidades.",
+      "slug_sugerido": "/aluminosis-valencia/",
+      "h2": [
+        "Qué es la aluminosis y por qué afecta a edificios de los años 50-70",
+        "Señales en la fachada, balcones y frentes de forjado",
+        "Quién la diagnostica (y qué ensayos se hacen)",
+        "Qué obra viene después y cómo se hace sin andamio",
+        "Quién paga en una comunidad y relación con la ITE/IEEV",
+        "Preguntas frecuentes"
+      ],
       "enlaces_internos": [
-        "/pintura-de-fachadas-valencia/",
-        "/presupuesto-fachadas-valencia/"
+        "/reparacion-de-grietas-valencia/",
+        "/rehabilitacion-de-edificios-valencia/",
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/presupuesto-fachadas-valencia/",
+        "guía ITE/IEEV del 14-dic"
+      ],
+      "faqs": [
+        "¿Cómo sé si mi edificio tiene aluminosis?",
+        "¿La aluminosis tiene arreglo?",
+        "¿Es obligatorio revisarla en la ITE/IEEV?",
+        "¿Quién paga la reparación en una comunidad?"
       ]
     },
     {
@@ -1552,15 +1571,16 @@
       "accion": "mejorar https://fachadaslevante.es/pintura-de-fachadas-valencia/",
       "tema": "Mejorar la página de pintura de fachadas en Valencia antes de la temporada de primavera: pintura de edificios para comunidades sin andamio, cuándo conviene pintar y cómo pedir presupuesto.",
       "busqueda": "pintura de edificios valencia",
-      "volumen": "20/mes «pintura de fachadas valencia» (pico 50 en ene-2026) + 10 «pintar fachada valencia» (Keyword Planner)",
+      "volumen": "20/mes «pintura de fachadas valencia» (pico 50 en ene-2026) + 10 «pintar fachada valencia» (Keyword Planner) · 8-dic: «pintor de fachadas» 50/mes Valencia (90 en ene-feb) y 480/mes España (Keyword Planner)",
       "intencion": "compra / presupuesto",
       "competencia": "Cronoshare (pintar comunidad, 11-may-2026: 12-35 €/m², nacional) y Habitissimo (pintar fachada, act. 10-jun-2026: 14-35 €/m²; Valencia 8-25 €/m²). Ninguna explica trabajos verticales sin andamio ni ayudas. Leídas 6-dic.",
-      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales. 6-dic: la portada NO enlaza a /pintura-de-fachadas-valencia/ (sí a otras 6 páginas de servicio) y Google usa la portada/ficha para «pintura de edificios valencia» (pos. 3-4) mientras la página de pintura está en pos. 41-54 («pintura de fachadas valencia» 25 impr., pos. 53,6). Añadir enlace desde la portada y H2 propios (la plantilla se repite con rehabilitación y restauración).",
+      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales. 6-dic: la portada NO enlaza a /pintura-de-fachadas-valencia/ (sí a otras 6 páginas de servicio) y Google usa la portada/ficha para «pintura de edificios valencia» (pos. 3-4) mientras la página de pintura está en pos. 41-54 («pintura de fachadas valencia» 25 impr., pos. 53,6). Añadir enlace desde la portada y H2 propios (la plantilla se repite con rehabilitación y restauración). · 8-dic (Romu): añadir «pintor de fachadas» en un H2 y en la primera frase (pico de enero-febrero). Mantener el resto.",
       "fuentes": [
         "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)",
         "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web), releído 6-dic 05:17",
         "Portada fachadaslevante.es leída 6-dic (enlaces internos)",
-        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España"
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 8-dic-2026 04:19 (pedida de Romu), zona Valencia salvo que se diga España"
       ],
       "titulo_sugerido": "Pintura de edificios en Valencia sin andamio | Fachadas Levante",
       "descripcion_sugerida": "Pintamos fachadas de comunidades en Valencia con trabajos verticales, sin andamio. Pide presupuesto.",
@@ -1894,6 +1914,31 @@
       ]
     },
     {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "intencion": "informativa/compra",
+      "volumen": "10/mes «limpieza de fachadas valencia» y 20/mes «limpieza de fachadas» en zona Valencia; España 210/mes (Keyword Planner). Propio: 98 impr./28 d, pos. 61",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España"
+      ],
+      "fecha_objetivo": "2027-02-01",
+      "fecha": "2027-02-01",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/ (sección) o nueva página de limpieza",
+      "tema": "Limpieza de fachadas en Valencia sin andamio: precio y cuándo conviene",
+      "keyword_principal": "limpieza de fachadas valencia",
+      "competencia": "No hay página propia: la búsqueda cae en la portada (pos. 60-68). Competencia por leer.",
+      "por_que": "Search Console (28 d): «limpieza de fachadas valencia» 81 impr. (pos. 67,5) + 20 (pos. 63,5) + «limpieza fachadas sin andamios valencia» 21 (pos. 60): unas 120 impr., 0 clics, todas en la portada. · 8-dic (Romu): pasa del 28-dic al 1-feb porque «aluminosis» (720/mes en Valencia) tiene 36 veces más demanda; la limpieza (10-20/mes) no tiene pico en enero.",
+      "titulo_sugerido": "Limpieza de fachadas en Valencia sin andamio: cuándo y cuánto cuesta",
+      "descripcion_sugerida": "Limpieza de fachadas de edificios y comunidades en Valencia con trabajos verticales. Precio orientativo y presupuesto en 1 minuto.",
+      "enlaces_internos": [
+        "/pintura-de-fachadas-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ]
+    },
+    {
       "web": "unicovalencia",
       "fecha": "2027-02-02",
       "fecha_objetivo": "2027-02-02",
@@ -1916,6 +1961,33 @@
         "/reservas-para-grupos-valencia/"
       ],
       "department": "seo-romu"
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "fecha": "2027-02-08",
+      "fecha_objetivo": "2027-02-08",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/rehabilitacion-patios-de-luces-valencia/",
+      "tema": "Mejorar la página de patios de luces: Google no la está enseñando (0 impresiones en 28 días)",
+      "busqueda": "rehabilitacion de patios de luces valencia",
+      "volumen": "Keyword Planner: «rehabilitacion patio de luces» 10/mes, «pintar patio de luces» 10, «patio de luces comunidad» 10; «rehabilitacion de patios de luces valencia» 0. Pero Search Console: 66 impresiones en 28 días de «rehabilitacion de patios de luces valencia», todas en la PORTADA (pos. 48-60)",
+      "intencion": "compra / presupuesto (comunidades)",
+      "competencia": "Habitissimo y Cronoshare (directorios con precios genéricos). Búsqueda web 8-dic.",
+      "por_que": "La página existe desde el 4-nov, pero en 28 días no ha salido ni una vez en Google, y la gente que busca patios de luces llega a la portada. Igual les pasa a administradores, arquitectos, trabajos realizados y la guía de andamios: puede que Google aún no las tenga en su índice. Primero comprobar indexación (Lumen/Tuerca); después darle H2 propios (hoy usa la misma plantilla que rehabilitación) y enlazarla con el texto «rehabilitación de patios de luces» desde la portada y trabajos verticales.",
+      "fuentes": [
+        "Search Console 7-nov a 4-dic-2026 (recolector, levantehub-web), leído 8-dic 05:17",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 8-dic-2026 04:19 (pedida de Romu), zona Valencia salvo que se diga España",
+        "Web pública fachadaslevante.es leída 8-dic (título, H1, H2, mapa del sitio)"
+      ],
+      "titulo_sugerido": "Rehabilitación de patios de luces en Valencia sin andamio",
+      "descripcion_sugerida": "Reparamos y pintamos patios de luces de comunidades en Valencia con trabajos verticales: grietas, bajantes y mallas. Calcula tu precio en 1 minuto.",
+      "enlaces_internos": [
+        "/",
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/reparacion-de-bajantes-sin-obras-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ]
     },
     {
       "web": "unicovalencia",

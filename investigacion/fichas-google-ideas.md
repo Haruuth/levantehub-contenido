@@ -53,3 +53,7 @@
 ## 8-dic-2026 · Romu (ronda LevanteHUB)
 - Festivos 2027 para los horarios especiales de las fichas de Valencia (Fachadas, ÚNICO/ICONIC, ALUA): según El Debate (24-jul-2026) los locales de Valencia ciudad son el 22-ene (San Vicente Mártir) y el 5-abr (San Vicente Ferrer). La prensa no coincide en el 9-oct y el 15-ago: confirmar en BOE/DOGV antes de ponerlos. Búsqueda: «calendario laboral 2027 valencia» 1.300/mes (4.400 en oct-2026), Keyword Planner 8-dic.
 - Recordatorio de temporada: 24, 25 y 31-dic, 1 y 6-ene en las fichas (la guía de LevanteHUB de horarios especiales lo explica).
+
+## Fachadas Levante · 8-dic-2026 (Romu, 05:17)
+- Search Console (7-nov a 4-dic) cuenta 1.463 impresiones en posición 2,8 de la dirección antigua «http://fachadaslevante.es/» (sin la «s»), además de las 1.886 del enlace con utm «perfil_empresa». Esas posiciones 1-3 son de la ficha: parece que algún enlace de la ficha (web, botón o publicación) apunta todavía a http://. La web redirige bien a https, pero conviene que en la ficha todos los enlaces sean https://fachadaslevante.es/ con el mismo utm, para que las visitas que llegan de la ficha se cuenten juntas en Analytics.
+- Temporada: «trabajos en altura valencia» tiene 40 búsquedas/mes y sube a 90 en enero (Keyword Planner 8-dic). Si la ficha no tiene «Trabajos en altura» como servicio, añadirlo junto a trabajos verticales.
