@@ -29,6 +29,8 @@ El dueño (Haruuth) habla español y no es programador. Lo mira cada mañana: qu
 
 **Toby (toby.am): cómo se cambia y se publica (decisión del dueño, 7-dic-2026: todo en la nube, sin ordenadores).** La web buena está en el repo Haruuth/levantehub-web, carpeta `sitios/toby/web/` (léete `sitios/toby/LEEME.md`). Cualquier cambio de Toby se hace ahí, commit y push a main: el flujo «Toby: publicar y dominio» (`.github/workflows/toby.yml`) lo sube solo al hosting con la API de cPanel. NUNCA edites los archivos de Toby directamente en cPanel ni con Chrome: la siguiente publicación los pisaría. `products.js` e `img/` solo están en el hosting y el flujo no los toca. Comprobar dominio, DNS y web: Actions → «Toby: publicar y dominio» → `estado`. Lo único que sigue necesitando Chrome son Search Console y Analytics (alta una sola vez).
 
+**ÚNICO: portada y /cocteles/ (archivos sueltos, no WordPress) — sin Chrome desde el 8-dic-2026.** Se cambian en Haruuth/levantehub-web → `sitios/unico/estatico/` (lee `sitios/unico/LEEME.md`) y se suben con el flujo «ÚNICO: páginas sueltas» (`unico-estatico.yml`, modo `subir`; `deshacer` vuelve a la copia de `sitios/unico/antes/`). Antes de cambiar un archivo, baja la versión publicada con curl.
+
 **Fuera de la oficina por ahora:** charliebrownie.es y lapizcadesal.es (pagan poco y los dueños no quieren ciertos cambios). Ningún agente las toca ni las incluye en informes. Única excepción (27-nov-2026): Lucía publica una novedad semanal en sus fichas de Google, y nada más.
 
 ## Departamentos y agentes
