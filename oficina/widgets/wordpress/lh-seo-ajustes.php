@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.5 (7-dic-2026)
+ * Version: 1.6 (8-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -17,11 +17,19 @@ function lh_seo_ajuste() {
         ],
         'aluacatering.es' => [
             '/comida-casera-para-llevar-en-valencia/' => [
-                't' => 'Comida casera para llevar y a domicilio en Valencia | ALUA',
-                'd' => 'Comida casera para llevar y a domicilio en Valencia: menú del día para oficinas, casa y equipos, sin depender del delivery. Pide hoy por WhatsApp con ALUA Catering.',
+                't' => 'Comida casera a domicilio en Valencia y para llevar | ALUA',
+                'd' => 'Comida casera a domicilio en Valencia y para llevar: menú del día para oficinas, casa y equipos, sin depender del delivery. Pide hoy por WhatsApp con ALUA Catering.',
             ],
             '/menu-navidad-a-domicilio-valencia/' => [
                 't' => 'Menú de Navidad 2026 a domicilio en Valencia por 35 €/persona',
+            ],
+            // 8-dic (orden del dueño): coffee break es la página de «desayunos de empresa en Valencia»; catering para empresas deja de pisarla.
+            '/coffee-break-valencia/' => [
+                't' => 'Coffee break y desayunos de empresa en Valencia | ALUA',
+                'd' => 'Coffee break y desayunos de empresa en Valencia para reuniones, cursos y congresos: opciones dulces, saladas y saludables. Pide presupuesto por WhatsApp.',
+            ],
+            '/catering-para-empresas-en-valencia/' => [
+                't' => 'Catering para empresas en Valencia: reuniones y eventos | ALUA',
             ],
             '/catering-a-domicilio-en-valencia/' => [
                 't' => 'Catering a domicilio en Valencia: menús, montaje y camareros | ALUA',
@@ -31,6 +39,9 @@ function lh_seo_ajuste() {
         'charliebrownie.es' => [
             '/carta/' => [
                 'd' => 'Carta de Charlie Brownie en Valencia: entrantes para compartir, sándwich de pastrami casero, carnes, pescados, postres y arroces por encargo (24 h antes).',
+            ],
+            '/' => [
+                'd' => 'Cocina mediterránea y fusión en La Petxina, Extramurs: sándwich de pastrami casero, arroces por encargo, menú del día y terraza. Consulta la carta y reserva.',
             ],
         ],
         'lapizcadesal.es' => [
@@ -49,14 +60,14 @@ function lh_seo_ajuste() {
         'erevanprint.com' => [
             '/' => [
                 't' => 'Տպարան Երևանում՝ այցեքարտեր, բուկլետներ, պիտակներ | Erevan Print',
-                'd' => 'Տպագրություն Երևանում ընկերությունների և անհատների համար՝ այցեքարտեր, բուկլետներ, պիտակներ, գովազդային և մեծ ֆորմատի տպագրություն։ Գրեք մեզ WhatsApp-ով։',
+                'd' => 'Տպարան Երևանում՝ Տիգրան Պետրոսյան 45/2, աշխատանքային ժամեր՝ 07:00–00:00։ Այցեքարտեր, բուկլետներ, պիտակներ, գովազդային և մեծ ֆորմատի տպագրություն։ Գրեք WhatsApp-ով։',
             ],
             '/ru/' => [
                 't' => 'Типография в Ереване: визитки, буклеты, наклейки | Erevan Print',
                 'd' => 'Типография в Ереване, ул. Тиграна Петросяна 45/2, с 07:00 до 00:00: визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.',
             ],
             '/en/' => [
-                't' => 'Printing in Yerevan: cards, booklets, stickers | Erevan Print',
+                't' => 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print',
                 'd' => 'Print shop in Yerevan at 45/2 Tigran Petrosyan St, open 07:00–00:00: business cards, booklets, stickers, labels and large-format printing. Message us on WhatsApp.',
             ],
         ],

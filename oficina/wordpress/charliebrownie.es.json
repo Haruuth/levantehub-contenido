@@ -126,5 +126,15 @@
   {
     "id": "2026-12-07-ejecutor-seo-ajustes-v15-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-08-ejecutor-seo-ajustes-v16",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 8-dic): pastrami en la descripción de la portada"
+  },
+  {
+    "id": "2026-12-08-ejecutor-charlie-purgar",
+    "accion": "purgar"
   }
 ]

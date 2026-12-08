@@ -189,5 +189,21 @@
   {
     "id": "2026-12-07-ejecutor-casera-h1-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-08-ejecutor-seo-ajustes-v16",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php"
+  },
+  {
+    "id": "2026-12-08-ejecutor-alua-enlace-desayunos",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "Preparamos coffee breaks, desayunos de empresa, brunches",
+    "poner": "Preparamos coffee breaks, <a href=\"https://aluacatering.es/coffee-break-valencia/\">desayunos de empresa</a>, brunches"
+  },
+  {
+    "id": "2026-12-08-ejecutor-alua-purgar",
+    "accion": "purgar"
   }
 ]
