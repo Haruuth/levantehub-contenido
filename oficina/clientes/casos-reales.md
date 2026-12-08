@@ -12,3 +12,7 @@ Fuente: Google Search Console. Periodo: 8-nov a 5-dic-2026 frente a los 28 días
 | ALUA Catering | 62 clics/mes; impresiones bajaron 3.589 → 2.658 | No: nada que enseñar todavía |
 
 Para el próximo informe: pedir a Judith (La Pizca) y Luzmila (Charlie Brownie) cuántas reservas llegan por la web o por Google, para poder publicar «reservas» además de visitas. Actualizar cada mes con los mismos 28 días comparables.
+
+## Datos del dueño (8-dic-2026)
+- La Pizca de Sal, Charlie Brownie y ÚNICO: entre 5 y 10 reservas al día como mínimo, entre la ficha de Google y la web. Publicado como «dato aproximado del negocio».
+- ALUA: muchos eventos cerrados; su web muestra como clientes a BBVA, Naciones Unidas y Actiu (publicado). Tiene un año cerrado con el Palacio de Congresos: NO publicado hasta que el dueño confirme que se puede nombrar.
