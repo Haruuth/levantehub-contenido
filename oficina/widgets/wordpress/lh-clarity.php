@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Microsoft Clarity
  * Description: Mapas de calor y grabaciones anónimas de Microsoft Clarity (gratis) para la Oficina LevanteHUB. Un proyecto por web; no se carga para los administradores conectados.
- * Version: 1.2 (8-dic-2026) · no cuenta al equipo: navegadores marcados con ?interno=1 (y agentes) quedan fuera de Clarity y de Google Analytics
+ * Version: 1.3 (8-dic-2026) · no cuenta al equipo: navegadores marcados con ?interno=1 (y agentes) quedan fuera de Clarity y de Google Analytics
  */
 if (!defined('ABSPATH')) exit;
 
@@ -12,7 +12,7 @@ add_action('wp_head', function () {
     $ga = '';
     $o = get_option('googlesitekit_analytics-4_settings');
     if (is_array($o) && !empty($o['measurementID'])) $ga = (string) $o['measurementID'];
-    echo '<script>' . "(function(){try{var p=new URLSearchParams(location.search),m=p.get('interno'),L=localStorage;if(m==='1')L.setItem('lh_interno','1');if(m==='0')L.removeItem('lh_interno');var n=navigator,i=L.getItem('lh_interno')==='1'||n.webdriver===true||/HeadlessChrome|Playwright|Puppeteer|Lighthouse|Claude|Anthropic/i.test(n.userAgent);window.lhInterno=i;var g=p.get('lh_next');if(m&&g&&/^https:\\/\\/(www\\.)?(levantehub\\.es|toby\\.am|fachadaslevante\\.es|unicovalencia\\.com|aluacatering\\.es|erevanprint\\.com|lapizcadesal\\.es|charliebrownie\\.es)\\//.test(g))location.replace(g)}catch(e){}})();" . ($ga ? 'if(window.lhInterno){window["ga-disable-' . esc_js($ga) . '"]=true;}' : '') . '</script>' . "\n";
+    echo '<script data-no-optimize="1" data-no-defer="1" data-cfasync="false">' . "(function(){try{var p=new URLSearchParams(location.search),m=p.get('interno'),L=localStorage;if(m==='1')L.setItem('lh_interno','1');if(m==='0')L.removeItem('lh_interno');var n=navigator,i=L.getItem('lh_interno')==='1'||n.webdriver===true||/HeadlessChrome|Playwright|Puppeteer|Lighthouse|Claude|Anthropic/i.test(n.userAgent);window.lhInterno=i;var g=p.get('lh_next');if(m&&g&&/^https:\\/\\/(www\\.)?(levantehub\\.es|toby\\.am|fachadaslevante\\.es|unicovalencia\\.com|aluacatering\\.es|erevanprint\\.com|lapizcadesal\\.es|charliebrownie\\.es)\\//.test(g))location.replace(g)}catch(e){}})();" . ($ga ? 'if(window.lhInterno){window["ga-disable-' . esc_js($ga) . '"]=true;}' : '') . '</script>' . "\n";
 }, 0);
 
 add_action('wp_head', function () {

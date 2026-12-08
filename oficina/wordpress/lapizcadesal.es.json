@@ -68,5 +68,15 @@
  {
   "id": "2026-12-08-clarity-v12-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v13-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
+ },
+ {
+  "id": "2026-12-08-clarity-v13-purgar",
+  "accion": "purgar"
  }
 ]
