@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.7 (8-dic-2026)
+ * Version: 1.8 (8-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -31,12 +31,22 @@ function lh_seo_ajuste() {
             '/catering-para-empresas-en-valencia/' => [
                 't' => 'Catering para empresas en Valencia: reuniones y eventos | ALUA',
             ],
+            // 8-dic (Lumen, recomendaciones de Álex): canapés en puesto 12,1 sin clics y cumpleaños en puesto 6,2 con 1 clic (Search Console).
+            '/catering-canapes-valencia/' => [
+                't' => 'Catering de canapés para cumpleaños en Valencia | ALUA',
+                'd' => 'Catering de canapés en Valencia para cumpleaños y celebraciones: menús personalizados y opciones variadas. Pide tu presupuesto sin compromiso por WhatsApp.',
+            ],
             '/catering-a-domicilio-en-valencia/' => [
                 't' => 'Catering a domicilio en Valencia: menús, montaje y camareros | ALUA',
                 'd' => 'Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp.',
             ],
         ],
         'unicovalencia.com' => [
+            // 8-dic (Lumen, recomendación de Álex): «celebrar cumpleaños valencia» 260 búsquedas/mes; la página sale en el puesto 13,3.
+            '/cumpleanos-en-valencia/' => [
+                't' => 'Celebrar tu cumpleaños en Valencia: bar con zona reservada | ÚNICO',
+                'd' => 'Celebrar tu cumpleaños en Valencia en ÚNICO (Juan Llorens 55): zona reservada para tu grupo, catering, cócteles, futbolín y dardos. Reserva por WhatsApp.',
+            ],
             // 8-dic (orden del dueño, artículo de Monika): «nochevieja valencia» (2.900 búsquedas en diciembre).
             '/navidad-y-nochevieja-en-valencia/' => [
                 't' => 'Nochevieja en Valencia 2026 en un pub: ÚNICO e ICONIC',
@@ -71,7 +81,7 @@ function lh_seo_ajuste() {
             ],
             '/ru/' => [
                 't' => 'Типография в Ереване: визитки, буклеты, наклейки | Erevan Print',
-                'd' => 'Типография в Ереване, ул. Тиграна Петросяна 45/2, с 07:00 до 00:00: визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.',
+                'd' => 'Типография и печать в Ереване: ул. Тиграна Петросяна 45/2, с 07:00 до 00:00: визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.',
             ],
             '/en/' => [
                 't' => 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print',

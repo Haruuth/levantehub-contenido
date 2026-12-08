@@ -203,5 +203,14 @@
  {
   "id": "2026-12-08-clarity-v13-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-lumen-seo-ajustes-v18",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php"
+ },
+ {
+  "id": "2026-12-08-lumen-v18-purgar",
+  "accion": "purgar"
  }
 ]

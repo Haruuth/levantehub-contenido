@@ -225,5 +225,22 @@
  {
   "id": "2026-12-08-clarity-v13-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-lumen-seo-ajustes-v18",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen: canapés/cumpleaños de ALUA, cumpleaños de ÚNICO, descripción rusa de Erevan con «печать в Ереване»"
+ },
+ {
+  "id": "2026-12-08-lumen-menu-cumpleanos",
+  "accion": "reemplazar",
+  "buscar": "https://aluacatering.es/catering-cumpleanos-valencia/",
+  "poner": "https://aluacatering.es/catering-canapes-valencia/",
+  "nota": "Lumen: «Menu de cumpleaños» del menú iba a una página que redirige a /menus/ (404); pasa a la página de canapés para cumpleaños"
+ },
+ {
+  "id": "2026-12-08-lumen-v18-purgar",
+  "accion": "purgar"
  }
 ]
