@@ -33,6 +33,16 @@ El dueño asigna, edita y borra tareas a cada trabajador desde el panel. Antes d
 | Oficina · Captación · Raúl (leads 7:34) | raul |
 | Oficina · Secretaría · Laurik (correo, PC de casa 8:43) | laurik |
 
+## Qué se le enseña al dueño: solo lo pendiente (decisión del dueño, 8-dic-2026)
+
+El dueño no quiere volver a leer lo que ya está hecho. Reglas para TODOS (tarjetas, supervisiones de los jefes, avisos de Karen, resúmenes de Susanna y chats):
+
+1. **Tarea de una sola vez ya hecha y aplicada → no se vuelve a enseñar ni a recordar.** Su tarjeta queda en `hecho` y desaparece de los avisos y resúmenes. Antes de avisar de algo, comprueba en las tarjetas, en `oficina/estado/acciones-hechas.md` y en la web real que de verdad sigue pendiente (ejemplo: si toby.am ya tiene Search Console y Analytics, no se vuelve a pedir).
+2. **Solo se enseña lo que no se ha podido hacer o se ha quedado pendiente**, con: qué falta, por qué no se pudo y qué tiene que hacer el dueño (una frase). Se recuerda una vez al día hasta que se haga.
+3. **Tareas programadas diarias o semanales:** si han terminado bien, se marcan `hecho` en una línea, sin repetir el detalle. Si han fallado: `error` con el porqué y qué hay que hacer.
+4. **Cuando lo pendiente se resuelve** (lo hace solo la tarea en su siguiente ronda, lo arregla un jefe o el supervisor, o lo hace el dueño), la tarjeta pasa a `hecho`, se borra su `accion_tuya` (`{"__delete__":true}`) y deja de salir en avisos y resúmenes.
+5. Nunca se marca `hecho` algo sin comprobarlo.
+
 ## Herramienta
 
 Usa `mcp__claude-artifacts__db_write` (si está diferida, cárgala con ToolSearch `select:mcp__claude-artifacts__db_write,mcp__claude-artifacts__db_get,mcp__claude-artifacts__db_query`). Un `db_write` cada vez, con todas las tarjetas del agente en `ops` (máx. 50).
