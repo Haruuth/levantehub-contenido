@@ -22,3 +22,6 @@ fecha | ficha | tema | enlace del botón
 2026-12-07 | LevanteHUB | Radar: Verifactu se aplaza al 6-oct-2028 (RDL 43/2026) | https://levantehub.es/servicios-web/verifactu-autonomos-aplazado-2028
 2026-12-07 | Reformanova SL | Cambio y reparación de bajantes (humedades, ruido, olor en patio de luces) con trabajos verticales | Llamar 642 58 00 70
 2026-12-07 | Fachadas Levante | Trabajos verticales sin andamio: sin licencia de vía pública ni redes, obra en días; área metropolitana | https://fachadaslevante.es/presupuesto-fachadas-valencia/
+2026-12-08 | LevanteHUB | Guía: horarios especiales de festivos y cierres en la ficha de Google (Navidad) | https://levantehub.es/google-business/guias/horarios-especiales-festivos-ficha-google-negocio
+2026-12-08 | Pub UNICO Valencia | Navidad y Nochevieja: horario especial 24/25/31-dic y 1-ene, mesa 50 € (cachimba, cava y chupitos) | https://unicovalencia.com/reserva-unico/?modo=mesa
+2026-12-08 | Pub ICONIC Club | Navidad y Nochevieja: horario especial 24/25/31-dic y 1-ene, entrada libre hasta aforo | https://unicovalencia.com/reserva-iconic/?modo=mesa
