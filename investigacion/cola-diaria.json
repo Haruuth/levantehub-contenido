@@ -644,16 +644,18 @@
       "tipo": "mejorar https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
       "tema": "Ampliar el menú de Navidad a domicilio con Nochevieja, Reyes y cenas de empresa tardías",
       "keyword_principal": "menu navidad valencia",
-      "volumen": "90/mes de media, con pico real 480 en noviembre y 390 en diciembre (Valencia). También: «comida navidad para llevar» 1.000 en diciembre (España), «catering nochevieja valencia» 170 en diciembre, «catering navidad valencia» 140 en diciembre, «catering nochebuena valencia» 70",
+      "volumen": "90/mes de media, con pico real 480 en noviembre y 390 en diciembre (Valencia). También: «comida navidad para llevar» 1.000 en diciembre (España), «catering nochevieja valencia» 170 en diciembre, «catering navidad valencia» 140 en diciembre, «catering nochebuena valencia» 70 · Actualizado 8-dic: «menu navidad 2026» 1.600 en diciembre (España), «menu nochevieja para llevar» 1.000 en diciembre (España; 260 en Valencia), «bandejas de canapes a domicilio» 1.900 en diciembre (España; 90 en Valencia)",
       "intencion": "compra",
       "competencia": "Visit València (listas de restaurantes para comer fuera), El Corte Inglés (platos preparados), PDFs de hoteles. Ningún catering local con menú a domicilio + Nochevieja + plazos claros.",
-      "por_que": "La página ya va bien: 20 clics y 257 impresiones en 28 días, puesto 7,9, y 28 visitantes en Analytics. Pero no dice Nochebuena, Nochevieja ni Reyes, ni el último día para pedir, ni tiene preguntas frecuentes. «catering nochevieja valencia» pasa de 70 a 170 en diciembre.",
+      "por_que": "La página ya va bien: 20 clics y 257 impresiones en 28 días, puesto 7,9, y 28 visitantes en Analytics. Pero no dice Nochebuena, Nochevieja ni Reyes, ni el último día para pedir, ni tiene preguntas frecuentes. «catering nochevieja valencia» pasa de 70 a 170 en diciembre. · 8-dic: en Search Console «menú navidad 2026 valencia» sale en el puesto 5,4 (36 impresiones) y «menu navidad 2026 valencia» en el 2,9 (11), aún con 0 clics: el título con «2026 · 35 €/persona» ya está puesto; falta el bloque de Nochevieja y el último día de pedido (solo si el dueño lo confirma) y enlazar la página de canapés para «bandejas de canapés a domicilio».",
       "fuentes": [
         "Google Ads Keyword Planner (API), 7-dic-2026, Valencia y España",
         "Search Console 7-nov a 4-dic-2026 (recolector)",
         "Analytics 28 d",
         "Web pública leída 7-dic-2026",
-        "Búsqueda en Google 7-dic-2026"
+        "Búsqueda en Google 7-dic-2026",
+        "Google Ads Keyword Planner (API), pedido de Romu 8-dic-2026, Valencia y España",
+        "Search Console 8-nov a 5-dic-2026 (recolector)"
       ],
       "titulo_sugerido": "Menú de Navidad y Nochevieja a domicilio en Valencia 2026 | 35 €",
       "descripcion_sugerida": "Menú de Navidad, Nochebuena y Nochevieja a domicilio en Valencia: 35 € por persona con IVA y transporte, desde 4 personas. Pide tu fecha por WhatsApp.",
@@ -876,10 +878,10 @@
       "accion": "mejorar https://aluacatering.es/comida-casera-para-llevar-en-valencia/",
       "tema": "Mejorar comida casera para llevar: menú del día para casa y oficinas en Valencia",
       "keyword_principal": "comida para llevar valencia",
-      "volumen": "«comida para llevar valencia» 1.900/mes (Valencia, todo el año entre 1.600 y 2.400); «comida casera para llevar» 1.600/mes (España); «comida casera valencia» 70; «comida casera a domicilio valencia» 70",
+      "volumen": "«comida para llevar valencia» 1.900/mes (Valencia, todo el año entre 1.600 y 2.400); «comida casera para llevar» 1.600/mes (España); «comida casera valencia» 70; «comida casera a domicilio valencia» 70 · Nuevo 8-dic: «comida a domicilio valencia» 590/mes (Valencia), «comida casera a domicilio» 140 (Valencia) y 1.000 (España, pico 1.600 jul-sep), «tuppers a domicilio» 590 (España), «comida preparada a domicilio» 590 (España), «comida para llevar cerca de mi» 12.100 (Valencia; se gana sobre todo en Google Maps)",
       "intencion": "compra diaria",
       "competencia": "Directorios (QDQ, Gastroranking, Restaurant Guru), Uber Eats y artículos de Valencia Plaza. Pocas webs propias de cocinas caseras con menú, precio y cómo pedir.",
-      "por_que": "Es la búsqueda con más volumen de todo ALUA (más que «catering valencia», 880). La página ya recibe 1.311 impresiones en 28 días (la que más), pero está en el puesto 28 y solo saca 6 clics. Falta: menú de la semana, precio, horario, zona de reparto, recogida y preguntas frecuentes. La portada no la enlaza.",
+      "por_que": "Es la búsqueda con más volumen de todo ALUA (más que «catering valencia», 880). La página ya recibe 1.311 impresiones en 28 días (la que más), pero está en el puesto 28 y solo saca 6 clics. Falta: menú de la semana, precio, horario, zona de reparto, recogida y preguntas frecuentes. La portada no la enlaza. · 8-dic: el Ejecutor ya cambió hoy el título a «Comida casera a domicilio en Valencia y para llevar | ALUA»: el artículo debe trabajar el contenido (menú de la semana, precio, hora límite, zona, recogida, tuppers y FAQ) con «comida a domicilio valencia» (590) como segunda búsqueda. En Search Console la página sale para «comida casera a domicilio valencia» (51 impr., puesto 19,9), «tuppers de comida casera a domicilio valencia» (22, puesto 18,7) y «comidas para llevar» (22, puesto 14,7).",
       "titulo_sugerido": "Comida casera para llevar en Valencia | Menú del día a domicilio",
       "descripcion_sugerida": "Comida casera para llevar en Valencia: menú del día para casa y oficinas, a domicilio o para recoger. Mira el menú de la semana y pide por WhatsApp.",
       "enlaces_internos": [
@@ -893,7 +895,9 @@
         "Search Console 7-nov a 4-dic-2026 (recolector)",
         "Analytics 28 d",
         "Web pública leída 7-dic-2026",
-        "Búsqueda en Google 7-dic-2026"
+        "Búsqueda en Google 7-dic-2026",
+        "Google Ads Keyword Planner (API), pedido de Romu 8-dic-2026, Valencia y España",
+        "Search Console 8-nov a 5-dic-2026 (recolector)"
       ],
       "busqueda": "comida para llevar valencia",
       "faqs": [
@@ -1094,13 +1098,15 @@
     {
       "web": "aluacatering",
       "department": "seo-romu",
-      "volumen": "«empresas de catering valencia» 90/mes, «catering empresas valencia» 50, «cena de empresa valencia» 320 en noviembre; «desayunos de empresa valencia» sin dato (Keyword Planner da 0)",
+      "volumen": "«empresas de catering valencia» 90/mes, «catering empresas valencia» 50, «cena de empresa valencia» 320 en noviembre; «desayunos de empresa valencia» sin dato (Keyword Planner da 0) · Nuevo 8-dic: «desayunos de empresa» 320/mes de media en España (590-880 de junio a octubre), «comida para oficinas» 70 (España), «catering para eventos de empresa» 20 (CPC 7,24 €: alto valor). En Valencia casi todo sale 0-10 en Keyword Planner.",
       "fuentes": [
         "Google Ads Keyword Planner (API), 7-dic-2026, Valencia y España",
         "Search Console 7-nov a 4-dic-2026 (recolector)",
         "Analytics 28 d",
         "Web pública leída 7-dic-2026",
-        "Búsqueda en Google 7-dic-2026"
+        "Búsqueda en Google 7-dic-2026",
+        "Google Ads Keyword Planner (API), pedido de Romu 8-dic-2026, Valencia y España",
+        "Search Console 8-nov a 5-dic-2026 (recolector)"
       ],
       "fecha_objetivo": "2026-12-24",
       "fecha": "2026-12-24",
@@ -1110,7 +1116,7 @@
       "keyword_principal": "desayunos de empresa valencia",
       "intencion": "compra",
       "competencia": "Directorios (Trustlocal, Fixando) y cartas en PDF; ninguna página local clara de «desayunos de empresa» con ejemplos y precio.",
-      "por_que": "La página de empresas sale en el puesto 42 (293 impresiones, 1 clic). «desayunos de empresa valencia» trae 63 impresiones en 28 días en el puesto 42. Se apunta a «empresas de catering valencia» y desayunos.",
+      "por_que": "La página de empresas sale en el puesto 42 (293 impresiones, 1 clic). «desayunos de empresa valencia» trae 63 impresiones en 28 días en el puesto 42. Se apunta a «empresas de catering valencia» y desayunos. · 8-dic, Search Console 28 d: Google ya nos enseña para «desayunos de empresa valencia» (64 impr., pos. 43), «comida casera a domicilio para empresas» (55, pos. 28), «comida para oficinas valencia» (52, pos. 39), «desayunos empresariales en valencia» (35, pos. 48), «comida preparada para oficina» (29, pos. 58), «menú diario para empresas» (22, pos. 46): unas 300 impresiones al mes sin clics. Arriba salen directorios (QDQ, Páginas Amarillas, Trustlocal), Uber Eats para empresas y artículos de Valencia Plaza: casi ninguna cocina local con página propia.",
       "titulo_sugerido": "Catering para empresas en Valencia | Desayunos, comidas y eventos",
       "descripcion_sugerida": "Desayunos de empresa, coffee breaks y menús para reuniones y eventos en Valencia. Factura para empresas. Pide presupuesto por WhatsApp.",
       "enlaces_internos": [
@@ -2022,6 +2028,36 @@
       ],
       "department": "seo-romu",
       "nota_romu_8dic": "ADELANTADO del 9-feb al 12-ene: el pico real de «despedidas valencia» es febrero (1.000 búsquedas). Solo si el dueño confirma que se aceptan despedidas. Arriba sale Venuu (listados de locales y restaurantes) y Gastroranking; ningún pub de copas con juegos explica cómo reservar."
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "fecha": "2027-02-04",
+      "fecha_objetivo": "2027-02-04",
+      "tipo": "guia",
+      "accion": "nuevo (no hay página de precios; enlazar desde portada y servicios)",
+      "tema": "Cuánto cuesta un catering en Valencia: precio por persona para 20, 50 y 100 invitados",
+      "busqueda": "catering en valencia precios",
+      "keyword_principal": "catering en valencia precios",
+      "volumen": "«catering en valencia precios» 140/mes y «precio catering valencia» 140 (Valencia); «catering para 50 personas precio» 140 y «catering para 100 personas precio» 110 (España); «catering valencia barato» 50; «catering precio por persona» 50 (España)",
+      "intencion": "precio / comparación (antes de pedir presupuesto)",
+      "competencia": "Sin analizar a fondo hoy; en las búsquedas de catering en Valencia salen directorios (Trustlocal, QDQ) y caterings grandes; casi nadie da precio por persona.",
+      "por_que": "Unas 280 búsquedas al mes en Valencia piden precio y no tenemos ninguna página que lo responda. Se publica en febrero, antes de que se contraten comuniones (pico 590 en mayo) y bodas. Usar solo precios que confirme el dueño (hoy en la web: Navidad 35 €/persona y bautizos desde 25 €/persona).",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), pedido de Romu 8-dic-2026, Valencia y España",
+        "Keyword Planner 7-dic-2026",
+        "Search Console 8-nov a 5-dic-2026 (recolector)"
+      ],
+      "titulo_sugerido": "Precio de un catering en Valencia: cuánto cuesta por persona",
+      "descripcion_sugerida": "Cuánto cuesta un catering en Valencia por persona para 20, 50 o 100 invitados: qué incluye, qué sube el precio y cómo pedir presupuesto por WhatsApp.",
+      "enlaces_internos": [
+        "https://aluacatering.es/",
+        "https://aluacatering.es/catering-para-empresas-en-valencia/",
+        "https://aluacatering.es/catering-a-domicilio-en-valencia/",
+        "https://aluacatering.es/catering-cumpleanos-valencia/",
+        "https://aluacatering.es/catering-para-bautizos-en-valencia/",
+        "https://aluacatering.es/contacto/"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {
