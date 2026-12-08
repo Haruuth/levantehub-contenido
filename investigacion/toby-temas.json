@@ -1,6 +1,6 @@
 {
   "descripcion": "Temas SEO propuestos por Romu para toby.am (no van en la cola de Monika: el dueño los encarga). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
-  "actualizado": "2026-12-07 17:40 (Madrid)",
+  "actualizado": "2026-12-08 17:50 (Madrid)",
   "temas": [
     {
       "tema": "Mejorar la portada rusa para «зоомагазин» y «зоомагазин ереван»",
@@ -40,7 +40,8 @@
       "prioridad": 1,
       "por_que": "Hoy el título tiene 66 caracteres (Google corta hacia 60) y la descripción 189 (máx. ~155). Es la búsqueda con más volumen del sector en ruso.",
       "fecha_propuesta": "2026-12-07",
-      "propuesto_por": "Romu (marta)"
+      "propuesto_por": "Romu (marta)",
+      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66)."
     },
     {
       "tema": "Mejorar la portada en armenio para «kendanineri xanut»",
@@ -79,7 +80,8 @@
       "prioridad": 1,
       "por_que": "El título ya está bien (54). La descripción tiene 209 caracteres: Google la corta y se pierde la promesa de entrega. Mantener la versión latina «kendanineri xanut», que es como busca la gente.",
       "fecha_propuesta": "2026-12-07",
-      "propuesto_por": "Romu (marta)"
+      "propuesto_por": "Romu (marta)",
+      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66)."
     },
     {
       "tema": "Mejorar la portada inglesa para «pet shop» y «pet shop near me»",
@@ -118,7 +120,8 @@
       "prioridad": 1,
       "por_que": "Título correcto (54); descripción de 204 caracteres: recortar. «pet shop near me» (320) es búsqueda de mapa: sin ficha de Google (decisión del dueño) solo podemos competir con la web.",
       "fecha_propuesta": "2026-12-07",
-      "propuesto_por": "Romu (marta)"
+      "propuesto_por": "Romu (marta)",
+      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66)."
     },
     {
       "tema": "Guía: Чем кормить гампра и алабая (корм для крупных собак)",
@@ -136,6 +139,7 @@
         "Сколько ест гампр и алабай",
         "Корм для щенка крупной породы",
         "Корм для взрослой собаки",
+        "Немецкая овчарка и хаски: что важно в корме",
         "Сухой или влажный корм",
         "Какой корм выбрать в Toby.am",
         "Частые вопросы"
@@ -154,7 +158,7 @@
       ],
       "prioridad": 2,
       "por_que": "Son las búsquedas de perro con más volumen de Armenia que hemos medido y nadie del sector las responde. Raza nacional armenia: encaja con la marca. Las cantidades y productos concretos deben salir del catálogo real de Toby, sin inventar.",
-      "nota": "Versión armenia «Գամփռի կեր» y slug /blog/gampri-ker/ en una segunda fase.",
+      "nota": "Versión armenia «Գամփռի կեր» y slug /blog/gampri-ker/ en una segunda fase. AÑADIDO 8-dic (Romu): sumar un apartado para «немецкая овчарка» (880/mes) y «хаски» (480/mes, pico 720), también razas grandes; «корм для немецкой овчарки» y «корм для хаски» solo 10/mes: la gente busca la raza, no el pienso.",
       "fecha_propuesta": "2026-12-07",
       "propuesto_por": "Romu (marta)"
     },
@@ -322,6 +326,81 @@
       "prioridad": 5,
       "por_que": "Volumen pequeño pero compra repetida que encaja con Toby Box. No hacer si no está en el catálogo.",
       "fecha_propuesta": "2026-12-07",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Mejorar la guía de razas pequeñas: añadir шпиц/померанский шпиц, чихуахуа, йорк y той-терьер con su propio apartado",
+      "idioma": "ru (después hy y en, que ya existen)",
+      "busqueda": "шпиц / чихуахуа / йоркширский терьер / померанский шпиц / той терьер",
+      "volumen": "1.600 + 1.300 + 480 + 390 + 140 al mes («корм для чихуахуа» y «корм для йорка» 10; «корм для той терьера» 0)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 8-dic-2026",
+      "intencion": "informativa (dueños de la raza) con camino a compra",
+      "competencia": "baja en Keyword Planner; en Google ruso arriba salen guías de Royal Canin (Kazajistán, Estonia, Letonia, Ucrania) y medios rusos, ninguna tienda armenia (búsqueda del 8-dic)",
+      "accion": "mejorar /ru/blog/korm-dlya-melkih-porod/ (no crear página nueva: ya responde «корм для мелких пород» y nombra ши-тцу, той y чихуахуа)",
+      "titulo_sugerido": "Корм для шпица, чихуахуа и йорка: как выбрать | Toby.am",
+      "descripcion_sugerida": "Сколько и чем кормить шпица, чихуахуа, йорка и той-терьера: сухой и влажный корм для мелких пород. Доставка по Еревану.",
+      "slug_sugerido": "/ru/blog/korm-dlya-melkih-porod/ (se mantiene)",
+      "h2": [
+        "Шпиц и померанский шпиц",
+        "Чихуахуа",
+        "Йоркширский терьер",
+        "Той-терьер и ши-тцу",
+        "Сколько корма в день",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-sobak/",
+        "/ru/blog/korm-dlya-shchenkov/",
+        "/ru/brit/",
+        "/ru/vlazhnyj-korm/",
+        "/ru/"
+      ],
+      "faqs": [
+        "Сколько раз в день кормить шпица?",
+        "Какой корм лучше для чихуахуа: сухой или влажный?",
+        "Сколько грамм корма нужно йорку в день?"
+      ],
+      "prioridad": 2,
+      "por_que": "Las razas pequeñas son lo más buscado en Armenia de todo lo medido para Toby: шпиц 1.600/mes y чихуахуа 1.300/mes, frente a 70 de «корм для собак». La guía ya existe (~340 palabras) y nombra чихуахуа, pero no шпиц ni йорк. Cantidades y productos, solo del catálogo real de Toby.",
+      "nota": "Versión armenia (blog/poqr-cegheri-shan-ker) e inglesa (en/blog/small-breed-dog-food) con los mismos apartados.",
+      "fecha_propuesta": "2026-12-08",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Guía nueva: Корм для мейн-куна и британской кошки",
+      "idioma": "ru (después hy y en)",
+      "busqueda": "мейн кун / британская кошка / шотландская вислоухая",
+      "volumen": "880 + 170 (sube: 110 en nov-2025 → 260 en oct-2026) + 30 al mes («корм для британских кошек» 10)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 8-dic-2026",
+      "intencion": "informativa (dueños de la raza) con camino a compra",
+      "competencia": "baja en Keyword Planner; ninguna tienda armenia con guía por raza de gato (revisados 7 competidores el 7-dic)",
+      "accion": "nueva (comprobado 8-dic: no hay página de razas de gato en toby.am)",
+      "titulo_sugerido": "Корм для мейн-куна и британской кошки | Toby.am",
+      "descripcion_sugerida": "Чем кормить мейн-куна и британскую кошку: сколько корма в день, сухой или влажный, для котят и стерилизованных. Доставка по Еревану.",
+      "slug_sugerido": "/ru/blog/korm-dlya-mejn-kuna-i-britanskoj-koshki/",
+      "h2": [
+        "Мейн-кун: крупная кошка, особый корм",
+        "Британская кошка: как не перекормить",
+        "Котята мейн-куна и британцы",
+        "Стерилизованные кошки этих пород",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-koshek/",
+        "/ru/blog/korm-dlya-sterilizovannyh-koshek/",
+        "/ru/vlazhnyj-korm/",
+        "/ru/carnilove/",
+        "/ru/"
+      ],
+      "faqs": [
+        "Сколько корма в день нужно мейн-куну?",
+        "Чем кормить британского котенка?",
+        "Подходит ли беззерновой корм британской кошке?"
+      ],
+      "prioridad": 3,
+      "por_que": "«мейн кун» 880/mes es la búsqueda de gato más alta que hemos medido en Armenia (más que «корм для кошек», 40). La británica sube cada mes. Productos y cantidades, solo del catálogo real.",
+      "nota": "Versión armenia: /blog/meyn-kun-ev-britanakan-katu-ker/ en segunda fase.",
+      "fecha_propuesta": "2026-12-08",
       "propuesto_por": "Romu (marta)"
     }
   ]

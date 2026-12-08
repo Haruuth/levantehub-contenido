@@ -1800,17 +1800,17 @@
       "fecha_objetivo": "2027-01-20",
       "tipo": "guia",
       "accion": "nuevo (comprobar antes que no exista)",
-      "tema": "Impresión para San Valentín (14-feb), el 23 de febrero (Día del Defensor, regalos de empresa en ruso) y el 8 de marzo en Ereván: tarjetas, pegatinas y packaging para tiendas y cafés, con fecha límite de pedido. En armenio, ruso e inglés.",
-      "busqueda": "sin dato (pedir volumen para «открытки 8 марта печать ереван» y equivalente armenio cuando la API funcione)",
-      "volumen": "sin dato",
+      "tema": "Impresión para San Valentín (14-feb) y el 23 de febrero en Ereván: tarjetas, pegatinas y packaging para tiendas, cafés y empresas, con fecha límite de pedido. En armenio, ruso e inglés. (El 8 de marzo pasa a su propio artículo el 10-feb.)",
+      "busqueda": "valentines day / 23 февраля / день святого валентина / валентинки / valentine cards",
+      "volumen": "880 (8.100 en feb) / 880 (9.900 en feb) / 260 (1.900 en feb) / 110 (590 en feb) / 10 (110 en feb) — Keyword Planner, Armenia, 8-dic",
       "intencion": "compra estacional (negocios)",
-      "competencia": "sin analizar",
-      "por_que": "Fechas fijas con mucha compra de tarjetas y regalos en Armenia y Rusia; publicar 3-7 semanas antes del 14-feb y del 8-mar. AÑADIDO 6-dic (Romu, tendencias): el 23 de febrero también es fecha fija de regalos de empresa en Rusia y entre clientes rusohablantes de Ereván; mismo artículo, sección propia.",
+      "competencia": "baja (Keyword Planner); sin analizar en Google",
+      "por_que": "Datos reales pedidos el 8-dic: en febrero se buscan 8.100 veces «valentines day» y 9.900 «23 февраля» en Armenia. Lo que buscan las empresas es la fecha, no «imprimir tarjetas» (10): el artículo debe hablar de la fecha y ofrecer tarjetas y regalos impresos. Publicar 3-4 semanas antes del 14-feb.",
       "fuentes": [
-        "Calendario de fiestas (fechas fijas)"
+        "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 8-dic-2026"
       ],
-      "titulo_sugerido": "Tarjetas y pegatinas para San Valentín y el 8 de marzo en Ereván",
-      "descripcion_sugerida": "Imprime tarjetas, etiquetas y packaging para el 14 de febrero y el 8 de marzo en Ereván. Pide plazo por WhatsApp.",
+      "titulo_sugerido": "Tarjetas y regalos impresos para San Valentín y el 23 de febrero en Ereván",
+      "descripcion_sugerida": "Tarjetas, pegatinas y packaging para el 14 y el 23 de febrero en Ereván. Pide plazo y precio por WhatsApp.",
       "enlaces_internos": [
         "/sticker-label-printing-yerevan/"
       ],
@@ -2058,6 +2058,58 @@
         "https://aluacatering.es/catering-para-bautizos-en-valencia/",
         "https://aluacatering.es/contacto/"
       ]
+    },
+    {
+      "web": "erevanprint",
+      "fecha": "2027-01-27",
+      "fecha_objetivo": "2027-01-27",
+      "tipo": "guia",
+      "accion": "nuevo (comprobado 8-dic: la web nombra «banners / posters (large format)» y «signage» en la portada, pero no hay página propia)",
+      "tema": "Roll up, banners y rótulos en Ereván: medidas, materiales y plazos para tiendas, ferias y eventos. En armenio, ruso e inglés.",
+      "busqueda": "roll up / вывеска / ролл ап / печать баннера / широкоформатная печать",
+      "volumen": "110 / 50 (320 en marzo) / 10 / 10 / 10 al mes — Keyword Planner, Armenia, 7 y 8-dic",
+      "intencion": "compra (negocios)",
+      "competencia": "baja (Keyword Planner); sin analizar en Google",
+      "por_que": "«roll up» se busca 110 veces al mes en Armenia, estable todo el año (máximo 170), y Erevan Print ya hace gran formato y rótulos pero no tiene página: hoy solo lo nombra en la portada. Con «вывеска» (320 en marzo, temporada de aperturas) suma más búsquedas que «визитки» (50).",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Armenia, 8-dic-2026",
+        "erevanprint.com/en/ leída el 8-dic"
+      ],
+      "titulo_sugerido": "Roll Up & Banner Printing in Yerevan | Erevan Print",
+      "descripcion_sugerida": "Roll up, banners and shop signs printed in Yerevan: sizes, materials and turnaround for shops, fairs and events. Quote on WhatsApp.",
+      "slug_sugerido": "/en/roll-up-banner-printing-yerevan/ · /ru/roll-up-i-bannery-erevan/ · /roll-up-banner-tpagrutyun/",
+      "enlaces_internos": [
+        "/",
+        "/ru/",
+        "/en/",
+        "/sticker-label-printing-yerevan/"
+      ],
+      "department": "seo-romu"
+    },
+    {
+      "web": "erevanprint",
+      "fecha": "2027-02-10",
+      "fecha_objetivo": "2027-02-10",
+      "tipo": "guia",
+      "accion": "nuevo",
+      "tema": "Tarjetas y regalos impresos para el 8 de marzo en Ereván: tarjetas con logo para empresas, etiquetas y packaging para floristerías, pastelerías y tiendas, con fecha límite de pedido. En armenio, ruso e inglés.",
+      "busqueda": "8 марта / march 8 / открытки на 8 марта / открытки 8 марта / подарки на 8 марта",
+      "volumen": "1.600 (18.100 en marzo) / 880 (9.900 en marzo) / 260 (2.900 en marzo) / 140 (1.600 en marzo) / 40 (320 en marzo) — Keyword Planner, Armenia, 8-dic",
+      "intencion": "compra estacional (negocios y particulares)",
+      "competencia": "baja (Keyword Planner); sin analizar en Google",
+      "por_que": "Es el pico de temporada más grande que hemos medido para una imprenta en Armenia: «открытки на 8 марта» pasa de 0-10 a 2.900 búsquedas en marzo. Publicar 3-4 semanas antes (10-feb) para que Google la tenga indexada.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 8-dic-2026"
+      ],
+      "titulo_sugerido": "Открытки на 8 марта с логотипом в Ереване | Erevan Print",
+      "descripcion_sugerida": "Печать открыток, наклеек и упаковки к 8 марта в Ереване для компаний и магазинов. Сроки и цена — в WhatsApp.",
+      "slug_sugerido": "/ru/otkrytki-na-8-marta-erevan/ · /en/march-8-cards-printing-yerevan/ · /marti-8-bacikner/",
+      "enlaces_internos": [
+        "/ru/",
+        "/ru/pechat-nakleek-etiketok-erevan/",
+        "/ru/novogodnyaya-poligrafiya-erevan/"
+      ],
+      "department": "seo-romu"
     }
   ],
   "plan_semana_2026-12-07": {
