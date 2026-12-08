@@ -903,31 +903,39 @@
     },
     {
       "web": "levantehub",
-      "fecha_objetivo": "2026-12-18",
       "fecha": "2026-12-18",
+      "fecha_objetivo": "2026-12-18",
       "tipo": "guia",
-      "department": "servicios-web",
-      "slug": "cuota-autonomos-2027-cuanto-pagar",
-      "keyword_principal": "cuota autónomos 2027",
-      "tema": "Cuota de autónomos en 2027: cuánto se paga según ingresos reales y cómo calcularla (enlaza a la calculadora de cuota)",
-      "busqueda": "cuota autónomos 2027",
-      "volumen": "cuota autonomos 2026 8.100/mes (14.800 en ene-2026); cuota autonomos 6.600/mes; cuota autonomos 2027 50/mes pero subiendo (10 → 170 entre nov-2025 y oct-2026); calculadora cuota autonomos 1.900/mes",
-      "intencion": "informativa/calculadora; pico previsto en enero (cambio de año)",
-      "competencia": "Vistos en titulares (5-dic): Quipu, Holded, Infoautonomos, Sage, Alegra, BOE. Contenido no leído; la tabla de 2027 debe salir de la Seguridad Social/BOE, no de memoria.",
-      "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero. 7-dic (Romu): el pico es en enero; la gente aún busca «2026»: poner 2026 y 2027 en el título. Sin cifras de 2027 hasta que salgan en el BOE.",
-      "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
-        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León",
-        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
+      "department": "academia",
+      "slug": "calendario-laboral-2027-valencia-negocios",
+      "keyword_principal": "calendario laboral 2027 valencia",
+      "busqueda": "calendario laboral 2027 / calendario laboral 2027 valencia / festivos 2027 / festivos valencia 2027",
+      "tema": "Calendario laboral 2027 en Valencia para negocios: festivos nacionales, autonómicos y locales, puentes y qué hacer con tu horario y tu ficha de Google",
+      "volumen": "calendario laboral 2027: 12.100/mes de media (49.500 en oct-2026); festivos 2027: 5.400 (22.200 en oct-2026); calendario laboral 2027 valencia: 1.300 (4.400 en oct-2026); festivos valencia 2027: 590 (2.900 en oct-2026). Dato hasta oct-2026: nov-dic aún sin medir.",
+      "intencion": "informativa práctica (planificar cierres, turnos y vacaciones)",
+      "competencia": "Arriba (búsqueda web 8-dic): prensa (El Español 15-oct-2026, El Debate 24-jul-2026, Valencia Bonita), webs de calendarios (cuestioneslaborales.es, diainternacionalde.com, fedratecalc.com). Ninguna lo enfoca al negocio: qué días abrir, cómo avisar a clientes y cómo poner los festivos en la ficha de Google.",
+      "por_que": "Es el tema de temporada con más volumen que encaja en LevanteHUB y aún no tenemos página. El hueco es el enfoque práctico para el negocio. OJO: las fuentes de prensa no coinciden en todos los días (El Debate da 9-oct y no el 15-ago; El Español al revés): sacar la lista de la resolución oficial del BOE (fiestas nacionales 2027) y del DOGV (Comunitat Valenciana) y los locales de Valencia (22-ene San Vicente Mártir y 5-abr San Vicente Ferrer, según El Debate: confirmar en el acuerdo municipal).",
+      "titulo_sugerido": "Calendario laboral 2027 en Valencia: festivos y puentes",
+      "descripcion_sugerida": "Todos los festivos de 2027 en Valencia (nacionales, autonómicos y locales), los puentes y cómo avisar a tus clientes y poner el horario en Google.",
+      "h2": [
+        "Festivos nacionales 2027",
+        "Festivos de la Comunitat Valenciana 2027",
+        "Festivos locales de Valencia ciudad",
+        "Puentes de 2027",
+        "Qué hacer en tu negocio: horario, turnos y avisos",
+        "Cómo poner los festivos en tu ficha de Google"
       ],
-      "titulo_sugerido": "Cuota de autónomos 2027 (y 2026): cuánto pagas según tus ingresos y cómo calcularla",
-      "descripcion_sugerida": "Tramos de cotización por ingresos reales y cómo calcular tu cuota. Calculadora gratis.",
       "enlaces_internos": [
+        "/google-business/guias/horarios-especiales-festivos-ficha-google-negocio",
+        "/google-business/guias/publicaciones-ficha-google-black-friday-navidad",
         "/herramientas/calculadora-cuota-autonomos"
       ],
-      "accion": "nueva guía",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, pedido por Romu 8-dic-2026 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); media y últimos 12 meses nov-2025 a oct-2026",
+        "El Debate 24-jul-2026 y El Español 15-oct-2026 (leídas 8-dic; discrepan en 9-oct y 15-ago)"
+      ],
       "department_romu": "seo-romu",
-      "actualizado_romu": "2026-12-07 01:17"
+      "actualizado_romu": "2026-12-08 01:17"
     },
     {
       "web": "fachadaslevante",
@@ -982,9 +990,11 @@
       "descripcion_sugerida": "Pon los festivos de Navidad, Nochevieja y Reyes en tu ficha de Google para que nadie se encuentre cerrado.",
       "enlaces_internos": [
         "/google-business/guias/publicaciones-ficha-google-black-friday-navidad",
-        "/google-business/guias/datos-coherentes-ficha-web"
+        "/google-business/guias/datos-coherentes-ficha-web",
+        "/academia/guias/calendario-laboral-2027-valencia-negocios"
       ],
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "actualizado_romu": "2026-12-08 01:17"
     },
     {
       "web": "unicovalencia",
@@ -1452,6 +1462,34 @@
       "department": "seo-romu"
     },
     {
+      "web": "levantehub",
+      "fecha": "2027-01-06",
+      "fecha_objetivo": "2027-01-06",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "modelo-190-y-180-resumen-anual-retenciones",
+      "keyword_principal": "modelo 190",
+      "busqueda": "modelo 190 / modelo 180 / modelo 190 plazo",
+      "tema": "Modelos 190 y 180: el resumen anual de retenciones (trabajadores, profesionales y alquiler del local) y el plazo de enero de 2027",
+      "volumen": "modelo 190: 14.800/mes de media, 74.000 en enero de 2026; modelo 180: 4.400/mes, 27.100 en enero de 2026",
+      "intencion": "trámite con fecha",
+      "competencia": "Arriba (búsqueda web 8-dic): Infoautonomos, Taxdown, Holded, Sage, Payfit, Declarando, Sparkreceipt. Todas generales; pocas lo explican junto al 111/115 con un ejemplo de autónomo pequeño.",
+      "por_que": "Pico de 74.000 búsquedas en enero y no tenemos página. Completa la guía del 111 (25-dic): quien presenta el 111 presenta el 190; quien paga alquiler del local, el 115 y el 180. Fecha exacta del plazo: la de la AEAT (en 2027 el 31-ene cae en domingo; confirmar).",
+      "titulo_sugerido": "Modelo 190 y 180: resumen anual de retenciones 2027",
+      "descripcion_sugerida": "Si tienes trabajadores, pagas a profesionales o alquilas tu local, en enero te tocan el 190 y el 180. Quién, plazo y cómo cuadrarlo con el 111 y el 115.",
+      "enlaces_internos": [
+        "/servicios-web/modelo-111-retenciones-autonomos",
+        "/servicios-web/calendario-fiscal-autonomos-2027",
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
+      ],
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, pedido por Romu 8-dic-2026 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); media y últimos 12 meses nov-2025 a oct-2026",
+        "Búsqueda web 8-dic (resultados de Infoautonomos, Taxdown, Holded, Sage)"
+      ],
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-08 01:17"
+    },
+    {
       "web": "aluacatering",
       "department": "seo-romu",
       "volumen": "«menu comunion» 210/mes (España), con pico 590 en mayo, 480 en abril y 320 en marzo; «catering comunion» 50; «menu comunion valencia» 10-30",
@@ -1533,6 +1571,33 @@
       "department": "seo-romu"
     },
     {
+      "web": "levantehub",
+      "fecha": "2027-01-11",
+      "fecha_objetivo": "2027-01-11",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "alta-autonomo-2027-modelo-036-037",
+      "keyword_principal": "alta autonomo",
+      "busqueda": "alta autonomo / modelo 036 / modelo 037 / darse de alta como autonomo / epigrafe iae",
+      "tema": "Darse de alta como autónomo en 2027 paso a paso: Hacienda (modelo 036), Seguridad Social, epígrafe del IAE, tarifa plana y primeras facturas",
+      "volumen": "modelo 036: 40.500/mes (49.500 en ene-2026); alta autonomo: 6.600 (8.100 en sep); darse de alta como autonomo: 5.400 (6.600 en ene); modelo 037: 3.600; epigrafe iae: 2.900 (4.400 en ene); baja autonomo: 2.900; tarifa plana autonomos: 1.900 (2.900 en ene); darse de alta autonomo online: 480",
+      "intencion": "trámite (hacerlo ya)",
+      "competencia": "sin analizar en esta ronda (lo normal: Seguridad Social, AEAT, Infoautonomos, gestorías online)",
+      "por_que": "Enero es cuando más gente empieza; suma más de 55.000 búsquedas al mes entre todas y no tenemos página. Conecta con la calculadora de cuota, el generador de facturas y la guía de Verifactu. Comprobar en la AEAT si el modelo 037 sigue vigente antes de nombrarlo.",
+      "titulo_sugerido": "Alta de autónomo 2027 paso a paso (036 y Seguridad Social)",
+      "descripcion_sugerida": "Cómo darte de alta como autónomo en 2027: modelo 036, Seguridad Social, epígrafe del IAE, tarifa plana y tu primera factura, paso a paso.",
+      "enlaces_internos": [
+        "/herramientas/calculadora-cuota-autonomos",
+        "/herramientas/generador-facturas-albaranes-presupuestos",
+        "/servicios-web/verifactu-autonomos-aplazado-2028"
+      ],
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, pedido por Romu 8-dic-2026 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); media y últimos 12 meses nov-2025 a oct-2026"
+      ],
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-08 01:17"
+    },
+    {
       "web": "unicovalencia",
       "fecha": "2027-01-12",
       "fecha_objetivo": "2027-01-12",
@@ -1582,6 +1647,34 @@
         "/en/new-year-printing-yerevan/"
       ],
       "fecha": "2027-01-13"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-13",
+      "fecha": "2027-01-13",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "cuota-autonomos-2027-cuanto-pagar",
+      "keyword_principal": "cuota autónomos 2027",
+      "tema": "Cuota de autónomos en 2027: cuánto se paga según ingresos reales y cómo calcularla (enlaza a la calculadora de cuota)",
+      "busqueda": "cuota autónomos 2027",
+      "volumen": "cuota autonomos 2026 8.100/mes (14.800 en ene-2026); cuota autonomos 6.600/mes; cuota autonomos 2027 50/mes pero subiendo (10 → 170 entre nov-2025 y oct-2026); calculadora cuota autonomos 1.900/mes",
+      "intencion": "informativa/calculadora; pico previsto en enero (cambio de año)",
+      "competencia": "Vistos en titulares (5-dic): Quipu, Holded, Infoautonomos, Sage, Alegra, BOE. Contenido no leído; la tabla de 2027 debe salir de la Seguridad Social/BOE, no de memoria.",
+      "por_que": "Pico estacional de enero y ya tenemos la herramienta /herramientas/calculadora-cuota-autonomos con muchas variantes sueltas de 1-3 impresiones. Publicar el 18-dic da tiempo a indexar antes de enero. 7-dic (Romu): el pico es en enero; la gente aún busca «2026»: poner 2026 y 2027 en el título. Sin cifras de 2027 hasta que salgan en el BOE. | Romu 8-dic: se pasa del 18-dic al 13-ene: el pico de «cuota autonomos 2026» es en enero (14.800) y para entonces estará la tabla oficial de 2027 en el BOE; el 18-dic lo ocupa el calendario laboral 2027, que se busca ahora.",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web; generado 4-dic 22:24 UTC)",
+        "WebSearch 5-dic-2026, solo titulares: Holded, Billin, Quipu, Infoautonomos, oie.es, Diario de León",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026"
+      ],
+      "titulo_sugerido": "Cuota de autónomos 2027 (y 2026): cuánto pagas según tus ingresos y cómo calcularla",
+      "descripcion_sugerida": "Tramos de cotización por ingresos reales y cómo calcular tu cuota. Calculadora gratis.",
+      "enlaces_internos": [
+        "/herramientas/calculadora-cuota-autonomos"
+      ],
+      "accion": "nueva guía",
+      "department_romu": "seo-romu",
+      "actualizado_romu": "2026-12-08 01:17"
     },
     {
       "web": "aluacatering",
@@ -1851,7 +1944,7 @@
     }
   ],
   "plan_semana_2026-12-07": {
-    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales; Fachadas revisado 7-dic 05:17 por Romu con volúmenes reales; ÚNICO revisado 7-dic 09:17 por Romu con volúmenes reales; Erevan Print revisado 7-dic 17:17 por Romu con volúmenes reales",
+    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales; Fachadas revisado 7-dic 05:17 por Romu con volúmenes reales; ÚNICO revisado 7-dic 09:17 por Romu con volúmenes reales; Erevan Print revisado 7-dic 17:17 por Romu con volúmenes reales; LevanteHUB revisado 8-dic 01:17 por Romu (calendario laboral 2027 el 18-dic; cuota 2027 al 13-ene; nuevos 190/180 el 6-ene y alta de autónomo el 11-ene)",
     "aviso": "7-dic (Romu): Keyword Planner ya da volúmenes reales (estado «ok»). LevanteHUB: el 11-dic pasa a «modelo 390» (12.100/mes, 90.500 en enero) y el IVA anual va dentro como apartado (10/mes); la mejora del 303 se adelanta al 14-dic (135.000 búsquedas en enero).",
     "lunes 7": [
       "levantehub · verifactu-autonomos-aplazado-2028 (guía nueva; CORREGIDO 6-dic: Verifactu pasa a 6-oct-2028 por el RDL 43/2026)",

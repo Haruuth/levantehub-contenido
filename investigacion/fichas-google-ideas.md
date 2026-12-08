@@ -49,3 +49,7 @@
 ## ALUA Catering · Romu 7-dic-2026
 - «comida para llevar valencia» se busca 1.900 veces al mes (Keyword Planner, Valencia): en la ficha, publicar el menú del día / comida casera para llevar con foto y botón de pedir, y revisar que la categoría incluya comida para llevar si existe.
 - Navidad: «menu navidad valencia» 390 en diciembre y «catering nochevieja valencia» 170 en diciembre: publicación de ficha con el menú de Navidad (35 €/persona, IVA y transporte incluidos, desde 4) y el último día para pedir cuando el dueño lo confirme.
+
+## 8-dic-2026 · Romu (ronda LevanteHUB)
+- Festivos 2027 para los horarios especiales de las fichas de Valencia (Fachadas, ÚNICO/ICONIC, ALUA): según El Debate (24-jul-2026) los locales de Valencia ciudad son el 22-ene (San Vicente Mártir) y el 5-abr (San Vicente Ferrer). La prensa no coincide en el 9-oct y el 15-ago: confirmar en BOE/DOGV antes de ponerlos. Búsqueda: «calendario laboral 2027 valencia» 1.300/mes (4.400 en oct-2026), Keyword Planner 8-dic.
+- Recordatorio de temporada: 24, 25 y 31-dic, 1 y 6-ene en las fichas (la guía de LevanteHUB de horarios especiales lo explica).
