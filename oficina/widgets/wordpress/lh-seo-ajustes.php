@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.6 (8-dic-2026)
+ * Version: 1.7 (8-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -34,6 +34,13 @@ function lh_seo_ajuste() {
             '/catering-a-domicilio-en-valencia/' => [
                 't' => 'Catering a domicilio en Valencia: menús, montaje y camareros | ALUA',
                 'd' => 'Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp.',
+            ],
+        ],
+        'unicovalencia.com' => [
+            // 8-dic (orden del dueño, artículo de Monika): «nochevieja valencia» (2.900 búsquedas en diciembre).
+            '/navidad-y-nochevieja-en-valencia/' => [
+                't' => 'Nochevieja en Valencia 2026 en un pub: ÚNICO e ICONIC',
+                'd' => 'Nochevieja en Valencia en ÚNICO e ICONIC (Juan Llorens 55, Extramurs): el 31 abrimos a las 00:15. Mesa hasta 5 personas por 50 € con cachimba, cava y chupitos.',
             ],
         ],
         'charliebrownie.es' => [
