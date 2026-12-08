@@ -546,7 +546,8 @@
         "Google Ads Keyword Planner (API), Valencia, consultado 7-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)",
         "Search Console unicovalencia.com 28 días 7-nov a 4-dic-2026",
         "Web pública leída 7-dic-2026 09:30",
-        "https://www.visitvalencia.com/agenda-valencia/fiestas-de-nochevieja-2026-en-valencia-cenas-de-gala-fiestas-y-planes-especiales"
+        "https://www.visitvalencia.com/agenda-valencia/fiestas-de-nochevieja-2026-en-valencia-cenas-de-gala-fiestas-y-planes-especiales",
+        "Google Ads Keyword Planner (API), Valencia, consultado 8-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)"
       ],
       "titulo_sugerido": "Nochevieja en Valencia 2026 en un pub: ÚNICO e ICONIC",
       "descripcion_sugerida": "Nochevieja y fin de año en Valencia en ÚNICO e ICONIC (Juan Llorens 55, Extramurs): mesa con cachimba, cava y chupitos desde 50 €. Reserva por WhatsApp.",
@@ -562,7 +563,8 @@
       "nota_lumen": "5-dic (Lumen): ya existe https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ (publicada el 29-nov, título «Navidad y Nochevieja en un pub de Valencia | ÚNICO e ICONIC»). Se mejora esa página; nunca dos páginas para la misma búsqueda. Solo datos que ya publica ÚNICO.",
       "nota_romu_6dic": "Al leer la página hoy: no tiene ningún subtítulo H2, la portada no la enlaza y no está en sitemap-nuevo.xml. Añadir H2 «Nochebuena en ÚNICO e ICONIC», «Nochevieja en Valencia: mesa con cachimba, cava y chupitos» (oferta ya publicada en la web: desde 50 €; no inventar más), «Cómo reservar por WhatsApp» y «Preguntas frecuentes». Pedir a Lumen/Tuerca el enlace desde portada. Visit València (4-dic) lista 30 planes de Nochevieja de 16 a 400 € y no nos incluye.",
       "busqueda": "nochevieja valencia",
-      "nota_romu_7dic": "Volúmenes reales. H2 sugeridos: «Nochevieja 2026 en ÚNICO: 31 de diciembre», «Fin de año en Valencia con cachimba, cava y chupitos» (solo la oferta ya publicada: desde 50 €), «Tarde de Nochevieja» SOLO si el dueño confirma que abren por la tarde ese día (320 búsquedas de «tardeo nochevieja valencia» en diciembre), «Cómo reservar por WhatsApp» y «Preguntas frecuentes». Añadir datos de evento (Event) con fecha 2026-12-31. No inventar horarios ni precios."
+      "nota_romu_7dic": "Volúmenes reales. H2 sugeridos: «Nochevieja 2026 en ÚNICO: 31 de diciembre», «Fin de año en Valencia con cachimba, cava y chupitos» (solo la oferta ya publicada: desde 50 €), «Tarde de Nochevieja» SOLO si el dueño confirma que abren por la tarde ese día (320 búsquedas de «tardeo nochevieja valencia» en diciembre), «Cómo reservar por WhatsApp» y «Preguntas frecuentes». Añadir datos de evento (Event) con fecha 2026-12-31. No inventar horarios ni precios.",
+      "nota_romu_8dic": "SIGUE SIN PUBLICAR (8-dic 09:17: la página tiene 0 subtítulos H2 y 601 palabras). Además de lo anterior, añadir un H2 «Qué hacer en Navidad en Valencia por la noche»: «que hacer en navidad en valencia» 1.000 búsquedas en diciembre y «planes navidad valencia» 720 en diciembre; «que hacer en nochevieja en valencia» 390 y «año nuevo valencia» 390 en diciembre (Keyword Planner). Arriba salen agendas (valenciabonita.es, visitvalencia.com, Fever) sin ningún plan de noche en un pub: ahí está el hueco. Publicar antes del 15-dic."
     },
     {
       "web": "erevanprint",
@@ -789,7 +791,8 @@
       "fuentes": [
         "Google Ads Keyword Planner (API), Valencia, consultado 7-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)",
         "Search Console unicovalencia.com 28 días 7-nov a 4-dic-2026",
-        "Web pública leída 7-dic-2026 09:30"
+        "Web pública leída 7-dic-2026 09:30",
+        "Search Console unicovalencia.com 28 días 8-nov a 5-dic-2026"
       ],
       "titulo_sugerido": "Celebrar tu cumpleaños en Valencia: bar para adultos con zona reservada | ÚNICO",
       "descripcion_sugerida": "¿Dónde celebrar tu cumpleaños en Valencia? Zona reservada para tu grupo en ÚNICO (Juan Llorens 55): cócteles, futbolín, dardos y cachimbas. Reserva por WhatsApp.",
@@ -802,7 +805,8 @@
       "accion": "mejorar",
       "department": "seo-romu",
       "busqueda": "celebrar cumpleaños valencia",
-      "nota_romu_7dic": "H2 nuevos: «Dónde celebrar un cumpleaños en Valencia para adultos», «Local para tu cumpleaños sin alquilar sala» (responde a «local/alquiler local para cumpleaños», 230 búsquedas al mes juntas), «30, 40 y 50 cumpleaños». Reserva terraza hasta las 19:15 e interior hasta las 23:15 (dato del dueño)."
+      "nota_romu_7dic": "H2 nuevos: «Dónde celebrar un cumpleaños en Valencia para adultos», «Local para tu cumpleaños sin alquilar sala» (responde a «local/alquiler local para cumpleaños», 230 búsquedas al mes juntas), «30, 40 y 50 cumpleaños». Reserva terraza hasta las 19:15 e interior hasta las 23:15 (dato del dueño).",
+      "nota_romu_8dic": "Search Console (28 d): «bares para festejar cumpleaños valencia» 44 impresiones en posición 36 y «bares en valencia para celebrar cumpleaños» 14 en posición 9,4. Usar «bares para celebrar cumpleaños en Valencia» en el primer párrafo y en un H2."
     },
     {
       "web": "erevanprint",
@@ -1619,8 +1623,8 @@
     },
     {
       "web": "unicovalencia",
-      "fecha": "2027-01-12",
-      "fecha_objetivo": "2027-01-12",
+      "fecha": "2027-02-09",
+      "fecha_objetivo": "2027-02-09",
       "tipo": "mejorar https://unicovalencia.com/pub-en-valencia-centro/",
       "tema": "Mejorar la página de ICONIC Club (pub de música de los 80 y 90): H2 «Pub de los 80 y 90 en Valencia», qué música suena, ambiente, cómo reservar, y que la portada y la carta enlacen con el texto «ICONIC Club».",
       "keyword_principal": "iconic club valencia",
@@ -1636,7 +1640,8 @@
         "https://unicovalencia.com/",
         "https://unicovalencia.com/carta-nueva/",
         "https://unicovalencia.com/cumpleanos-en-valencia/"
-      ]
+      ],
+      "nota_romu_8dic": "Movido del 12-ene al 9-feb: es tráfico de marca (poco volumen); despedidas tiene más prisa."
     },
     {
       "web": "erevanprint",
@@ -1759,8 +1764,8 @@
     },
     {
       "web": "unicovalencia",
-      "fecha": "2027-01-19",
-      "fecha_objetivo": "2027-01-19",
+      "fecha": "2027-02-02",
+      "fecha_objetivo": "2027-02-02",
       "tipo": "mejorar https://unicovalencia.com/sabores-de-cachimba-en-valencia/",
       "tema": "Mejorar la página de cachimbas: H2 con «cachimbas en Valencia» y «dónde fumar cachimba en Valencia», precios solo si el dueño los da, y enlace a reservar mesa.",
       "keyword_principal": "cachimbas valencia",
@@ -1780,7 +1785,8 @@
         "https://unicovalencia.com/",
         "https://unicovalencia.com/cocteles/",
         "https://unicovalencia.com/shisha-flavours-en/"
-      ]
+      ],
+      "nota_romu_8dic": "Movido del 19-ene al 2-feb (es estable todo el año, 390+390/mes): deja sitio a San Valentín."
     },
     {
       "web": "erevanprint",
@@ -1940,18 +1946,19 @@
     },
     {
       "web": "unicovalencia",
-      "fecha": "2027-02-02",
-      "fecha_objetivo": "2027-02-02",
+      "fecha": "2027-01-19",
+      "fecha_objetivo": "2027-01-19",
       "tipo": "guia",
       "accion": "nuevo (comprobar antes que no exista una página de San Valentín; si existe, mejorarla)",
       "tema": "San Valentín 2027 en Valencia: plan de pareja o de amigos en un pub de Extramurs (cócteles, cachimba, música), con lo que el dueño confirme de ese día. No inventar precios ni horarios.",
-      "busqueda": "sin dato (pedir volumen de «san valentin valencia plan», «que hacer en san valentin valencia» cuando la API funcione)",
-      "volumen": "sin dato",
+      "busqueda": "san valentin valencia",
+      "volumen": "«san valentin valencia» 140/mes de media: 880 en febrero y 390 en enero; «planes san valentin valencia» 70/mes: 590 en febrero y 210 en enero (Keyword Planner)",
       "intencion": "plan / reserva",
       "competencia": "sin analizar",
-      "por_que": "14-feb es fecha fija de salida en pareja; publicar 12 días antes para que Google la tenga. Martes = día de ÚNICO en el calendario de Monika.",
+      "por_que": "Antes no había volumen; ahora sí: 880 búsquedas en febrero. ADELANTADO del 2-feb al 19-ene para que Google lo vea 3-4 semanas antes del 14-feb.",
       "fuentes": [
-        "Calendario (fecha fija)"
+        "Calendario (fecha fija)",
+        "Google Ads Keyword Planner (API), Valencia, consultado 8-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)"
       ],
       "titulo_sugerido": "San Valentín 2027 en Valencia: plan en ÚNICO, Extramurs",
       "descripcion_sugerida": "Cócteles, cachimbas y música en Calle Joan Llorenç 55 (Extramurs). Reserva tu mesa para San Valentín por WhatsApp.",
@@ -1991,19 +1998,20 @@
     },
     {
       "web": "unicovalencia",
-      "fecha": "2027-02-09",
-      "fecha_objetivo": "2027-02-09",
+      "fecha": "2027-01-12",
+      "fecha_objetivo": "2027-01-12",
       "tipo": "guia",
       "accion": "nuevo (comprobado 7-dic: no hay página de despedidas; antes de escribir, el dueño confirma si ÚNICO acepta despedidas)",
       "tema": "Despedida de soltera o soltero en Valencia en un pub de Extramurs: zona reservada para el grupo, cócteles, juegos y cómo reservar por WhatsApp. No inventar precios ni packs.",
       "keyword_principal": "despedida de soltera valencia",
       "busqueda": "despedida de soltera valencia",
-      "volumen": "260/mes; pico en marzo y abril (480) (Keyword Planner)",
+      "volumen": "«despedidas valencia» 320/mes de media con pico en febrero (1.000) y marzo (720); «despedida de soltero valencia» 260 (marzo-abril 480); «despedida de soltera valencia» 260 (marzo-abril 480) (Keyword Planner)",
       "intencion": "reserva",
       "competencia": "sin analizar (lo hago en la ronda de ÚNICO antes del 9-feb)",
       "por_que": "Búsqueda de reserva de grupo con 260 al mes y pico 5-8 semanas después de esta fecha; encaja con reservas para grupos.",
       "fuentes": [
-        "Google Ads Keyword Planner (API), Valencia, consultado 7-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)"
+        "Google Ads Keyword Planner (API), Valencia, consultado 7-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)",
+        "Google Ads Keyword Planner (API), Valencia, consultado 8-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)"
       ],
       "titulo_sugerido": "Despedida de soltera en Valencia: pub con zona para tu grupo | ÚNICO",
       "descripcion_sugerida": "Despedida de soltera o soltero en Valencia en ÚNICO (Juan Llorens 55): zona reservada, cócteles, futbolín y dardos. Reserva por WhatsApp.",
@@ -2012,7 +2020,8 @@
         "/cumpleanos-en-valencia/",
         "/dardos-en-valencia/"
       ],
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "nota_romu_8dic": "ADELANTADO del 9-feb al 12-ene: el pico real de «despedidas valencia» es febrero (1.000 búsquedas). Solo si el dueño confirma que se aceptan despedidas. Arriba sale Venuu (listados de locales y restaurantes) y Gastroranking; ningún pub de copas con juegos explica cómo reservar."
     }
   ],
   "plan_semana_2026-12-07": {

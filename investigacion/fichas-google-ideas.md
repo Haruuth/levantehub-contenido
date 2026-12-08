@@ -57,3 +57,8 @@
 ## Fachadas Levante · 8-dic-2026 (Romu, 05:17)
 - Search Console (7-nov a 4-dic) cuenta 1.463 impresiones en posición 2,8 de la dirección antigua «http://fachadaslevante.es/» (sin la «s»), además de las 1.886 del enlace con utm «perfil_empresa». Esas posiciones 1-3 son de la ficha: parece que algún enlace de la ficha (web, botón o publicación) apunta todavía a http://. La web redirige bien a https, pero conviene que en la ficha todos los enlaces sean https://fachadaslevante.es/ con el mismo utm, para que las visitas que llegan de la ficha se cuenten juntas en Analytics.
 - Temporada: «trabajos en altura valencia» tiene 40 búsquedas/mes y sube a 90 en enero (Keyword Planner 8-dic). Si la ficha no tiene «Trabajos en altura» como servicio, añadirlo junto a trabajos verticales.
+
+## ÚNICO + ICONIC · 8-dic-2026 (Romu, 09:17)
+- Navidad por la noche: «que hacer en navidad en valencia» 1.000 y «planes navidad valencia» 720 búsquedas en diciembre (Keyword Planner, Valencia). Publicación de ficha esta semana: «Plan de Navidad en Juan Llorens: tardeo en terraza y noche de cócteles» con enlace a https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ y los horarios del 24, 25 y 31-dic cuando el dueño los confirme.
+- El enlace de reservar de la ficha (https://unicovalencia.com/reserva-unico/?utm_source=google&utm_medium=perfil&utm_campaign=reservar) sale 375 veces en Google en posición 2,9 y 0 clics en 28 días: la ficha funciona; el arreglo está en la web (esa página no tiene «canonical»), no en la ficha.
+- Despedidas: «despedidas valencia» 1.000 búsquedas en febrero. Si el dueño acepta despedidas, añadir «Despedidas de soltero/a» en los servicios o atributos de la ficha a mediados de enero.
