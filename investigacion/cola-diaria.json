@@ -726,12 +726,14 @@
       "web": "fachadaslevante",
       "department": "seo-romu",
       "intencion": "informativa con intención de compra (obra después del informe)",
-      "volumen": "320/mes «ite valencia» + 320/mes «inspeccion tecnica de edificios valencia» (misma familia; pico 590 en oct-2026, el último mes medido) + 70/mes «ieev cv» (90 en España). Fuente: Keyword Planner. «ieev valencia» e «informe de evaluacion del edificio valencia»: 0",
+      "volumen": "320/mes «ite valencia» + 320/mes «inspeccion tecnica de edificios valencia» (misma familia; pico 590 en oct-2026, el último mes medido) + 70/mes «ieev cv» (90 en España). Fuente: Keyword Planner. «ieev valencia» e «informe de evaluacion del edificio valencia»: 0 · 9-dic: «libro del edificio existente» 140/mes en España (pico 210 en ene-2026), 10 en Valencia (Keyword Planner)",
       "fuentes": [
         "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España",
         "valencianews.es 1-jul-2026 (ayudas IEEV.CV, edificios de más de 50 años), leída 7-dic",
         "valenciaplaza.com 25-may-2021 (3,6 % con IEEV; multas 600-6.000 €; 45-60 €/vivienda), leída 7-dic",
-        "Sitemap fachadaslevante.es leído 7-dic"
+        "Sitemap fachadaslevante.es leído 7-dic",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 9-dic-2026 04:21 (pedida de Romu), zona Valencia salvo que se diga España",
+        "elespanol.com 30-abr-2026 (retraso del convenio del Plan Estatal de Vivienda con la Generalitat), leída 9-dic"
       ],
       "fecha_objetivo": "2026-12-14",
       "fecha": "2026-12-14",
@@ -740,7 +742,7 @@
       "tema": "ITE / IEEV en Valencia: qué es, a quién obliga y cuándo pasarla (con checklist para comunidades)",
       "keyword_principal": "ite valencia",
       "competencia": "No hay página nuestra sobre ITE/IEEV (sitemap leído 7-dic: 1 sola guía publicada). Arriba: prensa (Valencia Plaza 2021: solo el 3,6 % de los edificios de más de 50 años tenía el IEEV.CV; multas de 600 a 6.000 €) y webs de la Generalitat. Les falta: qué obras suelen salir del informe y cómo hacerlas sin andamio. valencianews 1-jul-2026: la Generalitat aprobó bases de ayudas para pagar parte de los honorarios del IEEV.CV (sin importe ni plazo en la noticia: confirmarlo en DOGV/habitatge.gva.es antes de citar).",
-      "por_que": "ADELANTADO del 21 al 14-dic (7-dic): con volumen real es la búsqueda con más demanda del nicho que encaja con el negocio, 10 veces más que «rehabilitación de fachadas valencia» (30/mes) y está subiendo (590 en octubre). El informe IEEV es el paso previo a la obra: quien lo busca es la comunidad o el administrador que va a tener que reparar la fachada. Obligatorio para edificios residenciales de más de 50 años (valencianews 1-jul-2026). Explicar: qué es, quién debe hacerlo, qué cuesta (dato de 2021: 45-60 € por vivienda según el Colegio de Administradores de Fincas, citarlo con su fecha), ayudas 2026 (confirmar), y qué hacer con las deficiencias que salen (enlace a rehabilitación, grietas, bajantes y presupuesto).",
+      "por_que": "ADELANTADO del 21 al 14-dic (7-dic): con volumen real es la búsqueda con más demanda del nicho que encaja con el negocio, 10 veces más que «rehabilitación de fachadas valencia» (30/mes) y está subiendo (590 en octubre). El informe IEEV es el paso previo a la obra: quien lo busca es la comunidad o el administrador que va a tener que reparar la fachada. Obligatorio para edificios residenciales de más de 50 años (valencianews 1-jul-2026). Explicar: qué es, quién debe hacerlo, qué cuesta (dato de 2021: 45-60 € por vivienda según el Colegio de Administradores de Fincas, citarlo con su fecha), ayudas 2026 (confirmar), y qué hacer con las deficiencias que salen (enlace a rehabilitación, grietas, bajantes y presupuesto). · 9-dic (Romu): añadir un H2 corto «¿Y el libro del edificio existente?» (140/mes en España, pico en enero): explicar qué es y si en Valencia va con el IEEV.CV, solo con lo que diga la fuente oficial (habitatge.gva.es / DOGV). Ayudas: el nuevo Plan Estatal de Vivienda 2026-2030 se aprobó en abril de 2026, pero según El Español (30-abr-2026) las convocatorias en la Comunitat Valenciana se retrasaban más allá de agosto: no prometer ayudas ni fechas sin confirmar la convocatoria vigente.",
       "titulo_sugerido": "ITE (IEEV) en Valencia 2027: qué es, a quién obliga y qué hacer después",
       "descripcion_sugerida": "Guía para comunidades de Valencia: qué edificios deben pasar el informe IEEV.CV, ayudas, multas y cómo reparar las deficiencias sin andamio.",
       "enlaces_internos": [
@@ -1401,26 +1403,45 @@
     {
       "web": "fachadaslevante",
       "department": "seo-romu",
-      "intencion": "informativa/compra",
-      "volumen": "«cambio de bajantes valencia» 0 en Keyword Planner (muy poca demanda medible); «cambio de bajantes comunidad» 10/mes Valencia, 40/mes España. Propio: 70 impr./28 d, pos. 39",
-      "fuentes": [
-        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
-        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
-        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España"
-      ],
-      "fecha_objetivo": "2027-01-04",
       "fecha": "2027-01-04",
-      "tipo": "mejora",
-      "accion": "mejorar https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/",
-      "tema": "Cambio de bajantes en Valencia sin obras: precio, cuándo y fibrocemento",
-      "keyword_principal": "cambio de bajantes valencia",
-      "competencia": "Habitissimo tiene un listado «revisar o reparar bajantes sin andamiaje». Nuestra página existe pero está en pos. 31.",
-      "por_que": "Search Console (28 d): «cambio de bajantes valencia» 67 impr. (pos. 38), «bajantes fibrocemento a pvc» 11 (pos. 30), «bajantes comunidades campanar» 7 (pos. 35), «torrefiel» 8 (pos. 23); la página suma 215 impr., 1 clic.",
-      "titulo_sugerido": "Cambio de bajantes en Valencia sin obras ni andamio",
-      "descripcion_sugerida": "Sustitución de bajantes de fibrocemento a PVC en comunidades de Valencia, sin picar fachadas. Pide presupuesto.",
+      "fecha_objetivo": "2027-01-04",
+      "tipo": "guia",
+      "accion": "nuevo",
+      "tema": "Impermeabilización de fachadas en Valencia: cuándo hace falta, qué sistema elegir (siloxano, elástica, hidrofugante) y precio por m²",
+      "keyword_principal": "impermeabilizacion de fachadas",
+      "busqueda": "impermeabilización de fachadas / impermeabilizar fachada precio / pintura impermeabilizante fachada",
+      "volumen": "30/mes «impermeabilizacion de fachadas» en zona Valencia (pico 40 en ene-2026) y 320/mes en España (pico 590 en feb-2026), competencia alta, CPC 0,62-3,36 € Valencia y 0,64-5,32 € España (se paga caro: es búsqueda de cliente); «impermeabilizar fachada precio» 10; «pintura impermeabilizante fachada» 10 Valencia / 90 España. KP ideas 9-dic: «impermeabilización de fachadas» 30, «impermeabilizar fachadas exteriores» 20, «impermeabilizacion fachada» 20 (familia ~100/mes en Valencia). Fuente: Keyword Planner 9-dic.",
+      "intencion": "compra / presupuesto (filtraciones y humedad que entra por la fachada)",
+      "competencia": "Arriba salen directorios: Habitissimo (guía de precios act. 16-sep-2026, sin preguntas frecuentes y con precios que se contradicen: 35 € vs 80 €/m²) y listados de empresas de Habitissimo/Cronoshare; OCU tiene un hilo (5-jun-2026) con un «ranking» de 5 empresas de impermeabilización de Valencia hecho por administradores de fincas. Ninguna explica cómo se hace sin andamio ni cómo saber si la humedad viene de la fachada, de la terraza o de una bajante.",
+      "por_que": "Ninguna página nuestra usa la frase «impermeabilización de fachadas» (comprobado 9-dic en portada, pintura, rehabilitación y restauración); la de terrazas es de terrazas y cubiertas. Es la búsqueda de servicio con el CPC más alto del nicho (hasta 5,32 €) y su pico es enero-febrero, justo cuando llueve y aparecen las manchas: publicar el 4-ene llega antes del pico. Diferenciar de pintura: aquí el problema es el agua (filtraciones, humedades, fisuras), allí la estética.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 9-dic-2026 04:21 (pedida de Romu), zona Valencia salvo que se diga España",
+        "habitissimo.es/presupuestos/impermeabilizar-fachada (act. 16-sep-2026), leída 9-dic",
+        "ocu.org hilo 20511 (5-jun-2026), leído 9-dic",
+        "fachadaslevante.es: portada, pintura, rehabilitación, restauración y terrazas leídas 9-dic"
+      ],
+      "titulo_sugerido": "Impermeabilización de fachadas en Valencia: sistemas y precio",
+      "descripcion_sugerida": "¿Entra agua o humedad por la fachada? Te explicamos qué sistema conviene en tu edificio, cuánto cuesta por m² y cómo se hace sin andamio en Valencia.",
+      "slug_sugerido": "/impermeabilizacion-de-fachadas-valencia/",
+      "h2": [
+        "Cómo saber si la humedad entra por la fachada",
+        "Sistemas: pintura de siloxano, pintura elástica, hidrofugante y sellado de fisuras",
+        "Precio de impermeabilizar una fachada por m² (con fecha y fuente)",
+        "Con andamio o con trabajos verticales",
+        "¿Hace falta acuerdo de la comunidad?",
+        "Preguntas frecuentes"
+      ],
       "enlaces_internos": [
+        "/pintura-de-fachadas-valencia/",
+        "/impermeabilizacion-de-terrazas-valencia/",
+        "/reparacion-de-grietas-valencia/",
         "/servicios-de-trabajos-verticales-en-valencia/",
         "/presupuesto-fachadas-valencia/"
+      ],
+      "faqs": [
+        "¿Cada cuánto hay que impermeabilizar una fachada?",
+        "¿La pintura impermeabilizante basta para quitar las humedades?",
+        "¿Quién paga la impermeabilización de la fachada en una comunidad?"
       ]
     },
     {
@@ -1601,22 +1622,24 @@
       "accion": "mejorar https://fachadaslevante.es/pintura-de-fachadas-valencia/",
       "tema": "Mejorar la página de pintura de fachadas en Valencia antes de la temporada de primavera: pintura de edificios para comunidades sin andamio, cuándo conviene pintar y cómo pedir presupuesto.",
       "busqueda": "pintura de edificios valencia",
-      "volumen": "20/mes «pintura de fachadas valencia» (pico 50 en ene-2026) + 10 «pintar fachada valencia» (Keyword Planner) · 8-dic: «pintor de fachadas» 50/mes Valencia (90 en ene-feb) y 480/mes España (Keyword Planner)",
+      "volumen": "20/mes «pintura de fachadas valencia» (pico 50 en ene-2026) + 10 «pintar fachada valencia» (Keyword Planner) · 8-dic: «pintor de fachadas» 50/mes Valencia (90 en ene-feb) y 480/mes España (Keyword Planner) · 9-dic: «pintura para fachadas» 50/mes Valencia (pico 90 en marzo) y 390/mes España (pico 590 en marzo); «pintura impermeabilizante fachada» 10 Valencia / 90 España (Keyword Planner)",
       "intencion": "compra / presupuesto",
       "competencia": "Cronoshare (pintar comunidad, 11-may-2026: 12-35 €/m², nacional) y Habitissimo (pintar fachada, act. 10-jun-2026: 14-35 €/m²; Valencia 8-25 €/m²). Ninguna explica trabajos verticales sin andamio ni ayudas. Leídas 6-dic.",
-      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales. 6-dic: la portada NO enlaza a /pintura-de-fachadas-valencia/ (sí a otras 6 páginas de servicio) y Google usa la portada/ficha para «pintura de edificios valencia» (pos. 3-4) mientras la página de pintura está en pos. 41-54 («pintura de fachadas valencia» 25 impr., pos. 53,6). Añadir enlace desde la portada y H2 propios (la plantilla se repite con rehabilitación y restauración). · 8-dic (Romu): añadir «pintor de fachadas» en un H2 y en la primera frase (pico de enero-febrero). Mantener el resto.",
+      "por_que": "Las comunidades deciden en invierno las obras de primavera. La página ya existe: se mejora con la búsqueda exacta y enlaces desde la portada y trabajos verticales. 6-dic: la portada NO enlaza a /pintura-de-fachadas-valencia/ (sí a otras 6 páginas de servicio) y Google usa la portada/ficha para «pintura de edificios valencia» (pos. 3-4) mientras la página de pintura está en pos. 41-54 («pintura de fachadas valencia» 25 impr., pos. 53,6). Añadir enlace desde la portada y H2 propios (la plantilla se repite con rehabilitación y restauración). · 8-dic (Romu): añadir «pintor de fachadas» en un H2 y en la primera frase (pico de enero-febrero). Mantener el resto. · 9-dic (Romu): la página ya habla de siloxano y pintura elástica (7 veces cada una) pero sin un H2 que lo diga: añadir H2 «Qué pintura para fachadas usamos: siloxano, elástica o impermeabilizante» (390/mes en España, pico en marzo, justo cuando las comunidades eligen) y enlazar a la guía de impermeabilización de fachadas del 4-ene.",
       "fuentes": [
         "Search Console 28 días hasta 2-dic-2026 (levantehub-web, repo privado; leído 5-dic 21:30)",
         "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web), releído 6-dic 05:17",
         "Portada fachadaslevante.es leída 6-dic (enlaces internos)",
         "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España",
-        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 8-dic-2026 04:19 (pedida de Romu), zona Valencia salvo que se diga España"
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 8-dic-2026 04:19 (pedida de Romu), zona Valencia salvo que se diga España",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 9-dic-2026 04:21 (pedida de Romu), zona Valencia salvo que se diga España"
       ],
       "titulo_sugerido": "Pintura de edificios en Valencia sin andamio | Fachadas Levante",
       "descripcion_sugerida": "Pintamos fachadas de comunidades en Valencia con trabajos verticales, sin andamio. Pide presupuesto.",
       "enlaces_internos": [
         "/servicios-de-trabajos-verticales-en-valencia/",
-        "/presupuesto-fachadas-valencia/"
+        "/presupuesto-fachadas-valencia/",
+        "guía impermeabilización de fachadas (4-ene)"
       ],
       "department": "seo-romu"
     },
@@ -1800,15 +1823,17 @@
       "tema": "Cuánto cuesta pintar o rehabilitar la fachada de una comunidad en Valencia: con andamio o con trabajos verticales sin andamio",
       "busqueda": "precio pintar fachada comunidad valencia",
       "keyword_principal": "precio pintar fachada comunidad valencia",
-      "volumen": "Keyword Planner: 0 para «precio pintar fachada comunidad», «precio rehabilitacion fachada edificio» y «trabajos verticales precio» (demanda muy baja o sin medir); 10/mes «cuanto cuesta rehabilitar una fachada» y «precio pintar fachada edificio». Propio: consultas con «precio» 73 impr./28 d",
+      "volumen": "Keyword Planner: 0 para «precio pintar fachada comunidad», «precio rehabilitacion fachada edificio» y «trabajos verticales precio» (demanda muy baja o sin medir); 10/mes «cuanto cuesta rehabilitar una fachada» y «precio pintar fachada edificio». Propio: consultas con «precio» 73 impr./28 d · 9-dic: en España «precio pintar fachada m2» 50/mes y «cuanto cuesta pintar una fachada» 50/mes (pico 90 en feb-mar); en Valencia 10 cada una (Keyword Planner)",
       "intencion": "informativa con intención de compra (presupuesto)",
       "competencia": "Cronoshare «¿Cuánto cuesta pintar una comunidad de vecinos? Precios en 2026» (12-35 €/m², nacional, con andamio 250-600 €/semana) y Habitissimo «¿Cuánto cuesta pintar una fachada?» (14-35 €/m²; tabla Valencia 8-25 €/m²; andamio ~1.800 € montaje para 250 m²). Les falta: trabajos verticales sin andamio, IEEV, ayudas, licencia en Valencia y casos reales.",
-      "por_que": "Hueco claro: las guías que salen arriba son nacionales y todas asumen andamio. Fachadas Levante trabaja sin andamio, así que puede explicar el ahorro con su propia calculadora. Las comunidades preparan en invierno las obras de primavera. Precios: usar SOLO los de la calculadora propia o rangos citando la fuente; nunca inventar.",
+      "por_que": "Hueco claro: las guías que salen arriba son nacionales y todas asumen andamio. Fachadas Levante trabaja sin andamio, así que puede explicar el ahorro con su propia calculadora. Las comunidades preparan en invierno las obras de primavera. Precios: usar SOLO los de la calculadora propia o rangos citando la fuente; nunca inventar. · 9-dic (Romu): Habitissimo (act. 16-sep-2026) da para impermeabilizar fachada siloxano ~12 €/m², acrílica 7,5, elástica 34 y andamio de 100 m² ~200 €/día, y se contradice en el precio medio (35 € en el texto, 80 €/m² en la cabecera): nuestra guía gana si da una tabla clara por m² con fecha y explica cuánto se ahorra sin andamio.",
       "fuentes": [
         "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web), releído 6-dic 05:17",
         "cronoshare.com/cuanto-cuesta/pintar-comunidad-vecinos (leída 6-dic)",
         "habitissimo.es/presupuestos/pintar-fachada (leída 6-dic)",
-        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España"
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 9-dic-2026 04:21 (pedida de Romu), zona Valencia salvo que se diga España",
+        "habitissimo.es/presupuestos/impermeabilizar-fachada (act. 16-sep-2026), leída 9-dic"
       ],
       "titulo_sugerido": "Precio de pintar la fachada de una comunidad en Valencia (2027): con y sin andamio",
       "descripcion_sugerida": "Qué entra en el precio, cuánto se ahorra sin andamio con trabajos verticales, licencias y ayudas en Valencia. Calcula tu precio en 1 minuto.",
@@ -2283,6 +2308,31 @@
         "/ru/novogodnyaya-poligrafiya-erevan/"
       ],
       "department": "seo-romu"
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "intencion": "informativa/compra",
+      "volumen": "«cambio de bajantes valencia» 0 en Keyword Planner (muy poca demanda medible); «cambio de bajantes comunidad» 10/mes Valencia, 40/mes España. Propio: 70 impr./28 d, pos. 39",
+      "fuentes": [
+        "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
+        "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España"
+      ],
+      "fecha_objetivo": "2027-02-15",
+      "fecha": "2027-02-15",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/",
+      "tema": "Cambio de bajantes en Valencia sin obras: precio, cuándo y fibrocemento",
+      "keyword_principal": "cambio de bajantes valencia",
+      "competencia": "Habitissimo tiene un listado «revisar o reparar bajantes sin andamiaje». Nuestra página existe pero está en pos. 31.",
+      "por_que": "Search Console (28 d): «cambio de bajantes valencia» 67 impr. (pos. 38), «bajantes fibrocemento a pvc» 11 (pos. 30), «bajantes comunidades campanar» 7 (pos. 35), «torrefiel» 8 (pos. 23); la página suma 215 impr., 1 clic. · 9-dic (Romu): movido del 4-ene al 15-feb para dejar sitio a la impermeabilización de fachadas, que tiene más demanda y su pico es en enero-febrero; la demanda medible de bajantes es mínima (10/mes).",
+      "titulo_sugerido": "Cambio de bajantes en Valencia sin obras ni andamio",
+      "descripcion_sugerida": "Sustitución de bajantes de fibrocemento a PVC en comunidades de Valencia, sin picar fachadas. Pide presupuesto.",
+      "enlaces_internos": [
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {
