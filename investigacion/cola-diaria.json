@@ -1052,27 +1052,44 @@
       "area": "SEO local Ereván",
       "fuentes": [
         "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)",
-        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026"
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026",
+        "Google Ads Keyword Planner (API), Armenia, 9-dic-2026 («xerox», «printer»)"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
-      "volumen": "«ксерокс» 170/mes, «печать документов» 50/mes (110 en diciembre de 2025), «распечатать документы ереван» 30, «ксерокопия ереван» 10 (Keyword Planner, Ereván)",
+      "volumen": "1.300 / 170 / 390 / 50 (110 en dic-2025) / 30 / 30 / 30 / 10 al mes (Keyword Planner, Armenia y Ereván, 7, 8 y 9-dic)",
       "tipo": "pagina-servicio",
       "fecha_objetivo": "2026-12-23",
       "accion": "nueva (comprobado 6-dic: no existe página)",
-      "slug": "print-documents-yerevan",
-      "keyword_principal": "распечатать документы ереван / print documents yerevan",
-      "tema": "Impresión de documentos, copias y encuadernación en Ereván: formatos, plazos y precio orientativo",
+      "slug": "print-documents-yerevan (ru: /ru/kseroks-i-pechat-dokumentov-erevan/ ; en: /en/xerox-document-printing-yerevan/)",
+      "keyword_principal": "xerox / ксерокс ереван / распечатать документы ереван",
+      "tema": "Xerox (ksérox), impresión de documentos, copias y encuadernación en Ereván: formatos A4/A3, color y B/N, plazos, precio orientativo y envío del archivo por WhatsApp",
       "intencion": "compra",
-      "competencia": "spyur.am y otras imprentas; sin análisis detallado (sin dato)",
-      "por_que": "Es lo que más se busca después de «типография»: «ксерокс» 170/mes y «печать документов» 50/mes con pico de 110 en diciembre. En Search Console ya salimos para «распечатать документы ереван» (12 impresiones, puesto 9,3, 1 clic) sin tener página. Se adelanta del 30 al 23-dic para llegar antes de fin de año.",
-      "titulo_sugerido": "Impresión de documentos en Ereván: rápido y desde hoy | Erevan Print",
-      "descripcion_sugerida": "A4/A3 color y B/N, encuadernación y folletos. Envía el archivo por WhatsApp (traducir a hy/ru/en).",
+      "competencia": "Comprobado 9-dic en Google: para «ксерокс ереван распечатать документы» solo salen fichas del directorio spyur.am (UPrint, Express Print); ninguna copistería tiene página propia que responda precios y plazos. Hueco claro.",
+      "por_que": "En Armenia «xerox» es la palabra para fotocopiar e imprimir: 1.300 búsquedas al mes y estable todo el año (1.000-1.600; parte es la marca de impresoras). Junto a «ксерокс» 170, «printer» 390 y «печать документов» 50 (110 en diciembre) es la búsqueda con más volumen de todas las de la imprenta. En Search Console ya salimos para «распечатать документы ереван» (12 impresiones, puesto 9,3) sin tener página. La portada no menciona ni xerox ni documentos (comprobado 9-dic).",
+      "titulo_sugerido": "ru: Ксерокс и распечатка документов в Ереване | Erevan Print · hy: Xerox և փաստաթղթերի տպագրություն Երևանում | Erevan Print · en: Xerox & Document Printing in Yerevan | Erevan Print",
+      "descripcion_sugerida": "ru: Ксерокс, печать документов A4 и A3, цветная и ч/б, переплёт. Ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Пришлите файл в WhatsApp. (traducir a hy y en; máx. 155 caracteres)",
       "enlaces_internos": [
-        "/",
-        "/sticker-label-printing-yerevan/"
+        "/ru/",
+        "/ru/pechat-nakleek-etiketok-erevan/",
+        "/ru/novogodnyaya-poligrafiya-erevan/"
       ],
       "fecha": "2026-12-23",
-      "cambio": "7-dic (Romu): adelantado del 30-dic al 23-dic por volumen real y pico de diciembre"
+      "cambio": "7-dic (Romu): adelantado del 30-dic al 23-dic por volumen real y pico de diciembre · 9-dic (Romu): suma «xerox» 1.300/mes y «printer» 390; título y H2 en 3 idiomas",
+      "busqueda": "xerox / ксерокс / printer / печать документов / распечатать документы ереван / распечатать / распечатка / ксерокопия ереван",
+      "h2_sugeridos": [
+        "Ксерокс и копии A4/A3",
+        "Распечатать документы с телефона: пришлите файл в WhatsApp",
+        "Цветная и чёрно-белая печать",
+        "Переплёт и брошюровка",
+        "Цены и сроки",
+        "Частые вопросы"
+      ],
+      "faqs": [
+        "Можно распечатать документ с телефона?",
+        "Сколько стоит распечатать страницу A4?",
+        "Вы работаете поздно вечером?",
+        "Делаете переплёт документов?"
+      ]
     },
     {
       "web": "levantehub",
@@ -1294,7 +1311,8 @@
       "competencia": "sin dato (sin revisar hoy)",
       "fuentes": [
         "Google Ads Keyword Planner (API), Ereván, 7-dic-2026",
-        "web pública leída el 7-dic (página de Año Nuevo: «շապիկներ»)"
+        "web pública leída el 7-dic (página de Año Nuevo: «շապիկներ»)",
+        "Google Ads Keyword Planner (API), Armenia, 9-dic-2026"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-07.md (repo privado levantehub-web)",
       "fecha_objetivo": "2026-12-30",
@@ -1302,9 +1320,9 @@
       "slug": "t-shirt-printing-yerevan",
       "keyword_principal": "печать на футболках ереван / t shirt printing yerevan",
       "tema": "Camisetas con logo en Ereván: impresión en camisetas para empresas, equipos y eventos (pocas unidades y tiradas grandes), plazos y pedido por WhatsApp (hy, ru, en)",
-      "volumen": "40 + 20 + 10 + 10 al mes (Keyword Planner, Ereván)",
+      "volumen": "40 + 20 + 10 + 10 al mes (Keyword Planner, Ereván) · NUEVO 9-dic: «сублимация» 210/mes (estable 140-320), «мерч» 50, «шелкография» 40, «dtf печать» 10 (Keyword Planner, Armenia)",
       "intencion": "compra",
-      "por_que": "Erevan Print ya ofrece camisetas con logo (lo dice su página de Año Nuevo) y no tiene página. 80 búsquedas al mes entre las 4 variantes, frente a 10 de «печать меню» (el tema que había antes en esta fecha, que se descarta por volumen).",
+      "por_que": "Erevan Print ya ofrece camisetas con logo (lo dice su página de Año Nuevo) y no tiene página. 80 búsquedas al mes entre las 4 variantes, frente a 10 de «печать меню» (el tema que había antes en esta fecha, que se descarta por volumen). 9-dic (Romu): añadir un apartado «Сублимация: печать на кружках и футболках» y otro de «мерч для компаний»: «сублимация» se busca 210 veces al mes en Armenia, más que «печать на футболках ереван» (40).",
       "titulo_sugerido": "Печать на футболках в Ереване с логотипом | Erevan Print",
       "descripcion_sugerida": "Футболки с вашим логотипом для компании, команды или мероприятия. Малые и большие тиражи, расчёт в WhatsApp.",
       "enlaces_internos": [
@@ -1313,7 +1331,7 @@
         "/ru/pechat-nakleek-etiketok-erevan/"
       ],
       "fecha": "2026-12-30",
-      "busqueda": "печать на футболках ереван / t shirt printing / печать на футболках / t shirt printing yerevan",
+      "busqueda": "печать на футболках ереван / t shirt printing / печать на футболках / t shirt printing yerevan / сублимация / мерч / шелкография",
       "cambio": "7-dic (Romu): sustituye a «menús impresos para restaurantes» (печать меню 10/mes)"
     },
     {
@@ -2414,7 +2432,7 @@
     }
   ],
   "plan_semana_2026-12-07": {
-    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales; Fachadas revisado 7-dic 05:17 por Romu con volúmenes reales; ÚNICO revisado 7-dic 09:17 por Romu con volúmenes reales; Erevan Print revisado 7-dic 17:17 por Romu con volúmenes reales; LevanteHUB revisado 8-dic 01:17 por Romu (calendario laboral 2027 el 18-dic; cuota 2027 al 13-ene; nuevos 190/180 el 6-ene y alta de autónomo el 11-ene); LevanteHUB revisado 9-dic 01:17 por Romu (23-dic hoja de reclamaciones; «mi web no aparece» al 15-ene; nuevos 18-ene marca/nombre comercial, 20-ene SMI 2027, 22-ene web gratis)",
+    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales; Fachadas revisado 7-dic 05:17 por Romu con volúmenes reales; ÚNICO revisado 7-dic 09:17 por Romu con volúmenes reales; Erevan Print revisado 7-dic 17:17 por Romu con volúmenes reales; LevanteHUB revisado 8-dic 01:17 por Romu (calendario laboral 2027 el 18-dic; cuota 2027 al 13-ene; nuevos 190/180 el 6-ene y alta de autónomo el 11-ene); LevanteHUB revisado 9-dic 01:17 por Romu (23-dic hoja de reclamaciones; «mi web no aparece» al 15-ene; nuevos 18-ene marca/nombre comercial, 20-ene SMI 2027, 22-ene web gratis); Erevan Print revisado 9-dic 17:17 por Romu (23-dic con «xerox» 1.300/mes; 30-dic con «сублимация» 210)",
     "aviso": "7-dic (Romu): Keyword Planner ya da volúmenes reales (estado «ok»). LevanteHUB: el 11-dic pasa a «modelo 390» (12.100/mes, 90.500 en enero) y el IVA anual va dentro como apartado (10/mes); la mejora del 303 se adelanta al 14-dic (135.000 búsquedas en enero).",
     "lunes 7": [
       "levantehub · verifactu-autonomos-aplazado-2028 (guía nueva; CORREGIDO 6-dic: Verifactu pasa a 6-oct-2028 por el RDL 43/2026)",

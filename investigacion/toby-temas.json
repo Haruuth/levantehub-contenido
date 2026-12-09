@@ -1,6 +1,6 @@
 {
   "descripcion": "Temas SEO propuestos por Romu para toby.am (no van en la cola de Monika: el dueño los encarga). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
-  "actualizado": "2026-12-08 17:50 (Madrid)",
+  "actualizado": "2026-12-09 17:55 (Madrid)",
   "temas": [
     {
       "tema": "Mejorar la portada rusa para «зоомагазин» y «зоомагазин ереван»",
@@ -46,8 +46,8 @@
     {
       "tema": "Mejorar la portada en armenio para «kendanineri xanut»",
       "idioma": "hy",
-      "busqueda": "kendanineri xanut / zoo xanut / kendanineri xanut yerevan",
-      "volumen": "260 + 20 + 10 al mes (en letras armenias «կենդանիների խանութ»: sin dato, Keyword Planner no da datos)",
+      "busqueda": "kendanineri xanut / zoo xanut / kendanineri xanut yerevan / shner / katuner",
+      "volumen": "260 + 20 + 10 al mes (en letras armenias «կենդանիների խանութ»: sin dato, Keyword Planner no da datos) · NUEVO 9-dic: «shner» (perros) 390/mes y «katuner» (gatos) 170/mes, estables (Keyword Planner, Armenia)",
       "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
       "intencion": "compra (tienda)",
       "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
@@ -81,13 +81,14 @@
       "por_que": "El título ya está bien (54). La descripción tiene 209 caracteres: Google la corta y se pierde la promesa de entrega. Mantener la versión latina «kendanineri xanut», que es como busca la gente.",
       "fecha_propuesta": "2026-12-07",
       "propuesto_por": "Romu (marta)",
-      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66)."
+      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66).",
+      "cambio": "9-dic (Romu): usar «shner» y «katuner» (plural en letras latinas) en el texto armenio de la portada y en /shan-ker/ y /katvi-ker/, junto a «shan ker» y «katvi ker»."
     },
     {
       "tema": "Mejorar la portada inglesa para «pet shop» y «pet shop near me»",
       "idioma": "en",
       "busqueda": "pet shop / petshop / pet shop near me / zoo shop / pet shop yerevan / pet store yerevan",
-      "volumen": "390 + 390 + 320 + 140 + 110 + 40 al mes",
+      "volumen": "390 + 390 + 320 + 140 + 110 + 40 al mes · 9-dic: «pet shop near me» 320/mes y SUBE (210 en nov-2025 → 390 en oct-2026); «pet store near me» 210 y sube (110 → 260)",
       "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
       "intencion": "compra local",
       "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
@@ -124,10 +125,10 @@
       "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66)."
     },
     {
-      "tema": "Guía: Чем кормить гампра и алабая (корм для крупных собак)",
+      "tema": "Guía: Чем кормить гампра, алабая и других крупных собак (доберман, ротвейлер, лабрадор, кавказская овчарка, немецкая овчарка, хаски)",
       "idioma": "ru (después hy y en)",
-      "busqueda": "алабай / gampr / гампр / alabai / корм для собак крупных пород",
-      "volumen": "880 + 480 + 390 + 260 + 10 al mes («корм для гампра»: 0)",
+      "busqueda": "алабай / gampr / гампр / alabai / корм для собак крупных пород / доберман / ротвейлер / лабрадор / кавказская овчарка / самоед",
+      "volumen": "880 + 480 + 390 + 260 + 10 al mes («корм для гампра»: 0) · NUEVO 9-dic: доберман 1.300, ротвейлер 1.300, лабрадор 1.000, самоед 720, кавказская овчарка 480 al mes («корм для лабрадора» 10)",
       "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
       "intencion": "informativa con camino a compra (dueños de perros grandes)",
       "competencia": "En Google para «чем кормить гампра щенка» salen guías generales de Royal Canin y t-j.ru; ninguna tienda armenia tiene una guía del gampr (búsqueda del 7-dic). Toby.am solo nombra «Корм для гампра» en el pie, sin página.",
@@ -142,6 +143,10 @@
         "Немецкая овчарка и хаски: что важно в корме",
         "Сухой или влажный корм",
         "Какой корм выбрать в Toby.am",
+        "Доберман и ротвейлер",
+        "Лабрадор",
+        "Кавказская овчарка",
+        "Самоед и хаски",
         "Частые вопросы"
       ],
       "enlaces_internos": [
@@ -160,7 +165,8 @@
       "por_que": "Son las búsquedas de perro con más volumen de Armenia que hemos medido y nadie del sector las responde. Raza nacional armenia: encaja con la marca. Las cantidades y productos concretos deben salir del catálogo real de Toby, sin inventar.",
       "nota": "Versión armenia «Գամփռի կեր» y slug /blog/gampri-ker/ en una segunda fase. AÑADIDO 8-dic (Romu): sumar un apartado para «немецкая овчарка» (880/mes) y «хаски» (480/mes, pico 720), también razas grandes; «корм для немецкой овчарки» y «корм для хаски» solo 10/mes: la gente busca la raza, no el pienso.",
       "fecha_propuesta": "2026-12-07",
-      "propuesto_por": "Romu (marta)"
+      "propuesto_por": "Romu (marta)",
+      "cambio": "9-dic (Romu): suma доберман, ротвейлер, лабрадор, кавказская овчарка y самоед (5.120 búsquedas/mes entre todas). Доберман, ротвейлер, кавказская овчарка y самоед no están en el buscador de razas de la portada."
     },
     {
       "tema": "Mejorar la categoría rusa «корм для собак»",
@@ -329,23 +335,27 @@
       "propuesto_por": "Romu (marta)"
     },
     {
-      "tema": "Mejorar la guía de razas pequeñas: añadir шпиц/померанский шпиц, чихуахуа, йорк y той-терьер con su propio apartado",
+      "tema": "Mejorar la guía de razas pequeñas: añadir мальтипу, пудель, шпиц/померанский шпиц, чихуахуа, йорк, мопс, ши-тцу, мальтезе y той-терьер con su propio apartado",
       "idioma": "ru (después hy y en, que ya existen)",
-      "busqueda": "шпиц / чихуахуа / йоркширский терьер / померанский шпиц / той терьер",
-      "volumen": "1.600 + 1.300 + 480 + 390 + 140 al mes («корм для чихуахуа» y «корм для йорка» 10; «корм для той терьера» 0)",
-      "fuente": "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 8-dic-2026",
+      "busqueda": "мальтипу / шпиц / чихуахуа / пудель / мопс / йоркширский терьер / померанский шпиц / ши тцу / мальтезе / той терьер",
+      "volumen": "2.400 + 1.600 + 1.300 + 1.000 + 720 + 480 + 390 + 320 + 210 + 140 al mes («корм для мопса» 10; resto de «корм для <raza>» 10 o 0)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 9-dic-2026 (y 8-dic)",
       "intencion": "informativa (dueños de la raza) con camino a compra",
-      "competencia": "baja en Keyword Planner; en Google ruso arriba salen guías de Royal Canin (Kazajistán, Estonia, Letonia, Ucrania) y medios rusos, ninguna tienda armenia (búsqueda del 8-dic)",
+      "competencia": "Comprobado 9-dic: en Google, para «корм для мальтипу купить ереван» solo salen tiendas rusas (Wildberries, Ozon, Yandex Market) y Royal Canin Estonia: ninguna tienda armenia tiene páginas por raza. Hueco claro.",
       "accion": "mejorar /ru/blog/korm-dlya-melkih-porod/ (no crear página nueva: ya responde «корм для мелких пород» y nombra ши-тцу, той y чихуахуа)",
       "titulo_sugerido": "Корм для шпица, чихуахуа и йорка: как выбрать | Toby.am",
       "descripcion_sugerida": "Сколько и чем кормить шпица, чихуахуа, йорка и той-терьера: сухой и влажный корм для мелких пород. Доставка по Еревану.",
       "slug_sugerido": "/ru/blog/korm-dlya-melkih-porod/ (se mantiene)",
       "h2": [
+        "Мальтипу",
         "Шпиц и померанский шпиц",
         "Чихуахуа",
+        "Пудель (той и миниатюрный)",
         "Йоркширский терьер",
-        "Той-терьер и ши-тцу",
-        "Сколько корма в день",
+        "Мопс",
+        "Ши-тцу и мальтезе",
+        "Сколько корма давать маленькой собаке",
+        "Toby Box для маленьких пород",
         "Частые вопросы"
       ],
       "enlaces_internos": [
@@ -364,14 +374,15 @@
       "por_que": "Las razas pequeñas son lo más buscado en Armenia de todo lo medido para Toby: шпиц 1.600/mes y чихуахуа 1.300/mes, frente a 70 de «корм для собак». La guía ya existe (~340 palabras) y nombra чихуахуа, pero no шпиц ni йорк. Cantidades y productos, solo del catálogo real de Toby.",
       "nota": "Versión armenia (blog/poqr-cegheri-shan-ker) e inglesa (en/blog/small-breed-dog-food) con los mismos apartados.",
       "fecha_propuesta": "2026-12-08",
-      "propuesto_por": "Romu (marta)"
+      "propuesto_por": "Romu (marta)",
+      "cambio": "9-dic (Romu): suma мальтипу 2.400/mes (la raza más buscada de Armenia en nuestros datos), пудель 1.000, мопс 720, ши-тцу 320 y мальтезе 210. Мальтипу y мопс no están en el buscador de razas de la portada: añadirlos."
     },
     {
-      "tema": "Guía nueva: Корм для мейн-куна и британской кошки",
+      "tema": "Guía nueva: корм для кошек по породам — мейн-кун, британская, сфинкс, рэгдолл, сиамская, бенгальская, персидская, шотландская вислоухая",
       "idioma": "ru (después hy y en)",
-      "busqueda": "мейн кун / британская кошка / шотландская вислоухая",
-      "volumen": "880 + 170 (sube: 110 en nov-2025 → 260 en oct-2026) + 30 al mes («корм для британских кошек» 10)",
-      "fuente": "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 8-dic-2026",
+      "busqueda": "мейн кун / сфинкс / рэгдолл / сиамская кошка / бенгальская кошка / персидская кошка / британская кошка / шотландская вислоухая",
+      "volumen": "880 + 320 + 320 + 320 + 260 + 170 + 170 (sube) + 30 al mes («корм для сфинкса» y «корм для мейн куна» 10)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 9-dic-2026 (y 8-dic)",
       "intencion": "informativa (dueños de la raza) con camino a compra",
       "competencia": "baja en Keyword Planner; ninguna tienda armenia con guía por raza de gato (revisados 7 competidores el 7-dic)",
       "accion": "nueva (comprobado 8-dic: no hay página de razas de gato en toby.am)",
@@ -379,10 +390,13 @@
       "descripcion_sugerida": "Чем кормить мейн-куна и британскую кошку: сколько корма в день, сухой или влажный, для котят и стерилизованных. Доставка по Еревану.",
       "slug_sugerido": "/ru/blog/korm-dlya-mejn-kuna-i-britanskoj-koshki/",
       "h2": [
-        "Мейн-кун: крупная кошка, особый корм",
-        "Британская кошка: как не перекормить",
-        "Котята мейн-куна и британцы",
-        "Стерилизованные кошки этих пород",
+        "Мейн-кун",
+        "Британская и шотландская",
+        "Сфинкс",
+        "Рэгдолл",
+        "Сиамская и бенгальская",
+        "Персидская",
+        "Сколько корма давать кошке",
         "Частые вопросы"
       ],
       "enlaces_internos": [
@@ -401,7 +415,47 @@
       "por_que": "«мейн кун» 880/mes es la búsqueda de gato más alta que hemos medido en Armenia (más que «корм для кошек», 40). La británica sube cada mes. Productos y cantidades, solo del catálogo real.",
       "nota": "Versión armenia: /blog/meyn-kun-ev-britanakan-katu-ker/ en segunda fase.",
       "fecha_propuesta": "2026-12-08",
-      "propuesto_por": "Romu (marta)"
+      "propuesto_por": "Romu (marta)",
+      "cambio": "9-dic (Romu): pasa de 2 razas a 8; рэгдолл no está en el buscador de razas de la portada."
+    },
+    {
+      "tema": "Página nueva: Корм для собак и кошек по породам (índice de razas en HTML que Google pueda leer)",
+      "idioma": "ru (después hy y en)",
+      "busqueda": "мальтипу / доберман / ротвейлер / шпиц / чихуахуа / лабрадор / пудель / мейн кун / алабай / немецкая овчарка",
+      "volumen": "2.400 + 1.300 + 1.300 + 1.600 + 1.300 + 1.000 + 1.000 + 880 + 880 + 880 al mes (más de 12.000 búsquedas/mes entre las 10 primeras razas)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, sin filtro de idioma, 9-dic-2026 (y 7-8-dic)",
+      "intencion": "informativa con paso a compra (dueño de una raza que busca qué darle)",
+      "competencia": "En Armenia nadie tiene páginas por raza: para «корм для мальтипу купить ереван» Google enseña Wildberries, Ozon y Yandex Market (comprobado 9-dic). Las búsquedas «корм для <raza>» tienen 10 o 0 al mes: el volumen está en el nombre de la raza.",
+      "accion": "nueva. La portada ya tiene un buscador de razas («Выберите породу вашего друга»), pero va en JavaScript con 18 razas y le faltan мальтипу, доберман, ротвейлер, пудель, корги, мопс, самоед, бигль, такса, кавказская овчарка, алабай y рэгдолл. Google apenas lee ese buscador: hace falta una página normal.",
+      "titulo_sugerido": "Корм по породам: мальтипу, шпиц, доберман, мейн-кун | Toby.am",
+      "descripcion_sugerida": "Какой корм выбрать для вашей породы: мальтипу, шпиц, чихуахуа, лабрадор, доберман, мейн-кун и другие. Brit и Carnilove с доставкой по Еревану.",
+      "slug_sugerido": "/ru/korm-po-porodam/ (hy: /cegheri-ker/ · en: /en/food-by-breed/)",
+      "h2": [
+        "Маленькие собаки: мальтипу, шпиц, чихуахуа, йорк, пудель",
+        "Средние собаки: корги, бигль, французский бульдог, мопс",
+        "Крупные собаки: доберман, ротвейлер, лабрадор, немецкая овчарка",
+        "Армянские и азиатские: гампр, алабай, кавказская овчарка",
+        "Кошки по породам: мейн-кун, британская, сфинкс, рэгдолл",
+        "Не нашли породу? Toby Box подберёт корм",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-sobak/",
+        "/ru/korm-dlya-koshek/",
+        "/ru/blog/korm-dlya-melkih-porod/",
+        "/ru/blog/korm-dlya-shchenkov/",
+        "/ru/brit/",
+        "/ru/carnilove/"
+      ],
+      "faqs": [
+        "Какой корм лучше для мальтипу?",
+        "Чем кормить добермана и ротвейлера?",
+        "Нужен ли особый корм для мейн-куна?",
+        "Можно ли заказать корм для моей породы с доставкой по Еревану?"
+      ],
+      "datos_estructurados": "BreadcrumbList + FAQPage; imágenes con texto alternativo «корм для <порода>»",
+      "prioridad": 2,
+      "nuevo": "9-dic-2026 (Romu)"
     }
   ]
 }
