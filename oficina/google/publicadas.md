@@ -25,3 +25,7 @@ fecha | ficha | tema | enlace del botón
 2026-12-08 | LevanteHUB | Guía: horarios especiales de festivos y cierres en la ficha de Google (Navidad) | https://levantehub.es/google-business/guias/horarios-especiales-festivos-ficha-google-negocio
 2026-12-08 | Pub UNICO Valencia | Navidad y Nochevieja: horario especial 24/25/31-dic y 1-ene, mesa 50 € (cachimba, cava y chupitos) | https://unicovalencia.com/reserva-unico/?modo=mesa
 2026-12-08 | Pub ICONIC Club | Navidad y Nochevieja: horario especial 24/25/31-dic y 1-ene, entrada libre hasta aforo | https://unicovalencia.com/reserva-iconic/?modo=mesa
+2026-12-09 | LevanteHUB | Herramienta gratis: calculadora de cuota de autónomos 2026 + estimación 2027 (MEI 1 %) | https://levantehub.es/herramientas/calculadora-cuota-autonomos
+2026-12-09 | Charlie Brownie | Terraza en La Petxina + horarios de comidas y cenas de viernes y sábado | https://charliebrownie.es/reservar/
+2026-12-09 | La Pizca de Sal | 13 arroces y fideuàs para compartir junto a las Torres de Quart (mín. 2 personas) | https://lapizcadesal.es/reserva-directa/
+2026-12-09 | ALUA Catering | Catering para bautizos (canapés, buffet o mesa dulce; menús desde 25 €/persona) | https://aluacatering.es/presupuesto-whatsapp/
