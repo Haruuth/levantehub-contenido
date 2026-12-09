@@ -69,3 +69,9 @@
 - Navidad: «bandejas de canapes a domicilio» 1.900 en diciembre (España) y «menu nochevieja para llevar» 1.000 en diciembre (España): publicación en la ficha con canapés y menú de Navidad (35 €/persona, ya en la web).
 ## Fachadas Levante · 9-dic-2026 (Romu, 05:17)
 - «impermeabilizacion de cubiertas» tiene 40/mes en Valencia (pico 50 en enero) e «impermeabilizacion de fachadas» 30/mes (pico 40 en enero), Keyword Planner 9-dic. La web ya ofrece «Impermeabilización de terrazas y cubiertas» (H1 de /impermeabilizacion-de-terrazas-valencia/). Si la ficha no los tiene, añadir los servicios «Impermeabilización de cubiertas» e «Impermeabilización de fachadas», y en enero (época de lluvias) una publicación sobre filtraciones con enlace https a esa página.
+
+## ÚNICO + ICONIC · 9-dic-2026 (Romu, 09:17)
+- «bares cerca de mi» 110.000 búsquedas/mes, «pubs cerca de mi» 1.600, «bares de copas cerca de mi» 880 y «bar abierto ahora cerca de mi» 320 (Keyword Planner, Valencia). Son búsquedas de mapa: se ganan con la ficha y con el horario siempre al día, porque Google enseña primero los sitios «Abierto ahora».
+- Horarios especiales para las dos fichas (los que ya publica la web en /navidad-y-nochevieja-en-valencia/): Nochebuena 24-dic ÚNICO 23:30-03:00 e ICONIC 23:30-04:30; Navidad 25-dic cerrado; Nochevieja 31-dic ÚNICO 00:15-03:30 e ICONIC 00:15-05:00; 1-ene cerrado. Confirmar con el dueño y ponerlos como horario especial.
+- ICONIC: la web dice jueves 19:00-02:00 y viernes-sábado 19:00-03:30; la ficha abre a las 18:00 en diciembre. Que web y ficha digan lo mismo (la web la cambian Lumen/Tuerca si el dueño lo confirma).
+- Dardos: «bar con dardos cerca de mi» y «bares con dardos cerca de mi» salen ~70 veces en 28 días (Search Console). Si la ficha no lo tiene, añadir «Dardos» y «Futbolín» en los atributos/servicios y una foto de la diana.

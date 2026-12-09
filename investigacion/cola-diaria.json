@@ -812,7 +812,8 @@
       "department": "seo-romu",
       "busqueda": "celebrar cumpleaños valencia",
       "nota_romu_7dic": "H2 nuevos: «Dónde celebrar un cumpleaños en Valencia para adultos», «Local para tu cumpleaños sin alquilar sala» (responde a «local/alquiler local para cumpleaños», 230 búsquedas al mes juntas), «30, 40 y 50 cumpleaños». Reserva terraza hasta las 19:15 e interior hasta las 23:15 (dato del dueño).",
-      "nota_romu_8dic": "Search Console (28 d): «bares para festejar cumpleaños valencia» 44 impresiones en posición 36 y «bares en valencia para celebrar cumpleaños» 14 en posición 9,4. Usar «bares para celebrar cumpleaños en Valencia» en el primer párrafo y en un H2."
+      "nota_romu_8dic": "Search Console (28 d): «bares para festejar cumpleaños valencia» 44 impresiones en posición 36 y «bares en valencia para celebrar cumpleaños» 14 en posición 9,4. Usar «bares para celebrar cumpleaños en Valencia» en el primer párrafo y en un H2.",
+      "nota_romu_9dic": "La web NO alquila el local entero: reserva una zona con el pub abierto (lo dice la propia web). «local fiestas privadas valencia», «pub para cumpleaños valencia», «sitio para celebrar cumpleaños valencia» y «fiesta de cumpleaños adultos valencia»: 0 búsquedas; «alquilar local para fiesta valencia» 50. No prometer alquiler de local: usar el H2 «Local para tu cumpleaños sin alquilar sala». Search Console: «bares en valencia para celebrar cumpleaños» 15 impr. en posición 9,4-9,7 (la portada y esta página se reparten la búsqueda): que la portada enlace aquí con ese texto."
     },
     {
       "web": "erevanprint",
@@ -1496,7 +1497,8 @@
       ],
       "accion": "mejorar (la página de dardos ya existe desde el 6-dic: no crear otra)",
       "department": "seo-romu",
-      "busqueda": "futbolin valencia"
+      "busqueda": "futbolin valencia",
+      "nota_romu_9dic": "Search Console (28 d): «bar con dardos cerca de mi» 37 impr. y «bares con dardos cerca de mi» 34 impr., posición 22-25, y Google enseña la PORTADA, no /dardos-en-valencia/ (que solo tiene 1 impresión). Poner «bar con dardos» en el título y H1 de la página de dardos y enlazarla desde la portada con ese texto. «bar futbolin valencia» 0 búsquedas (KP 9-dic)."
     },
     {
       "web": "erevanprint",
@@ -2284,7 +2286,8 @@
         "https://unicovalencia.com/carta-nueva/",
         "https://unicovalencia.com/cumpleanos-en-valencia/"
       ],
-      "nota_romu_8dic": "Movido del 12-ene al 9-feb: es tráfico de marca (poco volumen); despedidas tiene más prisa."
+      "nota_romu_8dic": "Movido del 12-ene al 9-feb: es tráfico de marca (poco volumen); despedidas tiene más prisa.",
+      "nota_romu_9dic": "Keyword Planner 9-dic: «iconic valencia» 10/mes; «discotecas valencia» 6.600 (9.900 en diciembre) y «discoteca valencia centro» 90, pero ICONIC es un pub, no una discoteca: no posicionar como discoteca. Search Console 28 d: «iconic» 45 impr. en la portada (pos. 4,9) y 26 en esta página (pos. 9,2); «iconic club» 15 impr. pos. 4,1 aquí. La web pone ICONIC jueves 19:00-02:00 y vie-sáb 19:00-03:30: que coincida con la ficha (en diciembre la ficha abre a las 18:00)."
     },
     {
       "web": "erevanprint",
@@ -2335,6 +2338,33 @@
         "/servicios-de-trabajos-verticales-en-valencia/",
         "/presupuesto-fachadas-valencia/"
       ]
+    },
+    {
+      "web": "unicovalencia",
+      "fecha": "2027-02-16",
+      "fecha_objetivo": "2027-02-16",
+      "tipo": "mejorar https://unicovalencia.com/juego-impostor/",
+      "tema": "Juego del Impostor online gratis (ÚNICO PLAY): reglas claras, palabras por temas, variantes para jugar en grupo y un bloque final «Jugad en ÚNICO» con enlace a reservas para grupos. Sin juegos de beber.",
+      "keyword_principal": "impostor online",
+      "busqueda": "impostor online",
+      "volumen": "1.300/mes; 4.400 en diciembre de 2025 (Keyword Planner, Valencia, 9-dic-2026). Afín: «juegos de beber» 140 (no usar).",
+      "intencion": "informativa / jugar",
+      "competencia": "sin analizar a fondo (webs de juegos de fiesta); nuestra página sale en posición 9-12",
+      "por_que": "Es la 3ª búsqueda que más clics trae a ÚNICO (10 clics de 123 impr., pos. 10,9) y otras ~30 variantes suman ~140 impr. más, casi todas en posición 8-15 y con 0 clics. Subir al top 5 en el pico de Navidad-Año Nuevo traería visitas; hoy la página no invita a venir al pub.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Valencia, 9-dic-2026; Search Console 28 días 9-nov a 6-dic-2026; web pública leída 9-dic-2026"
+      ],
+      "titulo_sugerido": "Impostor online gratis: juego para jugar con amigos | ÚNICO",
+      "descripcion_sugerida": "Juega al Impostor online gratis desde un solo móvil, de 3 a 16 jugadores y sin descargas. Reglas, palabras y trucos para tu próxima quedada.",
+      "enlaces_internos": [
+        "/reservas-para-grupos-valencia/",
+        "/torneo-futbolin-valencia/",
+        "/dardos-en-valencia/",
+        "/trivia-online/"
+      ],
+      "accion": "mejorar",
+      "department": "seo-romu",
+      "nota_romu_9dic": "Lo urgente (título y descripción) es para Lumen ya, antes del pico de Navidad; este tema es la mejora de contenido de después."
     }
   ],
   "plan_semana_2026-12-07": {
