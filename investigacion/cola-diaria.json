@@ -2156,7 +2156,8 @@
         "Analytics 28 d",
         "Web pública leída 7-dic-2026",
         "Búsqueda en Google 7-dic-2026"
-      ]
+      ],
+      "nota_romu_9dic": "Arreglo previo (no esperar al artículo): la página /catering-cumpleanos-valencia/ está huérfana: no sale en el menú y el enlace «Catering para cumpleaños en Valencia» de /catering-a-domicilio-en-valencia/ apunta a /pedir-presupuesto/. Por eso Google enseña la portada (pos. 34,5) y la de domicilio (pos. 29,5) para «catering cumpleaños valencia» en vez de la de cumpleaños. Al reescribirla: enlazarla desde menú, portada y domicilio; incluir «catering para cumpleaños en casa» (3 impr., pos. 54,7, hoy va a domicilio). Fuente: Search Console 9-nov a 6-dic-2026."
     },
     {
       "web": "fachadaslevante",
@@ -2365,6 +2366,51 @@
       "accion": "mejorar",
       "department": "seo-romu",
       "nota_romu_9dic": "Lo urgente (título y descripción) es para Lumen ya, antes del pico de Navidad; este tema es la mejora de contenido de después."
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "fecha": "2027-02-11",
+      "fecha_objetivo": "2027-02-11",
+      "tipo": "mejora",
+      "accion": "mejorar https://aluacatering.es/catering-a-domicilio-en-valencia/ (ya tiene sección «En casa»: no crear página nueva)",
+      "tema": "Catering en casa en Valencia: finger food, picoteo y menús veganos o sin gluten para fiestas privadas",
+      "busqueda": "catering en casa",
+      "keyword_principal": "catering en casa",
+      "volumen": "«finger food» 880/mes (España, estable todo el año); «catering en casa» 110 (España) y 10 (Valencia); «catering vegano» 110 (España; 10 Valencia); «brunch a domicilio» 110 (España; 10 Valencia); «catering sin gluten» 70 (España); «picoteo para fiestas» 40; «catering para 20 personas» 40 (España). Sin dato (0) en Valencia: finger food valencia, catering sin gluten valencia, buffet frío a domicilio.",
+      "intencion": "compra / reserva (particulares que organizan una fiesta en casa)",
+      "competencia": "Arriba salen directorios (Trustlocal, Cronoshare), servicios de chefs en Airbnb y fichas de bodas.net; casi ningún catering de Valencia tiene una página de catering en casa con formatos y opciones de dieta. Nuestra página de domicilio ya sale para «catering en casa» (pos. 41,7), «catering para fiestas en casa» (40,4) y «catering para eventos a domicilio» (63,4), sin clics.",
+      "por_que": "Search Console (9-nov a 6-dic-2026): la página de domicilio ya recibe impresiones de «catering en casa», «fiestas en casa» y «eventos a domicilio» pero en posiciones 40-63. Le falta lo que la gente busca: formatos (finger food, picoteo, brunch), opciones veganas y sin gluten (la página de empresas ya dice que se hacen; la de domicilio no) y cuántas personas mínimo. Se publica en febrero, antes de cumpleaños y comuniones de primavera.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), pedido de Romu 9-dic-2026 (Valencia y España)",
+        "Search Console 9-nov a 6-dic-2026 (recolector)",
+        "Lectura de aluacatering.es 9-dic-2026"
+      ],
+      "titulo_sugerido": "Catering en casa en Valencia: finger food y picoteo | ALUA",
+      "descripcion_sugerida": "Catering en casa en Valencia para cumpleaños y fiestas: finger food, picoteo, brunch y opciones veganas o sin gluten. Pide presupuesto por WhatsApp.",
+      "h2_sugeridos": [
+        "Catering en casa: tú pones el sitio, nosotros la comida",
+        "Finger food y picoteo para fiestas en casa",
+        "Brunch a domicilio para celebraciones",
+        "Opciones veganas, vegetarianas y sin gluten",
+        "¿Para cuántas personas? Desde 10 invitados",
+        "Preguntas frecuentes del catering en casa"
+      ],
+      "enlaces_internos": [
+        "/catering-cumpleanos-valencia/",
+        "/catering-canapes-valencia/",
+        "/catering-para-bautizos-en-valencia/",
+        "/menu-navidad-a-domicilio-valencia/",
+        "/contacto/"
+      ],
+      "faqs": [
+        "¿Lleváis el catering a casas particulares de Valencia y alrededores?",
+        "¿Cuál es el mínimo de personas?",
+        "¿Tenéis opciones veganas y sin gluten?",
+        "¿Con cuánta antelación hay que pedirlo?",
+        "¿Podéis traer camareros a casa?"
+      ],
+      "ojo": "Usar solo lo que confirme el dueño: mínimo de 10 personas (FAQ de la portada), opciones veganas y sin gluten (página de empresas). No inventar precios."
     }
   ],
   "plan_semana_2026-12-07": {
