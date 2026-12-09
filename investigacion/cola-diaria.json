@@ -1073,27 +1073,47 @@
       "web": "levantehub",
       "fecha_objetivo": "2026-12-23",
       "fecha": "2026-12-23",
-      "tipo": "mejora",
-      "tema": "Mejorar la guía «Por qué mi web no aparece en Google»",
-      "keyword_principal": "mi web no aparece en google",
-      "volumen": "sin dato exacto de Keyword Planner para la frase; propio: 59 impresiones de «mi web no aparece en google» (pos. 82) + 27+13+11 en variantes. Relacionada: «search console» 49.500/mes (sobre todo gente que busca entrar en la herramienta)",
-      "intencion": "informativa",
-      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
-      "por_que": "Search Console: 4 variantes suman ~94 impresiones/28 d en posición 82-86, 0 clics. Ya existe la guía: mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google (título con la búsqueda exacta, checklist de indexación, enlaces desde la portada).",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "hoja-de-reclamaciones-negocio-comunitat-valenciana",
+      "keyword_principal": "hoja de reclamaciones",
+      "tema": "Hoja de reclamaciones en tu negocio (Comunitat Valenciana): cartel obligatorio, qué hacer cuando te la piden y el nuevo plazo de 15 días para responder (Ley 10/2025)",
+      "busqueda": "hoja de reclamaciones / cartel hoja de reclamaciones / ley atencion al cliente",
+      "volumen": "hoja de reclamaciones 5.400/mes (pico 6.600 en dic-2025); ley atencion al cliente 260/mes (720 en nov-2025); cartel hoja de reclamaciones 140; ley servicios atencion a la clientela 70; hoja de reclamaciones valencia 40",
+      "intencion": "informativa práctica (el dueño quiere saber qué debe tener y cómo actuar); parte de la gente es consumidor que quiere reclamar",
+      "competencia": "Arriba (búsqueda 9-dic): webs de ayuntamientos (alicante.es), GVA (Comerç i Consum), consumoteca (actualizado sep-2026: Decreto 77/1994, Orden 4/2013, cartel en castellano y valenciano, sin plazo de respuesta) y blogs de software sobre la Ley 10/2025. Nadie junta las dos cosas para el pequeño negocio: la hoja de la Generalitat + lo que sí le cambia la Ley 10/2025.",
+      "por_que": "5.400 búsquedas al mes con pico en diciembre y sin página nuestra. La Ley 10/2025 (BOE 27-dic-2025) termina su plazo de adaptación el 28-dic-2026: los 3 minutos y la auditoría solo obligan a servicios básicos y a empresas de 250 trabajadores o 50 M€, pero su disposición final tercera cambió la ley de consumidores para TODOS los que venden a consumidores: responder reclamaciones en 15 días como máximo (antes, un mes). Es justo lo que el pequeño negocio no sabe.",
       "fuentes": [
-        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
-        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026",
-        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)"
+        "Google Ads Keyword Planner (API), España, consultado 9-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses nov-2025 a oct-2026",
+        "FEDA, Ley 10/2025 (página del 2-dic-2026): ámbito, plazo de adaptación 28-dic-2026, 15 días hábiles",
+        "webmasterosona.com, revisado 28-sep-2026: disposición final tercera (art. 21 Ley de Consumidores, 15 días) y sanciones leves de 150 a 10.000 €",
+        "consumoteca.com, hojas de reclamaciones en la Comunidad Valenciana (actualizado 29-sep-2026)"
       ],
-      "titulo_sugerido": "Mi web no aparece en Google: 7 causas y cómo comprobarlas",
-      "descripcion_sugerida": "Comprueba en minutos si Google no te indexa o no te posiciona y qué arreglar primero.",
+      "aviso_fuentes": "Antes de publicar, comprobar en el BOE (Ley 10/2025, BOE-A-2025-26698) y en la GVA/DOGV (Decreto 77/1994 y Orden 4/2013, y si hay hoja electrónica nueva) cada plazo y obligación. No copiar cifras de blogs.",
+      "titulo_sugerido": "Hoja de reclamaciones en tu negocio: cartel, qué hacer y plazo de 15 días",
+      "descripcion_sugerida": "Qué hoja y qué cartel debe tener tu negocio en la Comunitat Valenciana, cómo actuar si te la piden y cuánto tienes para responder.",
+      "h2": [
+        "¿Tiene que tener hoja de reclamaciones mi negocio?",
+        "El cartel obligatorio (castellano y valenciano)",
+        "Qué hacer cuando un cliente te pide la hoja",
+        "15 días para responder: lo que cambió la Ley 10/2025",
+        "¿Me afectan los 3 minutos de la ley de atención al cliente?",
+        "Multas",
+        "Preguntas frecuentes"
+      ],
       "enlaces_internos": [
-        "/academia/guias/por-que-mi-web-no-aparece-en-google"
+        "/google-business/guias/responder-resenas-negativas-google-y-denunciar-falsas",
+        "/herramientas/respuestas-resenas-google",
+        "/herramientas/generador-facturas-albaranes-presupuestos"
       ],
-      "accion": "mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google",
-      "department": "seo-romu",
-      "nota_romu": "6-dic: movida del 11 al 23-dic para dejar sitio a la guía del IVA anual (tema de actualidad con plazo). Sigue siendo mejora, no página nueva.",
-      "actualizado_romu": "2026-12-07 01:17"
+      "faqs": [
+        "¿Es obligatoria la hoja de reclamaciones para un autónomo?",
+        "¿Dónde se consigue la hoja de reclamaciones en la Comunitat Valenciana?",
+        "¿Cuánto tiempo tengo para responder una reclamación?",
+        "¿A mi negocio le afecta la ley de atención al cliente de los 3 minutos?"
+      ],
+      "nota_romu": "Enlaza a la guía de reseñas negativas: el cliente enfadado que no reclama en papel reclama en Google.",
+      "actualizado_romu": "2026-12-09 01:17"
     },
     {
       "web": "aluacatering",
@@ -1629,25 +1649,30 @@
     },
     {
       "web": "unicovalencia",
-      "fecha": "2027-02-09",
-      "fecha_objetivo": "2027-02-09",
-      "tipo": "mejorar https://unicovalencia.com/pub-en-valencia-centro/",
-      "tema": "Mejorar la página de ICONIC Club (pub de música de los 80 y 90): H2 «Pub de los 80 y 90 en Valencia», qué música suena, ambiente, cómo reservar, y que la portada y la carta enlacen con el texto «ICONIC Club».",
-      "keyword_principal": "iconic club valencia",
-      "busqueda": "iconic club / pub musica 80 90 valencia",
-      "volumen": "sin dato de Keyword Planner; propio 28 días: «iconic» 66 impr. pos. 4,8-8,9, «iconic club» 41 impr., «club de nuit iconic» 20 impr. (3 clics en total), «pubs valencia años 90» 15 impr. pos. 5,8",
-      "intencion": "marca y comparación",
-      "competencia": "Salir.com «discotecas con música de los 80 en Valencia» (actualizado junio 2024, mezcla locales de techno y 90, sin horarios ni precios)",
-      "por_que": "Google reparte las búsquedas de ICONIC entre portada, carta y su página; pocas llegan a la página de ICONIC y casi no hay clics.",
-      "fuentes": "Search Console 28 días (6-nov a 3-dic), Analytics 28 días, lectura de unicovalencia.com el 6-dic; competencia: salir.com, venuu.com, visitvalencia.com; Keyword Planner: sin dato (permiso de la API pendiente)",
-      "titulo_sugerido": "ICONIC Club Valencia | Pub de música de los 80 y 90",
-      "descripcion_sugerida": "ICONIC Club, pub de los 80 y 90 en Juan Llorens (Valencia): pop-rock español, copas, dardos y terraza. Reserva tu mesa por WhatsApp.",
-      "enlaces_internos": [
-        "https://unicovalencia.com/",
-        "https://unicovalencia.com/carta-nueva/",
-        "https://unicovalencia.com/cumpleanos-en-valencia/"
+      "fecha": "2027-01-12",
+      "fecha_objetivo": "2027-01-12",
+      "tipo": "guia",
+      "accion": "nuevo (comprobado 7-dic: no hay página de despedidas; antes de escribir, el dueño confirma si ÚNICO acepta despedidas)",
+      "tema": "Despedida de soltera o soltero en Valencia en un pub de Extramurs: zona reservada para el grupo, cócteles, juegos y cómo reservar por WhatsApp. No inventar precios ni packs.",
+      "keyword_principal": "despedida de soltera valencia",
+      "busqueda": "despedida de soltera valencia",
+      "volumen": "«despedidas valencia» 320/mes de media con pico en febrero (1.000) y marzo (720); «despedida de soltero valencia» 260 (marzo-abril 480); «despedida de soltera valencia» 260 (marzo-abril 480) (Keyword Planner)",
+      "intencion": "reserva",
+      "competencia": "sin analizar (lo hago en la ronda de ÚNICO antes del 9-feb)",
+      "por_que": "Búsqueda de reserva de grupo con 260 al mes y pico 5-8 semanas después de esta fecha; encaja con reservas para grupos.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Valencia, consultado 7-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)",
+        "Google Ads Keyword Planner (API), Valencia, consultado 8-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)"
       ],
-      "nota_romu_8dic": "Movido del 12-ene al 9-feb: es tráfico de marca (poco volumen); despedidas tiene más prisa."
+      "titulo_sugerido": "Despedida de soltera en Valencia: pub con zona para tu grupo | ÚNICO",
+      "descripcion_sugerida": "Despedida de soltera o soltero en Valencia en ÚNICO (Juan Llorens 55): zona reservada, cócteles, futbolín y dardos. Reserva por WhatsApp.",
+      "enlaces_internos": [
+        "/reservas-para-grupos-valencia/",
+        "/cumpleanos-en-valencia/",
+        "/dardos-en-valencia/"
+      ],
+      "department": "seo-romu",
+      "nota_romu_8dic": "ADELANTADO del 9-feb al 12-ene: el pico real de «despedidas valencia» es febrero (1.000 búsquedas). Solo si el dueño confirma que se aceptan despedidas. Arriba sale Venuu (listados de locales y restaurantes) y Gastroranking; ningún pub de copas con juegos explica cómo reservar."
     },
     {
       "web": "erevanprint",
@@ -1739,6 +1764,33 @@
       "nota": "Movido del 17-dic al 14-ene."
     },
     {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-15",
+      "fecha": "2027-01-15",
+      "tipo": "mejora",
+      "tema": "Mejorar la guía «Por qué mi web no aparece en Google»",
+      "keyword_principal": "mi web no aparece en google",
+      "volumen": "sin dato exacto de Keyword Planner para la frase; propio (28 d hasta 5-dic): «mi web no aparece en google» 67 impresiones (pos. 81), «por qué tu web no aparece en google» 31 (pos. 77), «por qué mi página web no aparece en google» 15, «mi web no sale en google» 13; la guía 140 impresiones, pos. 79,5, 0 clics",
+      "intencion": "informativa",
+      "competencia": "no analizada a fondo en esta ronda de recuperación (web pública sin leer: permiso de lectura no concedido)",
+      "por_que": "Search Console: 4 variantes suman ~94 impresiones/28 d en posición 82-86, 0 clics. Ya existe la guía: mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google (título con la búsqueda exacta, checklist de indexación, enlaces desde la portada).",
+      "fuentes": [
+        "Search Console 4-nov a 1-dic-2026 (recolector, levantehub-web)",
+        "Google Ads Keyword Planner (API), España, consultado 7-dic-2026 (seguimiento/datos/keywords/ultimo.json, levantehub-web); últimos 12 meses nov-2025 a oct-2026",
+        "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web)",
+        "Search Console 8-nov a 5-dic-2026 (recolector, levantehub-web)"
+      ],
+      "titulo_sugerido": "Mi web no aparece en Google: 7 causas y cómo comprobarlas",
+      "descripcion_sugerida": "Comprueba en minutos si Google no te indexa o no te posiciona y qué arreglar primero.",
+      "enlaces_internos": [
+        "/academia/guias/por-que-mi-web-no-aparece-en-google"
+      ],
+      "accion": "mejorar https://levantehub.es/academia/guias/por-que-mi-web-no-aparece-en-google",
+      "department": "seo-romu",
+      "nota_romu": "6-dic: movida del 11 al 23-dic para dejar sitio a la guía del IVA anual (tema de actualidad con plazo). Sigue siendo mejora, no página nueva. | 9-dic: movida del 23-dic al 15-ene. Su título nuevo se publicó el 7-dic y su efecto se mide desde el 21-dic: mejor tocar el contenido con esos datos delante. El 23-dic lo ocupa la hoja de reclamaciones (5.400/mes, pico en diciembre y plazo de la ley el 28-dic).",
+      "actualizado_romu": "2026-12-09 01:17"
+    },
+    {
       "web": "fachadaslevante",
       "department": "seo-romu",
       "fecha": "2027-01-18",
@@ -1769,30 +1821,72 @@
       ]
     },
     {
-      "web": "unicovalencia",
-      "fecha": "2027-02-02",
-      "fecha_objetivo": "2027-02-02",
-      "tipo": "mejorar https://unicovalencia.com/sabores-de-cachimba-en-valencia/",
-      "tema": "Mejorar la página de cachimbas: H2 con «cachimbas en Valencia» y «dónde fumar cachimba en Valencia», precios solo si el dueño los da, y enlace a reservar mesa.",
-      "keyword_principal": "cachimbas valencia",
-      "busqueda": "cachimbas valencia",
-      "volumen": "«cachimbas valencia» 390/mes y «cachimba valencia» 390/mes, estables todo el año (Keyword Planner)",
-      "intencion": "local / reserva",
-      "competencia": "sin analizar a fondo hoy",
-      "por_que": "La página tiene 677 veces vista y 2 clics, posición 17,5; para «cachimbas valencia» sale en 22-29. Es la 3ª página más visitada (53 visitantes en 28 días).",
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-18",
+      "fecha": "2027-01-18",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "registrar-nombre-comercial-o-marca-oepm",
+      "keyword_principal": "registrar marca",
+      "tema": "Registrar el nombre de tu negocio: nombre comercial o marca en la OEPM, cómo comprobar que está libre, pasos y precio en 2027",
+      "busqueda": "registrar marca / como registrar una marca / registrar nombre comercial / nombre comercial",
+      "volumen": "registrar marca 2.900/mes (3.600 en mar-2026); nombre comercial 720 (1.000 en oct-2026); registrar nombre comercial 720 (1.000 en mar-2026); como registrar una marca 590; generador de nombres 1.600; nombres para empresas 320",
+      "intencion": "trámite con decisión (marca o nombre comercial) y precio",
+      "competencia": "Arriba (búsqueda 9-dic): administracion.gob.es (act. 24-mar-2026), OEPM (manual y PDF de 8 pasos), Infoautonomos (act. 27-ene-2026: explica diferencias y plazos de 8-14 meses, pero no nombra el Localizador ni el precio por clase), Holded, Billeo, Shopify. Hueco: guía práctica con la búsqueda previa paso a paso y la tasa oficial de 2027.",
+      "por_que": "Encaja con la guía de alta de autónomo (11-ene): enero es cuando más gente empieza. Suma unas 5.000 búsquedas al mes entre las cuatro frases y no tenemos página.",
       "fuentes": [
-        "Google Ads Keyword Planner (API), Valencia, consultado 7-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)",
-        "Search Console unicovalencia.com 28 días 7-nov a 4-dic-2026",
-        "Web pública leída 7-dic-2026 09:30"
+        "Google Ads Keyword Planner (API), España, consultado 9-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses nov-2025 a oct-2026",
+        "infoautonomos.com/marketing-y-ventas/como-registrar-marca-espana (act. 27-ene-2026)",
+        "oepm.es, tasas de marcas y nombres comerciales (enlaza el PDF «Tasas año 2026»; importes no leídos)"
       ],
-      "titulo_sugerido": "Cachimbas en Valencia: +70 sabores en Juan Llorens | ÚNICO",
-      "descripcion_sugerida": "Fuma cachimba en Valencia en ÚNICO (Juan Llorens 55): más de 70 sabores y mezclas de la casa, terraza y futbolín. Reserva tu mesa por WhatsApp.",
+      "aviso_fuentes": "Las tasas solo del PDF oficial de la OEPM del año en curso (2027 si ya está); las cifras de los blogs no cuadran por clase.",
+      "titulo_sugerido": "Registrar marca o nombre comercial: pasos y precio en 2027",
+      "descripcion_sugerida": "Comprueba gratis si el nombre de tu negocio está libre y regístralo en la OEPM paso a paso. Qué cuesta y cuánto tarda.",
+      "h2": [
+        "Marca o nombre comercial: cuál necesitas",
+        "Comprueba si el nombre está libre (Localizador de la OEPM)",
+        "Paso a paso por internet",
+        "Cuánto cuesta en 2027",
+        "Cuánto tarda y qué pasa si alguien se opone",
+        "Dominio .es y redes con el mismo nombre"
+      ],
       "enlaces_internos": [
-        "https://unicovalencia.com/",
-        "https://unicovalencia.com/cocteles/",
-        "https://unicovalencia.com/shisha-flavours-en/"
+        "/servicios-web/comprar-dominio-es",
+        "/dominios",
+        "/google-business/guias/crear-y-verificar-ficha-google-business"
       ],
-      "nota_romu_8dic": "Movido del 19-ene al 2-feb (es estable todo el año, 390+390/mes): deja sitio a San Valentín."
+      "faqs": [
+        "¿Es obligatorio registrar el nombre de mi negocio?",
+        "¿Qué diferencia hay entre marca y nombre comercial?",
+        "¿Cuánto cuesta registrar una marca en España?",
+        "¿Cuánto tarda la OEPM?"
+      ],
+      "actualizado_romu": "2026-12-09 01:17"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha": "2027-01-19",
+      "fecha_objetivo": "2027-01-19",
+      "tipo": "guia",
+      "accion": "nuevo (comprobar antes que no exista una página de San Valentín; si existe, mejorarla)",
+      "tema": "San Valentín 2027 en Valencia: plan de pareja o de amigos en un pub de Extramurs (cócteles, cachimba, música), con lo que el dueño confirme de ese día. No inventar precios ni horarios.",
+      "busqueda": "san valentin valencia",
+      "volumen": "«san valentin valencia» 140/mes de media: 880 en febrero y 390 en enero; «planes san valentin valencia» 70/mes: 590 en febrero y 210 en enero (Keyword Planner)",
+      "intencion": "plan / reserva",
+      "competencia": "sin analizar",
+      "por_que": "Antes no había volumen; ahora sí: 880 búsquedas en febrero. ADELANTADO del 2-feb al 19-ene para que Google lo vea 3-4 semanas antes del 14-feb.",
+      "fuentes": [
+        "Calendario (fecha fija)",
+        "Google Ads Keyword Planner (API), Valencia, consultado 8-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)"
+      ],
+      "titulo_sugerido": "San Valentín 2027 en Valencia: plan en ÚNICO, Extramurs",
+      "descripcion_sugerida": "Cócteles, cachimbas y música en Calle Joan Llorenç 55 (Extramurs). Reserva tu mesa para San Valentín por WhatsApp.",
+      "enlaces_internos": [
+        "/cocteles/",
+        "/sabores-de-cachimba-en-valencia/",
+        "/reservas-para-grupos-valencia/"
+      ],
+      "department": "seo-romu"
     },
     {
       "web": "erevanprint",
@@ -1815,6 +1909,48 @@
         "/sticker-label-printing-yerevan/"
       ],
       "department": "seo-romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-20",
+      "fecha": "2027-01-20",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "smi-2027-cuanto-cuesta-contratar-trabajador-autonomo",
+      "keyword_principal": "salario minimo 2027",
+      "tema": "SMI 2027 (1.286 € al mes): cuánto le cuesta de verdad a un autónomo contratar a un trabajador (sueldo, Seguridad Social y contrato)",
+      "busqueda": "salario minimo 2027 / smi 2027 / salario minimo 2026 / coste de un trabajador para la empresa / contrato de trabajo",
+      "volumen": "salario minimo 2026 14.800/mes (pico 40.500 en feb-2026); smi 2027 1.000/mes (6.600 en oct-2026, subiendo); salario minimo 2027 140 (720 en oct-2026); contrato de trabajo 5.400 (8.100 en ene-2026); calculadora nomina 2.900 (5.400 en ene); coste de un trabajador para la empresa 50; calculadora coste trabajador 70",
+      "intencion": "informativa con cálculo (¿cuánto me cuesta?)",
+      "competencia": "Arriba: prensa (Qué!, Infobae) con la noticia del SMI y calculadoras de nómina pensadas para el trabajador. Casi nadie lo cuenta desde el lado del autónomo que contrata: coste total al mes con la Seguridad Social de la empresa.",
+      "por_que": "El Consejo de Ministros del 17-nov-2026 fijó el SMI de 2027 en 1.286 €/mes (18.004 €/año) desde el 1-ene-2027 (La Moncloa). La búsqueda del SMI tiene su pico en febrero (40.500 en feb-2026), cuando llegan las primeras nóminas con la subida: publicar el 20-ene.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 9-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses nov-2025 a oct-2026",
+        "La Moncloa, referencia del Consejo de Ministros 17-nov-2026 (SMI 1.286 €/mes, 18.004 €/año, desde 1-ene-2027)",
+        "que.es 7-dic-2026 (cita el Real Decreto 1013/2026, BOE 19-nov-2026: comprobar en el BOE)"
+      ],
+      "aviso_fuentes": "Comprobar en el BOE el real decreto del SMI 2027 y las bases y tipos de cotización de 2027 antes de dar el coste total. La prensa dice que un nuevo Gobierno podría cambiarlo: confirmar que sigue vigente el día de publicar.",
+      "titulo_sugerido": "SMI 2027: cuánto cuesta contratar a un trabajador siendo autónomo",
+      "descripcion_sugerida": "El salario mínimo sube a 1.286 € en 2027. Mira cuánto te cuesta de verdad un trabajador al mes, con Seguridad Social incluida.",
+      "h2": [
+        "El salario mínimo de 2027 en cifras",
+        "Coste total para el autónomo: sueldo + Seguridad Social",
+        "Ejemplo: jornada completa y media jornada",
+        "Qué contrato hacer",
+        "Qué cambia en tus impuestos (modelo 111)",
+        "Preguntas frecuentes"
+      ],
+      "enlaces_internos": [
+        "/herramientas/calculadora-cuota-autonomos",
+        "guía del modelo 111 (25-dic)",
+        "guía de alta de autónomo (11-ene)"
+      ],
+      "faqs": [
+        "¿Cuánto es el salario mínimo en 2027?",
+        "¿Cuánto le cuesta a un autónomo un trabajador con el salario mínimo?",
+        "¿Desde cuándo se aplica la subida?"
+      ],
+      "actualizado_romu": "2026-12-09 01:17"
     },
     {
       "web": "aluacatering",
@@ -1844,6 +1980,47 @@
         "Búsqueda en Google 7-dic-2026"
       ],
       "busqueda": "catering bodas valencia"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-22",
+      "fecha": "2027-01-22",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "crear-pagina-web-negocio-gratis-opciones",
+      "keyword_principal": "crear pagina web gratis",
+      "tema": "Crear la página web de tu negocio gratis: qué opciones hay de verdad (Google, constructores, WordPress), sus límites y cuándo merece pagar",
+      "busqueda": "crear pagina web gratis / como crear una pagina web / dominio gratis / hosting gratis / crear tienda online",
+      "volumen": "crear pagina web gratis 3.600/mes (4.400 en nov-2025); como crear una pagina web 2.400 (3.600 en ene-2026); dominio gratis 1.600; crear tienda online 720 (1.000 en mar-2026); hosting gratis 480",
+      "intencion": "aprender y elegir (mezcla informativa y comercial)",
+      "competencia": "Competencia ALTA (Keyword Planner marca «crear pagina web gratis» como HIGH): Wix, Hostinger, GoDaddy, Google Sites y blogs de afiliación. Hueco: una comparativa honesta para negocio local (qué pasa con el dominio, la ficha de Google y la velocidad) sin vender ningún constructor.",
+      "por_que": "Pico en enero (3.600 en ene-2026 para «como crear una pagina web») y encaja con la sección servicios-web y con el curso de web del 11-ene. Difícil: la meta realista es la página 1 para variantes largas («web gratis para negocio»), no la frase corta.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 9-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses nov-2025 a oct-2026"
+      ],
+      "titulo_sugerido": "Crear la web de tu negocio gratis: opciones reales y sus límites",
+      "descripcion_sugerida": "Compara las formas gratis de tener web para un negocio local: qué incluyen, qué no y cuándo merece pagar.",
+      "h2": [
+        "¿Se puede tener una web gratis de verdad?",
+        "Opción 1: el perfil de empresa de Google",
+        "Opción 2: constructores gratis",
+        "Opción 3: WordPress",
+        "El dominio: por qué el gratis sale caro",
+        "Qué tiene que tener la web para salir en Google",
+        "Tabla comparativa"
+      ],
+      "enlaces_internos": [
+        "/servicios-web",
+        "/servicios-web/comprar-dominio-es",
+        "/academia/guias/por-que-mi-web-no-aparece-en-google",
+        "/en/guides/page-speed-mobile"
+      ],
+      "faqs": [
+        "¿Puedo tener una web gratis con mi propio dominio?",
+        "¿Google tiene páginas web gratis para negocios?",
+        "¿Qué es mejor para un negocio pequeño, un constructor o WordPress?"
+      ],
+      "actualizado_romu": "2026-12-09 01:17"
     },
     {
       "web": "fachadaslevante",
@@ -1892,6 +2069,33 @@
       "enlaces_internos": [
         "/horarios-bares-pubs-discotecas-valencia-2026/",
         "/reservas-para-grupos-valencia/"
+      ],
+      "department": "seo-romu"
+    },
+    {
+      "web": "erevanprint",
+      "fecha": "2027-01-27",
+      "fecha_objetivo": "2027-01-27",
+      "tipo": "guia",
+      "accion": "nuevo (comprobado 8-dic: la web nombra «banners / posters (large format)» y «signage» en la portada, pero no hay página propia)",
+      "tema": "Roll up, banners y rótulos en Ereván: medidas, materiales y plazos para tiendas, ferias y eventos. En armenio, ruso e inglés.",
+      "busqueda": "roll up / вывеска / ролл ап / печать баннера / широкоформатная печать",
+      "volumen": "110 / 50 (320 en marzo) / 10 / 10 / 10 al mes — Keyword Planner, Armenia, 7 y 8-dic",
+      "intencion": "compra (negocios)",
+      "competencia": "baja (Keyword Planner); sin analizar en Google",
+      "por_que": "«roll up» se busca 110 veces al mes en Armenia, estable todo el año (máximo 170), y Erevan Print ya hace gran formato y rótulos pero no tiene página: hoy solo lo nombra en la portada. Con «вывеска» (320 en marzo, temporada de aperturas) suma más búsquedas que «визитки» (50).",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Armenia, 8-dic-2026",
+        "erevanprint.com/en/ leída el 8-dic"
+      ],
+      "titulo_sugerido": "Roll Up & Banner Printing in Yerevan | Erevan Print",
+      "descripcion_sugerida": "Roll up, banners and shop signs printed in Yerevan: sizes, materials and turnaround for shops, fairs and events. Quote on WhatsApp.",
+      "slug_sugerido": "/en/roll-up-banner-printing-yerevan/ · /ru/roll-up-i-bannery-erevan/ · /roll-up-banner-tpagrutyun/",
+      "enlaces_internos": [
+        "/",
+        "/ru/",
+        "/en/",
+        "/sticker-label-printing-yerevan/"
       ],
       "department": "seo-romu"
     },
@@ -1952,82 +2156,29 @@
     },
     {
       "web": "unicovalencia",
-      "fecha": "2027-01-19",
-      "fecha_objetivo": "2027-01-19",
-      "tipo": "guia",
-      "accion": "nuevo (comprobar antes que no exista una página de San Valentín; si existe, mejorarla)",
-      "tema": "San Valentín 2027 en Valencia: plan de pareja o de amigos en un pub de Extramurs (cócteles, cachimba, música), con lo que el dueño confirme de ese día. No inventar precios ni horarios.",
-      "busqueda": "san valentin valencia",
-      "volumen": "«san valentin valencia» 140/mes de media: 880 en febrero y 390 en enero; «planes san valentin valencia» 70/mes: 590 en febrero y 210 en enero (Keyword Planner)",
-      "intencion": "plan / reserva",
-      "competencia": "sin analizar",
-      "por_que": "Antes no había volumen; ahora sí: 880 búsquedas en febrero. ADELANTADO del 2-feb al 19-ene para que Google lo vea 3-4 semanas antes del 14-feb.",
-      "fuentes": [
-        "Calendario (fecha fija)",
-        "Google Ads Keyword Planner (API), Valencia, consultado 8-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)"
-      ],
-      "titulo_sugerido": "San Valentín 2027 en Valencia: plan en ÚNICO, Extramurs",
-      "descripcion_sugerida": "Cócteles, cachimbas y música en Calle Joan Llorenç 55 (Extramurs). Reserva tu mesa para San Valentín por WhatsApp.",
-      "enlaces_internos": [
-        "/cocteles/",
-        "/sabores-de-cachimba-en-valencia/",
-        "/reservas-para-grupos-valencia/"
-      ],
-      "department": "seo-romu"
-    },
-    {
-      "web": "fachadaslevante",
-      "department": "seo-romu",
-      "fecha": "2027-02-08",
-      "fecha_objetivo": "2027-02-08",
-      "tipo": "mejora",
-      "accion": "mejorar https://fachadaslevante.es/rehabilitacion-patios-de-luces-valencia/",
-      "tema": "Mejorar la página de patios de luces: Google no la está enseñando (0 impresiones en 28 días)",
-      "busqueda": "rehabilitacion de patios de luces valencia",
-      "volumen": "Keyword Planner: «rehabilitacion patio de luces» 10/mes, «pintar patio de luces» 10, «patio de luces comunidad» 10; «rehabilitacion de patios de luces valencia» 0. Pero Search Console: 66 impresiones en 28 días de «rehabilitacion de patios de luces valencia», todas en la PORTADA (pos. 48-60)",
-      "intencion": "compra / presupuesto (comunidades)",
-      "competencia": "Habitissimo y Cronoshare (directorios con precios genéricos). Búsqueda web 8-dic.",
-      "por_que": "La página existe desde el 4-nov, pero en 28 días no ha salido ni una vez en Google, y la gente que busca patios de luces llega a la portada. Igual les pasa a administradores, arquitectos, trabajos realizados y la guía de andamios: puede que Google aún no las tenga en su índice. Primero comprobar indexación (Lumen/Tuerca); después darle H2 propios (hoy usa la misma plantilla que rehabilitación) y enlazarla con el texto «rehabilitación de patios de luces» desde la portada y trabajos verticales.",
-      "fuentes": [
-        "Search Console 7-nov a 4-dic-2026 (recolector, levantehub-web), leído 8-dic 05:17",
-        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 8-dic-2026 04:19 (pedida de Romu), zona Valencia salvo que se diga España",
-        "Web pública fachadaslevante.es leída 8-dic (título, H1, H2, mapa del sitio)"
-      ],
-      "titulo_sugerido": "Rehabilitación de patios de luces en Valencia sin andamio",
-      "descripcion_sugerida": "Reparamos y pintamos patios de luces de comunidades en Valencia con trabajos verticales: grietas, bajantes y mallas. Calcula tu precio en 1 minuto.",
-      "enlaces_internos": [
-        "/",
-        "/servicios-de-trabajos-verticales-en-valencia/",
-        "/reparacion-de-bajantes-sin-obras-valencia/",
-        "/presupuesto-fachadas-valencia/"
-      ]
-    },
-    {
-      "web": "unicovalencia",
-      "fecha": "2027-01-12",
-      "fecha_objetivo": "2027-01-12",
-      "tipo": "guia",
-      "accion": "nuevo (comprobado 7-dic: no hay página de despedidas; antes de escribir, el dueño confirma si ÚNICO acepta despedidas)",
-      "tema": "Despedida de soltera o soltero en Valencia en un pub de Extramurs: zona reservada para el grupo, cócteles, juegos y cómo reservar por WhatsApp. No inventar precios ni packs.",
-      "keyword_principal": "despedida de soltera valencia",
-      "busqueda": "despedida de soltera valencia",
-      "volumen": "«despedidas valencia» 320/mes de media con pico en febrero (1.000) y marzo (720); «despedida de soltero valencia» 260 (marzo-abril 480); «despedida de soltera valencia» 260 (marzo-abril 480) (Keyword Planner)",
-      "intencion": "reserva",
-      "competencia": "sin analizar (lo hago en la ronda de ÚNICO antes del 9-feb)",
-      "por_que": "Búsqueda de reserva de grupo con 260 al mes y pico 5-8 semanas después de esta fecha; encaja con reservas para grupos.",
+      "fecha": "2027-02-02",
+      "fecha_objetivo": "2027-02-02",
+      "tipo": "mejorar https://unicovalencia.com/sabores-de-cachimba-en-valencia/",
+      "tema": "Mejorar la página de cachimbas: H2 con «cachimbas en Valencia» y «dónde fumar cachimba en Valencia», precios solo si el dueño los da, y enlace a reservar mesa.",
+      "keyword_principal": "cachimbas valencia",
+      "busqueda": "cachimbas valencia",
+      "volumen": "«cachimbas valencia» 390/mes y «cachimba valencia» 390/mes, estables todo el año (Keyword Planner)",
+      "intencion": "local / reserva",
+      "competencia": "sin analizar a fondo hoy",
+      "por_que": "La página tiene 677 veces vista y 2 clics, posición 17,5; para «cachimbas valencia» sale en 22-29. Es la 3ª página más visitada (53 visitantes en 28 días).",
       "fuentes": [
         "Google Ads Keyword Planner (API), Valencia, consultado 7-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)",
-        "Google Ads Keyword Planner (API), Valencia, consultado 8-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)"
+        "Search Console unicovalencia.com 28 días 7-nov a 4-dic-2026",
+        "Web pública leída 7-dic-2026 09:30"
       ],
-      "titulo_sugerido": "Despedida de soltera en Valencia: pub con zona para tu grupo | ÚNICO",
-      "descripcion_sugerida": "Despedida de soltera o soltero en Valencia en ÚNICO (Juan Llorens 55): zona reservada, cócteles, futbolín y dardos. Reserva por WhatsApp.",
+      "titulo_sugerido": "Cachimbas en Valencia: +70 sabores en Juan Llorens | ÚNICO",
+      "descripcion_sugerida": "Fuma cachimba en Valencia en ÚNICO (Juan Llorens 55): más de 70 sabores y mezclas de la casa, terraza y futbolín. Reserva tu mesa por WhatsApp.",
       "enlaces_internos": [
-        "/reservas-para-grupos-valencia/",
-        "/cumpleanos-en-valencia/",
-        "/dardos-en-valencia/"
+        "https://unicovalencia.com/",
+        "https://unicovalencia.com/cocteles/",
+        "https://unicovalencia.com/shisha-flavours-en/"
       ],
-      "department": "seo-romu",
-      "nota_romu_8dic": "ADELANTADO del 9-feb al 12-ene: el pico real de «despedidas valencia» es febrero (1.000 búsquedas). Solo si el dueño confirma que se aceptan despedidas. Arriba sale Venuu (listados de locales y restaurantes) y Gastroranking; ningún pub de copas con juegos explica cómo reservar."
+      "nota_romu_8dic": "Movido del 19-ene al 2-feb (es estable todo el año, 390+390/mes): deja sitio a San Valentín."
     },
     {
       "web": "aluacatering",
@@ -2060,31 +2211,53 @@
       ]
     },
     {
-      "web": "erevanprint",
-      "fecha": "2027-01-27",
-      "fecha_objetivo": "2027-01-27",
-      "tipo": "guia",
-      "accion": "nuevo (comprobado 8-dic: la web nombra «banners / posters (large format)» y «signage» en la portada, pero no hay página propia)",
-      "tema": "Roll up, banners y rótulos en Ereván: medidas, materiales y plazos para tiendas, ferias y eventos. En armenio, ruso e inglés.",
-      "busqueda": "roll up / вывеска / ролл ап / печать баннера / широкоформатная печать",
-      "volumen": "110 / 50 (320 en marzo) / 10 / 10 / 10 al mes — Keyword Planner, Armenia, 7 y 8-dic",
-      "intencion": "compra (negocios)",
-      "competencia": "baja (Keyword Planner); sin analizar en Google",
-      "por_que": "«roll up» se busca 110 veces al mes en Armenia, estable todo el año (máximo 170), y Erevan Print ya hace gran formato y rótulos pero no tiene página: hoy solo lo nombra en la portada. Con «вывеска» (320 en marzo, temporada de aperturas) suma más búsquedas que «визитки» (50).",
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "fecha": "2027-02-08",
+      "fecha_objetivo": "2027-02-08",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/rehabilitacion-patios-de-luces-valencia/",
+      "tema": "Mejorar la página de patios de luces: Google no la está enseñando (0 impresiones en 28 días)",
+      "busqueda": "rehabilitacion de patios de luces valencia",
+      "volumen": "Keyword Planner: «rehabilitacion patio de luces» 10/mes, «pintar patio de luces» 10, «patio de luces comunidad» 10; «rehabilitacion de patios de luces valencia» 0. Pero Search Console: 66 impresiones en 28 días de «rehabilitacion de patios de luces valencia», todas en la PORTADA (pos. 48-60)",
+      "intencion": "compra / presupuesto (comunidades)",
+      "competencia": "Habitissimo y Cronoshare (directorios con precios genéricos). Búsqueda web 8-dic.",
+      "por_que": "La página existe desde el 4-nov, pero en 28 días no ha salido ni una vez en Google, y la gente que busca patios de luces llega a la portada. Igual les pasa a administradores, arquitectos, trabajos realizados y la guía de andamios: puede que Google aún no las tenga en su índice. Primero comprobar indexación (Lumen/Tuerca); después darle H2 propios (hoy usa la misma plantilla que rehabilitación) y enlazarla con el texto «rehabilitación de patios de luces» desde la portada y trabajos verticales.",
       "fuentes": [
-        "Google Ads Keyword Planner (API), Armenia, 8-dic-2026",
-        "erevanprint.com/en/ leída el 8-dic"
+        "Search Console 7-nov a 4-dic-2026 (recolector, levantehub-web), leído 8-dic 05:17",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 8-dic-2026 04:19 (pedida de Romu), zona Valencia salvo que se diga España",
+        "Web pública fachadaslevante.es leída 8-dic (título, H1, H2, mapa del sitio)"
       ],
-      "titulo_sugerido": "Roll Up & Banner Printing in Yerevan | Erevan Print",
-      "descripcion_sugerida": "Roll up, banners and shop signs printed in Yerevan: sizes, materials and turnaround for shops, fairs and events. Quote on WhatsApp.",
-      "slug_sugerido": "/en/roll-up-banner-printing-yerevan/ · /ru/roll-up-i-bannery-erevan/ · /roll-up-banner-tpagrutyun/",
+      "titulo_sugerido": "Rehabilitación de patios de luces en Valencia sin andamio",
+      "descripcion_sugerida": "Reparamos y pintamos patios de luces de comunidades en Valencia con trabajos verticales: grietas, bajantes y mallas. Calcula tu precio en 1 minuto.",
       "enlaces_internos": [
         "/",
-        "/ru/",
-        "/en/",
-        "/sticker-label-printing-yerevan/"
+        "/servicios-de-trabajos-verticales-en-valencia/",
+        "/reparacion-de-bajantes-sin-obras-valencia/",
+        "/presupuesto-fachadas-valencia/"
+      ]
+    },
+    {
+      "web": "unicovalencia",
+      "fecha": "2027-02-09",
+      "fecha_objetivo": "2027-02-09",
+      "tipo": "mejorar https://unicovalencia.com/pub-en-valencia-centro/",
+      "tema": "Mejorar la página de ICONIC Club (pub de música de los 80 y 90): H2 «Pub de los 80 y 90 en Valencia», qué música suena, ambiente, cómo reservar, y que la portada y la carta enlacen con el texto «ICONIC Club».",
+      "keyword_principal": "iconic club valencia",
+      "busqueda": "iconic club / pub musica 80 90 valencia",
+      "volumen": "sin dato de Keyword Planner; propio 28 días: «iconic» 66 impr. pos. 4,8-8,9, «iconic club» 41 impr., «club de nuit iconic» 20 impr. (3 clics en total), «pubs valencia años 90» 15 impr. pos. 5,8",
+      "intencion": "marca y comparación",
+      "competencia": "Salir.com «discotecas con música de los 80 en Valencia» (actualizado junio 2024, mezcla locales de techno y 90, sin horarios ni precios)",
+      "por_que": "Google reparte las búsquedas de ICONIC entre portada, carta y su página; pocas llegan a la página de ICONIC y casi no hay clics.",
+      "fuentes": "Search Console 28 días (6-nov a 3-dic), Analytics 28 días, lectura de unicovalencia.com el 6-dic; competencia: salir.com, venuu.com, visitvalencia.com; Keyword Planner: sin dato (permiso de la API pendiente)",
+      "titulo_sugerido": "ICONIC Club Valencia | Pub de música de los 80 y 90",
+      "descripcion_sugerida": "ICONIC Club, pub de los 80 y 90 en Juan Llorens (Valencia): pop-rock español, copas, dardos y terraza. Reserva tu mesa por WhatsApp.",
+      "enlaces_internos": [
+        "https://unicovalencia.com/",
+        "https://unicovalencia.com/carta-nueva/",
+        "https://unicovalencia.com/cumpleanos-en-valencia/"
       ],
-      "department": "seo-romu"
+      "nota_romu_8dic": "Movido del 12-ene al 9-feb: es tráfico de marca (poco volumen); despedidas tiene más prisa."
     },
     {
       "web": "erevanprint",
@@ -2113,7 +2286,7 @@
     }
   ],
   "plan_semana_2026-12-07": {
-    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales; Fachadas revisado 7-dic 05:17 por Romu con volúmenes reales; ÚNICO revisado 7-dic 09:17 por Romu con volúmenes reales; Erevan Print revisado 7-dic 17:17 por Romu con volúmenes reales; LevanteHUB revisado 8-dic 01:17 por Romu (calendario laboral 2027 el 18-dic; cuota 2027 al 13-ene; nuevos 190/180 el 6-ene y alta de autónomo el 11-ene)",
+    "preparado": "2026-12-05 por Romu; corregido 2026-12-06 01:17 por Romu; revisado 2026-12-07 01:17 por Romu con volúmenes reales; Fachadas revisado 7-dic 05:17 por Romu con volúmenes reales; ÚNICO revisado 7-dic 09:17 por Romu con volúmenes reales; Erevan Print revisado 7-dic 17:17 por Romu con volúmenes reales; LevanteHUB revisado 8-dic 01:17 por Romu (calendario laboral 2027 el 18-dic; cuota 2027 al 13-ene; nuevos 190/180 el 6-ene y alta de autónomo el 11-ene); LevanteHUB revisado 9-dic 01:17 por Romu (23-dic hoja de reclamaciones; «mi web no aparece» al 15-ene; nuevos 18-ene marca/nombre comercial, 20-ene SMI 2027, 22-ene web gratis)",
     "aviso": "7-dic (Romu): Keyword Planner ya da volúmenes reales (estado «ok»). LevanteHUB: el 11-dic pasa a «modelo 390» (12.100/mes, 90.500 en enero) y el IVA anual va dentro como apartado (10/mes); la mejora del 303 se adelanta al 14-dic (135.000 búsquedas en enero).",
     "lunes 7": [
       "levantehub · verifactu-autonomos-aplazado-2028 (guía nueva; CORREGIDO 6-dic: Verifactu pasa a 6-oct-2028 por el RDL 43/2026)",

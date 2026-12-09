@@ -86,15 +86,43 @@
   {
     "tema": "Google Ads para un negocio local",
     "busqueda": "curso google ads gratis / curso sem",
-    "volumen": "curso google ads gratis 40/mes; curso sem 40/mes",
+    "volumen": "curso google ads 320/mes (390 en nov-2025) · 9-dic; curso google ads gratis 40/mes; curso sem 40/mes",
     "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026",
     "intencion": "aprender",
-    "huecos": "Volumen bajo: dejar para más adelante o como lección dentro del curso de marketing digital.",
+    "huecos": "Volumen bajo: dejar para más adelante o como lección dentro del curso de marketing digital. | 9-dic: «curso google ads» (sin «gratis») tiene 8 veces más búsquedas: usarlo en el título.",
     "titulo_sugerido": "",
     "descripcion_sugerida": "",
     "dia_dr_joan": null,
     "prioridad": 7,
     "por_que_ahora": "Poco volumen.",
-    "actualizado_romu": "2026-12-07 01:17"
+    "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "tema": "ChatGPT y Gemini para tu negocio: cómo usarlos y prompts que ahorran tiempo (reseñas, textos de la web, ficha de Google, presupuestos)",
+    "busqueda": "prompts chatgpt / como usar chatgpt / curso ia gratis / curso chatgpt",
+    "volumen": "prompts chatgpt 2.900/mes (4.400 en nov-2025); curso ia gratis 1.900 (8-dic); como usar chatgpt 720; curso chatgpt 390 (8-dic); ia para empresas 320 (480 en oct-2026, subiendo); chatgpt para empresas 110; curso ia para empresas 90",
+    "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "intencion": "aprender a usarlo en el trabajo diario",
+    "huecos": "Los cursos que salen arriba son largos y genéricos. Falta uno corto, para el dueño de un bar, un taller o una tienda, con prompts listos para copiar (responder reseñas, describir servicios, preparar un presupuesto) y qué NO pedirle (datos fiscales sin comprobar).",
+    "titulo_sugerido": "Curso gratis: ChatGPT y Gemini para tu negocio, con prompts listos",
+    "descripcion_sugerida": "Aprende en una hora a usar ChatGPT y Gemini en tu negocio: reseñas, textos para tu web y tu ficha de Google y presupuestos. Gratis.",
+    "dia_dr_joan": "2027-01-04 (lunes)",
+    "por_que_ahora": "«prompts chatgpt» tiene más búsquedas que cualquier curso de SEO, y enlaza con el curso de SEO para IA del 14-dic. Enero es cuando la gente se apunta a cursos (curso marketing digital 2.400 en enero).",
+    "prioridad": 8,
+    "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "tema": "Crea la web de tu negocio desde cero: dominio, opciones gratis, qué debe tener para salir en Google",
+    "busqueda": "crear pagina web gratis / como crear una pagina web / curso wordpress gratis / curso crear pagina web",
+    "volumen": "crear pagina web gratis 3.600/mes; como crear una pagina web 2.400 (3.600 en ene-2026); curso wordpress gratis 110; curso diseño web gratis 30; curso crear pagina web 20",
+    "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "intencion": "aprender a hacerlo uno mismo",
+    "huecos": "La gente no busca «curso de web» sino «cómo crear una página web»: el curso debe titularse así. Los que salen arriba venden su constructor (Wix, Hostinger). Falta uno neutral para negocio local que acabe con la web dada de alta en Search Console y enlazada con la ficha de Google.",
+    "titulo_sugerido": "Curso gratis: cómo crear la página web de tu negocio paso a paso",
+    "descripcion_sugerida": "De cero a web publicada: dominio, opciones gratis y de pago, textos que convierten y cómo hacer que Google la encuentre. Gratis.",
+    "dia_dr_joan": "2027-01-11 (lunes)",
+    "por_que_ahora": "Pico en enero y va con la guía de Monika del 22-ene («crear la web de tu negocio gratis») y la de alta de autónomo del 11-ene.",
+    "prioridad": 9,
+    "actualizado_romu": "2026-12-09 01:17"
   }
 ]

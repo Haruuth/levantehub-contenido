@@ -273,5 +273,82 @@
     "dia_mher": "sin fecha (cuando haya hueco)",
     "por_que_ahora": "12.100 búsquedas/mes, fácil de hacer; menos ligada al negocio que las anteriores.",
     "actualizado_romu": "2026-12-08 01:17"
+  },
+  {
+    "herramienta": "Compresor de imágenes y conversor a WebP (sin subir las fotos a ningún servidor)",
+    "busqueda": "comprimir imagen / redimensionar imagen / convertir imagen a webp",
+    "volumen": "comprimir imagen 14.800/mes (18.100 en nov-2025); redimensionar imagen 12.100/mes; convertir imagen a webp 260 (390 en mar-2026)",
+    "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Estable todo el año (entre 12.100 y 18.100 al mes)",
+    "competencia": "Arriba (búsqueda 9-dic): Adobe Express, Canva, Pixelcut, FreeConvert, Kapwing, Creative Fabrica y herramientas sueltas. Casi todas suben la foto a su servidor y muchas piden cuenta o ponen marca de agua.",
+    "huecos": "Hacerlo todo en el navegador (la foto no sale del móvil u ordenador), varias fotos a la vez, elegir tamaño para web, ficha de Google o Instagram, y explicar por qué una web lenta pierde clientes. Ninguno lo enfoca al negocio local.",
+    "titulo_sugerido": "Comprimir imagen gratis y pasarla a WebP (sin subirla a ningún sitio)",
+    "descripcion_sugerida": "Reduce el peso y el tamaño de tus fotos para la web, la ficha de Google o Instagram. Gratis, sin registro y sin subirlas a ningún servidor.",
+    "slug_sugerido": "comprimir-imagen-webp",
+    "enlaces_internos": [
+      "/en/guides/page-speed-mobile",
+      "/academia/guias/por-que-mi-web-no-aparece-en-google",
+      "/herramientas/generador-codigo-qr",
+      "/google-business/guias/crear-y-verificar-ficha-google-business"
+    ],
+    "faqs": [
+      "¿Cómo reduzco el peso de una foto sin perder calidad?",
+      "¿Qué es WebP y por qué hace la web más rápida?",
+      "¿Qué tamaño de foto pide la ficha de Google?",
+      "¿Mis fotos se suben a algún servidor?"
+    ],
+    "prioridad": 12,
+    "dia_mher": "2027-01-06 (miércoles)",
+    "por_que_ahora": "26.900 búsquedas al mes entre comprimir y redimensionar, esfuerzo bajo (se hace en el navegador) y une la herramienta con lo que vende LevanteHUB: webs rápidas. Tamaños de la ficha de Google: solo de la ayuda oficial de Google.",
+    "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "herramienta": "Calculadora de finiquito e indemnización por despido (para el autónomo que tiene trabajadores)",
+    "busqueda": "calculadora indemnizacion despido / calculadora finiquito / calcular finiquito / calculadora vacaciones",
+    "volumen": "calculadora indemnizacion despido 12.100/mes (14.800 en mar-2026); calculadora finiquito 6.600 (8.100 en nov-2025); calculadora vacaciones 1.900; calculadora horas extra 260",
+    "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Alta todo el año; algo más en enero-marzo",
+    "competencia": "Sin analizar a fondo hoy. Es un tema muy disputado por despachos laboralistas, prensa económica y webs de calculadoras, y casi todas hablan al trabajador.",
+    "huecos": "Una versión pensada para el pequeño empresario: qué tiene que pagar cuando un trabajador se va (vacaciones no disfrutadas, pagas, indemnización según el motivo) con un ejemplo claro y aviso de que no sustituye al gestor.",
+    "titulo_sugerido": "Calculadora de finiquito e indemnización: cuánto pagar al trabajador que se va",
+    "descripcion_sugerida": "Calcula el finiquito y la indemnización de tu trabajador en un minuto: vacaciones, pagas y días por año. Gratis y sin registro.",
+    "slug_sugerido": "calculadora-finiquito-indemnizacion",
+    "enlaces_internos": [
+      "/herramientas/calculadora-cuota-autonomos",
+      "guía SMI 2027 (20-ene)",
+      "guía del modelo 111 (25-dic)"
+    ],
+    "faqs": [
+      "¿Qué incluye un finiquito?",
+      "¿Cuántos días de indemnización corresponden por año trabajado?",
+      "¿El finiquito lleva IRPF?"
+    ],
+    "prioridad": 13,
+    "dia_mher": "2027-01-09 (sábado)",
+    "por_que_ahora": "18.700 búsquedas al mes entre las dos frases principales. Va con la guía del SMI 2027 (20-ene). Riesgo: competencia fuerte y cálculo legal: las reglas, solo del Estatuto de los Trabajadores (BOE), y con aviso claro.",
+    "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "herramienta": "Unir y comprimir PDF en el navegador (sin subir documentos)",
+    "busqueda": "unir pdf / comprimir pdf / pdf a word",
+    "volumen": "unir pdf 450.000/mes (550.000 en may-2026); comprimir pdf 165.000 (201.000 en mar-2026); pdf a word 110.000",
+    "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Enorme y estable",
+    "competencia": "Gigantes (iLovePDF, Smallpdf, Adobe) dominan la primera página desde hace años. Keyword Planner marca competencia baja porque es de anuncios, no de SEO.",
+    "huecos": "Solo un ángulo de privacidad: «sin subir tus facturas ni contratos a ningún servidor». Aun así, subir a la primera página sería muy difícil.",
+    "titulo_sugerido": "Unir PDF gratis sin subir tus documentos",
+    "descripcion_sugerida": "Junta facturas, presupuestos o contratos en un solo PDF desde tu navegador. Nada se sube a internet.",
+    "slug_sugerido": "unir-pdf",
+    "enlaces_internos": [
+      "/herramientas/generador-facturas-albaranes-presupuestos"
+    ],
+    "faqs": [
+      "¿Es seguro unir PDF online?",
+      "¿Se puede unir PDF sin instalar nada?"
+    ],
+    "prioridad": 14,
+    "dia_mher": "sin fecha (apuesta a largo plazo)",
+    "por_que_ahora": "No ahora: va detrás del compresor de imágenes. Lo dejo apuntado porque el volumen es enorme y la herramienta es fácil; el tráfico vendría de búsquedas largas («unir facturas pdf», «unir pdf sin subir»).",
+    "actualizado_romu": "2026-12-09 01:17"
   }
 ]
