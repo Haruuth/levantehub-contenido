@@ -124,5 +124,19 @@
     "por_que_ahora": "Pico en enero y va con la guía de Monika del 22-ene («crear la web de tu negocio gratis») y la de alta de autónomo del 11-ene.",
     "prioridad": 9,
     "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "tema": "WhatsApp Business y Google para que te escriban y te compren: perfil, catálogo, mensajes automáticos y enlace desde la ficha",
+    "busqueda": "whatsapp business / mensajes automaticos whatsapp business / catalogo whatsapp business / curso whatsapp business",
+    "volumen": "whatsapp business 49.500/mes (60.500 en mar-2026); mensajes automaticos whatsapp business 260; catalogo whatsapp business 50; curso whatsapp business 20 (30 en ene)",
+    "fuente": "Google Ads Keyword Planner (API), España, consultado 10-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+    "intencion": "aprender a usarlo para vender",
+    "huecos": "Nadie busca «curso de WhatsApp Business» (20/mes): el curso debe llamarse como la búsqueda grande. Los que salen arriba (Tiendanube, Shopify, Brevo) piensan en tiendas online; falta uno para el negocio de barrio que una WhatsApp con la ficha de Google y la web.",
+    "titulo_sugerido": "Curso gratis: WhatsApp Business para tu negocio, paso a paso",
+    "descripcion_sugerida": "Aprende a usar WhatsApp Business para vender: perfil, catálogo, mensajes automáticos y cómo hacer que te escriban desde Google.",
+    "dia_dr_joan": "2027-01-18 (lunes)",
+    "por_que_ahora": "49.500 búsquedas al mes y competencia baja. Va con la guía de Monika del 27-ene y con la herramienta de enlace de WhatsApp que ya tenemos.",
+    "prioridad": 10,
+    "actualizado_romu": "2026-12-10 01:17"
   }
 ]

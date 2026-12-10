@@ -2429,6 +2429,167 @@
         "¿Podéis traer camareros a casa?"
       ],
       "ojo": "Usar solo lo que confirme el dueño: mínimo de 10 personas (FAQ de la portada), opciones veganas y sin gluten (página de empresas). No inventar precios."
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-25",
+      "fecha": "2027-01-25",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "cobrar-factura-impagada-burofax-monitorio",
+      "keyword_principal": "proceso monitorio",
+      "tema": "Un cliente no te paga: cómo reclamar una factura impagada paso a paso (recordatorio, burofax, proceso monitorio) y cómo recuperar el IVA",
+      "busqueda": "proceso monitorio / burofax online / factura impagada / como reclamar una factura impagada / reclamar deuda cliente",
+      "volumen": "burofax online 3.600/mes (4.400 en mar-2026); proceso monitorio 2.400 (2.900 en ene-2026, pico del año); factura impagada 50 (70 en ene); como reclamar una factura impagada 50 (70 en ene)",
+      "intencion": "informativa práctica con necesidad urgente (tienen un problema hoy)",
+      "competencia": "Infoautonomos (página actualizada el 17-jun-2025: no habla de burofax), Legálitas, Declarando, Holded, Billeo y bancos. Competencia baja en anuncios para «proceso monitorio». Hueco: guía al día de 2027 con el burofax incluido, los pasos en orden y el IVA de la factura impagada, escrita para el autónomo y no para abogados.",
+      "por_que": "5.950 búsquedas al mes entre burofax online y proceso monitorio, con el pico en enero (cuando se cierran cuentas y aparecen los impagos). LevanteHUB no tiene ninguna guía de cobros (revisadas las 29 guías de /guias el 10-dic). Ojo: comprobar en el BOE si la Ley Orgánica 1/2025 (medios adecuados de solución de controversias) obliga a intentar un acuerdo antes de ir al juzgado y si el monitorio está exento; y los requisitos para recuperar el IVA (artículo 80 de la Ley del IVA). Los precios del burofax, solo de la web de Correos.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 10-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+        "https://www.infoautonomos.com/facturas/factura-impagada/ (leída el 10-dic: actualizada 17-jun-2025; monitorio sin abogado hasta 2.000 €, 20 días para pagar)",
+        "https://www.legalitas.com/actualidad/como-reclamar-facturas-impagadas",
+        "https://www.billeo.es/blog/procedimiento-monitorio-cobrar-facturas-impagadas-2026"
+      ],
+      "titulo_sugerido": "Factura impagada: cómo reclamarla con burofax y monitorio",
+      "descripcion_sugerida": "Un cliente no te paga: qué hacer en orden, cuánto cuesta el burofax, cómo pedir el monitorio sin abogado y cómo recuperar el IVA.",
+      "h2": [
+        "Cuándo una factura está impagada",
+        "Paso 1: recordatorio por escrito",
+        "Paso 2: el burofax (qué es y cuánto cuesta)",
+        "Paso 3: el proceso monitorio sin abogado",
+        "Cómo recuperar el IVA de una factura que no te pagan",
+        "Cómo evitar impagos (presupuesto firmado, anticipo, factura clara)"
+      ],
+      "enlaces_internos": [
+        "/herramientas/generador-facturas-albaranes-presupuestos",
+        "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+        "/servicios-web/cierre-de-ano-autonomos"
+      ],
+      "faqs": [
+        "¿Necesito abogado para un monitorio?",
+        "¿Cuánto tiempo tengo para reclamar una factura?",
+        "¿Tengo que pagar el IVA de una factura que no me han pagado?"
+      ],
+      "actualizado_romu": "2026-12-10 01:17"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-27",
+      "fecha": "2027-01-27",
+      "tipo": "guia",
+      "department": "google-business",
+      "slug": "whatsapp-business-negocio-catalogo-mensajes-automaticos",
+      "keyword_principal": "whatsapp business",
+      "tema": "WhatsApp Business para un negocio pequeño: perfil, catálogo, mensajes automáticos de ausencia y bienvenida, respuestas rápidas y enlace desde Google",
+      "busqueda": "whatsapp business / mensajes automaticos whatsapp business / catalogo whatsapp business / vender por whatsapp",
+      "volumen": "whatsapp business 49.500/mes (60.500 en mar-2026); whatsapp business web 22.200 (gente que quiere entrar: no perseguir); mensajes automaticos whatsapp business 260 (480 en ago); catalogo whatsapp business 50; vender por whatsapp 20",
+      "intencion": "aprender a usarlo (mezcla con navegacional: parte de «whatsapp business» quiere descargar la app)",
+      "competencia": "Competencia baja en anuncios (LOW). Arriba salen la propia WhatsApp, Tiendanube, Shopify, Brevo y Mailchimp: guías largas y pensadas para tiendas online. Hueco: guía corta para el bar, la peluquería o el taller local, que termine conectando WhatsApp con la ficha de Google y con un enlace directo.",
+      "por_que": "49.500 búsquedas al mes y competencia baja. Ya tenemos la herramienta /herramientas/generador-enlace-whatsapp (la guía la alimenta) y la guía del botón de mensajes de Google Maps. La meta realista son las frases largas (mensajes automáticos, catálogo), no «whatsapp business» a secas.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 10-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+        "https://www.tiendanube.com/blog/whatsapp-business/",
+        "https://www.infobip.com/es/blog/cambios-de-facturacion-de-whatsapp-bussines"
+      ],
+      "titulo_sugerido": "WhatsApp Business para tu negocio: guía fácil paso a paso",
+      "descripcion_sugerida": "Configura WhatsApp Business en 15 minutos: perfil, catálogo, mensajes automáticos y enlace directo desde Google para que te escriban.",
+      "h2": [
+        "WhatsApp o WhatsApp Business: diferencias",
+        "Configurar el perfil de empresa",
+        "Mensaje de bienvenida y de ausencia",
+        "Respuestas rápidas y etiquetas",
+        "El catálogo de productos o servicios",
+        "Que te escriban desde Google y tu web"
+      ],
+      "enlaces_internos": [
+        "/herramientas/generador-enlace-whatsapp",
+        "/herramientas/generador-codigo-qr",
+        "/google-business/guias/como-aparecer-en-google-maps-valencia"
+      ],
+      "faqs": [
+        "¿WhatsApp Business es gratis?",
+        "¿Puedo usar el mismo número en WhatsApp y WhatsApp Business?",
+        "¿Cómo pongo un mensaje automático de ausencia?"
+      ],
+      "actualizado_romu": "2026-12-10 01:17"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-01-29",
+      "fecha": "2027-01-29",
+      "tipo": "guia",
+      "department": "servicios-web",
+      "slug": "cobrar-con-tarjeta-datafono-tpv-bizum-autonomos",
+      "keyword_principal": "datafono",
+      "tema": "Cobrar con tarjeta y Bizum siendo autónomo: datáfono del banco, TPV móvil (tipo SumUp) o Bizum para negocios, qué cuesta cada uno y cuál te conviene",
+      "busqueda": "tpv / datafono / tpv virtual / bizum para empresas / comisiones tpv / tpv para autonomos",
+      "volumen": "tpv 14.800/mes; datafono 9.900 (12.100 en dic-2025 y ene-2026); tpv virtual 1.600; pasarela de pago 2.400; bizum para empresas 210 (480 en may); link de pago 140; comisiones tpv 50; tpv para autonomos 30",
+      "intencion": "comparación antes de contratar (comercial)",
+      "competencia": "Competencia ALTA en anuncios (bancos y fintech: BBVA, SumUp, Stripe, Holded). Hueco: comparativa neutral para el pequeño negocio, con lo que cobra cada opción sacado de sus webs oficiales y con fecha.",
+      "por_que": "Más de 24.000 búsquedas al mes entre tpv y datáfono, con el pico en diciembre-enero. Difícil por la competencia: apostar por frases largas («datáfono para autónomos», «comisiones tpv», «bizum para empresas»). Toda cifra de comisión, solo de la página oficial de cada proveedor y con la fecha en que se leyó.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 10-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+        "https://www.bbva.com/es/es/empresas/guia-para-cobrar-con-bizum-en-tu-negocio-soluciones-de-bbva-para-tienda-fisica-online-y-venta-a-distancia/",
+        "https://stripe.com/es/resources/more/bizum-for-freelancers-spain",
+        "https://www.infoautonomos.com/blog/bizum-autonomos/"
+      ],
+      "titulo_sugerido": "Datáfono, TPV o Bizum: cómo cobrar con tarjeta siendo autónomo",
+      "descripcion_sugerida": "Compara datáfono del banco, TPV móvil y Bizum para negocios: qué cuesta cada uno, qué necesitas y cuál conviene a un negocio pequeño.",
+      "h2": [
+        "Las 3 formas de cobrar con tarjeta",
+        "Datáfono del banco",
+        "TPV móvil sin permanencia",
+        "Bizum para negocios (y por qué no vale el Bizum personal)",
+        "Cobrar a distancia: enlace de pago",
+        "Tabla: qué cuesta cada opción"
+      ],
+      "enlaces_internos": [
+        "/herramientas/calculadora-porcentajes",
+        "/herramientas/calculadora-margen-precio-venta",
+        "/herramientas/generador-facturas-albaranes-presupuestos"
+      ],
+      "faqs": [
+        "¿Puedo cobrar con mi Bizum personal siendo autónomo?",
+        "¿Cuánto cobra el banco por cada pago con tarjeta?",
+        "¿Qué datáfono no tiene cuota mensual?"
+      ],
+      "actualizado_romu": "2026-12-10 01:17"
+    },
+    {
+      "web": "levantehub",
+      "fecha_objetivo": "2027-02-01",
+      "fecha": "2027-02-01",
+      "tipo": "mejora",
+      "department": "google-business",
+      "slug": "conseguir-resenas-google",
+      "keyword_principal": "reseñas google",
+      "tema": "mejorar https://levantehub.es/google-business/guias/conseguir-resenas-google: añadir «¿Se pueden comprar reseñas?» (no: lo prohíbe Google y la ley de consumidores), con riesgos reales y la alternativa legal (enlace y QR oficiales)",
+      "busqueda": "reseñas google / comprar reseñas google / conseguir reseñas google",
+      "volumen": "reseñas google 18.100/mes (22.200 en ago); comprar reseñas google 1.600 (1.900 en dic-2025 y ene-2026); conseguir reseñas google 50",
+      "intencion": "informativa (y de compra en «comprar reseñas»: la respondemos con la alternativa legal)",
+      "competencia": "Para «comprar reseñas google» salen sobre todo webs que las venden. Hueco: la respuesta honesta, con la norma citada y la alternativa que sí funciona.",
+      "por_que": "No es una página nueva: ya tenemos la guía de conseguir reseñas y la del enlace y QR oficial; se mejora la que existe para no duplicar. 1.600 búsquedas al mes de gente que está a punto de hacer algo que puede costarle la ficha. La norma: comprobar en el BOE el Real Decreto-ley 24/2021 (prácticas comerciales desleales con reseñas falsas) y la política de contenido prohibido de Google.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), España, consultado 10-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+        "Guías de LevanteHUB revisadas el 10-dic en https://levantehub.es/guias"
+      ],
+      "titulo_sugerido": "Conseguir reseñas en Google sin comprarlas (y sin riesgos)",
+      "descripcion_sugerida": "Por qué comprar reseñas te puede costar la ficha y cómo conseguir reseñas reales con el enlace y el QR oficial de Google.",
+      "h2": [
+        "¿Se pueden comprar reseñas de Google?",
+        "Qué pasa si Google lo detecta",
+        "La forma legal: enlace y QR oficial"
+      ],
+      "enlaces_internos": [
+        "/herramientas/qr-resenas-google",
+        "/google-business/guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos",
+        "/google-business/guias/responder-resenas-negativas-google-y-denunciar-falsas"
+      ],
+      "faqs": [
+        "¿Es ilegal comprar reseñas en Google?",
+        "¿Google borra las reseñas compradas?"
+      ],
+      "actualizado_romu": "2026-12-10 01:17"
     }
   ],
   "plan_semana_2026-12-07": {

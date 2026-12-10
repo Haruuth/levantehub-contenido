@@ -350,5 +350,31 @@
     "dia_mher": "sin fecha (apuesta a largo plazo)",
     "por_que_ahora": "No ahora: va detrás del compresor de imágenes. Lo dejo apuntado porque el volumen es enorme y la herramienta es fácil; el tráfico vendría de búsquedas largas («unir facturas pdf», «unir pdf sin subir»).",
     "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "herramienta": "Generador de código de barras (EAN-13 y Code 128) para tus productos",
+    "busqueda": "generador codigo de barras / crear codigo de barras / codigo de barras gratis",
+    "volumen": "generador codigo de barras 4.400/mes (estable todo el año: 4.400 en dic-2025, ene-2026 y nov-2026)",
+    "fuente": "Google Ads Keyword Planner (API), España, consultado 10-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Estable; competencia de anuncios BAJA (CPC alto 0,80 €)",
+    "competencia": "Arriba salen herramientas gratis de Shopify, Tiendanube, Canva, miniwebtool y otras genéricas (búsqueda del 10-dic). Casi ninguna explica que un EAN-13 para vender en tiendas o en Amazon necesita un código oficial de GS1 España.",
+    "huecos": "Generar EAN-13, Code 128 y QR en el navegador, descargar en PNG/SVG y hoja de etiquetas para imprimir, con un aviso claro: para uso interno vale cualquier número; para vender en supermercados o Amazon hace falta un código de GS1 España.",
+    "titulo_sugerido": "Generador de código de barras gratis: EAN-13 y Code 128",
+    "descripcion_sugerida": "Crea códigos de barras EAN-13 y Code 128 gratis y descárgalos en PNG o SVG. Sin registro. Te explicamos cuándo necesitas un código oficial.",
+    "slug_sugerido": "generador-codigo-barras",
+    "enlaces_internos": [
+      "/herramientas/generador-codigo-qr",
+      "/herramientas/calculadora-margen-precio-venta",
+      "/herramientas/generador-facturas-albaranes-presupuestos"
+    ],
+    "faqs": [
+      "¿Puedo inventarme un código EAN-13?",
+      "¿Qué diferencia hay entre EAN-13 y Code 128?",
+      "¿Cuánto cuesta un código de barras oficial?"
+    ],
+    "prioridad": 15,
+    "dia_mher": "2027-01-13 (miércoles)",
+    "por_que_ahora": "4.400 búsquedas al mes con competencia de anuncios baja, y es hermana del generador de QR que ya tenemos (se enlazan entre sí). El precio del código oficial, solo de la web de GS1 España.",
+    "actualizado_romu": "2026-12-10 01:17"
   }
 ]
