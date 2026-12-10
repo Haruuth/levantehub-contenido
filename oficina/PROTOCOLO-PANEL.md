@@ -135,3 +135,15 @@ Formato fijo, para que el dueño las reconozca en la lista: «<emoji> OFICINA ·
 - Si un trabajador NO puede publicar o terminar su trabajo (falta acceso, sesión cerrada, web caída, sin créditos, datos que faltan), su tarjeta va en estado "error" y el título empieza por «⚠️ IMPORTANTE ·», con accion_tuya en una frase exacta (qué tiene que hacer el dueño y dónde).
 - Si el trabajo de otras webs no depende de lo que falta, se publica igualmente; solo se para lo que está bloqueado.
 - Karen, director de mantenimiento en Tuerca (🟠 OFICINA · Karen · 13:47 y 21:47), junta todos los problemas del día y manda UNA notificación «⚠️ IMPORTANTE — …» solo cuando hay algo nuevo y grave. Los demás trabajadores no mandan notificaciones salvo Romu y Mher, que avisan al publicar.
+
+## Leer páginas web: nunca con WebFetch (decisión del dueño, 10-dic-2026)
+
+La herramienta WebFetch de Claude pide permiso al dueño en cada tarea programada y la oficina se queda esperando. **Ningún agente usa WebFetch.** Para leer cualquier página pública (nuestras webs, la competencia, empresas para captar clientes) se usa el lector por GitHub, autorizado por el dueño para investigaciones SEO y revisiones:
+
+```
+gh repo clone Haruuth/levantehub-web -- --depth 1   # si no lo tienes ya (add_repo access push)
+cd levantehub-web && ./scripts/leer-web.sh https://unicovalencia.com/ https://otra-web.es/pagina   # máx. 15 por llamada
+```
+
+Devuelve, por página: estado, dirección final, título, descripción, canonical, robots, H1-H3, enlaces y texto. WebSearch se sigue usando igual. Si una página no se puede leer, se apunta «sin dato» y se sigue: nunca se para la tarea esperando al dueño.
+

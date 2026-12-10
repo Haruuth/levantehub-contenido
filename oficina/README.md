@@ -79,3 +79,15 @@ Cada jefe revisa a diario que su departamento no tenga fallos y, si algo no se h
 - Nunca se mete HTML con «reemplazar» dentro de páginas de Elementor sin comprobar después la página pública (el 6-dic se rompieron las 3 portadas de Erevan Print).
 - Toda página nueva tiene que tener acceso visible desde la web (menú, portada o la página de servicio que le corresponde), no solo desde la campanita. Si para eso hay que tocar menú o portada, se propone al dueño con captura de cómo quedaría.
 - Después de publicar o cambiar cualquier página: abrirla en el navegador a pantalla completa y en móvil, y comprobar que se ve bien antes de dar la tarjeta por hecha.
+
+## Leer páginas web: nunca con WebFetch (decisión del dueño, 10-dic-2026)
+
+La herramienta WebFetch de Claude pide permiso al dueño en cada tarea programada y la oficina se queda esperando. **Ningún agente usa WebFetch.** Para leer cualquier página pública (nuestras webs, la competencia, empresas para captar clientes) se usa el lector por GitHub, autorizado por el dueño para investigaciones SEO y revisiones:
+
+```
+gh repo clone Haruuth/levantehub-web -- --depth 1   # si no lo tienes ya (add_repo access push)
+cd levantehub-web && ./scripts/leer-web.sh https://unicovalencia.com/ https://otra-web.es/pagina   # máx. 15 por llamada
+```
+
+Devuelve, por página: estado, dirección final, título, descripción, canonical, robots, H1-H3, enlaces y texto. WebSearch se sigue usando igual. Si una página no se puede leer, se apunta «sin dato» y se sigue: nunca se para la tarea esperando al dueño.
+
