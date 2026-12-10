@@ -1,0 +1,25 @@
+[
+ {
+  "id": "tareas/2026-12-10_seo_oportunidades-fachadaslevante",
+  "fecha": "2026-12-10",
+  "hora": "05:28",
+  "depto": "seo",
+  "agente": "marta",
+  "web": "fachadaslevante",
+  "tipo": "informe",
+  "estado": "hecho",
+  "tarea": "Romu · SEO a fondo · Fachadas Levante",
+  "resumen": "«monocapa fachada»: 320 búsquedas/mes en Valencia (pico en abril) y no tenemos página. Guía nueva en la cola de Monika el 1-feb.",
+  "texto": "Búsquedas de hoy (volumen al mes Valencia / España, Keyword Planner 10-dic · intención · competencia · qué hacer):\n- monocapa fachada: 320 / 1.900, pico en abril · informativa-compra · media · guía nueva el 1-feb\n- verticales valencia: 320, pico en febrero · compra · baja · ya salimos en posición 7,7: vigilar\n- revoco fachada: 90 / 480 · informativa · media · dentro de la guía de monocapa\n- reparacion tejados valencia: 70 · compra · media · la ficha ya sale 2ª: servicio en la ficha si hacen tejados\n- impermeabilizacion de tejados: 70 / 590 · compra · alta · apartado en la página de terrazas y cubiertas\n- reparacion de tejados: 50 / 1.000 · compra · alta · igual que arriba\n- tejados valencia: 50 · compra · alta · la ficha sale 2ª\n- retirada de amianto valencia: 50 · compra · baja · solo si la empresa está inscrita en el RERA\n- bajantes de fibrocemento: 30 y subiendo · compra · baja · «fibrocemento» en el título de bajantes (15-feb)\n- hidrofugar fachada: 10 / 110 · compra · alta · apartado en monocapa y limpieza\n- limpieza, lavado y ladrillo caravista: 10 cada una · compra · guía de limpieza pasa al 22-feb\n- pueblos (Paiporta, Paterna, Torrent, Sagunto, Gandia, Alzira…): 0 en Keyword Planner · no hacer páginas por pueblo\n\nPlan SEO: 1) guía de monocapa (título «Monocapa en fachadas: reparación y precio por m² en Valencia», /monocapa-fachadas-valencia/); 2) bajantes con «fibrocemento»; 3) apartado de tejados y cubiertas en la página de terrazas; 4) tejados en la ficha para Artak; 5) no hablar de ayudas cerradas: la del IEEV cerró el 16-nov-2025 y la de rehabilitación energética el 27-feb-2026.\n\nPara Monika: 1-feb monocapa (nuevo) · 15-feb bajantes de fibrocemento · 22-feb limpieza (antes 1-feb) · 14-dic ITE con aviso de ayudas cerradas.\n\nHoy no se pudo leer la web pública (permiso de lectura sin responder en esta ronda); uso la lectura de ayer.",
+  "enlaces": [
+   {
+    "t": "Informe completo",
+    "u": "https://github.com/Haruuth/levantehub-web/blob/main/seguimiento/oportunidades/fachadaslevante/2026-12-10.md"
+   },
+   {
+    "t": "Cola de Monika",
+    "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/cola-diaria.json"
+   }
+  ]
+ }
+]
