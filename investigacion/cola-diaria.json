@@ -786,8 +786,8 @@
   },
   {
    "web": "unicovalencia",
-   "fecha_objetivo": "2026-12-15",
-   "fecha": "2026-12-15",
+   "fecha_objetivo": "2026-12-29",
+   "fecha": "2026-12-29",
    "tipo": "mejorar https://unicovalencia.com/cumpleanos-en-valencia/",
    "tema": "Mejorar la página de cumpleaños (ya existe, no crear otra) para que sea LA página de cumpleaños: H2 con «dónde celebrar un cumpleaños en Valencia para adultos», sección «30, 40 y 50 cumpleaños», pasos para reservar por WhatsApp (terraza hasta las 19:15, interior hasta las 23:15) y preguntas. La página de reservas para grupos debe enlazar aquí con el texto «celebrar tu cumpleaños en Valencia» en vez de competir.",
    "keyword_principal": "celebrar cumpleaños valencia",
@@ -814,7 +814,8 @@
    "busqueda": "celebrar cumpleaños valencia",
    "nota_romu_7dic": "H2 nuevos: «Dónde celebrar un cumpleaños en Valencia para adultos», «Local para tu cumpleaños sin alquilar sala» (responde a «local/alquiler local para cumpleaños», 230 búsquedas al mes juntas), «30, 40 y 50 cumpleaños». Reserva terraza hasta las 19:15 e interior hasta las 23:15 (dato del dueño).",
    "nota_romu_8dic": "Search Console (28 d): «bares para festejar cumpleaños valencia» 44 impresiones en posición 36 y «bares en valencia para celebrar cumpleaños» 14 en posición 9,4. Usar «bares para celebrar cumpleaños en Valencia» en el primer párrafo y en un H2.",
-   "nota_romu_9dic": "La web NO alquila el local entero: reserva una zona con el pub abierto (lo dice la propia web). «local fiestas privadas valencia», «pub para cumpleaños valencia», «sitio para celebrar cumpleaños valencia» y «fiesta de cumpleaños adultos valencia»: 0 búsquedas; «alquilar local para fiesta valencia» 50. No prometer alquiler de local: usar el H2 «Local para tu cumpleaños sin alquilar sala». Search Console: «bares en valencia para celebrar cumpleaños» 15 impr. en posición 9,4-9,7 (la portada y esta página se reparten la búsqueda): que la portada enlace aquí con ese texto."
+   "nota_romu_9dic": "La web NO alquila el local entero: reserva una zona con el pub abierto (lo dice la propia web). «local fiestas privadas valencia», «pub para cumpleaños valencia», «sitio para celebrar cumpleaños valencia» y «fiesta de cumpleaños adultos valencia»: 0 búsquedas; «alquilar local para fiesta valencia» 50. No prometer alquiler de local: usar el H2 «Local para tu cumpleaños sin alquilar sala». Search Console: «bares en valencia para celebrar cumpleaños» 15 impr. en posición 9,4-9,7 (la portada y esta página se reparten la búsqueda): que la portada enlace aquí con ese texto.",
+   "nota_romu_10dic": "Pasa del 15 al 29-dic para dejar sitio al Impostor, que tiene el pico en Navidad. Sigue antes del pico de enero (390). Recordatorio: zona reservada con el pub abierto, sin alquilar el local."
   },
   {
    "web": "erevanprint",
@@ -1276,18 +1277,17 @@
   },
   {
    "web": "unicovalencia",
-   "fecha_objetivo": "2026-12-29",
-   "fecha": "2026-12-29",
+   "fecha_objetivo": "2027-02-16",
+   "fecha": "2027-02-16",
    "tipo": "mejorar https://unicovalencia.com/cocteles/",
    "tema": "Mejorar la página de cócteles: es la 5ª con más impresiones pero casi sin clics. Título y primer párrafo con «bar de cócteles Valencia» / «coctelería Valencia», carta clara y enlace a reservar.",
    "keyword_principal": "cocteleria valencia",
-   "volumen": "390/mes; «cocteles valencia» 320; «bar de cocteles valencia» 10 (Keyword Planner)",
+   "volumen": "«coctelería valencia» 390/mes; «cocteles valencia» 320 (Valencia). España: «cocteles sin alcohol» 1.900 (dic 2.900), «cocteles con ron» 390, «carta de cocteles» 170 (pico en marzo), «coctel de navidad» 90 (dic 720) (Keyword Planner, 10-dic-2026)",
    "intencion": "comparación y reserva",
    "competencia": "no analizada a fondo: faltan datos de Keyword Planner y la web pública no se pudo leer en esta ronda",
    "por_que": "/cocteles/ tiene 903 veces vista y 3 clics, posición 29,6: Google la ve, pero lejos. Mejor apuntar a «coctelería» y «cócteles» que a «bar de cócteles» (solo 10/mes).",
    "fuentes": [
-    "Google Ads Keyword Planner (API), Valencia, consultado 7-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)",
-    "Search Console unicovalencia.com 28 días 7-nov a 4-dic-2026"
+    "Google Ads Keyword Planner (API), España y Valencia, 10-dic-2026; Search Console 28 días 10-nov a 7-dic-2026; web pública leída 9 y 10-dic-2026"
    ],
    "titulo_sugerido": "Coctelería en Valencia: 32 cócteles en ÚNICO, Juan Llorens",
    "descripcion_sugerida": "Coctelería en Valencia con 32 cócteles de autor y clásicos en ÚNICO (Juan Llorens 55, Extramurs). Abierto de martes a domingo de 18:00 a 02:00.",
@@ -1297,7 +1297,8 @@
    ],
    "accion": "mejorar",
    "department": "seo-romu",
-   "busqueda": "cocteleria valencia"
+   "busqueda": "cocteleria valencia",
+   "nota_romu_10dic": "Pasa al 16-feb (hueco que deja el Impostor). El título ya se cambió el 8-dic y sigue en el puesto 40-50 para «coctelería»: Google enseña listas de medios (Valencia Secreta, Visit Valencia, Valencia Plaza). Lo que falta es contenido propio: apartado «Cócteles sin alcohol» (tenemos 6 en carta) y «Cócteles con ron», y que la portada y Nochevieja enlacen con el texto «coctelería en Valencia»."
   },
   {
    "web": "erevanprint",
@@ -2363,21 +2364,21 @@
   },
   {
    "web": "unicovalencia",
-   "fecha": "2027-02-16",
-   "fecha_objetivo": "2027-02-16",
+   "fecha": "2026-12-15",
+   "fecha_objetivo": "2026-12-15",
    "tipo": "mejorar https://unicovalencia.com/juego-impostor/",
-   "tema": "Juego del Impostor online gratis (ÚNICO PLAY): reglas claras, palabras por temas, variantes para jugar en grupo y un bloque final «Jugad en ÚNICO» con enlace a reservas para grupos. Sin juegos de beber.",
-   "keyword_principal": "impostor online",
-   "busqueda": "impostor online",
-   "volumen": "1.300/mes; 4.400 en diciembre de 2025 (Keyword Planner, Valencia, 9-dic-2026). Afín: «juegos de beber» 140 (no usar).",
+   "tema": "Mejorar /juego-impostor/ antes de Navidad (no crear otra página): debajo del juego, apartados «Cómo se juega al Impostor (reglas)», «Palabras para el Impostor: Navidad, comida, famosos, películas» (listas propias), «Juegos para Navidad con amigos y familia» y preguntas frecuentes; bloque final «¿Jugáis en persona? Reserva para tu grupo en ÚNICO». Sin juegos de beber.",
+   "keyword_principal": "juego del impostor",
+   "busqueda": "juego del impostor",
+   "volumen": "España: «impostor juego» 14.800/mes (dic-2025: 74.000), «juego del impostor» 8.100 (dic: 40.500), «el impostor juego» 8.100 (dic: 49.500), «juego impostor palabras» 320 (dic: 2.400), «palabras para el impostor» 320 (dic: 1.600), «juegos para navidad en familia» 720 (dic: 8.100), «juegos para jugar con amigos» 2.400. Valencia: «impostor online» 1.300 (dic: 4.400) (Keyword Planner, 10-dic-2026)",
    "intencion": "informativa / jugar",
-   "competencia": "sin analizar a fondo (webs de juegos de fiesta); nuestra página sale en posición 9-12",
-   "por_que": "Es la 3ª búsqueda que más clics trae a ÚNICO (10 clics de 123 impr., pos. 10,9) y otras ~30 variantes suman ~140 impr. más, casi todas en posición 8-15 y con 0 clics. Subir al top 5 en el pico de Navidad-Año Nuevo traería visitas; hoy la página no invita a venir al pub.",
+   "competencia": "Arriba salen apps (App Store, Google Play), herramientas web (visu.network), blogs (AhaSlides) y noticias que explican el juego viral. Ninguna da palabras por temas de Navidad. Nosotros: puesto 9-12.",
+   "por_que": "Es la búsqueda más grande que toca la web de ÚNICO y se multiplica por 5 en diciembre (pico entre Nochebuena y Reyes). La página sale en el puesto 10,8 para «impostor online» (126 veces vista, 10 clics en 28 días) y ya es la que más clics trae después de la marca. Le faltan las palabras que busca la gente («palabras para el impostor») y texto que explique reglas; hoy tiene unas 250 palabras de interfaz y ningún enlace a reservar.",
    "fuentes": [
-    "Google Ads Keyword Planner (API), Valencia, 9-dic-2026; Search Console 28 días 9-nov a 6-dic-2026; web pública leída 9-dic-2026"
+    "Google Ads Keyword Planner (API), España y Valencia, 10-dic-2026; Search Console 28 días 10-nov a 7-dic-2026; web pública leída 9 y 10-dic-2026"
    ],
-   "titulo_sugerido": "Impostor online gratis: juego para jugar con amigos | ÚNICO",
-   "descripcion_sugerida": "Juega al Impostor online gratis desde un solo móvil, de 3 a 16 jugadores y sin descargas. Reglas, palabras y trucos para tu próxima quedada.",
+   "titulo_sugerido": "Juego del Impostor online gratis: palabras y reglas | ÚNICO",
+   "descripcion_sugerida": "Juega al Impostor gratis desde un solo móvil y sin descargas. Reglas fáciles, palabras por temas y trucos para jugar en Navidad con amigos o en familia.",
    "enlaces_internos": [
     "/reservas-para-grupos-valencia/",
     "/torneo-futbolin-valencia/",
@@ -2386,7 +2387,15 @@
    ],
    "accion": "mejorar",
    "department": "seo-romu",
-   "nota_romu_9dic": "Lo urgente (título y descripción) es para Lumen ya, antes del pico de Navidad; este tema es la mejora de contenido de después."
+   "nota_romu_9dic": "Lo urgente (título y descripción) es para Lumen ya, antes del pico de Navidad; este tema es la mejora de contenido de después.",
+   "h2": [
+    "Cómo se juega al Impostor",
+    "Palabras para el Impostor por temas",
+    "Palabras de Navidad para el Impostor",
+    "Juegos para Navidad con amigos y en familia",
+    "Preguntas frecuentes"
+   ],
+   "nota_romu_10dic": "Adelantado del 16-feb al 15-dic: el pico es 24-dic a 6-ene. El título y la descripción siguen sin cambiar hoy (comprobado 10-dic); si Lumen puede ponerlos antes, mejor."
   },
   {
    "web": "aluacatering",
