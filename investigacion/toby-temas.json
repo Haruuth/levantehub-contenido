@@ -1,7 +1,37 @@
 {
   "descripcion": "Temas SEO propuestos por Romu para toby.am (no van en la cola de Monika: el dueño los encarga). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
-  "actualizado": "2026-12-09 17:55 (Madrid)",
+  "actualizado": "2026-12-10 17:50 (Madrid)",
   "temas": [
+    {
+      "tema": "Diferenciar Toby.am de la tienda «Toby» de la avenida Gai (portada y datos estructurados, 3 idiomas)",
+      "idioma": "hy, ru y en",
+      "busqueda": "toby / toby.am / toby yerevan / зоомагазин toby",
+      "volumen": "«toby» 140 al mes (estable 90-140); «toby yerevan» 0",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 10-dic-2026; búsqueda en Google y ficha de Yandex Maps leída el 10-dic",
+      "intencion": "marca (navegación)",
+      "competencia": "Para «Toby pet shop Yerevan» Google enseña la ficha de Yandex Maps de la tienda Toby (avenida Gai 51/4, 4,6 estrellas, 48 valoraciones, 13 reseñas) y directorios; toby.am no aparece. Nuestros datos estructurados (PetStore) usan alternateName «Toby», el mismo nombre que la otra tienda.",
+      "accion": "mejorar / (portada hy, ru y en)",
+      "titulo_sugerido": "hy: «Toby.am՝ կենդանիների խանութ Երևանում | շան և կատվի կեր» · ru: «Toby.am — зоомагазин в Ереване: корм с доставкой» · en: «Toby.am — Pet Shop in Yerevan: Dog & Cat Food Delivery»",
+      "descripcion_sugerida": "ru: «Toby.am — онлайн-зоомагазин в Ереване, не путать с магазином Toby на проспекте Гая. Brit, Carnilove, Ontario с доставкой. Toby Box каждый месяц.» (menos de 155 caracteres; traducir a hy y en)",
+      "slug_sugerido": "/ (y /ru/, /en/; sin cambiar direcciones)",
+      "h2": [
+        "Toby.am и магазин Toby на проспекте Гая — это одно и то же?",
+        "Как заказать в Toby.am"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-sobak/",
+        "/ru/korm-dlya-koshek/",
+        "/ru/blog/"
+      ],
+      "faqs": [
+        "Toby.am и магазин Toby на проспекте Гая 51/4 — это одно и то же? Нет: Toby.am — онлайн-зоомагазин с доставкой, заказы по WhatsApp +374 41 620002.",
+        "Есть ли у Toby.am магазин, куда можно прийти?"
+      ],
+      "prioridad": 1,
+      "por_que": "Sin diferenciarnos, las 140 búsquedas al mes de «toby» siguen yendo a la otra tienda, que tiene ficha en mapas y valoraciones. Datos estructurados: name «Toby.am», url, logo, y quitar «Toby» a secas de alternateName. Ojo: la respuesta sobre tienda física debe confirmarla el dueño.",
+      "fecha_propuesta": "2026-12-10",
+      "propuesto_por": "Romu (marta)"
+    },
     {
       "tema": "Mejorar la portada rusa para «зоомагазин» y «зоомагазин ереван»",
       "idioma": "ru",
@@ -273,17 +303,17 @@
       "propuesto_por": "Romu (marta)"
     },
     {
-      "tema": "Comparativa: Brit или Royal Canin — что выбрать",
+      "tema": "Comparativa: Brit, Royal Canin или Pro Plan — что выбрать",
       "idioma": "ru",
-      "busqueda": "royal canin / royal canin armenia / brit или royal canin / royal canin gastrointestinal",
-      "volumen": "260 + 110 + 10 + 30 al mes",
+      "busqueda": "royal canin / royal canin armenia / brit или royal canin / royal canin gastrointestinal / pro plan",
+      "volumen": "260 + 110 + 10 + 30 al mes · NUEVO 10-dic: «pro plan» 70/mes (estable 40-110), «purina one» 20 (Keyword Planner, Armenia)",
       "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
       "intencion": "comparación",
-      "competencia": "Las tiendas venden Royal Canin con ficha de producto; ninguna compara marcas (revisado 7-dic).",
+      "competencia": "Las tiendas venden Royal Canin con ficha de producto; ninguna compara marcas (revisado 7-dic). 10-dic: zoovet.am pone «Часто ищут Monge, Bravecto, Royal Canin, Purina» en su buscador; nemo.am vende Pro Plan, Royal Canin, Monge, Grandorf y Acana; ninguna compara.",
       "accion": "nueva",
-      "titulo_sugerido": "Brit или Royal Canin: какой корм выбрать | Toby.am",
+      "titulo_sugerido": "Brit, Royal Canin или Pro Plan: какой корм выбрать | Toby.am",
       "descripcion_sugerida": "Сравниваем Brit и Royal Canin: состав, линейки для щенков и стерилизованных кошек и цена за кг в Ереване.",
-      "slug_sugerido": "/ru/blog/brit-ili-royal-canin/",
+      "slug_sugerido": "/ru/blog/brit-royal-canin-pro-plan/",
       "h2": [
         "Состав",
         "Линейки для щенков и котят",

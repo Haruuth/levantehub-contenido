@@ -831,7 +831,8 @@
       "fuentes": [
         "Search Console erevanprint.com 28 días (datos 4-dic)",
         "oficina/clientes/erevanprint/linea-base-seo-2026-11-30.md",
-        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026"
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026",
+        "Google Ads Keyword Planner (API), Armenia, 10-dic-2026"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-06.md (repo privado levantehub-web)",
       "fecha_objetivo": "2026-12-16",
@@ -839,7 +840,7 @@
       "slug": "precio-tarjetas-de-visita-erevan",
       "keyword_principal": "print price / տպագրություն գնացուցակ / цена визитки ереван",
       "tema": "Cuánto cuesta imprimir tarjetas de visita en Ereván: de qué depende el precio, tirada y papel, plazos y cómo pedir por WhatsApp (hy, ru, en)",
-      "volumen": "«визитки» 50/mes, «печать визиток» 10, «business card printing» 10, «визитки ереван» 0 (Keyword Planner, Ereván)",
+      "volumen": "«визитки» 50/mes, «печать визиток» 10, «business card printing» 10, «визитки ереван» 0 (Keyword Planner, Ereván) · NUEVO 10-dic (Keyword Planner, Armenia): «business cards» 170/mes (bajando 210→110), «vizitka» 110 (70-170), «дизайн визиток» 10, «визитки цена» 10",
       "intencion": "compra/informativa",
       "por_que": "«տպագրություն գնացուցակ» (lista de precios) 14 impr., 0 clics, pos. 9,3; «типография» 48 impr., pos. 4,6, 0 clics; no hay página de precios ni de tarjetas. Arriba salen fichas de spyur.am. Volumen real: «визитки» 50/mes y «печать визиток» 10/mes en Ereván (Keyword Planner 7-dic).",
       "titulo_sugerido": "Tarjetas de visita en Ereván: precios y plazos | Erevan Print",
@@ -849,7 +850,8 @@
         "/en/",
         "/new-year-printing-yerevan/"
       ],
-      "fecha": "2026-12-16"
+      "fecha": "2026-12-16",
+      "nota_romu_10dic": "Usar «business cards» en título y H2 de la versión inglesa y «vizitka» en el texto armenio (la gente lo escribe con letras latinas)."
     },
     {
       "web": "levantehub",
@@ -2677,6 +2679,41 @@
         "https://aluacatering.es/catering-canapes-valencia/"
       ],
       "nota": "No inventar precios ni clientes: solo lo que ya dice la web (camareros y barra, montaje, factura, presupuesto en 24 h, caso de 55 asistentes). Cortador de jamón o showcooking solo si el dueño confirma que ALUA lo ofrece."
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "hy",
+        "ru",
+        "en"
+      ],
+      "fecha": "2027-02-03",
+      "fecha_objetivo": "2027-02-03",
+      "tipo": "pagina-servicio",
+      "accion": "nueva (comprobado 10-dic: la portada no habla de blocs, sobres, membretes ni certificados)",
+      "slug": "business-stationery-printing-yerevan",
+      "keyword_principal": "блокноты / конверты / бланки / грамоты / сертификаты",
+      "tema": "Papelería de empresa con logo en Ereván: blocs de notas, sobres, hojas con membrete, certificados y diplomas de reconocimiento (hy, ru, en)",
+      "busqueda": "блокноты / сертификаты / конверты / грамоты / бланки / подарочный сертификат",
+      "volumen": "210 / 170 / 90 / 70 / 50 / 20 al mes (Keyword Planner, Armenia, 10-dic); «блокноты» estable 210-260, «бланки» pico 140 en abril; «конверты с логотипом» y «ежедневники с логотипом» 0-10",
+      "intencion": "compra",
+      "competencia": "baja (Keyword Planner); en Google salen directorios (spyur.am, kompass) y no páginas de imprentas con precios",
+      "por_que": "Unas 600 búsquedas al mes entre las cinco palabras y ninguna página nuestra las responde. Es papelería que las empresas piden a principio de año.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Armenia, 10-dic-2026",
+        "portadas hy/ru/en leídas el 10-dic con el lector de GitHub"
+      ],
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-10.md (repo privado levantehub-web)",
+      "titulo_sugerido": "ru: «Блокноты, конверты и бланки с логотипом в Ереване | Erevan Print» · en: «Business Stationery Printing in Yerevan: Notepads, Envelopes | Erevan Print»",
+      "descripcion_sugerida": "ru: «Печатаем блокноты, конверты, фирменные бланки, грамоты и сертификаты с логотипом вашей компании. Расчёт в WhatsApp.» (traducir a hy y en)",
+      "enlaces_internos": [
+        "/",
+        "/ru/",
+        "/en/",
+        "página de tarjetas de visita (16-dic)",
+        "página de Año Nuevo"
+      ],
+      "department": "seo-romu"
     }
   ],
   "plan_semana_2026-12-07": {
