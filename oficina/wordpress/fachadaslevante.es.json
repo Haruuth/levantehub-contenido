@@ -160,5 +160,11 @@
  {
   "id": "2026-12-09-lumen-fachadas-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v10",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."
  }
 ]
