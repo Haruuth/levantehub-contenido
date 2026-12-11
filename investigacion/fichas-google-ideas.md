@@ -90,3 +90,7 @@
 ## ÚNICO + ICONIC · 11-dic-2026 (Romu, 09:17)
 - Google aún relaciona la marca con Benimaclet: «unico events benimaclet» (6 impresiones, pos. 1) y «pub unico benimaclet» (13 impresiones) en Search Console, 28 días (11-nov a 8-dic). ÚNICO está en Joan Llorenç 55, Extramurs. Revisar que ninguna de las dos fichas (ni nombre, ni descripción, ni publicaciones antiguas) mencione Benimaclet ni «Unico Events» como si fuera otro sitio, y que la dirección sea la de Joan Llorenç.
 - «pub valencia» tiene 1.900 búsquedas/mes y «pubs en valencia» 210 (320 en diciembre) en Valencia (Keyword Planner 11-dic). La web sale en el puesto 7-8 con muy pocos clics: arriba Google enseña el mapa. La ficha de ÚNICO con categoría principal «Pub» y fotos recientes de noche es lo que más ayuda aquí.
+
+## ALUA Catering · 11-dic-2026 (Romu, 13:17)
+- Comuniones: «mesa dulce comunion» se busca 210 veces al mes en Valencia y sube a 390 en marzo y 590 en abril (Keyword Planner, 11-dic). Idea para enero-febrero: una novedad en la ficha con fotos de mesa dulce y «reservas de comuniones 2027 abiertas», y añadir «mesa dulce» en los servicios de la ficha si ALUA la ofrece (la web de bautizos dice que sí).
+- «restaurantes comuniones valencia» 40-50/mes (90 de enero a marzo): es búsqueda de mapa; ALUA no es restaurante, así que no forzarlo en la ficha.
