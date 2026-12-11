@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Limpieza del hackeo (11-dic-2026)
  * Description: Quita el código malo que enseñaba a Google una tienda falsa. No borra nada para siempre: lo mueve a una carpeta de cuarentena fuera de la web. Solo actúa con la clave de la oficina (aquí solo está su huella sha256).
- * Version: 1.1 (11-dic-2026) · revisar las otras webs de la cuenta (solo mirar)
+ * Version: 1.2 (11-dic-2026) · buscar quién carga un archivo (solo mirar)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -29,6 +29,7 @@ function lh_limpieza_run($r) {
 	@set_time_limit(120);
 	global $wp_version;
 	if ($r->get_param('cuenta')) return lh_limpieza_cuenta();
+	if ($r->get_param('buscar')) return lh_limpieza_buscar((string) $r->get_param('buscar'), preg_replace('/[^a-z0-9.-]/', '', strtolower((string) $r->get_param('web'))));
 	$hacer = (bool) $r->get_param('hacer');
 	$out = ['wp' => $wp_version, 'modo' => $hacer ? 'limpiar' : 'solo mirar'];
 	$j = wp_remote_get('https://api.wordpress.org/core/checksums/1.0/?version=' . rawurlencode($wp_version), ['timeout' => 30]);
@@ -96,4 +97,23 @@ function lh_limpieza_cuenta() {
 		$out[$site] = ['wp' => $wp_version, 'nucleo_cambiado' => $mod, 'nucleo_sobra' => $sob, 'plugins' => $pl, 'mu' => array_map('basename', (array) glob($dir . '/wp-content/mu-plugins/*'))];
 	}
 	return $out;
+}
+
+// v1.2 (solo mirar): qué archivos PHP de una web de la cuenta contienen un texto (solo nombre y número de línea).
+function lh_limpieza_buscar($txt, $web) {
+	$base = dirname(rtrim(ABSPATH, '/'));
+	$dir = ($web !== '' && is_dir($base . '/' . $web)) ? $base . '/' . $web : rtrim(ABSPATH, '/');
+	$hits = []; $n = 0;
+	$it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($dir, FilesystemIterator::SKIP_DOTS));
+	foreach ($it as $f) {
+		$p = $f->getPathname();
+		if (!preg_match('/\.(php|phtml|inc|ini|htaccess)$/i', $p) && basename($p) !== '.htaccess' && basename($p) !== '.user.ini') continue;
+		if (strpos($p, '/wp-content/cache/') !== false || $f->getSize() > 3000000) continue;
+		if (++$n > 80000) break;
+		$c = @file_get_contents($p); if ($c === false) continue;
+		$pos = stripos($c, $txt);
+		if ($pos !== false) $hits[] = substr($p, strlen($dir) + 1) . ':' . (substr_count(substr($c, 0, $pos), "\n") + 1);
+		if (count($hits) > 50) break;
+	}
+	return ['web' => basename($dir), 'buscado' => $txt, 'revisados' => $n, 'encontrado_en' => $hits];
 }

@@ -124,5 +124,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-diagnostico.php",
   "nota": "Diagnóstico v1.3 (solo lectura): mirar el archivo raro de bodoria.com, pedido por el dueño."
+ },
+ {
+  "id": "2026-12-11-ejecutor-limpieza-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-limpieza.php",
+  "nota": "v1.2 (solo mirar): buscar qué archivo carga el virus de bodoria.com."
  }
 ]
