@@ -86,3 +86,7 @@
 
 ### Fachadas Levante · Romu 11-dic-2026
 - La ficha ya sale en el puesto 2,1 para «impermeabilizacion de medianeras valencia» (16 impresiones en 28 días, Search Console 10-nov a 7-dic, entrada por el enlace de la ficha). Keyword Planner da poco volumen (10/mes a «impermeabilizar medianera» y «medianera humedad», 11-dic), pero es una búsqueda de compra clara y sin competencia. Si la ficha no lo tiene, añadir el servicio «Reparación e impermeabilización de medianeras» (la pared lateral que queda a la vista cuando no hay edificio al lado) con enlace https a /reparacion-de-grietas-valencia/.
+
+## ÚNICO + ICONIC · 11-dic-2026 (Romu, 09:17)
+- Google aún relaciona la marca con Benimaclet: «unico events benimaclet» (6 impresiones, pos. 1) y «pub unico benimaclet» (13 impresiones) en Search Console, 28 días (11-nov a 8-dic). ÚNICO está en Joan Llorenç 55, Extramurs. Revisar que ninguna de las dos fichas (ni nombre, ni descripción, ni publicaciones antiguas) mencione Benimaclet ni «Unico Events» como si fuera otro sitio, y que la dirección sea la de Joan Llorenç.
+- «pub valencia» tiene 1.900 búsquedas/mes y «pubs en valencia» 210 (320 en diciembre) en Valencia (Keyword Planner 11-dic). La web sale en el puesto 7-8 con muy pocos clics: arriba Google enseña el mapa. La ficha de ÚNICO con categoría principal «Pub» y fotos recientes de noche es lo que más ayuda aquí.

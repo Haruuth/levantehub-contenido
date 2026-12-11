@@ -2113,8 +2113,8 @@
   },
   {
    "web": "unicovalencia",
-   "fecha": "2027-01-26",
-   "fecha_objetivo": "2027-01-26",
+   "fecha": "2027-02-09",
+   "fecha_objetivo": "2027-02-09",
    "tipo": "guia",
    "accion": "nuevo (comprobar antes que no exista; enlazar a la página de horarios de bares 2026)",
    "tema": "Fallas 2027 cerca de Extramurs: dónde tomar algo y quedar con amigos, con lo que el dueño confirme del horario de ÚNICO en Fallas. No inventar horarios.",
@@ -2132,7 +2132,8 @@
     "/horarios-bares-pubs-discotecas-valencia-2026/",
     "/reservas-para-grupos-valencia/"
    ],
-   "department": "seo-romu"
+   "department": "seo-romu",
+   "nota_romu_11dic": "Pasa del 26-ene al 9-feb (sigue 3 semanas antes de las mascletàs del 1-mar); su hueco lo ocupa ICONIC por el pico de «remember» en febrero. Keyword Planner: «fallas 2027 valencia» 70/mes, «que hacer en fallas valencia» 10."
   },
   {
    "web": "erevanprint",
@@ -2303,26 +2304,34 @@
   },
   {
    "web": "unicovalencia",
-   "fecha": "2027-02-09",
-   "fecha_objetivo": "2027-02-09",
+   "fecha": "2027-01-26",
+   "fecha_objetivo": "2027-01-26",
    "tipo": "mejorar https://unicovalencia.com/pub-en-valencia-centro/",
-   "tema": "Mejorar la página de ICONIC Club (pub de música de los 80 y 90): H2 «Pub de los 80 y 90 en Valencia», qué música suena, ambiente, cómo reservar, y que la portada y la carta enlacen con el texto «ICONIC Club».",
+   "tema": "Mejorar la página de ICONIC Club (pub de música de los 80 y 90), sin crear otra: H2 «Pub de música de los 80 y 90 en Valencia», qué canciones suenan (con la lista de Spotify de la casa), noches remember SOLO si ICONIC las hace de verdad (confirmar con el dueño), ambiente, horarios y reserva; que la portada y la carta enlacen con el texto «ICONIC Club». No usar «pub en Valencia» como frase principal: esa es de la portada de ÚNICO.",
    "keyword_principal": "iconic club valencia",
-   "busqueda": "iconic club / pub musica 80 90 valencia",
-   "volumen": "sin dato de Keyword Planner; propio 28 días: «iconic» 66 impr. pos. 4,8-8,9, «iconic club» 41 impr., «club de nuit iconic» 20 impr. (3 clics en total), «pubs valencia años 90» 15 impr. pos. 5,8",
+   "busqueda": "musica de los 80 y 90 / remember valencia / iconic club",
+   "volumen": "Keyword Planner 11-dic: «remember valencia» 590/mes en Valencia (pico 1.000 en febrero), «fiesta remember valencia» 90 (170 en febrero), «discoteca remember valencia» 40; España: «musica de los 80 y 90» 6.600/mes, «canciones de los 80 y 90» 880, «musica remember» 1.600, «bar retro» 170. «bar retro valencia», «pub retro valencia», «musica 80 90 valencia» y «fiesta años 80/90 valencia»: 0. Search Console 28 d: «iconic club» 17 impr. pos. 4,8 (2 clics) en esta página; «pubs valencia años 90» 12 impr. pos. 7,2.",
    "intencion": "marca y comparación",
-   "competencia": "Salir.com «discotecas con música de los 80 en Valencia» (actualizado junio 2024, mezcla locales de techno y 90, sin horarios ni precios)",
-   "por_que": "Google reparte las búsquedas de ICONIC entre portada, carta y su página; pocas llegan a la página de ICONIC y casi no hay clics.",
+   "competencia": "Salir.com «12 mejores discotecas con música de los 80 en Valencia» (actualizado jun-2024, con botón «Añade tu negocio»; no sale ICONIC); para «musica de los 80 y 90» mandan Spotify y YouTube.",
+   "por_que": "La búsqueda «remember valencia» llega a su pico en febrero (1.000): el artículo tiene que estar publicado a finales de enero para que Google lo vea a tiempo. Antes estaba el 9-feb (tarde).",
    "fuentes": "Search Console 28 días (6-nov a 3-dic), Analytics 28 días, lectura de unicovalencia.com el 6-dic; competencia: salir.com, venuu.com, visitvalencia.com; Keyword Planner: sin dato (permiso de la API pendiente)",
    "titulo_sugerido": "ICONIC Club Valencia | Pub de música de los 80 y 90",
-   "descripcion_sugerida": "ICONIC Club, pub de los 80 y 90 en Juan Llorens (Valencia): pop-rock español, copas, dardos y terraza. Reserva tu mesa por WhatsApp.",
+   "descripcion_sugerida": "ICONIC Club, pub de los 80 y 90 en Joan Llorenç 56 (Valencia): pop-rock español, clásicos que te sabes, copas y dardos. Reserva tu mesa por WhatsApp.",
    "enlaces_internos": [
     "https://unicovalencia.com/",
     "https://unicovalencia.com/carta-nueva/",
     "https://unicovalencia.com/cumpleanos-en-valencia/"
    ],
    "nota_romu_8dic": "Movido del 12-ene al 9-feb: es tráfico de marca (poco volumen); despedidas tiene más prisa.",
-   "nota_romu_9dic": "Keyword Planner 9-dic: «iconic valencia» 10/mes; «discotecas valencia» 6.600 (9.900 en diciembre) y «discoteca valencia centro» 90, pero ICONIC es un pub, no una discoteca: no posicionar como discoteca. Search Console 28 d: «iconic» 45 impr. en la portada (pos. 4,9) y 26 en esta página (pos. 9,2); «iconic club» 15 impr. pos. 4,1 aquí. La web pone ICONIC jueves 19:00-02:00 y vie-sáb 19:00-03:30: que coincida con la ficha (en diciembre la ficha abre a las 18:00)."
+   "nota_romu_9dic": "Keyword Planner 9-dic: «iconic valencia» 10/mes; «discotecas valencia» 6.600 (9.900 en diciembre) y «discoteca valencia centro» 90, pero ICONIC es un pub, no una discoteca: no posicionar como discoteca. Search Console 28 d: «iconic» 45 impr. en la portada (pos. 4,9) y 26 en esta página (pos. 9,2); «iconic club» 15 impr. pos. 4,1 aquí. La web pone ICONIC jueves 19:00-02:00 y vie-sáb 19:00-03:30: que coincida con la ficha (en diciembre la ficha abre a las 18:00).",
+   "h2": [
+    "Pub de música de los 80 y 90 en Valencia",
+    "Las canciones que más suenan en ICONIC",
+    "Noches remember en ICONIC (solo si se hacen)",
+    "Horarios y cómo reservar en ICONIC Club",
+    "ICONIC y ÚNICO: dos ambientes en Joan Llorenç"
+   ],
+   "nota_romu_11dic": "Adelantado del 9-feb al 26-ene por el pico de «remember valencia» en febrero. Fallas pasa al 9-feb."
   },
   {
    "web": "erevanprint",
