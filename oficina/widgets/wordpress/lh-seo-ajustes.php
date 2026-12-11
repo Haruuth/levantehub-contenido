@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.8 (8-dic-2026)
+ * Version: 1.9 (11-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -18,7 +18,7 @@ function lh_seo_ajuste() {
         'aluacatering.es' => [
             '/comida-casera-para-llevar-en-valencia/' => [
                 't' => 'Comida casera a domicilio en Valencia y para llevar | ALUA',
-                'd' => 'Comida casera a domicilio en Valencia y para llevar: menú del día para oficinas, casa y equipos, sin depender del delivery. Pide hoy por WhatsApp con ALUA Catering.',
+                'd' => 'Comida casera a domicilio en Valencia para empresas, oficinas y casa: menú del día listo para comer, sin depender del delivery. Pide hoy por WhatsApp con ALUA.',
             ],
             '/menu-navidad-a-domicilio-valencia/' => [
                 't' => 'Menú de Navidad 2026 a domicilio en Valencia por 35 €/persona',
