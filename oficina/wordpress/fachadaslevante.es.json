@@ -172,5 +172,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-seguridad.php",
   "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v11b",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."
  }
 ]
