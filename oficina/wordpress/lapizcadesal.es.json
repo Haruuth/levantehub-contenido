@@ -136,5 +136,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-limpieza.php",
   "nota": "v1.3: la copia de seguridad de octubre (con la contraseña de la base de datos) se podía descargar desde la web; a cuarentena fuera de la web."
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v10",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "Pedido por el dueño el 11-dic-2026: sistema de seguridad y vigilante nocturno."
  }
 ]
