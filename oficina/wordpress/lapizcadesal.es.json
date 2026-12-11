@@ -96,5 +96,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-diagnostico.php",
   "nota": "Diagnóstico v1.2 (solo lectura): comparar archivos con las huellas oficiales de WordPress."
+ },
+ {
+  "id": "2026-12-11-ejecutor-limpieza-hackeo",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-limpieza.php",
+  "nota": "Pedido por el dueño el 11-dic-2026: quitar el hackeo (wp-settings.php alterado, archivo malo en wp-includes, puertas traseras en el plugin insta-gallery). Todo a cuarentena, nada borrado."
  }
 ]
