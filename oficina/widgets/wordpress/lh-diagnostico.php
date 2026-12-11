@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Diagnóstico de seguridad (solo lectura)
  * Description: Busca código malicioso (spam de productos para Google) sin cambiar nada. Solo responde con la clave de la oficina (aquí solo está su huella sha256). Nunca muestra contraseñas ni el contenido de wp-config.php.
- * Version: 1.0 (11-dic-2026)
+ * Version: 1.1 (11-dic-2026) · ver archivos y carpetas
  */
 if (!defined('ABSPATH')) exit;
 
@@ -14,6 +14,23 @@ add_action('rest_api_init', function () {
 
 function lh_diag_run($r) {
 	@set_time_limit(60);
+	// v1.1: ver un archivo (?ver=ruta) o listar una carpeta (?dir=ruta), siempre dentro de la web y nunca wp-config.php.
+	$ver = (string) $r->get_param('ver'); $dir = (string) $r->get_param('dir');
+	if ($ver !== '' || $dir !== '') {
+		$rel = ltrim(str_replace('..', '', $ver !== '' ? $ver : $dir), '/');
+		$p = ABSPATH . $rel;
+		if (stripos(basename($p), 'wp-config') !== false) return ['error' => 'No se muestra wp-config'];
+		if ($dir !== '') {
+			$l = [];
+			foreach ((array) glob(rtrim($p, '/') . '/{,.}*', GLOB_BRACE) as $f) { $b = basename($f); if ($b === '.' || $b === '..') continue; $l[$b] = is_dir($f) ? 'dir' : [filesize($f), gmdate('Y-m-d H:i', filemtime($f))]; if (count($l) > 300) break; }
+			return ['dir' => $rel, 'n' => count($l), 'lista' => $l];
+		}
+		if (!is_file($p)) return ['error' => 'No existe'];
+		$c = (string) @file_get_contents($p, false, null, 0, 40000);
+		$c = preg_replace('/(DB_PASSWORD|password|passwd|secret|api_key|token)([\'"]?\s*[,=:>]+\s*)[\'"][^\'"]{4,}[\'"]/i', '$1$2"***"', $c);
+		return ['ver' => $rel, 'bytes' => filesize($p), 'fecha' => gmdate('Y-m-d H:i', filemtime($p)), 'md5' => md5_file($p), 'contenido' => $c];
+	}
+	if ($r->get_param('ini')) return ['auto_prepend_file' => ini_get('auto_prepend_file'), 'auto_append_file' => ini_get('auto_append_file'), 'user_ini' => ini_get('user_ini.filename'), 'incluidos' => array_map(function ($f) { return substr($f, strlen(ABSPATH)); }, get_included_files())];
 	$out = ['wp' => get_bloginfo('version'), 'php' => PHP_VERSION, 'abspath' => ABSPATH];
 	$out['plugins_activos'] = (array) get_option('active_plugins', []);
 	if (!function_exists('get_plugins')) require_once ABSPATH . 'wp-admin/includes/plugin.php';

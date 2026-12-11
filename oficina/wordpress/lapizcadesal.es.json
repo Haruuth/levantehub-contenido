@@ -84,5 +84,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-diagnostico.php",
   "nota": "Pedido por el dueño el 11-dic-2026: la web enseña a Google una tienda falsa en alemán (hackeo). Solo lectura, para encontrar el código malo."
+ },
+ {
+  "id": "2026-12-11-ejecutor-diagnostico-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-diagnostico.php",
+  "nota": "Diagnóstico v1.1 (solo lectura): ver archivos sospechosos del hackeo."
  }
 ]
