@@ -1,1 +1,274 @@
-[{"id": "2026-12-05-prueba-instalacion", "accion": "purgar"}, {"id": "2026-12-05-lumen-titulo-catering-domicilio", "accion": "guardar", "tipo": "page", "estado": "publish", "post_id": 2774, "seo_titulo": "Catering a domicilio en Valencia: menús, montaje y camareros | ALUA", "seo_desc": "Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp."}, {"id": "2026-12-05-lumen-purgar", "accion": "purgar"}, {"id": "2026-12-06-ejecutor-alua-desc-contacto", "accion": "guardar", "tipo": "page", "post_id": 662, "seo_desc": "Contacta con ALUA Catering en Valencia: pide presupuesto de catering por WhatsApp al 653 058 456 o escribe a contacto@aluacatering.es."}, {"id": "2026-12-06-ejecutor-alua-navidad-empresas", "accion": "reemplazar", "post_id": 2566, "buscar": "<section class=\\\"alua-section alua-final\\\">", "poner": "<section class=\\\"alua-section alua-section--food\\\" id=\\\"navidad-empresas\\\"><div class=\\\"alua-container\\\" style=\\\"max-width:900px;text-align:center\\\"><span class=\\\"alua-kicker\\\">Navidad 2026</span><h2>Catering de Navidad para tu empresa</h2><p>\\u00bfComida de Navidad con el equipo sin salir de la oficina? Nuestro <strong>men\\u00fa de Navidad a domicilio</strong> cuesta <strong>35 \\u20ac por persona, con IVA y transporte incluidos</strong>, desde 4 personas: entrantes, un segundo a elegir por persona, guarniciones y postre.</p><div class=\\\"alua-actions\\\" style=\\\"justify-content:center\\\"><a class=\\\"alua-btn alua-btn--primary\\\" href=\\\"/menu-navidad-a-domicilio-valencia/\\\">Ver el men\\u00fa de Navidad</a><a class=\\\"alua-btn alua-btn--wa\\\" href=\\\"https://wa.me/34653058456?text=Hola%2C%20quiero%20el%20men%C3%BA%20de%20Navidad%20para%20mi%20empresa\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Pedir fecha por WhatsApp</a></div></div></section>\\n<section class=\\\"alua-section alua-final\\\">"}, {"id": "2026-12-06-v12-comprobar", "accion": "actualizar_archivo", "archivo": "levantehub-oficina-cola.php"}, {"id": "2026-12-06-alua-noindex-pedir-presupuesto", "accion": "meta", "post_id": 2744, "meta": {"_yoast_wpseo_meta-robots-noindex": "1"}}, {"id": "2026-12-06-ejecutor-alua-bautizo-precio-faq", "accion": "reemplazar", "post_id": 2867, "buscar": "<p>El presupuesto depende del menú, del número de invitados,", "poner": "<p>Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del menú, del número de invitados,"}, {"id": "2026-12-06-ejecutor-alua-bautizo-precio-intro", "accion": "reemplazar", "post_id": 2867, "buscar": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia.</p>", "poner": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia. Menús desde 25 € por persona.</p>"}, {"id": "2026-12-06-ejecutor-alua-bautizo-precio-desc", "accion": "guardar", "tipo": "post", "post_id": 2867, "seo_desc": "Catering para bautizos en Valencia con menús desde 25 € por persona: canapés, buffet o mesa dulce, con entrega y opción de montaje y camareros."}, {"id": "2026-12-06-ejecutor-alua-bautizo-purgar", "accion": "purgar"}, {"id": "2026-12-06-ejecutor-alua-bautizo-precio-faq-el", "accion": "reemplazar", "post_id": 2867, "buscar": "El presupuesto depende del men", "poner": "Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del men"}, {"id": "2026-12-06-ejecutor-alua-bautizo-precio-intro-el", "accion": "reemplazar", "post_id": 2867, "buscar": "local de Valencia.<\\/p>", "poner": "local de Valencia. Menús desde 25 € por persona.<\\/p>"}, {"id": "2026-12-06-ejecutor-alua-bautizo-purgar-2", "accion": "purgar"}, {"id": "2026-12-06-v13-elementor-seguro", "accion": "actualizar_archivo", "archivo": "levantehub-oficina-cola.php"}, {"id": "2026-12-06-v14-menus", "accion": "actualizar_archivo", "archivo": "levantehub-oficina-cola.php"}, {"id": "2026-12-06-menu-navidad", "accion": "menu_anadir", "menu_con": "/catering-para-empresas-en-valencia/", "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/", "titulo": "Navidad", "despues_de": 1}, {"id": "2026-12-06-menu-navidad-quitar", "accion": "menu_quitar", "menu_con": "/catering-para-empresas-en-valencia/", "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/"}, {"id": "2026-12-06-aviso-navidad", "accion": "actualizar_archivo", "archivo": "lh-aviso-navidad.php"}, {"id": "2026-12-06-aviso-navidad-v11", "accion": "actualizar_archivo", "archivo": "lh-aviso-navidad.php"}, {"id": "2026-12-06-aviso-navidad-v12", "accion": "actualizar_archivo", "archivo": "lh-aviso-navidad.php"}, {"id": "2026-12-07-estilo-paginas-v1", "accion": "actualizar_archivo", "archivo": "lh-estilo-paginas.php"}, {"id": "2026-12-07-ejecutor-casera-boton", "accion": "reemplazar", "post_id": 2472, "buscar": "https://aluacatering.es/catering-canapes-valencia/", "poner": "https://wa.me/34653058456?text=Hola%2C%20quiero%20pedir%20comida%20casera%20para%20llevar"}, {"id": "2026-12-07-ejecutor-casera-subtitulo", "accion": "reemplazar", "post_id": 2472, "buscar": "FORMULARIO", "poner": "Pide tu comida casera para llevar"}, {"id": "2026-12-07-ejecutor-casera-purgar", "accion": "purgar"}, {"id": "2026-12-07-estilo-paginas-v13", "accion": "actualizar_archivo", "archivo": "lh-estilo-paginas.php"}, {"id": "2026-12-07-claude-clarity", "accion": "actualizar_archivo", "archivo": "lh-clarity.php"}, {"id": "2026-12-07-claude-clarity-v11", "accion": "actualizar_archivo", "archivo": "lh-clarity.php", "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"}, {"id": "2026-12-07-lumen-seo-ajustes-v13", "accion": "actualizar_archivo", "archivo": "lh-seo-ajustes.php", "nota": "Lumen: recomendaciones de Álex (título Navidad ALUA con 35 €; descripción EN/RU de Erevan con dirección y horario)"}, {"id": "2026-12-07-lumen-seo-ajustes-v13-purgar", "accion": "purgar"}, {"id": "2026-12-07-ejecutor-casera-h1", "accion": "reemplazar", "post_id": 2472, "buscar": "Comida casera para llevar en Valencia - menu diario", "poner": "Comida casera para llevar, a domicilio y para oficinas en Valencia"}, {"id": "2026-12-07-ejecutor-seo-ajustes-v14", "accion": "actualizar_archivo", "archivo": "lh-seo-ajustes.php"}, {"id": "2026-12-07-ejecutor-casera-h1-purgar", "accion": "purgar"}, {"id": "2026-12-08-ejecutor-seo-ajustes-v16", "accion": "actualizar_archivo", "archivo": "lh-seo-ajustes.php"}, {"id": "2026-12-08-ejecutor-alua-enlace-desayunos", "accion": "reemplazar", "post_id": 2566, "buscar": "Preparamos coffee breaks, desayunos de empresa, brunches", "poner": "Preparamos coffee breaks, <a href=\"https://aluacatering.es/coffee-break-valencia/\">desayunos de empresa</a>, brunches"}, {"id": "2026-12-08-ejecutor-alua-purgar", "accion": "purgar"}, {"id": "2026-12-08-clarity-v12-interno", "accion": "actualizar_archivo", "archivo": "lh-clarity.php", "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"}, {"id": "2026-12-08-clarity-v12-purgar", "accion": "purgar"}, {"id": "2026-12-08-clarity-v13-interno", "accion": "actualizar_archivo", "archivo": "lh-clarity.php", "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"}, {"id": "2026-12-08-clarity-v13-purgar", "accion": "purgar"}, {"id": "2026-12-08-lumen-seo-ajustes-v18", "accion": "actualizar_archivo", "archivo": "lh-seo-ajustes.php", "nota": "Lumen: canapés/cumpleaños de ALUA, cumpleaños de ÚNICO, descripción rusa de Erevan con «печать в Ереване»"}, {"id": "2026-12-08-lumen-menu-cumpleanos", "accion": "reemplazar", "buscar": "https://aluacatering.es/catering-cumpleanos-valencia/", "poner": "https://aluacatering.es/catering-canapes-valencia/", "nota": "Lumen: «Menu de cumpleaños» del menú iba a una página que redirige a /menus/ (404); pasa a la página de canapés para cumpleaños"}, {"id": "2026-12-08-lumen-v18-purgar", "accion": "purgar"}, {"id": "2026-12-11-ejecutor-seguridad-v10", "accion": "actualizar_archivo", "archivo": "lh-seguridad.php", "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."}, {"id": "2026-12-11-ejecutor-seguridad-v11", "accion": "actualizar_archivo", "archivo": "lh-seguridad.php", "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."}, {"id": "2026-12-11-ejecutor-seguridad-v11b", "accion": "actualizar_archivo", "archivo": "lh-seguridad.php", "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."}, {"id": "2026-12-11-lumen-seo-ajustes-v19", "accion": "actualizar_archivo", "archivo": "lh-seo-ajustes.php", "nota": "Lumen (recomendación 3 de Álex): descripción de comida casera con «para empresas»"}, {"id": "2026-12-11-lumen-v19-purgar", "accion": "purgar"}]
+[
+ {
+  "id": "2026-12-05-prueba-instalacion",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-05-lumen-titulo-catering-domicilio",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "post_id": 2774,
+  "seo_titulo": "Catering a domicilio en Valencia: menús, montaje y camareros | ALUA",
+  "seo_desc": "Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp."
+ },
+ {
+  "id": "2026-12-05-lumen-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-desc-contacto",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 662,
+  "seo_desc": "Contacta con ALUA Catering en Valencia: pide presupuesto de catering por WhatsApp al 653 058 456 o escribe a contacto@aluacatering.es."
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-navidad-empresas",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "<section class=\\\"alua-section alua-final\\\">",
+  "poner": "<section class=\\\"alua-section alua-section--food\\\" id=\\\"navidad-empresas\\\"><div class=\\\"alua-container\\\" style=\\\"max-width:900px;text-align:center\\\"><span class=\\\"alua-kicker\\\">Navidad 2026</span><h2>Catering de Navidad para tu empresa</h2><p>\\u00bfComida de Navidad con el equipo sin salir de la oficina? Nuestro <strong>men\\u00fa de Navidad a domicilio</strong> cuesta <strong>35 \\u20ac por persona, con IVA y transporte incluidos</strong>, desde 4 personas: entrantes, un segundo a elegir por persona, guarniciones y postre.</p><div class=\\\"alua-actions\\\" style=\\\"justify-content:center\\\"><a class=\\\"alua-btn alua-btn--primary\\\" href=\\\"/menu-navidad-a-domicilio-valencia/\\\">Ver el men\\u00fa de Navidad</a><a class=\\\"alua-btn alua-btn--wa\\\" href=\\\"https://wa.me/34653058456?text=Hola%2C%20quiero%20el%20men%C3%BA%20de%20Navidad%20para%20mi%20empresa\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Pedir fecha por WhatsApp</a></div></div></section>\\n<section class=\\\"alua-section alua-final\\\">"
+ },
+ {
+  "id": "2026-12-06-v12-comprobar",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-alua-noindex-pedir-presupuesto",
+  "accion": "meta",
+  "post_id": 2744,
+  "meta": {
+   "_yoast_wpseo_meta-robots-noindex": "1"
+  }
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-faq",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "<p>El presupuesto depende del menú, del número de invitados,",
+  "poner": "<p>Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del menú, del número de invitados,"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-intro",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia.</p>",
+  "poner": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia. Menús desde 25 € por persona.</p>"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-desc",
+  "accion": "guardar",
+  "tipo": "post",
+  "post_id": 2867,
+  "seo_desc": "Catering para bautizos en Valencia con menús desde 25 € por persona: canapés, buffet o mesa dulce, con entrega y opción de montaje y camareros."
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-faq-el",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "El presupuesto depende del men",
+  "poner": "Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del men"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-intro-el",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "local de Valencia.<\\/p>",
+  "poner": "local de Valencia. Menús desde 25 € por persona.<\\/p>"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-purgar-2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-v13-elementor-seguro",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-v14-menus",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-menu-navidad",
+  "accion": "menu_anadir",
+  "menu_con": "/catering-para-empresas-en-valencia/",
+  "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
+  "titulo": "Navidad",
+  "despues_de": 1
+ },
+ {
+  "id": "2026-12-06-menu-navidad-quitar",
+  "accion": "menu_quitar",
+  "menu_con": "/catering-para-empresas-en-valencia/",
+  "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/"
+ },
+ {
+  "id": "2026-12-06-aviso-navidad",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-aviso-navidad.php"
+ },
+ {
+  "id": "2026-12-06-aviso-navidad-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-aviso-navidad.php"
+ },
+ {
+  "id": "2026-12-06-aviso-navidad-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-aviso-navidad.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v1",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-boton",
+  "accion": "reemplazar",
+  "post_id": 2472,
+  "buscar": "https://aluacatering.es/catering-canapes-valencia/",
+  "poner": "https://wa.me/34653058456?text=Hola%2C%20quiero%20pedir%20comida%20casera%20para%20llevar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-subtitulo",
+  "accion": "reemplazar",
+  "post_id": 2472,
+  "buscar": "FORMULARIO",
+  "poner": "Pide tu comida casera para llevar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+ },
+ {
+  "id": "2026-12-07-lumen-seo-ajustes-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen: recomendaciones de Álex (título Navidad ALUA con 35 €; descripción EN/RU de Erevan con dirección y horario)"
+ },
+ {
+  "id": "2026-12-07-lumen-seo-ajustes-v13-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-h1",
+  "accion": "reemplazar",
+  "post_id": 2472,
+  "buscar": "Comida casera para llevar en Valencia - menu diario",
+  "poner": "Comida casera para llevar, a domicilio y para oficinas en Valencia"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v14",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-h1-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-ejecutor-seo-ajustes-v16",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php"
+ },
+ {
+  "id": "2026-12-08-ejecutor-alua-enlace-desayunos",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "Preparamos coffee breaks, desayunos de empresa, brunches",
+  "poner": "Preparamos coffee breaks, <a href=\"https://aluacatering.es/coffee-break-valencia/\">desayunos de empresa</a>, brunches"
+ },
+ {
+  "id": "2026-12-08-ejecutor-alua-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v13-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
+ },
+ {
+  "id": "2026-12-08-clarity-v13-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-lumen-seo-ajustes-v18",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen: canapés/cumpleaños de ALUA, cumpleaños de ÚNICO, descripción rusa de Erevan con «печать в Ереване»"
+ },
+ {
+  "id": "2026-12-08-lumen-menu-cumpleanos",
+  "accion": "reemplazar",
+  "buscar": "https://aluacatering.es/catering-cumpleanos-valencia/",
+  "poner": "https://aluacatering.es/catering-canapes-valencia/",
+  "nota": "Lumen: «Menu de cumpleaños» del menú iba a una página que redirige a /menus/ (404); pasa a la página de canapés para cumpleaños"
+ },
+ {
+  "id": "2026-12-08-lumen-v18-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v10",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v11b",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."
+ },
+ {
+  "id": "2026-12-11-lumen-seo-ajustes-v19",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen (recomendación 3 de Álex): descripción de comida casera con «para empresas»"
+ },
+ {
+  "id": "2026-12-11-lumen-v19-purgar",
+  "accion": "purgar"
+ }
+]
