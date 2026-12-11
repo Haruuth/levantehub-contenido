@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Diagnóstico de seguridad (solo lectura)
  * Description: Busca código malicioso (spam de productos para Google) sin cambiar nada. Solo responde con la clave de la oficina (aquí solo está su huella sha256). Nunca muestra contraseñas ni el contenido de wp-config.php.
- * Version: 1.2 (11-dic-2026) · comprobar huellas oficiales
+ * Version: 1.3 (11-dic-2026) · ver archivos de otra web de la cuenta (?web=)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -60,7 +60,8 @@ function lh_diag_run($r) {
 	$ver = (string) $r->get_param('ver'); $dir = (string) $r->get_param('dir');
 	if ($ver !== '' || $dir !== '') {
 		$rel = ltrim(str_replace('..', '', $ver !== '' ? $ver : $dir), '/');
-		$p = ABSPATH . $rel;
+		$web = preg_replace('/[^a-z0-9.-]/', '', strtolower((string) $r->get_param('web')));
+		$p = ($web !== '' && is_dir(dirname(rtrim(ABSPATH, '/')) . '/' . $web) ? dirname(rtrim(ABSPATH, '/')) . '/' . $web . '/' : ABSPATH) . $rel;
 		if (stripos(basename($p), 'wp-config') !== false) return ['error' => 'No se muestra wp-config'];
 		if ($dir !== '') {
 			$l = [];

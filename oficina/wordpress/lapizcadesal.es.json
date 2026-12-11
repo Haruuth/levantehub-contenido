@@ -118,5 +118,11 @@
  {
   "id": "2026-12-11-ejecutor-spam-410-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-11-ejecutor-diagnostico-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-diagnostico.php",
+  "nota": "Diagnóstico v1.3 (solo lectura): mirar el archivo raro de bodoria.com, pedido por el dueño."
  }
 ]
