@@ -90,5 +90,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-diagnostico.php",
   "nota": "Diagnóstico v1.1 (solo lectura): ver archivos sospechosos del hackeo."
+ },
+ {
+  "id": "2026-12-11-ejecutor-diagnostico-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-diagnostico.php",
+  "nota": "Diagnóstico v1.2 (solo lectura): comparar archivos con las huellas oficiales de WordPress."
  }
 ]

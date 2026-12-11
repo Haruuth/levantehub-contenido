@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Diagnóstico de seguridad (solo lectura)
  * Description: Busca código malicioso (spam de productos para Google) sin cambiar nada. Solo responde con la clave de la oficina (aquí solo está su huella sha256). Nunca muestra contraseñas ni el contenido de wp-config.php.
- * Version: 1.1 (11-dic-2026) · ver archivos y carpetas
+ * Version: 1.2 (11-dic-2026) · comprobar huellas oficiales
  */
 if (!defined('ABSPATH')) exit;
 
@@ -13,7 +13,49 @@ add_action('rest_api_init', function () {
 });
 
 function lh_diag_run($r) {
-	@set_time_limit(60);
+	@set_time_limit(120);
+	if ($r->get_param('cuenta')) {
+		// v1.2: qué otras webs hay en la misma cuenta del hosting (solo nombres de carpeta).
+		$l = [];
+		foreach ((array) glob(dirname(rtrim(ABSPATH, '/')) . '/*', GLOB_ONLYDIR) as $f) $l[] = basename($f) . (file_exists($f . '/wp-settings.php') ? ' (WordPress)' : '');
+		return ['carpeta' => dirname(rtrim(ABSPATH, '/')), 'webs' => $l];
+	}
+	if ($r->get_param('verificar')) {
+		// v1.2: compara los archivos de WordPress y de los plugins de wordpress.org con sus huellas oficiales.
+		global $wp_version;
+		$res = ['wp' => $wp_version];
+		$j = wp_remote_get('https://api.wordpress.org/core/checksums/1.0/?version=' . rawurlencode($wp_version), ['timeout' => 30]);
+		$sums = json_decode(wp_remote_retrieve_body($j), true)['checksums'] ?? [];
+		if (isset($sums[$wp_version])) $sums = $sums[$wp_version];
+		$mal = []; $falt = 0;
+		foreach ($sums as $f => $md5) {
+			if (strpos($f, 'wp-content/') === 0) continue;
+			if (!file_exists(ABSPATH . $f)) { $falt++; continue; }
+			if (md5_file(ABSPATH . $f) !== $md5) $mal[] = $f;
+		}
+		$extra = [];
+		foreach (['wp-admin', 'wp-includes'] as $d) {
+			$it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator(ABSPATH . $d, FilesystemIterator::SKIP_DOTS));
+			foreach ($it as $f) { $rel = substr($f->getPathname(), strlen(ABSPATH)); if (!isset($sums[$rel])) $extra[] = $rel . ' (' . gmdate('Y-m-d', $f->getMTime()) . ')'; }
+		}
+		foreach ((array) glob(ABSPATH . '*.php') as $f) { $rel = basename($f); if (!isset($sums[$rel]) && $rel !== 'wp-config.php') $extra[] = $rel; }
+		$res['core_huellas'] = count($sums); $res['core_modificados'] = $mal; $res['core_faltan'] = $falt; $res['core_sobran'] = array_slice($extra, 0, 100);
+		if (!function_exists('get_plugins')) require_once ABSPATH . 'wp-admin/includes/plugin.php';
+		$pl = [];
+		foreach (get_plugins() as $file => $d) {
+			$slug = dirname($file); if ($slug === '.') continue;
+			$x = wp_remote_get('https://downloads.wordpress.org/plugin-checksums/' . $slug . '/' . $d['Version'] . '.json', ['timeout' => 30]);
+			$cs = json_decode(wp_remote_retrieve_body($x), true)['files'] ?? null;
+			if (!$cs) { $pl[$slug] = 'sin huellas oficiales (plugin propio o de pago)'; continue; }
+			$dif = []; $base = WP_PLUGIN_DIR . '/' . $slug . '/';
+			foreach ($cs as $f => $h) { if (file_exists($base . $f) && md5_file($base . $f) !== (is_array($h['md5']) ? $h['md5'][0] : $h['md5'])) $dif[] = $f; }
+			$it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($base, FilesystemIterator::SKIP_DOTS));
+			foreach ($it as $f) { $rel = substr($f->getPathname(), strlen($base)); if (!isset($cs[$rel]) && preg_match('/\.(php|phtml|phar|inc)$/i', $rel)) $dif[] = 'SOBRA ' . $rel; }
+			$pl[$slug] = $dif ? array_slice($dif, 0, 30) : 'ok';
+		}
+		$res['plugins'] = $pl;
+		return $res;
+	}
 	// v1.1: ver un archivo (?ver=ruta) o listar una carpeta (?dir=ruta), siempre dentro de la web y nunca wp-config.php.
 	$ver = (string) $r->get_param('ver'); $dir = (string) $r->get_param('dir');
 	if ($ver !== '' || $dir !== '') {
