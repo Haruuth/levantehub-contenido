@@ -78,5 +78,11 @@
  {
   "id": "2026-12-08-clarity-v13-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-11-ejecutor-diagnostico-hackeo",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-diagnostico.php",
+  "nota": "Pedido por el dueño el 11-dic-2026: la web enseña a Google una tienda falsa en alemán (hackeo). Solo lectura, para encontrar el código malo."
  }
 ]
