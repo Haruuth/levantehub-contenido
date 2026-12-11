@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Limpieza del hackeo (11-dic-2026)
  * Description: Quita el código malo que enseñaba a Google una tienda falsa. No borra nada para siempre: lo mueve a una carpeta de cuarentena fuera de la web. Solo actúa con la clave de la oficina (aquí solo está su huella sha256).
- * Version: 1.2 (11-dic-2026) · buscar quién carga un archivo (solo mirar)
+ * Version: 1.3 (11-dic-2026) · copias de seguridad públicas a cuarentena
  */
 if (!defined('ABSPATH')) exit;
 
@@ -29,6 +29,12 @@ function lh_limpieza_run($r) {
 	@set_time_limit(120);
 	global $wp_version;
 	if ($r->get_param('cuenta')) return lh_limpieza_cuenta();
+	if ($r->get_param('copias')) {
+		// v1.3: copias de seguridad y restos que cualquiera podía descargar desde la web -> cuarentena fuera de la web (no se borran).
+		$q = lh_limpieza_cuarentena(); $h = [];
+		foreach ((array) glob(ABSPATH . '{*.zip,*.sql,*.sql.gz,*.tar,*.tar.gz,*.bk,*.bak,.htaccess.b*,.htaccess_old,error_log}', GLOB_BRACE) as $f) $h[basename($f)] = lh_limpieza_mover(basename($f), $q);
+		return ['cuarentena' => $q, 'hecho' => $h];
+	}
 	if ($r->get_param('buscar')) return lh_limpieza_buscar((string) $r->get_param('buscar'), preg_replace('/[^a-z0-9.-]/', '', strtolower((string) $r->get_param('web'))));
 	$hacer = (bool) $r->get_param('hacer');
 	$out = ['wp' => $wp_version, 'modo' => $hacer ? 'limpiar' : 'solo mirar'];

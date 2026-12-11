@@ -130,5 +130,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-limpieza.php",
   "nota": "v1.2 (solo mirar): buscar qué archivo carga el virus de bodoria.com."
+ },
+ {
+  "id": "2026-12-11-ejecutor-limpieza-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-limpieza.php",
+  "nota": "v1.3: la copia de seguridad de octubre (con la contraseña de la base de datos) se podía descargar desde la web; a cuarentena fuera de la web."
  }
 ]
