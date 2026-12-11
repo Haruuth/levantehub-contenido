@@ -31,3 +31,4 @@ fecha | ficha | tema | enlace del botón
 2026-12-09 | ALUA Catering | Catering para bautizos (canapés, buffet o mesa dulce; menús desde 25 €/persona) | https://aluacatering.es/presupuesto-whatsapp/
 2026-12-10 | LevanteHUB | Herramienta gratis: calculadora de IVA (sumar o quitar IVA, IRPF y recargo de equivalencia) | https://levantehub.es/herramientas/calculadora-iva
 2026-12-10 | Vahe Photo | No solo bodas: sesiones de pareja, familia y grupos, retratos, eventos y fotografía corporativa | https://wa.me/34633878699?text=Hola%20Vahe%2C%20quiero%20pedir%20presupuesto%20para%20mi%20boda
+2026-12-11 | LevanteHUB | Herramienta gratis: calculadora de precio de venta y margen (con IVA, markup y ventas para cubrir gastos fijos) | https://levantehub.es/herramientas/calculadora-margen-precio-venta
