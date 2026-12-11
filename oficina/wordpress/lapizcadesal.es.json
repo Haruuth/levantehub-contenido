@@ -108,5 +108,15 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-limpieza.php",
   "nota": "v1.1: revisar (solo mirar) las otras webs de la misma cuenta del hosting."
+ },
+ {
+  "id": "2026-12-11-ejecutor-spam-410",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-spam-410.php",
+  "nota": "Pedido por el dueño el 11-dic-2026: las páginas falsas del hackeo responden 410 para que Google las quite antes."
+ },
+ {
+  "id": "2026-12-11-ejecutor-spam-410-purgar",
+  "accion": "purgar"
  }
 ]
