@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Limpieza del hackeo (11-dic-2026)
  * Description: Quita el código malo que enseñaba a Google una tienda falsa. No borra nada para siempre: lo mueve a una carpeta de cuarentena fuera de la web. Solo actúa con la clave de la oficina (aquí solo está su huella sha256).
- * Version: 1.0 (11-dic-2026)
+ * Version: 1.1 (11-dic-2026) · revisar las otras webs de la cuenta (solo mirar)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -28,6 +28,7 @@ function lh_limpieza_mover($rel, $q) {
 function lh_limpieza_run($r) {
 	@set_time_limit(120);
 	global $wp_version;
+	if ($r->get_param('cuenta')) return lh_limpieza_cuenta();
 	$hacer = (bool) $r->get_param('hacer');
 	$out = ['wp' => $wp_version, 'modo' => $hacer ? 'limpiar' : 'solo mirar'];
 	$j = wp_remote_get('https://api.wordpress.org/core/checksums/1.0/?version=' . rawurlencode($wp_version), ['timeout' => 30]);
@@ -68,5 +69,31 @@ function lh_limpieza_run($r) {
 	$out['hecho'] = $hecho;
 	if (function_exists('opcache_reset')) @opcache_reset();
 	do_action('litespeed_purge_all');
+	return $out;
+}
+
+// v1.1 (solo mirar): revisa las otras webs WordPress de la misma cuenta del hosting con las huellas oficiales de su versión.
+function lh_limpieza_cuenta() {
+	$base = dirname(rtrim(ABSPATH, '/'));
+	$out = [];
+	$rara = $base . '/wp-includes';
+	if (is_dir($rara)) { $l = []; foreach ((array) glob($rara . '/{,.}*', GLOB_BRACE) as $f) { $b = basename($f); if ($b !== '.' && $b !== '..') $l[] = $b . (is_dir($f) ? '/' : ' ' . filesize($f) . 'b ' . gmdate('Y-m-d', filemtime($f))); } $out['public_html/wp-includes'] = array_slice($l, 0, 40); }
+	$root = []; foreach ((array) glob($base . '/{,.}*', GLOB_BRACE) as $f) { $b = basename($f); if ($b !== '.' && $b !== '..' && !is_dir($f)) $root[] = $b . ' ' . filesize($f) . 'b ' . gmdate('Y-m-d', filemtime($f)); } $out['public_html_archivos'] = $root;
+	foreach ((array) glob($base . '/*', GLOB_ONLYDIR) as $dir) {
+		$site = basename($dir); $vf = $dir . '/wp-includes/version.php';
+		if (!file_exists($dir . '/wp-settings.php') || !file_exists($vf)) continue;
+		$wp_version = null; include $vf;
+		$j = wp_remote_get('https://api.wordpress.org/core/checksums/1.0/?version=' . rawurlencode((string) $wp_version), ['timeout' => 30]);
+		$sums = json_decode(wp_remote_retrieve_body($j), true)['checksums'] ?? [];
+		if (isset($sums[$wp_version])) $sums = $sums[$wp_version];
+		if (count($sums) < 1000) { $out[$site] = 'sin huellas para ' . $wp_version; continue; }
+		$mod = []; $sob = [];
+		foreach ($sums as $f => $md5) if (strpos($f, 'wp-content/') !== 0 && file_exists($dir . '/' . $f) && md5_file($dir . '/' . $f) !== $md5) $mod[] = $f;
+		foreach (['wp-admin', 'wp-includes'] as $d) { $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($dir . '/' . $d, FilesystemIterator::SKIP_DOTS)); foreach ($it as $f) { $rel = substr($f->getPathname(), strlen($dir) + 1); if (!isset($sums[$rel]) && preg_match('/\.(php|phtml|phar|inc|ico)$/i', $rel)) $sob[] = $rel; } }
+		foreach ((array) glob($dir . '/*.php') as $f) { $rel = basename($f); if (!isset($sums[$rel]) && $rel !== 'wp-config.php') $sob[] = $rel; }
+		$pl = [];
+		foreach ((array) glob($dir . '/wp-content/plugins/*', GLOB_ONLYDIR) as $p) $pl[] = basename($p);
+		$out[$site] = ['wp' => $wp_version, 'nucleo_cambiado' => $mod, 'nucleo_sobra' => $sob, 'plugins' => $pl, 'mu' => array_map('basename', (array) glob($dir . '/wp-content/mu-plugins/*'))];
+	}
 	return $out;
 }

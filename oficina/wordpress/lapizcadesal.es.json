@@ -102,5 +102,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-limpieza.php",
   "nota": "Pedido por el dueño el 11-dic-2026: quitar el hackeo (wp-settings.php alterado, archivo malo en wp-includes, puertas traseras en el plugin insta-gallery). Todo a cuarentena, nada borrado."
+ },
+ {
+  "id": "2026-12-11-ejecutor-limpieza-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-limpieza.php",
+  "nota": "v1.1: revisar (solo mirar) las otras webs de la misma cuenta del hosting."
  }
 ]
