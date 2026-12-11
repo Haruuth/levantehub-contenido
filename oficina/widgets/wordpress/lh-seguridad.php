@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Seguridad y vigilante
  * Description: Cierra puertas (intentos de acceso, lista de usuarios, editor de archivos, PHP en uploads, copias de seguridad descargables) y cada noche compara la web con las huellas oficiales de WordPress y de sus plugins. Repara sola el núcleo de WordPress con la copia oficial y manda a cuarentena (fuera de la web, sin borrar) los archivos que sobran. Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca de Sal.
- * Version: 1.0 (11-dic-2026)
+ * Version: 1.1 (11-dic-2026) · sin falsas alarmas por los index.php vacíos de los plugins
  */
 if (!defined('ABSPATH')) exit;
 
@@ -102,7 +102,7 @@ function lhseg_revisar_web($dir, $reparar = true) {
 	foreach ((array) glob($dir . '/{*.zip,*.sql,*.sql.gz,*.tar,*.tar.gz,*.tgz,*.rar,*.7z,*.bak,*.bk,.htaccess.b*,.htaccess_old,error_log}', GLOB_BRACE) as $f) $r['copias_publicas'][] = basename($f);
 	if (is_dir($dir . '/wp-content/uploads')) {
 		$it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($dir . '/wp-content/uploads', FilesystemIterator::SKIP_DOTS));
-		foreach ($it as $f) { $p = $f->getPathname(); if (preg_match('/\.(php[0-9]?|phtml|phar)$/i', $p) && !($f->getSize() < 120 && preg_match('/^<\?php\s*(\/\/.*)?\s*$/s', (string) @file_get_contents($p)))) $r['php_en_uploads'][] = substr($p, strlen($dir) + 1); }
+		foreach ($it as $f) { $p = $f->getPathname(); if (preg_match('/\.(php[0-9]?|phtml|phar)$/i', $p)) { $c = (string) @file_get_contents($p, false, null, 0, 200000); if ($f->getSize() > 400 || preg_match('/eval|base64|gzinflate|str_rot13|assert|system|exec|passthru|shell_|popen|proc_open|include|require|file_put|fopen|curl_|\$_(GET|POST|REQUEST|COOKIE|FILES)/i', $c)) $r['php_en_uploads'][] = substr($p, strlen($dir) + 1); } }
 	}
 	// Plugins de wordpress.org comparados con sus huellas (solo aviso; no se tocan solos).
 	foreach ((array) glob($dir . '/wp-content/plugins/*', GLOB_ONLYDIR) as $pd) {
@@ -170,7 +170,7 @@ function lhseg_ronda() {
 add_action('lhseg_noche', 'lhseg_ronda');
 add_action('init', function () {
 	if (!wp_next_scheduled('lhseg_noche')) wp_schedule_event(strtotime('tomorrow 03:17:00') - (int) (get_option('gmt_offset') * HOUR_IN_SECONDS), 'daily', 'lhseg_noche');
-	if (get_option('lhseg_version') !== '1.0') { update_option('lhseg_version', '1.0', false); lhseg_reglas(); }
+	if (get_option('lhseg_version') !== '1.1') { update_option('lhseg_version', '1.1', false); lhseg_reglas(); }
 });
 
 function lhseg_resumen($i) {

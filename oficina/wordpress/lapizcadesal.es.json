@@ -142,5 +142,11 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-seguridad.php",
   "nota": "Pedido por el dueño el 11-dic-2026: sistema de seguridad y vigilante nocturno."
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
  }
 ]
