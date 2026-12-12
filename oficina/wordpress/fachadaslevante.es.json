@@ -178,5 +178,33 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-seguridad.php",
   "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."
+ },
+ {
+  "id": "2026-12-12-claude-fachadas-faq-andamio",
+  "accion": "reemplazar",
+  "post_id": 1664,
+  "buscar": "ni pedir licencia para ocupar la acera. En edificios de 3 plantas o más suele ser la opción más económica.",
+  "poner": "ni pedir licencia para ocupar la acera, que en Valencia puede superar los 2.500 €. En edificios de 3 plantas o más suele ser la opción más económica.",
+  "nota": "Orden del dueño 12-dic: unir las dos zonas de preguntas frecuentes de trabajos verticales. Se pasan a las FAQ de la página los 2 datos que solo tenía el bloque del complemento (mínimo 900 € y licencia >2.500 €), se oculta la FAQ repetida del complemento (flsl-seo-faq) y su bloque se pone al mismo ancho que el resto."
+ },
+ {
+  "id": "2026-12-12-claude-fachadas-faq-minimo",
+  "accion": "reemplazar",
+  "post_id": 1664,
+  "buscar": "tras la visita, que es gratuita.",
+  "poner": "tras la visita, que es gratuita. Para trabajos puntuales en altura hay un mínimo de unos 900 €.",
+  "nota": "Orden del dueño 12-dic: unir las dos zonas de preguntas frecuentes de trabajos verticales. Se pasan a las FAQ de la página los 2 datos que solo tenía el bloque del complemento (mínimo 900 € y licencia >2.500 €), se oculta la FAQ repetida del complemento (flsl-seo-faq) y su bloque se pone al mismo ancho que el resto."
+ },
+ {
+  "id": "2026-12-12-claude-fachadas-faq-css",
+  "accion": "reemplazar",
+  "post_id": 1664,
+  "buscar": ".fl26 *{box-sizing:border-box}",
+  "poner": ".flsl-seo-faq{display:none!important}.flsl-seo-in{max-width:1240px!important}\n.fl26 *{box-sizing:border-box}",
+  "nota": "Orden del dueño 12-dic: unir las dos zonas de preguntas frecuentes de trabajos verticales. Se pasan a las FAQ de la página los 2 datos que solo tenía el bloque del complemento (mínimo 900 € y licencia >2.500 €), se oculta la FAQ repetida del complemento (flsl-seo-faq) y su bloque se pone al mismo ancho que el resto."
+ },
+ {
+  "id": "2026-12-12-claude-fachadas-purgar",
+  "accion": "purgar"
  }
 ]
