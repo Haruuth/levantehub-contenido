@@ -3189,9 +3189,10 @@
    "fuentes": "Google Ads Keyword Planner (API), 12-dic-2026; Search Console levantehub.es 28 días hasta 9-dic",
    "titulo_sugerido": "Agencia SEO en Valencia: más clientes desde Google | LevanteHUB",
    "descripcion_sugerida": "SEO local en Valencia para negocios: Google, Google Maps y tu web. Precio cerrado, casos reales de clientes de Valencia y sin permanencias raras.",
-   "estado": "pendiente",
+   "estado": "hecho",
    "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
-   "quien": "Claude (chat del dueño) — no Monika"
+   "quien": "Claude (chat del dueño) — no Monika",
+   "enlace": "https://levantehub.es/seo-valencia"
   },
   {
    "web": "levantehub",
@@ -3204,9 +3205,10 @@
    "fuentes": "Google Ads Keyword Planner (API), 12-dic-2026; Search Console levantehub.es 28 días hasta 9-dic",
    "titulo_sugerido": "Diseño web en Valencia con SEO · 600 € + 99 €/mes",
    "descripcion_sugerida": "(mantener el actual; revisar H2, preguntas frecuentes y enlaces desde casos de clientes)",
-   "estado": "pendiente",
+   "estado": "hecho (1.ª mejora 12-dic)",
    "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
-   "quien": "Claude (chat del dueño) — no Monika"
+   "quien": "Claude (chat del dueño) — no Monika",
+   "enlace": "https://levantehub.es/servicios-web"
   },
   {
    "web": "levantehub",
