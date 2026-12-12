@@ -145,3 +145,4 @@ Una línea por acción: fecha | web | acción | enlace
 2026-12-12 | levantehub.es | /servicios-web reforzada con sección «Diseño de páginas web en Valencia para negocios locales» (restaurantes, reformas, WordPress) y enlace a SEO en Valencia | https://levantehub.es/servicios-web
 2026-12-12 | toby.am | Envío 1.000 ֏ por debajo de 15.000 ֏ en Ereván, devoluciones 15 días sin abrir con ticket, y datos de producto con envío y devoluciones | https://toby.am/
 2026-12-12 | oficina | Romu: en LevanteHUB solo páginas que venden (instrucciones cambiadas con OK del dueño) | -
+2026-12-12 | fachadaslevante.es | Precio de pintura unificado en trabajos verticales: desde unos 28 €/m² (entre 28 y 40 con preparación), igual que el complemento y el simulador | https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/

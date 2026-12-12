@@ -206,5 +206,17 @@
  {
   "id": "2026-12-12-claude-fachadas-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-12-claude-fachadas-precio-pintura",
+  "accion": "reemplazar",
+  "post_id": 1664,
+  "buscar": "y la pintura de fachada entre 30 y 40 €/m² con la preparación incluida.",
+  "poner": "y la pintura de fachada desde unos 28 €/m² (lo normal, entre 28 y 40 €/m² con la preparación incluida).",
+  "nota": "Orden del dueño 12-dic: un solo precio de pintura acorde al mercado en las dos secciones (complemento: desde 28 €/m²; simulador: 30–40 €/m²). Mercado: limpieza y pintura 15–32 €/m², rehabilitación sin andamio 30–100 €/m² (media 65)."
+ },
+ {
+  "id": "2026-12-12-claude-fachadas-purgar-2",
+  "accion": "purgar"
  }
 ]
