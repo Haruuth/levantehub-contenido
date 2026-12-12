@@ -91,3 +91,7 @@ cd levantehub-web && ./scripts/leer-web.sh https://unicovalencia.com/ https://ot
 
 Devuelve, por página: estado, dirección final, título, descripción, canonical, robots, H1-H3, enlaces y texto. WebSearch se sigue usando igual. Si una página no se puede leer, se apunta «sin dato» y se sigue: nunca se para la tarea esperando al dueño.
 
+
+## LevanteHUB: solo páginas que venden (decisión del dueño, 12-dic-2026)
+
+LevanteHUB tenía 147 páginas en Google y solo 8 clics en 28 días: las guías generales (modelos de Hacienda, Verifactu, calendarios, etc.) compiten con Hacienda y grandes webs y no posicionan. **Desde el 12-dic no se escriben más guías generales de LevanteHUB.** Los temas generales de la cola están en estado «pausado» y nadie (Monika, Romu, Lumen) los publica ni los vuelve a meter. LevanteHUB solo trabaja **páginas de servicio con búsqueda de compra en Valencia** (SEO Valencia, diseño web Valencia, Google Maps Valencia, webs para restaurantes, precio de una web, mantenimiento web): están en investigacion/cola-diaria.json con tipo «pagina-que-vende» y las hace Claude desde el chat del dueño, no Monika. Las webs de clientes siguen igual.
