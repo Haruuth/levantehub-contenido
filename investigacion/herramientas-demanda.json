@@ -1,458 +1,513 @@
 [
- {
-  "herramienta": "Calculadora de IVA (sumar/quitar, IRPF)",
-  "busqueda": "calculadora iva / calcular iva / quitar iva / calcular iva 21 / sumar iva",
-  "volumen": "calculadora iva 49.500/mes; calcular iva 49.500/mes (60.500 en ene y mar); calcular iva 21 1.900; quitar iva 1.600; sumar iva 590; calcular iva inverso 110. Nuestra página: 70 impresiones en 28 días, pos. 29; «quitar iva a una cantidad» pos. 16",
-  "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
-  "tendencia": "Estable todo el año con picos en enero y marzo (60.500).",
-  "competencia": "Arriba (búsqueda web 7-dic): Banco Santander, Bankinter, Billin, Qonto, Taxdown, Holded, Omni Calculator. Herramientas simples; pocas explican el caso del autónomo con IRPF y recargo en la misma pantalla (la nuestra sí).",
-  "huecos": "Nuestra herramienta ya es más completa que la de los bancos; le falta que Google lo vea: título con «Calculadora de IVA» delante y las palabras «quitar» y «sumar»; un bloque de texto con ejemplos (100 € con IVA → base 82,64 €) y una tabla de tipos; enlaces desde guías 303, 390 y 130; datos estructurados de herramienta (SoftwareApplication) y de preguntas frecuentes.",
-  "titulo_sugerido": "Calculadora de IVA: quitar o sumar el IVA (21 %, 10 %, 4 %) gratis",
-  "descripcion_sugerida": "Calcula el IVA al momento: quita o suma el 21 %, 10 % o 4 % y ve base, cuota y total. Con IRPF para autónomos. Gratis y sin registro.",
-  "slug_sugerido": "calculadora-iva (mantener)",
-  "enlaces_internos": [
-   "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
-   "/servicios-web/modelo-390-resumen-anual-iva",
-   "/herramientas/generador-facturas-albaranes-presupuestos",
-   "/herramientas/calculadora-porcentajes"
-  ],
-  "faqs": [
-   "¿Cómo quito el IVA a un precio?",
-   "¿Cómo calculo el 21 % de IVA?",
-   "¿Qué tipos de IVA hay en España?",
-   "¿Cómo se calcula la factura de un autónomo con IRPF?"
-  ],
-  "prioridad": 1,
-  "dia_mher": "2026-12-12 (sábado)",
-  "por_que_ahora": "Es la mayor oportunidad de toda la web: ~100.000 búsquedas al mes entre las dos frases y ya estamos en la página 3 (pos. 29). Pasar a la primera página antes del pico de enero puede traer más visitas que todas las guías juntas.",
-  "actualizado_romu": "2026-12-07 01:17"
- },
- {
-  "herramienta": "Calculadora de porcentajes y descuentos",
-  "busqueda": "calculadora porcentajes / calcular porcentaje / calculadora descuento / calcular descuento",
-  "volumen": "calculadora porcentajes 40.500/mes; calculadora descuento 5.400/mes (9.900 en nov-2025: rebajas y Black Friday). Nuestra página: 49 impresiones, pos. 40",
-  "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
-  "tendencia": "Estable, con subida en noviembre y enero (rebajas).",
-  "competencia": "Arriba (búsqueda web 7-dic): Omni Calculator, Bankinter, miniwebtool, hacecuentas y muchas webs de calculadoras. Nadie la orienta a tiendas y autónomos (descuentos de rebajas, subida de precios).",
-  "huecos": "Título con «Calculadora de porcentajes» al principio; ejemplos de rebajas (−20 %, −30 %) pensados para enero; enlace a la de margen y a la de IVA; preguntas frecuentes con datos estructurados.",
-  "titulo_sugerido": "Calculadora de porcentajes y descuentos online (rebajas, subidas, % de un número)",
-  "descripcion_sugerida": "Calcula porcentajes al momento: descuentos de rebajas, cuánto ha subido un precio y qué % es un número de otro. Gratis.",
-  "slug_sugerido": "calculadora-porcentajes (mantener)",
-  "enlaces_internos": [
-   "/herramientas/calculadora-margen-precio-venta",
-   "/herramientas/calculadora-iva"
-  ],
-  "faqs": [
-   "¿Cómo se calcula un 20 % de descuento?",
-   "¿Cómo saber qué porcentaje es un número de otro?",
-   "¿Cómo calculo cuánto ha subido un precio?"
-  ],
-  "prioridad": 2,
-  "dia_mher": "2026-12-16 (miércoles)",
-  "por_que_ahora": "40.500 búsquedas/mes y ya salimos (pos. 40). Rebajas de enero: tenerla mejorada antes del 7 de enero.",
-  "actualizado_romu": "2026-12-07 01:17"
- },
- {
-  "herramienta": "Calculadora de cuota de autónomos",
-  "busqueda": "calculadora cuota autonomos 2026 / 2027",
-  "volumen": "cuota autonomos 2026 8.100/mes (14.800 en ene-2026); cuota autonomos 6.600; calculadora cuota autonomos 1.900 (3.600 en feb); cuota autonomos 2027 50 pero subiendo; tarifa plana autonomos 1.900",
-  "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
-  "tendencia": "Cambio de pensión de autónomos el 1-ene-2027 (Merca2, 27-may-2026): probable repunte en dic-ene; sin cifra",
-  "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
-  "huecos": "Las consultas piden año: titular y contenido deben decir 2027 si los tramos están publicados (verificar en BOE antes de cambiar cifras). 6-dic (Romu): según La Nube Fiscal (datos a 5-nov-2026) la tabla de tramos de 2027 aún no está aprobada (2026 prorrogó la de 2025; solo el MEI sube del 0,9 % al 1 %). No poner cifras 2027 sin BOE: título «2026 (y lo que se sabe de 2027)».",
-  "titulo_sugerido": "Calculadora de cuota de autónomos 2026 (y lo que se sabe de 2027)",
-  "descripcion_sugerida": "Calcula tu cuota de autónomo según tus ingresos netos. Gratis, con los tramos vigentes.",
-  "slug_sugerido": "calculadora-cuota-autonomos (mantener)",
-  "enlaces_internos": [
-   "/herramientas/calculadora-iva",
-   "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
-   "/servicios-web/cuota-autonomos-2027-cuanto-pagar"
-  ],
-  "faqs": [
-   "¿Cuánto paga un autónomo en 2027?",
-   "¿Cómo se calcula el rendimiento neto?"
-  ],
-  "prioridad": 3,
-  "dia_mher": "2026-12-09 (miércoles)",
-  "por_que_ahora": "Sigue el miércoles 9-dic. Pico en enero-febrero. Además, la página no tiene ningún enlace interno en el texto: añadir enlaces a la calculadora de IVA, al modelo 130 y a la guía de cuota del 18-dic.",
-  "actualizado_romu": "2026-12-07 01:17"
- },
- {
-  "herramienta": "Generador de facturas, albaranes y presupuestos",
-  "busqueda": "albaranes gratis / generador de facturas gratis",
-  "volumen": "modelo de factura 1.900/mes; plantilla presupuesto 1.600; factura gratis 720; hacer factura online gratis 590; plantilla albaran 590; plantilla factura autonomo 320; generador de facturas 210; factura rectificativa 1.900 · NUEVO 8-dic: factura proforma 6.600/mes (9.900 en nov); factura simplificada 1.600; plantilla factura excel 1.300 (2.400 en ene); como hacer una factura 1.000; plantilla factura word 880; plantilla presupuesto excel 720; modelo de presupuesto 590; plantilla presupuesto word 320; factura sin iva 210; generador de presupuestos 90",
-  "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026 · Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Verifactu y factura electrónica con fechas aún confusas (Diario de León, 6-oct-2026): tema de actualidad, sin cifra",
-  "competencia": "Arriba (búsqueda web 8-dic): Quipu (9 plantillas Excel/Word/PDF, pide email o formulario para descargar), Qonto, Holded, STEL Order, Alegra, SumUp, Billin, Clockify. Casi todos piden registro o email.",
-  "huecos": "Aviso Verifactu: si la herramienta genera facturas, explicar si cumple Verifactu (confirmar en AEAT antes de afirmarlo). NUEVO 8-dic: 1) la página NO tiene H1 (revisado 8-dic: solo hay H2 del menú y pie): ponerle un H1 con la búsqueda principal, p. ej. «Modelo de factura gratis: crea tu factura, presupuesto o albarán»; 2) añadir el tipo «factura proforma» (6.600 búsquedas/mes, más que todas las de plantilla juntas) y «factura simplificada»; 3) decir en el primer párrafo «sin registro y sin email», que es la queja frente a Quipu y compañía; 4) apartado «cómo hacer una factura» con los datos obligatorios (fuente: AEAT); 5) Quipu ya avisa de que las plantillas Word/Excel no valdrán con Verifactu (aplazado al 6-oct-2028): explicarlo nosotros con calma.",
-  "titulo_sugerido": "Modelo de factura gratis: factura, proforma y presupuesto",
-  "descripcion_sugerida": "Crea facturas, facturas proforma, presupuestos y albaranes en PDF, sin registro. Numeración automática y datos obligatorios incluidos. Gratis.",
-  "slug_sugerido": "generador-facturas-albaranes-presupuestos (mantener)",
-  "enlaces_internos": [
-   "/herramientas/calculadora-iva",
-   "/servicios-web/verifactu-autonomos-aplazado-2028",
-   "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
-  ],
-  "faqs": [
-   "¿Qué datos obligatorios debe llevar una factura?",
-   "¿Qué es una factura proforma y cuándo se usa?",
-   "¿Cuándo puedo hacer una factura simplificada?",
-   "¿Puedo seguir usando una plantilla de Excel o Word? (sí hasta Verifactu, aplazado a octubre de 2028)"
-  ],
-  "prioridad": 4,
-  "dia_mher": "2026-12-19 (sábado)",
-  "por_que_ahora": "Movido del 12 al 19-dic: el sábado 12 va la calculadora de IVA, que tiene 50 veces más búsquedas. Para Google, la página tiene que decir «plantilla» y «modelo de factura» (es como lo busca la gente), además de «generador».",
-  "actualizado_romu": "2026-12-08 01:17"
- },
- {
-  "herramienta": "Calculadora de IRPF y sueldo neto",
-  "busqueda": "calculadora sueldo neto / calculadora irpf / calculadora irpf autonomos",
-  "volumen": "calculadora sueldo neto 135.000/mes; calculadora irpf 49.500/mes (74.000 en ene); calculadora irpf autonomos 480/mes",
-  "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Muy alta todo el año; pico en enero (cambio de nómina) y en primavera (renta)",
-  "competencia": "Arriba (búsqueda web 7-dic): Taxdown, Coverflex, cuestioneslaborales, nettocalc, gestoria247, oie.es. Competencia fuerte y muchas calculadoras; es para asalariados más que para autónomos.",
-  "huecos": "Una versión para autónomos (cuánto me queda neto al mes después de cuota, IRPF del 130 e IVA) apenas existe: la nuestra uniría cuota + IRPF + precio por hora.",
-  "titulo_sugerido": "Calculadora de sueldo neto para autónomos: cuánto te queda limpio al mes",
-  "descripcion_sugerida": "Mete lo que facturas y tus gastos y mira cuánto te queda limpio tras cuota de autónomos e IRPF. Gratis y sin registro.",
-  "slug_sugerido": "calculadora-sueldo-neto-autonomos",
-  "enlaces_internos": [
-   "/herramientas/calculadora-cuota-autonomos",
-   "/herramientas/calculadora-iva",
-   "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
-  ],
-  "faqs": [
-   "¿Cuánto me queda limpio si facturo 2.000 € al mes?",
-   "¿Cuánto IRPF paga un autónomo?",
-   "¿Cómo se calcula el sueldo neto de un autónomo?"
-  ],
-  "prioridad": 5,
-  "dia_mher": "2026-12-23 (miércoles)",
-  "por_que_ahora": "Herramienta NUEVA con mucha demanda. Ir a por «sueldo neto autónomo» (nuestro público) y no a por la frase general de asalariados, donde la competencia es enorme. Pico en enero.",
-  "actualizado_romu": "2026-12-07 01:17"
- },
- {
-  "herramienta": "Generador de código QR",
-  "busqueda": "crear qr / generador codigo qr / generador qr gratis",
-  "volumen": "crear qr 12.100/mes; generador codigo qr 8.100/mes; generador qr gratis 4.400/mes (competencia de anuncios ALTA) · NUEVO 8-dic: generador codigo qr gratis 1.900; qr wifi 880 (1.900 en sep); qr whatsapp 320; codigo qr menu restaurante 10",
-  "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Estable",
-  "competencia": "Arriba (búsqueda web 8-dic, «generador código QR gratis sin caducidad»): Shopify, Canva, QR Code Tiger (varias páginas sobre caducidad), Adobe Express, QuillBot, ZAP-Hosting. Que exista contenido sobre «¿caducan los QR gratis?» confirma la duda de la gente.",
-  "huecos": "Muchos generadores «gratis» caducan el QR o piden registro: decir claro «QR que no caduca, sin registro» en título y primer párrafo. Nuestra página ya hace web, reseñas, WhatsApp y wifi (título actual de 84 letras con «| LevanteHUB»: Google lo corta).",
-  "titulo_sugerido": "Generador de código QR gratis: crea tu QR sin registro y que no caduca",
-  "descripcion_sugerida": "Crea un código QR gratis para tu web, WhatsApp, menú o reseñas de Google. Sin registro y sin caducidad.",
-  "slug_sugerido": "generador-codigo-qr (mantener)",
-  "enlaces_internos": [
-   "/herramientas/qr-resenas-google",
-   "/herramientas/generador-enlace-whatsapp"
-  ],
-  "faqs": [
-   "¿El código QR caduca?",
-   "¿Cómo hago un QR para mi menú?",
-   "¿Cómo hago un QR del wifi para mi local?"
-  ],
-  "prioridad": 6,
-  "dia_mher": "2026-12-26 (sábado)",
-  "por_que_ahora": "La herramienta ya existe: mejorar título y texto. ~24.000 búsquedas/mes entre las 3 frases.",
-  "actualizado_romu": "2026-12-08 01:17"
- },
- {
-  "herramienta": "Calculadora de margen y precio de venta",
-  "busqueda": "calculadora de margen de beneficio",
-  "volumen": "calcular margen de beneficio 260/mes; calculadora margen 210; calcular precio de venta 40 · 11-dic: punto de equilibrio 480/mes (720 en ene); calculadora punto de equilibrio 70; calculadora rentabilidad 720",
-  "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
-  "tendencia": "sin dato",
-  "competencia": "no analizada",
-  "huecos": "Pendiente SERP. Recomendación: no priorizar hasta ver demanda. NUEVO 11-dic: añadir el punto de equilibrio (costes fijos, coste por unidad y precio → cuántas ventas necesitas al mes para no perder). Holded tiene una calculadora así, sin ejemplos de negocio local.",
-  "titulo_sugerido": "Calculadora de margen y precio de venta",
-  "descripcion_sugerida": "Calcula el precio de venta para ganar el margen que quieres. Gratis.",
-  "slug_sugerido": "calculadora-margen-precio-venta (mantener)",
-  "enlaces_internos": [
-   "/herramientas/calculadora-porcentajes"
-  ],
-  "faqs": [
-   "¿Margen y beneficio son lo mismo?"
-  ],
-  "prioridad": 7,
-  "actualizado_romu": "2026-12-11 01:17"
- },
- {
-  "herramienta": "Simulador de IVA anual o trimestral (pagos a cuenta)",
-  "busqueda": "iva anual autónomos / calculadora iva anual",
-  "volumen": "iva anual autonomos 10/mes; declaracion anual iva autonomos 10/mes (dato hasta oct-2026, antes del decreto del 25-nov)",
-  "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
-  "tendencia": "Tema nuevo desde el 24-nov-2026 (Consejo de Ministros); decisión en diciembre o marzo de 2027: interés previsto dic-mar, sin cifra",
-  "competencia": "Titulares 6-dic: Quipu tiene artículo «IVA anual para autónomos: ¿cuánto pagarías…?»; Genbeta, Que.es, Infoautonomos son noticias. No vimos ningún simulador gratis en los titulares.",
-  "huecos": "Nadie da una calculadora sencilla: metes el IVA del año pasado y te dice cuánto pagarías el 20 de abril, julio y octubre y cuánto en enero. Aviso: régimen voluntario, hasta 85.000 €, excluidos módulos y criterio de caja; pendiente de orden ministerial y de convalidación.",
-  "titulo_sugerido": "Simulador de IVA anual para autónomos 2027 (gratis)",
-  "descripcion_sugerida": "Calcula tus pagos a cuenta del IVA anual y compáralo con el trimestral. Gratis, sin registro.",
-  "slug_sugerido": "simulador-iva-anual-autonomos",
-  "enlaces_internos": [
-   "/herramientas/calculadora-iva",
-   "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
-   "guía iva-anual-autonomos-2027 (11-dic)"
-  ],
-  "faqs": [
-   "¿Quién puede declarar el IVA una vez al año?",
-   "¿Cuánto se paga en cada pago a cuenta?",
-   "¿Cuándo hay que pedirlo?"
-  ],
-  "prioridad": 8,
-  "dia_mher": null,
-  "por_que_ahora": "BAJADO de prioridad (7-dic): con datos reales casi nadie lo busca todavía. Se explica dentro de la guía del modelo 390 (11-dic). Volver a medir en febrero.",
-  "actualizado_romu": "2026-12-07 01:17"
- },
- {
-  "herramienta": "Contador de palabras y caracteres",
-  "busqueda": "contador de palabras / contador de caracteres",
-  "volumen": "contador de palabras 90.500/mes (135.000 en nov-2025); contador de caracteres 22.200/mes (27.100 en nov-2025)",
-  "fuente": "Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Estable todo el año, algo más alto en noviembre.",
-  "competencia": "Arriba (búsqueda web 8-dic): QuillBot, SE Ranking, wordcountertool.net, Hastewire, Phrasly, Evernote, ADSLZone (lista). Herramientas simples; casi ninguna pensada para el negocio.",
-  "huecos": "Hueco para el negocio: además de palabras y caracteres, avisar del límite de cada sitio (publicación de la ficha de Google, título y descripción para Google, bio de Instagram, SMS). Así encaja en LevanteHUB y no es una copia más. Límites: solo los que salgan de la ayuda oficial de cada sitio; si no, no ponerlos.",
-  "titulo_sugerido": "Contador de palabras y caracteres online gratis",
-  "descripcion_sugerida": "Cuenta palabras, caracteres con y sin espacios y párrafos al instante. Con los límites de Google, ficha de Google e Instagram. Gratis y sin registro.",
-  "slug_sugerido": "contador-palabras-caracteres",
-  "enlaces_internos": [
-   "/herramientas/generador-firma-email",
-   "/google-business/guias/publicaciones-ficha-google-black-friday-navidad",
-   "/herramientas/respuestas-resenas-google"
-  ],
-  "faqs": [
-   "¿Cuenta los espacios como caracteres?",
-   "¿Cuántos caracteres debe tener el título para Google?",
-   "¿Cuántos caracteres admite una publicación de la ficha de Google?"
-  ],
-  "prioridad": 9,
-  "dia_mher": "2026-12-30 (miércoles)",
-  "por_que_ahora": "Herramienta NUEVA con más volumen que cualquier otra de la lista salvo sueldo neto: más de 110.000 búsquedas al mes entre las dos frases. Es fácil de hacer y la gente la reutiliza.",
-  "actualizado_romu": "2026-12-08 01:17"
- },
- {
-  "herramienta": "Calculadora de días entre fechas y días laborables 2027",
-  "busqueda": "calculadora dias entre fechas / calculadora dias laborables / calendario laboral 2027",
-  "volumen": "calculadora dias entre fechas 3.600/mes; calculadora dias laborables 320; calculadora horas trabajadas 1.300; calendario laboral 2027 12.100 (49.500 en oct-2026) · 11-dic: calculadora de horas 9.900/mes (12.100 en dic-2025), competencia de anuncios BAJA",
-  "fuente": "Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Días entre fechas, estable; calendario laboral 2027 con pico en octubre y fuerte en invierno.",
-  "competencia": "sin analizar en esta ronda",
-  "huecos": "Una calculadora que descuente los festivos de 2027 de Valencia (nacionales, autonómicos y locales) es útil para plazos de entrega y presupuestos. Necesita la lista oficial de festivos (BOE + DOGV + Ayuntamiento). NUEVO 11-dic: añadir una pestaña «horas trabajadas» (entrada, salida y descansos → total de horas de la semana) y titularla también con «calculadora de horas», que tiene 9.900 búsquedas al mes. Arriba salen Clockify, Everhour, Jibble y Omni (todas para vender su programa de fichaje).",
-  "titulo_sugerido": "Calculadora de días laborables 2027 (Valencia)",
-  "descripcion_sugerida": "Cuenta los días naturales y laborables entre dos fechas, descontando los festivos de 2027 en Valencia. Gratis.",
-  "slug_sugerido": "calculadora-dias-laborables",
-  "enlaces_internos": [
-   "/academia/guias/calendario-laboral-2027-valencia-negocios",
-   "/google-business/guias/horarios-especiales-festivos-ficha-google-negocio"
-  ],
-  "faqs": [
-   "¿Cuántos días laborables tiene 2027 en Valencia?",
-   "¿Se cuentan los sábados como laborables?",
-   "¿Cómo calculo las horas trabajadas en la semana con los descansos?"
-  ],
-  "prioridad": 10,
-  "dia_mher": "2027-01-02 (sábado)",
-  "por_que_ahora": "Va de la mano de la guía del calendario laboral 2027 (Monika, 18-dic) y se enlazan entre sí.",
-  "actualizado_romu": "2026-12-11 01:17"
- },
- {
-  "herramienta": "Generador de contraseñas seguras",
-  "busqueda": "generador de contraseñas",
-  "volumen": "generador de contraseñas 12.100/mes (dato 8-dic)",
-  "fuente": "Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Estable.",
-  "competencia": "sin analizar en esta ronda (suelen salir gestores de contraseñas y antivirus)",
-  "huecos": "Que se genere en el navegador sin enviar nada (decirlo claro) y consejos para el negocio (wifi de clientes, ficha de Google).",
-  "titulo_sugerido": "Generador de contraseñas seguras gratis",
-  "descripcion_sugerida": "Crea contraseñas seguras al instante en tu navegador: no se guardan ni se envían. Consejos para el wifi del local y tus cuentas.",
-  "slug_sugerido": "generador-contrasenas",
-  "enlaces_internos": [
-   "/herramientas/generador-codigo-qr"
-  ],
-  "faqs": [
-   "¿Se guarda la contraseña que genero?",
-   "¿Cuántos caracteres debe tener una contraseña segura?"
-  ],
-  "prioridad": 11,
-  "dia_mher": "sin fecha (cuando haya hueco)",
-  "por_que_ahora": "12.100 búsquedas/mes, fácil de hacer; menos ligada al negocio que las anteriores.",
-  "actualizado_romu": "2026-12-08 01:17"
- },
- {
-  "herramienta": "Compresor de imágenes y conversor a WebP (sin subir las fotos a ningún servidor)",
-  "busqueda": "comprimir imagen / redimensionar imagen / convertir imagen a webp",
-  "volumen": "comprimir imagen 14.800/mes (18.100 en nov-2025); redimensionar imagen 12.100/mes; convertir imagen a webp 260 (390 en mar-2026)",
-  "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Estable todo el año (entre 12.100 y 18.100 al mes)",
-  "competencia": "Arriba (búsqueda 9-dic): Adobe Express, Canva, Pixelcut, FreeConvert, Kapwing, Creative Fabrica y herramientas sueltas. Casi todas suben la foto a su servidor y muchas piden cuenta o ponen marca de agua.",
-  "huecos": "Hacerlo todo en el navegador (la foto no sale del móvil u ordenador), varias fotos a la vez, elegir tamaño para web, ficha de Google o Instagram, y explicar por qué una web lenta pierde clientes. Ninguno lo enfoca al negocio local.",
-  "titulo_sugerido": "Comprimir imagen gratis y pasarla a WebP (sin subirla a ningún sitio)",
-  "descripcion_sugerida": "Reduce el peso y el tamaño de tus fotos para la web, la ficha de Google o Instagram. Gratis, sin registro y sin subirlas a ningún servidor.",
-  "slug_sugerido": "comprimir-imagen-webp",
-  "enlaces_internos": [
-   "/en/guides/page-speed-mobile",
-   "/academia/guias/por-que-mi-web-no-aparece-en-google",
-   "/herramientas/generador-codigo-qr",
-   "/google-business/guias/crear-y-verificar-ficha-google-business"
-  ],
-  "faqs": [
-   "¿Cómo reduzco el peso de una foto sin perder calidad?",
-   "¿Qué es WebP y por qué hace la web más rápida?",
-   "¿Qué tamaño de foto pide la ficha de Google?",
-   "¿Mis fotos se suben a algún servidor?"
-  ],
-  "prioridad": 12,
-  "dia_mher": "2027-01-06 (miércoles)",
-  "por_que_ahora": "26.900 búsquedas al mes entre comprimir y redimensionar, esfuerzo bajo (se hace en el navegador) y une la herramienta con lo que vende LevanteHUB: webs rápidas. Tamaños de la ficha de Google: solo de la ayuda oficial de Google.",
-  "actualizado_romu": "2026-12-09 01:17"
- },
- {
-  "herramienta": "Calculadora de finiquito e indemnización por despido (para el autónomo que tiene trabajadores)",
-  "busqueda": "calculadora indemnizacion despido / calculadora finiquito / calcular finiquito / calculadora vacaciones",
-  "volumen": "calculadora indemnizacion despido 12.100/mes (14.800 en mar-2026); calculadora finiquito 6.600 (8.100 en nov-2025); calculadora vacaciones 1.900; calculadora horas extra 260",
-  "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Alta todo el año; algo más en enero-marzo",
-  "competencia": "Sin analizar a fondo hoy. Es un tema muy disputado por despachos laboralistas, prensa económica y webs de calculadoras, y casi todas hablan al trabajador.",
-  "huecos": "Una versión pensada para el pequeño empresario: qué tiene que pagar cuando un trabajador se va (vacaciones no disfrutadas, pagas, indemnización según el motivo) con un ejemplo claro y aviso de que no sustituye al gestor.",
-  "titulo_sugerido": "Calculadora de finiquito e indemnización: cuánto pagar al trabajador que se va",
-  "descripcion_sugerida": "Calcula el finiquito y la indemnización de tu trabajador en un minuto: vacaciones, pagas y días por año. Gratis y sin registro.",
-  "slug_sugerido": "calculadora-finiquito-indemnizacion",
-  "enlaces_internos": [
-   "/herramientas/calculadora-cuota-autonomos",
-   "guía SMI 2027 (20-ene)",
-   "guía del modelo 111 (25-dic)"
-  ],
-  "faqs": [
-   "¿Qué incluye un finiquito?",
-   "¿Cuántos días de indemnización corresponden por año trabajado?",
-   "¿El finiquito lleva IRPF?"
-  ],
-  "prioridad": 13,
-  "dia_mher": "2027-01-09 (sábado)",
-  "por_que_ahora": "18.700 búsquedas al mes entre las dos frases principales. Va con la guía del SMI 2027 (20-ene). Riesgo: competencia fuerte y cálculo legal: las reglas, solo del Estatuto de los Trabajadores (BOE), y con aviso claro.",
-  "actualizado_romu": "2026-12-09 01:17"
- },
- {
-  "herramienta": "Unir y comprimir PDF en el navegador (sin subir documentos)",
-  "busqueda": "unir pdf / comprimir pdf / pdf a word",
-  "volumen": "unir pdf 450.000/mes (550.000 en may-2026); comprimir pdf 165.000 (201.000 en mar-2026); pdf a word 110.000",
-  "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
-  "tendencia": "Enorme y estable",
-  "competencia": "Gigantes (iLovePDF, Smallpdf, Adobe) dominan la primera página desde hace años. Keyword Planner marca competencia baja porque es de anuncios, no de SEO.",
-  "huecos": "Solo un ángulo de privacidad: «sin subir tus facturas ni contratos a ningún servidor». Aun así, subir a la primera página sería muy difícil.",
-  "titulo_sugerido": "Unir PDF gratis sin subir tus documentos",
-  "descripcion_sugerida": "Junta facturas, presupuestos o contratos en un solo PDF desde tu navegador. Nada se sube a internet.",
-  "slug_sugerido": "unir-pdf",
-  "enlaces_internos": [
-   "/herramientas/generador-facturas-albaranes-presupuestos"
-  ],
-  "faqs": [
-   "¿Es seguro unir PDF online?",
-   "¿Se puede unir PDF sin instalar nada?"
-  ],
-  "prioridad": 14,
-  "dia_mher": "sin fecha (apuesta a largo plazo)",
-  "por_que_ahora": "No ahora: va detrás del compresor de imágenes. Lo dejo apuntado porque el volumen es enorme y la herramienta es fácil; el tráfico vendría de búsquedas largas («unir facturas pdf», «unir pdf sin subir»).",
-  "actualizado_romu": "2026-12-09 01:17"
- },
- {
-  "herramienta": "Generador de código de barras (EAN-13 y Code 128) para tus productos",
-  "busqueda": "generador codigo de barras / crear codigo de barras / codigo de barras gratis",
-  "volumen": "generador codigo de barras 4.400/mes (estable todo el año: 4.400 en dic-2025, ene-2026 y nov-2026)",
-  "fuente": "Google Ads Keyword Planner (API), España, consultado 10-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
-  "tendencia": "Estable; competencia de anuncios BAJA (CPC alto 0,80 €)",
-  "competencia": "Arriba salen herramientas gratis de Shopify, Tiendanube, Canva, miniwebtool y otras genéricas (búsqueda del 10-dic). Casi ninguna explica que un EAN-13 para vender en tiendas o en Amazon necesita un código oficial de GS1 España.",
-  "huecos": "Generar EAN-13, Code 128 y QR en el navegador, descargar en PNG/SVG y hoja de etiquetas para imprimir, con un aviso claro: para uso interno vale cualquier número; para vender en supermercados o Amazon hace falta un código de GS1 España.",
-  "titulo_sugerido": "Generador de código de barras gratis: EAN-13 y Code 128",
-  "descripcion_sugerida": "Crea códigos de barras EAN-13 y Code 128 gratis y descárgalos en PNG o SVG. Sin registro. Te explicamos cuándo necesitas un código oficial.",
-  "slug_sugerido": "generador-codigo-barras",
-  "enlaces_internos": [
-   "/herramientas/generador-codigo-qr",
-   "/herramientas/calculadora-margen-precio-venta",
-   "/herramientas/generador-facturas-albaranes-presupuestos"
-  ],
-  "faqs": [
-   "¿Puedo inventarme un código EAN-13?",
-   "¿Qué diferencia hay entre EAN-13 y Code 128?",
-   "¿Cuánto cuesta un código de barras oficial?"
-  ],
-  "prioridad": 15,
-  "dia_mher": "2027-01-13 (miércoles)",
-  "por_que_ahora": "4.400 búsquedas al mes con competencia de anuncios baja, y es hermana del generador de QR que ya tenemos (se enlazan entre sí). El precio del código oficial, solo de la web de GS1 España.",
-  "actualizado_romu": "2026-12-10 01:17"
- },
- {
-  "herramienta": "Generador de análisis DAFO (y modelo Canvas) para un negocio pequeño",
-  "busqueda": "analisis dafo / dafo / plantilla dafo / modelo canvas",
-  "volumen": "dafo 33.100/mes y analisis dafo 33.100 (49.500 en mar-2026); modelo canvas 4.400 (6.600 en may)",
-  "fuente": "Google Ads Keyword Planner (API), España, consultado 11-dic-2026 a las 00:18 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
-  "tendencia": "Estable con pico en marzo; competencia de anuncios BAJA",
-  "competencia": "Arriba salen plantillas de Canva, ClickUp, Visme, Miro, Lucid, Figma y Atlassian (búsqueda del 11-dic): casi todas piden registrarse y son genéricas.",
-  "huecos": "Rellenar las 4 casillas en el navegador con preguntas guía y ejemplos de negocio local (bar, catering, tienda), descargar en PDF o imagen sin registro, y una segunda pestaña con el modelo Canvas de 9 casillas.",
-  "titulo_sugerido": "Análisis DAFO gratis: plantilla online con ejemplos",
-  "descripcion_sugerida": "Haz el análisis DAFO de tu negocio en 10 minutos con preguntas guía y ejemplos. Descárgalo en PDF gratis, sin registrarte.",
-  "slug_sugerido": "generador-dafo",
-  "enlaces_internos": [
-   "/herramientas/calculadora-margen-precio-venta",
-   "/herramientas/calculadora-cuota-autonomos",
-   "guía de plan de negocio (Monika, 5-feb)"
-  ],
-  "faqs": [
-   "¿Qué es un análisis DAFO y para qué sirve?",
-   "¿Qué diferencia hay entre DAFO y FODA?",
-   "¿Cómo hago un DAFO de un negocio pequeño? (ejemplo)",
-   "¿Qué es el modelo Canvas?"
-  ],
-  "prioridad": 16,
-  "dia_mher": "2027-01-16 (sábado)",
-  "por_que_ahora": "33.100 búsquedas al mes y competencia de anuncios baja; publicarla a mediados de enero deja tiempo para el pico de marzo. Hace pareja con la guía de plan de negocio y el curso del 1-feb.",
-  "actualizado_romu": "2026-12-11 01:17"
- },
- {
-  "herramienta": "Calculadora de préstamo para tu negocio (cuota, intereses y cuadro de pagos)",
-  "busqueda": "calculadora prestamo / calculadora de intereses / prestamo ico autonomos",
-  "volumen": "calculadora prestamo 4.400/mes (6.600 en ene-2026); calculadora de intereses 1.600 (1.900 en ene); prestamo ico autonomos 170 (320 en ene)",
-  "fuente": "Google Ads Keyword Planner (API), España, consultado 11-dic-2026 a las 00:18 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
-  "tendencia": "Pico en enero; competencia de anuncios BAJA",
-  "competencia": "Bancos y comparadores (y Holded tiene una). Difícil ganar la frase corta; posible con «calculadora préstamo autónomo / negocio».",
-  "huecos": "Cuota mensual, intereses totales y cuadro de amortización descargable, con comisión de apertura incluida y una explicación clara de TIN y TAE para un autónomo. Sin pedir datos personales.",
-  "titulo_sugerido": "Calculadora de préstamo para autónomos: cuota e intereses",
-  "descripcion_sugerida": "Calcula gratis la cuota mensual, los intereses y el cuadro de pagos de un préstamo para tu negocio. Con comisiones y TAE explicadas.",
-  "slug_sugerido": "calculadora-prestamo",
-  "enlaces_internos": [
-   "/herramientas/calculadora-margen-precio-venta",
-   "/herramientas/calculadora-porcentajes",
-   "guía de capitalizar el paro (4-ene)"
-  ],
-  "faqs": [
-   "¿Qué diferencia hay entre TIN y TAE?",
-   "¿Cuánto pagaré de intereses en total?",
-   "¿Qué es el cuadro de amortización?"
-  ],
-  "prioridad": 17,
-  "dia_mher": "2027-01-20 (miércoles)",
-  "por_que_ahora": "4.400 búsquedas al mes con pico en enero, cuando la gente arranca su negocio.",
-  "actualizado_romu": "2026-12-11 01:17"
- },
- {
-  "herramienta": "Quitar el fondo de una foto en el navegador (sin subirla a ningún servidor)",
-  "busqueda": "quitar fondo imagen / eliminar fondo de imagen",
-  "volumen": "quitar fondo imagen 90.500/mes (110.000 en dic-2025); eliminar fondo de imagen 3.600",
-  "fuente": "Google Ads Keyword Planner (API), España, consultado 11-dic-2026 a las 00:18 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
-  "tendencia": "Muy estable, sube en diciembre; competencia de anuncios BAJA",
-  "competencia": "remove.bg, Canva, Adobe Express, Photoroom y Pixlr: muy fuertes. Difícil técnicamente (necesita un modelo de IA que funcione en el navegador).",
-  "huecos": "Que funcione sin subir la foto (privacidad) y pensado para fotos de producto de la tienda o de la carta, con fondo blanco listo para la ficha de Google o la tienda online.",
-  "titulo_sugerido": "Quitar fondo de imagen gratis, sin subir tu foto",
-  "descripcion_sugerida": "Elimina el fondo de tus fotos de producto en el navegador, gratis y sin subirlas a ningún servidor. Descarga en PNG transparente o con fondo blanco.",
-  "slug_sugerido": "quitar-fondo-imagen",
-  "enlaces_internos": [
-   "/herramientas (compresor de imágenes, 6-ene)",
-   "/google-business"
-  ],
-  "faqs": [
-   "¿Mis fotos se suben a internet?",
-   "¿Sirve para fotos de producto de una tienda online?"
-  ],
-  "prioridad": 18,
-  "dia_mher": "sin fecha (apuesta a largo plazo: solo si se puede hacer bien en el navegador)",
-  "por_que_ahora": "90.500 búsquedas al mes; enorme pero muy disputada: no antes de las calculadoras.",
-  "actualizado_romu": "2026-12-11 01:17"
- }
+  {
+    "herramienta": "Calculadora de IVA (sumar/quitar, IRPF)",
+    "busqueda": "calculadora iva / calcular iva / quitar iva / calcular iva 21 / sumar iva",
+    "volumen": "calculadora iva 49.500/mes; calcular iva 49.500/mes (60.500 en ene y mar); calcular iva 21 1.900; quitar iva 1.600; sumar iva 590; calcular iva inverso 110. Nuestra página: 70 impresiones en 28 días, pos. 29; «quitar iva a una cantidad» pos. 16",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
+    "tendencia": "Estable todo el año con picos en enero y marzo (60.500).",
+    "competencia": "Arriba (búsqueda web 7-dic): Banco Santander, Bankinter, Billin, Qonto, Taxdown, Holded, Omni Calculator. Herramientas simples; pocas explican el caso del autónomo con IRPF y recargo en la misma pantalla (la nuestra sí).",
+    "huecos": "Nuestra herramienta ya es más completa que la de los bancos; le falta que Google lo vea: título con «Calculadora de IVA» delante y las palabras «quitar» y «sumar»; un bloque de texto con ejemplos (100 € con IVA → base 82,64 €) y una tabla de tipos; enlaces desde guías 303, 390 y 130; datos estructurados de herramienta (SoftwareApplication) y de preguntas frecuentes.",
+    "titulo_sugerido": "Calculadora de IVA: quitar o sumar el IVA (21 %, 10 %, 4 %) gratis",
+    "descripcion_sugerida": "Calcula el IVA al momento: quita o suma el 21 %, 10 % o 4 % y ve base, cuota y total. Con IRPF para autónomos. Gratis y sin registro.",
+    "slug_sugerido": "calculadora-iva (mantener)",
+    "enlaces_internos": [
+      "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+      "/servicios-web/modelo-390-resumen-anual-iva",
+      "/herramientas/generador-facturas-albaranes-presupuestos",
+      "/herramientas/calculadora-porcentajes"
+    ],
+    "faqs": [
+      "¿Cómo quito el IVA a un precio?",
+      "¿Cómo calculo el 21 % de IVA?",
+      "¿Qué tipos de IVA hay en España?",
+      "¿Cómo se calcula la factura de un autónomo con IRPF?"
+    ],
+    "prioridad": 1,
+    "dia_mher": "2026-12-12 (sábado)",
+    "por_que_ahora": "Es la mayor oportunidad de toda la web: ~100.000 búsquedas al mes entre las dos frases y ya estamos en la página 3 (pos. 29). Pasar a la primera página antes del pico de enero puede traer más visitas que todas las guías juntas.",
+    "actualizado_romu": "2026-12-07 01:17"
+  },
+  {
+    "herramienta": "Calculadora de porcentajes y descuentos",
+    "busqueda": "calculadora porcentajes / calcular porcentaje / calculadora descuento / calcular descuento",
+    "volumen": "calculadora porcentajes 40.500/mes; calculadora descuento 5.400/mes (9.900 en nov-2025: rebajas y Black Friday). Nuestra página: 49 impresiones, pos. 40",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
+    "tendencia": "Estable, con subida en noviembre y enero (rebajas).",
+    "competencia": "Arriba (búsqueda web 7-dic): Omni Calculator, Bankinter, miniwebtool, hacecuentas y muchas webs de calculadoras. Nadie la orienta a tiendas y autónomos (descuentos de rebajas, subida de precios).",
+    "huecos": "Título con «Calculadora de porcentajes» al principio; ejemplos de rebajas (−20 %, −30 %) pensados para enero; enlace a la de margen y a la de IVA; preguntas frecuentes con datos estructurados.",
+    "titulo_sugerido": "Calculadora de porcentajes y descuentos online (rebajas, subidas, % de un número)",
+    "descripcion_sugerida": "Calcula porcentajes al momento: descuentos de rebajas, cuánto ha subido un precio y qué % es un número de otro. Gratis.",
+    "slug_sugerido": "calculadora-porcentajes (mantener)",
+    "enlaces_internos": [
+      "/herramientas/calculadora-margen-precio-venta",
+      "/herramientas/calculadora-iva"
+    ],
+    "faqs": [
+      "¿Cómo se calcula un 20 % de descuento?",
+      "¿Cómo saber qué porcentaje es un número de otro?",
+      "¿Cómo calculo cuánto ha subido un precio?"
+    ],
+    "prioridad": 2,
+    "dia_mher": "2026-12-16 (miércoles)",
+    "por_que_ahora": "40.500 búsquedas/mes y ya salimos (pos. 40). Rebajas de enero: tenerla mejorada antes del 7 de enero.",
+    "actualizado_romu": "2026-12-07 01:17"
+  },
+  {
+    "herramienta": "Calculadora de cuota de autónomos",
+    "busqueda": "calculadora cuota autonomos 2026 / 2027",
+    "volumen": "cuota autonomos 2026 8.100/mes (14.800 en ene-2026); cuota autonomos 6.600; calculadora cuota autonomos 1.900 (3.600 en feb); cuota autonomos 2027 50 pero subiendo; tarifa plana autonomos 1.900",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
+    "tendencia": "Cambio de pensión de autónomos el 1-ene-2027 (Merca2, 27-may-2026): probable repunte en dic-ene; sin cifra",
+    "competencia": "Resultados vistos en Google (4-dic, solo títulos): Billin, Qonto, Infoautonomos, Banco Santander, Holded, Quipu, Taxdown, Invoo, ayudatpymes. Contenido interno de cada uno no leído.",
+    "huecos": "Las consultas piden año: titular y contenido deben decir 2027 si los tramos están publicados (verificar en BOE antes de cambiar cifras). 6-dic (Romu): según La Nube Fiscal (datos a 5-nov-2026) la tabla de tramos de 2027 aún no está aprobada (2026 prorrogó la de 2025; solo el MEI sube del 0,9 % al 1 %). No poner cifras 2027 sin BOE: título «2026 (y lo que se sabe de 2027)».",
+    "titulo_sugerido": "Calculadora de cuota de autónomos 2026 (y lo que se sabe de 2027)",
+    "descripcion_sugerida": "Calcula tu cuota de autónomo según tus ingresos netos. Gratis, con los tramos vigentes.",
+    "slug_sugerido": "calculadora-cuota-autonomos (mantener)",
+    "enlaces_internos": [
+      "/herramientas/calculadora-iva",
+      "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos",
+      "/servicios-web/cuota-autonomos-2027-cuanto-pagar"
+    ],
+    "faqs": [
+      "¿Cuánto paga un autónomo en 2027?",
+      "¿Cómo se calcula el rendimiento neto?"
+    ],
+    "prioridad": 3,
+    "dia_mher": "2026-12-09 (miércoles)",
+    "por_que_ahora": "Sigue el miércoles 9-dic. Pico en enero-febrero. Además, la página no tiene ningún enlace interno en el texto: añadir enlaces a la calculadora de IVA, al modelo 130 y a la guía de cuota del 18-dic.",
+    "actualizado_romu": "2026-12-07 01:17"
+  },
+  {
+    "herramienta": "Generador de facturas, albaranes y presupuestos",
+    "busqueda": "albaranes gratis / generador de facturas gratis",
+    "volumen": "modelo de factura 1.900/mes; plantilla presupuesto 1.600; factura gratis 720; hacer factura online gratis 590; plantilla albaran 590; plantilla factura autonomo 320; generador de facturas 210; factura rectificativa 1.900 · NUEVO 8-dic: factura proforma 6.600/mes (9.900 en nov); factura simplificada 1.600; plantilla factura excel 1.300 (2.400 en ene); como hacer una factura 1.000; plantilla factura word 880; plantilla presupuesto excel 720; modelo de presupuesto 590; plantilla presupuesto word 320; factura sin iva 210; generador de presupuestos 90",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026 · Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Verifactu y factura electrónica con fechas aún confusas (Diario de León, 6-oct-2026): tema de actualidad, sin cifra",
+    "competencia": "Arriba (búsqueda web 8-dic): Quipu (9 plantillas Excel/Word/PDF, pide email o formulario para descargar), Qonto, Holded, STEL Order, Alegra, SumUp, Billin, Clockify. Casi todos piden registro o email.",
+    "huecos": "Aviso Verifactu: si la herramienta genera facturas, explicar si cumple Verifactu (confirmar en AEAT antes de afirmarlo). NUEVO 8-dic: 1) la página NO tiene H1 (revisado 8-dic: solo hay H2 del menú y pie): ponerle un H1 con la búsqueda principal, p. ej. «Modelo de factura gratis: crea tu factura, presupuesto o albarán»; 2) añadir el tipo «factura proforma» (6.600 búsquedas/mes, más que todas las de plantilla juntas) y «factura simplificada»; 3) decir en el primer párrafo «sin registro y sin email», que es la queja frente a Quipu y compañía; 4) apartado «cómo hacer una factura» con los datos obligatorios (fuente: AEAT); 5) Quipu ya avisa de que las plantillas Word/Excel no valdrán con Verifactu (aplazado al 6-oct-2028): explicarlo nosotros con calma.",
+    "titulo_sugerido": "Modelo de factura gratis: factura, proforma y presupuesto",
+    "descripcion_sugerida": "Crea facturas, facturas proforma, presupuestos y albaranes en PDF, sin registro. Numeración automática y datos obligatorios incluidos. Gratis.",
+    "slug_sugerido": "generador-facturas-albaranes-presupuestos (mantener)",
+    "enlaces_internos": [
+      "/herramientas/calculadora-iva",
+      "/servicios-web/verifactu-autonomos-aplazado-2028",
+      "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta"
+    ],
+    "faqs": [
+      "¿Qué datos obligatorios debe llevar una factura?",
+      "¿Qué es una factura proforma y cuándo se usa?",
+      "¿Cuándo puedo hacer una factura simplificada?",
+      "¿Puedo seguir usando una plantilla de Excel o Word? (sí hasta Verifactu, aplazado a octubre de 2028)"
+    ],
+    "prioridad": 4,
+    "dia_mher": "2026-12-19 (sábado)",
+    "por_que_ahora": "Movido del 12 al 19-dic: el sábado 12 va la calculadora de IVA, que tiene 50 veces más búsquedas. Para Google, la página tiene que decir «plantilla» y «modelo de factura» (es como lo busca la gente), además de «generador».",
+    "actualizado_romu": "2026-12-08 01:17"
+  },
+  {
+    "herramienta": "Calculadora de IRPF y sueldo neto",
+    "busqueda": "calculadora sueldo neto / calculadora irpf / calculadora irpf autonomos",
+    "volumen": "calculadora sueldo neto 135.000/mes; calculadora irpf 49.500/mes (74.000 en ene); calculadora irpf autonomos 480/mes",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Muy alta todo el año; pico en enero (cambio de nómina) y en primavera (renta)",
+    "competencia": "Arriba (búsqueda web 7-dic): Taxdown, Coverflex, cuestioneslaborales, nettocalc, gestoria247, oie.es. Competencia fuerte y muchas calculadoras; es para asalariados más que para autónomos.",
+    "huecos": "Una versión para autónomos (cuánto me queda neto al mes después de cuota, IRPF del 130 e IVA) apenas existe: la nuestra uniría cuota + IRPF + precio por hora.",
+    "titulo_sugerido": "Calculadora de sueldo neto para autónomos: cuánto te queda limpio al mes",
+    "descripcion_sugerida": "Mete lo que facturas y tus gastos y mira cuánto te queda limpio tras cuota de autónomos e IRPF. Gratis y sin registro.",
+    "slug_sugerido": "calculadora-sueldo-neto-autonomos",
+    "enlaces_internos": [
+      "/herramientas/calculadora-cuota-autonomos",
+      "/herramientas/calculadora-iva",
+      "/servicios-web/modelo-130-pago-fraccionado-irpf-autonomos"
+    ],
+    "faqs": [
+      "¿Cuánto me queda limpio si facturo 2.000 € al mes?",
+      "¿Cuánto IRPF paga un autónomo?",
+      "¿Cómo se calcula el sueldo neto de un autónomo?"
+    ],
+    "prioridad": 5,
+    "dia_mher": "2026-12-23 (miércoles)",
+    "por_que_ahora": "Herramienta NUEVA con mucha demanda. Ir a por «sueldo neto autónomo» (nuestro público) y no a por la frase general de asalariados, donde la competencia es enorme. Pico en enero.",
+    "actualizado_romu": "2026-12-07 01:17"
+  },
+  {
+    "herramienta": "Generador de código QR",
+    "busqueda": "crear qr / generador codigo qr / generador qr gratis",
+    "volumen": "crear qr 12.100/mes; generador codigo qr 8.100/mes; generador qr gratis 4.400/mes (competencia de anuncios ALTA) · NUEVO 8-dic: generador codigo qr gratis 1.900; qr wifi 880 (1.900 en sep); qr whatsapp 320; codigo qr menu restaurante 10",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Estable",
+    "competencia": "Arriba (búsqueda web 8-dic, «generador código QR gratis sin caducidad»): Shopify, Canva, QR Code Tiger (varias páginas sobre caducidad), Adobe Express, QuillBot, ZAP-Hosting. Que exista contenido sobre «¿caducan los QR gratis?» confirma la duda de la gente.",
+    "huecos": "Muchos generadores «gratis» caducan el QR o piden registro: decir claro «QR que no caduca, sin registro» en título y primer párrafo. Nuestra página ya hace web, reseñas, WhatsApp y wifi (título actual de 84 letras con «| LevanteHUB»: Google lo corta).",
+    "titulo_sugerido": "Generador de código QR gratis: crea tu QR sin registro y que no caduca",
+    "descripcion_sugerida": "Crea un código QR gratis para tu web, WhatsApp, menú o reseñas de Google. Sin registro y sin caducidad.",
+    "slug_sugerido": "generador-codigo-qr (mantener)",
+    "enlaces_internos": [
+      "/herramientas/qr-resenas-google",
+      "/herramientas/generador-enlace-whatsapp"
+    ],
+    "faqs": [
+      "¿El código QR caduca?",
+      "¿Cómo hago un QR para mi menú?",
+      "¿Cómo hago un QR del wifi para mi local?"
+    ],
+    "prioridad": 6,
+    "dia_mher": "2026-12-26 (sábado)",
+    "por_que_ahora": "La herramienta ya existe: mejorar título y texto. ~24.000 búsquedas/mes entre las 3 frases.",
+    "actualizado_romu": "2026-12-08 01:17"
+  },
+  {
+    "herramienta": "Calculadora de margen y precio de venta",
+    "busqueda": "calculadora de margen de beneficio",
+    "volumen": "calcular margen de beneficio 260/mes; calculadora margen 210; calcular precio de venta 40 · 11-dic: punto de equilibrio 480/mes (720 en ene); calculadora punto de equilibrio 70; calculadora rentabilidad 720",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
+    "tendencia": "sin dato",
+    "competencia": "no analizada",
+    "huecos": "Pendiente SERP. Recomendación: no priorizar hasta ver demanda. NUEVO 11-dic: añadir el punto de equilibrio (costes fijos, coste por unidad y precio → cuántas ventas necesitas al mes para no perder). Holded tiene una calculadora así, sin ejemplos de negocio local.",
+    "titulo_sugerido": "Calculadora de margen y precio de venta",
+    "descripcion_sugerida": "Calcula el precio de venta para ganar el margen que quieres. Gratis.",
+    "slug_sugerido": "calculadora-margen-precio-venta (mantener)",
+    "enlaces_internos": [
+      "/herramientas/calculadora-porcentajes"
+    ],
+    "faqs": [
+      "¿Margen y beneficio son lo mismo?"
+    ],
+    "prioridad": 7,
+    "actualizado_romu": "2026-12-11 01:17"
+  },
+  {
+    "herramienta": "Simulador de IVA anual o trimestral (pagos a cuenta)",
+    "busqueda": "iva anual autónomos / calculadora iva anual",
+    "volumen": "iva anual autonomos 10/mes; declaracion anual iva autonomos 10/mes (dato hasta oct-2026, antes del decreto del 25-nov)",
+    "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026 · Search Console 6-nov a 3-dic-2026",
+    "tendencia": "Tema nuevo desde el 24-nov-2026 (Consejo de Ministros); decisión en diciembre o marzo de 2027: interés previsto dic-mar, sin cifra",
+    "competencia": "Titulares 6-dic: Quipu tiene artículo «IVA anual para autónomos: ¿cuánto pagarías…?»; Genbeta, Que.es, Infoautonomos son noticias. No vimos ningún simulador gratis en los titulares.",
+    "huecos": "Nadie da una calculadora sencilla: metes el IVA del año pasado y te dice cuánto pagarías el 20 de abril, julio y octubre y cuánto en enero. Aviso: régimen voluntario, hasta 85.000 €, excluidos módulos y criterio de caja; pendiente de orden ministerial y de convalidación.",
+    "titulo_sugerido": "Simulador de IVA anual para autónomos 2027 (gratis)",
+    "descripcion_sugerida": "Calcula tus pagos a cuenta del IVA anual y compáralo con el trimestral. Gratis, sin registro.",
+    "slug_sugerido": "simulador-iva-anual-autonomos",
+    "enlaces_internos": [
+      "/herramientas/calculadora-iva",
+      "/servicios-web/modelo-303-iva-que-es-y-cuando-se-presenta",
+      "guía iva-anual-autonomos-2027 (11-dic)"
+    ],
+    "faqs": [
+      "¿Quién puede declarar el IVA una vez al año?",
+      "¿Cuánto se paga en cada pago a cuenta?",
+      "¿Cuándo hay que pedirlo?"
+    ],
+    "prioridad": 8,
+    "dia_mher": null,
+    "por_que_ahora": "BAJADO de prioridad (7-dic): con datos reales casi nadie lo busca todavía. Se explica dentro de la guía del modelo 390 (11-dic). Volver a medir en febrero.",
+    "actualizado_romu": "2026-12-07 01:17"
+  },
+  {
+    "herramienta": "Contador de palabras y caracteres",
+    "busqueda": "contador de palabras / contador de caracteres",
+    "volumen": "contador de palabras 90.500/mes (135.000 en nov-2025); contador de caracteres 22.200/mes (27.100 en nov-2025)",
+    "fuente": "Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Estable todo el año, algo más alto en noviembre.",
+    "competencia": "Arriba (búsqueda web 8-dic): QuillBot, SE Ranking, wordcountertool.net, Hastewire, Phrasly, Evernote, ADSLZone (lista). Herramientas simples; casi ninguna pensada para el negocio.",
+    "huecos": "Hueco para el negocio: además de palabras y caracteres, avisar del límite de cada sitio (publicación de la ficha de Google, título y descripción para Google, bio de Instagram, SMS). Así encaja en LevanteHUB y no es una copia más. Límites: solo los que salgan de la ayuda oficial de cada sitio; si no, no ponerlos.",
+    "titulo_sugerido": "Contador de palabras y caracteres online gratis",
+    "descripcion_sugerida": "Cuenta palabras, caracteres con y sin espacios y párrafos al instante. Con los límites de Google, ficha de Google e Instagram. Gratis y sin registro.",
+    "slug_sugerido": "contador-palabras-caracteres",
+    "enlaces_internos": [
+      "/herramientas/generador-firma-email",
+      "/google-business/guias/publicaciones-ficha-google-black-friday-navidad",
+      "/herramientas/respuestas-resenas-google"
+    ],
+    "faqs": [
+      "¿Cuenta los espacios como caracteres?",
+      "¿Cuántos caracteres debe tener el título para Google?",
+      "¿Cuántos caracteres admite una publicación de la ficha de Google?"
+    ],
+    "prioridad": 9,
+    "dia_mher": "2026-12-30 (miércoles)",
+    "por_que_ahora": "Herramienta NUEVA con más volumen que cualquier otra de la lista salvo sueldo neto: más de 110.000 búsquedas al mes entre las dos frases. Es fácil de hacer y la gente la reutiliza.",
+    "actualizado_romu": "2026-12-08 01:17"
+  },
+  {
+    "herramienta": "Calculadora de días entre fechas y días laborables 2027",
+    "busqueda": "calculadora dias entre fechas / calculadora dias laborables / calendario laboral 2027",
+    "volumen": "calculadora dias entre fechas 3.600/mes; calculadora dias laborables 320; calculadora horas trabajadas 1.300; calendario laboral 2027 12.100 (49.500 en oct-2026) · 11-dic: calculadora de horas 9.900/mes (12.100 en dic-2025), competencia de anuncios BAJA",
+    "fuente": "Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Días entre fechas, estable; calendario laboral 2027 con pico en octubre y fuerte en invierno.",
+    "competencia": "sin analizar en esta ronda",
+    "huecos": "Una calculadora que descuente los festivos de 2027 de Valencia (nacionales, autonómicos y locales) es útil para plazos de entrega y presupuestos. Necesita la lista oficial de festivos (BOE + DOGV + Ayuntamiento). NUEVO 11-dic: añadir una pestaña «horas trabajadas» (entrada, salida y descansos → total de horas de la semana) y titularla también con «calculadora de horas», que tiene 9.900 búsquedas al mes. Arriba salen Clockify, Everhour, Jibble y Omni (todas para vender su programa de fichaje).",
+    "titulo_sugerido": "Calculadora de días laborables 2027 (Valencia)",
+    "descripcion_sugerida": "Cuenta los días naturales y laborables entre dos fechas, descontando los festivos de 2027 en Valencia. Gratis.",
+    "slug_sugerido": "calculadora-dias-laborables",
+    "enlaces_internos": [
+      "/academia/guias/calendario-laboral-2027-valencia-negocios",
+      "/google-business/guias/horarios-especiales-festivos-ficha-google-negocio"
+    ],
+    "faqs": [
+      "¿Cuántos días laborables tiene 2027 en Valencia?",
+      "¿Se cuentan los sábados como laborables?",
+      "¿Cómo calculo las horas trabajadas en la semana con los descansos?"
+    ],
+    "prioridad": 10,
+    "dia_mher": "2027-01-02 (sábado)",
+    "por_que_ahora": "Va de la mano de la guía del calendario laboral 2027 (Monika, 18-dic) y se enlazan entre sí.",
+    "actualizado_romu": "2026-12-11 01:17"
+  },
+  {
+    "herramienta": "Generador de contraseñas seguras",
+    "busqueda": "generador de contraseñas",
+    "volumen": "generador de contraseñas 12.100/mes (dato 8-dic)",
+    "fuente": "Google Ads Keyword Planner (API), España, pedido 8-dic-2026 00:19; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Estable.",
+    "competencia": "sin analizar en esta ronda (suelen salir gestores de contraseñas y antivirus)",
+    "huecos": "Que se genere en el navegador sin enviar nada (decirlo claro) y consejos para el negocio (wifi de clientes, ficha de Google).",
+    "titulo_sugerido": "Generador de contraseñas seguras gratis",
+    "descripcion_sugerida": "Crea contraseñas seguras al instante en tu navegador: no se guardan ni se envían. Consejos para el wifi del local y tus cuentas.",
+    "slug_sugerido": "generador-contrasenas",
+    "enlaces_internos": [
+      "/herramientas/generador-codigo-qr"
+    ],
+    "faqs": [
+      "¿Se guarda la contraseña que genero?",
+      "¿Cuántos caracteres debe tener una contraseña segura?"
+    ],
+    "prioridad": 11,
+    "dia_mher": "sin fecha (cuando haya hueco)",
+    "por_que_ahora": "12.100 búsquedas/mes, fácil de hacer; menos ligada al negocio que las anteriores.",
+    "actualizado_romu": "2026-12-08 01:17"
+  },
+  {
+    "herramienta": "Compresor de imágenes y conversor a WebP (sin subir las fotos a ningún servidor)",
+    "busqueda": "comprimir imagen / redimensionar imagen / convertir imagen a webp",
+    "volumen": "comprimir imagen 14.800/mes (18.100 en nov-2025); redimensionar imagen 12.100/mes; convertir imagen a webp 260 (390 en mar-2026)",
+    "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Estable todo el año (entre 12.100 y 18.100 al mes)",
+    "competencia": "Arriba (búsqueda 9-dic): Adobe Express, Canva, Pixelcut, FreeConvert, Kapwing, Creative Fabrica y herramientas sueltas. Casi todas suben la foto a su servidor y muchas piden cuenta o ponen marca de agua.",
+    "huecos": "Hacerlo todo en el navegador (la foto no sale del móvil u ordenador), varias fotos a la vez, elegir tamaño para web, ficha de Google o Instagram, y explicar por qué una web lenta pierde clientes. Ninguno lo enfoca al negocio local.",
+    "titulo_sugerido": "Comprimir imagen gratis y pasarla a WebP (sin subirla a ningún sitio)",
+    "descripcion_sugerida": "Reduce el peso y el tamaño de tus fotos para la web, la ficha de Google o Instagram. Gratis, sin registro y sin subirlas a ningún servidor.",
+    "slug_sugerido": "comprimir-imagen-webp",
+    "enlaces_internos": [
+      "/en/guides/page-speed-mobile",
+      "/academia/guias/por-que-mi-web-no-aparece-en-google",
+      "/herramientas/generador-codigo-qr",
+      "/google-business/guias/crear-y-verificar-ficha-google-business"
+    ],
+    "faqs": [
+      "¿Cómo reduzco el peso de una foto sin perder calidad?",
+      "¿Qué es WebP y por qué hace la web más rápida?",
+      "¿Qué tamaño de foto pide la ficha de Google?",
+      "¿Mis fotos se suben a algún servidor?"
+    ],
+    "prioridad": 12,
+    "dia_mher": "2027-01-06 (miércoles)",
+    "por_que_ahora": "26.900 búsquedas al mes entre comprimir y redimensionar, esfuerzo bajo (se hace en el navegador) y une la herramienta con lo que vende LevanteHUB: webs rápidas. Tamaños de la ficha de Google: solo de la ayuda oficial de Google.",
+    "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "herramienta": "Calculadora de finiquito e indemnización por despido (para el autónomo que tiene trabajadores)",
+    "busqueda": "calculadora indemnizacion despido / calculadora finiquito / calcular finiquito / calculadora vacaciones",
+    "volumen": "calculadora indemnizacion despido 12.100/mes (14.800 en mar-2026); calculadora finiquito 6.600 (8.100 en nov-2025); calculadora vacaciones 1.900; calculadora horas extra 260",
+    "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Alta todo el año; algo más en enero-marzo",
+    "competencia": "Sin analizar a fondo hoy. Es un tema muy disputado por despachos laboralistas, prensa económica y webs de calculadoras, y casi todas hablan al trabajador.",
+    "huecos": "Una versión pensada para el pequeño empresario: qué tiene que pagar cuando un trabajador se va (vacaciones no disfrutadas, pagas, indemnización según el motivo) con un ejemplo claro y aviso de que no sustituye al gestor.",
+    "titulo_sugerido": "Calculadora de finiquito e indemnización: cuánto pagar al trabajador que se va",
+    "descripcion_sugerida": "Calcula el finiquito y la indemnización de tu trabajador en un minuto: vacaciones, pagas y días por año. Gratis y sin registro.",
+    "slug_sugerido": "calculadora-finiquito-indemnizacion",
+    "enlaces_internos": [
+      "/herramientas/calculadora-cuota-autonomos",
+      "guía SMI 2027 (20-ene)",
+      "guía del modelo 111 (25-dic)"
+    ],
+    "faqs": [
+      "¿Qué incluye un finiquito?",
+      "¿Cuántos días de indemnización corresponden por año trabajado?",
+      "¿El finiquito lleva IRPF?"
+    ],
+    "prioridad": 13,
+    "dia_mher": "2027-01-09 (sábado)",
+    "por_que_ahora": "18.700 búsquedas al mes entre las dos frases principales. Va con la guía del SMI 2027 (20-ene). Riesgo: competencia fuerte y cálculo legal: las reglas, solo del Estatuto de los Trabajadores (BOE), y con aviso claro.",
+    "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "herramienta": "Unir y comprimir PDF en el navegador (sin subir documentos)",
+    "busqueda": "unir pdf / comprimir pdf / pdf a word",
+    "volumen": "unir pdf 450.000/mes (550.000 en may-2026); comprimir pdf 165.000 (201.000 en mar-2026); pdf a word 110.000",
+    "fuente": "Google Ads Keyword Planner (API), España, 9-dic-2026; últimos 12 meses nov-2025 a oct-2026",
+    "tendencia": "Enorme y estable",
+    "competencia": "Gigantes (iLovePDF, Smallpdf, Adobe) dominan la primera página desde hace años. Keyword Planner marca competencia baja porque es de anuncios, no de SEO.",
+    "huecos": "Solo un ángulo de privacidad: «sin subir tus facturas ni contratos a ningún servidor». Aun así, subir a la primera página sería muy difícil.",
+    "titulo_sugerido": "Unir PDF gratis sin subir tus documentos",
+    "descripcion_sugerida": "Junta facturas, presupuestos o contratos en un solo PDF desde tu navegador. Nada se sube a internet.",
+    "slug_sugerido": "unir-pdf",
+    "enlaces_internos": [
+      "/herramientas/generador-facturas-albaranes-presupuestos"
+    ],
+    "faqs": [
+      "¿Es seguro unir PDF online?",
+      "¿Se puede unir PDF sin instalar nada?"
+    ],
+    "prioridad": 14,
+    "dia_mher": "sin fecha (apuesta a largo plazo)",
+    "por_que_ahora": "No ahora: va detrás del compresor de imágenes. Lo dejo apuntado porque el volumen es enorme y la herramienta es fácil; el tráfico vendría de búsquedas largas («unir facturas pdf», «unir pdf sin subir»).",
+    "actualizado_romu": "2026-12-09 01:17"
+  },
+  {
+    "herramienta": "Generador de código de barras (EAN-13 y Code 128) para tus productos",
+    "busqueda": "generador codigo de barras / crear codigo de barras / codigo de barras gratis",
+    "volumen": "generador codigo de barras 4.400/mes (estable todo el año: 4.400 en dic-2025, ene-2026 y nov-2026)",
+    "fuente": "Google Ads Keyword Planner (API), España, consultado 10-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Estable; competencia de anuncios BAJA (CPC alto 0,80 €)",
+    "competencia": "Arriba salen herramientas gratis de Shopify, Tiendanube, Canva, miniwebtool y otras genéricas (búsqueda del 10-dic). Casi ninguna explica que un EAN-13 para vender en tiendas o en Amazon necesita un código oficial de GS1 España.",
+    "huecos": "Generar EAN-13, Code 128 y QR en el navegador, descargar en PNG/SVG y hoja de etiquetas para imprimir, con un aviso claro: para uso interno vale cualquier número; para vender en supermercados o Amazon hace falta un código de GS1 España.",
+    "titulo_sugerido": "Generador de código de barras gratis: EAN-13 y Code 128",
+    "descripcion_sugerida": "Crea códigos de barras EAN-13 y Code 128 gratis y descárgalos en PNG o SVG. Sin registro. Te explicamos cuándo necesitas un código oficial.",
+    "slug_sugerido": "generador-codigo-barras",
+    "enlaces_internos": [
+      "/herramientas/generador-codigo-qr",
+      "/herramientas/calculadora-margen-precio-venta",
+      "/herramientas/generador-facturas-albaranes-presupuestos"
+    ],
+    "faqs": [
+      "¿Puedo inventarme un código EAN-13?",
+      "¿Qué diferencia hay entre EAN-13 y Code 128?",
+      "¿Cuánto cuesta un código de barras oficial?"
+    ],
+    "prioridad": 15,
+    "dia_mher": "2027-01-13 (miércoles)",
+    "por_que_ahora": "4.400 búsquedas al mes con competencia de anuncios baja, y es hermana del generador de QR que ya tenemos (se enlazan entre sí). El precio del código oficial, solo de la web de GS1 España.",
+    "actualizado_romu": "2026-12-10 01:17"
+  },
+  {
+    "herramienta": "Generador de análisis DAFO (y modelo Canvas) para un negocio pequeño",
+    "busqueda": "analisis dafo / dafo / plantilla dafo / modelo canvas",
+    "volumen": "dafo 33.100/mes y analisis dafo 33.100 (49.500 en mar-2026); modelo canvas 4.400 (6.600 en may)",
+    "fuente": "Google Ads Keyword Planner (API), España, consultado 11-dic-2026 a las 00:18 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Estable con pico en marzo; competencia de anuncios BAJA",
+    "competencia": "Arriba salen plantillas de Canva, ClickUp, Visme, Miro, Lucid, Figma y Atlassian (búsqueda del 11-dic): casi todas piden registrarse y son genéricas.",
+    "huecos": "Rellenar las 4 casillas en el navegador con preguntas guía y ejemplos de negocio local (bar, catering, tienda), descargar en PDF o imagen sin registro, y una segunda pestaña con el modelo Canvas de 9 casillas.",
+    "titulo_sugerido": "Análisis DAFO gratis: plantilla online con ejemplos",
+    "descripcion_sugerida": "Haz el análisis DAFO de tu negocio en 10 minutos con preguntas guía y ejemplos. Descárgalo en PDF gratis, sin registrarte.",
+    "slug_sugerido": "generador-dafo",
+    "enlaces_internos": [
+      "/herramientas/calculadora-margen-precio-venta",
+      "/herramientas/calculadora-cuota-autonomos",
+      "guía de plan de negocio (Monika, 5-feb)"
+    ],
+    "faqs": [
+      "¿Qué es un análisis DAFO y para qué sirve?",
+      "¿Qué diferencia hay entre DAFO y FODA?",
+      "¿Cómo hago un DAFO de un negocio pequeño? (ejemplo)",
+      "¿Qué es el modelo Canvas?"
+    ],
+    "prioridad": 16,
+    "dia_mher": "2027-01-16 (sábado)",
+    "por_que_ahora": "33.100 búsquedas al mes y competencia de anuncios baja; publicarla a mediados de enero deja tiempo para el pico de marzo. Hace pareja con la guía de plan de negocio y el curso del 1-feb.",
+    "actualizado_romu": "2026-12-11 01:17"
+  },
+  {
+    "herramienta": "Calculadora de préstamo para tu negocio (cuota, intereses y cuadro de pagos)",
+    "busqueda": "calculadora prestamo / calculadora de intereses / prestamo ico autonomos",
+    "volumen": "calculadora prestamo 4.400/mes (6.600 en ene-2026); calculadora de intereses 1.600 (1.900 en ene); prestamo ico autonomos 170 (320 en ene)",
+    "fuente": "Google Ads Keyword Planner (API), España, consultado 11-dic-2026 a las 00:18 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Pico en enero; competencia de anuncios BAJA",
+    "competencia": "Bancos y comparadores (y Holded tiene una). Difícil ganar la frase corta; posible con «calculadora préstamo autónomo / negocio».",
+    "huecos": "Cuota mensual, intereses totales y cuadro de amortización descargable, con comisión de apertura incluida y una explicación clara de TIN y TAE para un autónomo. Sin pedir datos personales.",
+    "titulo_sugerido": "Calculadora de préstamo para autónomos: cuota e intereses",
+    "descripcion_sugerida": "Calcula gratis la cuota mensual, los intereses y el cuadro de pagos de un préstamo para tu negocio. Con comisiones y TAE explicadas.",
+    "slug_sugerido": "calculadora-prestamo",
+    "enlaces_internos": [
+      "/herramientas/calculadora-margen-precio-venta",
+      "/herramientas/calculadora-porcentajes",
+      "guía de capitalizar el paro (4-ene)"
+    ],
+    "faqs": [
+      "¿Qué diferencia hay entre TIN y TAE?",
+      "¿Cuánto pagaré de intereses en total?",
+      "¿Qué es el cuadro de amortización?"
+    ],
+    "prioridad": 17,
+    "dia_mher": "2027-01-20 (miércoles)",
+    "por_que_ahora": "4.400 búsquedas al mes con pico en enero, cuando la gente arranca su negocio.",
+    "actualizado_romu": "2026-12-11 01:17"
+  },
+  {
+    "herramienta": "Quitar el fondo de una foto en el navegador (sin subirla a ningún servidor)",
+    "busqueda": "quitar fondo imagen / eliminar fondo de imagen",
+    "volumen": "quitar fondo imagen 90.500/mes (110.000 en dic-2025); eliminar fondo de imagen 3.600",
+    "fuente": "Google Ads Keyword Planner (API), España, consultado 11-dic-2026 a las 00:18 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Muy estable, sube en diciembre; competencia de anuncios BAJA",
+    "competencia": "remove.bg, Canva, Adobe Express, Photoroom y Pixlr: muy fuertes. Difícil técnicamente (necesita un modelo de IA que funcione en el navegador).",
+    "huecos": "Que funcione sin subir la foto (privacidad) y pensado para fotos de producto de la tienda o de la carta, con fondo blanco listo para la ficha de Google o la tienda online.",
+    "titulo_sugerido": "Quitar fondo de imagen gratis, sin subir tu foto",
+    "descripcion_sugerida": "Elimina el fondo de tus fotos de producto en el navegador, gratis y sin subirlas a ningún servidor. Descarga en PNG transparente o con fondo blanco.",
+    "slug_sugerido": "quitar-fondo-imagen",
+    "enlaces_internos": [
+      "/herramientas (compresor de imágenes, 6-ene)",
+      "/google-business"
+    ],
+    "faqs": [
+      "¿Mis fotos se suben a internet?",
+      "¿Sirve para fotos de producto de una tienda online?"
+    ],
+    "prioridad": 18,
+    "dia_mher": "sin fecha (apuesta a largo plazo: solo si se puede hacer bien en el navegador)",
+    "por_que_ahora": "90.500 búsquedas al mes; enorme pero muy disputada: no antes de las calculadoras.",
+    "actualizado_romu": "2026-12-11 01:17"
+  },
+  {
+    "herramienta": "Analizador SEO de una página: título, descripción, encabezados y vista previa en Google",
+    "busqueda": "seo checker / auditoria seo gratis / herramientas seo gratis / analizar web seo / meta description / titulo seo / simulador serp",
+    "volumen": "seo checker 880/mes (1.300 en mar); auditoria seo gratis 170 (260 en dic-2025); herramientas seo gratis 170 (390 en dic-2025); meta description 140; analizar web seo 50; titulo seo 50; simulador serp 10; generador meta tags 10",
+    "fuente": "Google Ads Keyword Planner (API), España, consultado 12-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Estable con picos en dic-mar; competencia de anuncios MEDIA en «seo checker» y BAJA en el resto",
+    "competencia": "SE Ranking (5 análisis al día y pide registro para más), Sitechecker, AIOSEO, WPBeginner, Semrush (de pago). Todos en lenguaje técnico y pensados para vender su plataforma.",
+    "huecos": "Analizar UNA página sin registro y explicar cada fallo en español sencillo («tu título tiene 78 letras: Google lo corta»), con la vista previa de cómo sale en Google en móvil y ordenador y un título y una descripción corregidos para copiar. Ojo: NO pisar el diagnóstico (/diagnostico, que mira la visibilidad de todo el negocio): esta herramienta mira una página concreta y enlaza al diagnóstico al final.",
+    "titulo_sugerido": "Analizador SEO gratis: revisa tu página y cómo sale en Google",
+    "descripcion_sugerida": "Pega la dirección de una página y mira su título, descripción y encabezados, cómo sale en Google y qué arreglar primero. Gratis y sin registro.",
+    "slug_sugerido": "analizador-seo",
+    "enlaces_internos": [
+      "/diagnostico (al final: «¿Quieres revisar todo tu negocio?»)",
+      "/academia/guias/por-que-mi-web-no-aparece-en-google",
+      "/academia/guias/que-busca-tu-cliente-palabras-clave-locales",
+      "/servicios-web",
+      "guía «Qué es el SEO» (12-feb)"
+    ],
+    "faqs": [
+      "¿Cuántas letras debe tener el título para Google?",
+      "¿Por qué Google cambia mi descripción?",
+      "¿Esto es lo mismo que el diagnóstico gratis?",
+      "¿Guardáis la página que analizo?"
+    ],
+    "prioridad": 19,
+    "dia_mher": "2027-01-27 (miércoles)",
+    "por_que_ahora": "1.300 búsquedas al mes entre todas, competencia que pide registro, y es justo lo que vende LevanteHUB (webs y SEO): cada uso es un posible cliente.",
+    "actualizado_romu": "2026-12-12 01:17"
+  },
+  {
+    "herramienta": "Generador de enlaces UTM: saber de dónde vienen tus clientes (Instagram, ficha de Google, WhatsApp, cartel)",
+    "busqueda": "generador utm / utm builder / enlaces utm",
+    "volumen": "generador utm 110/mes (140 en oct-2026, sube); puja alta en anuncios: hasta 47,82 € por clic, señal de que lo buscan empresas",
+    "fuente": "Google Ads Keyword Planner (API), España, consultado 12-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Pequeña pero subiendo (90 en dic-2025 → 110 en nov-2026); competencia de anuncios BAJA",
+    "competencia": "Herramientas genéricas extranjeras traducidas (miniwebtool, Kontentino, EngageBay, Landingi, Umnico) y Vodafone empresas con una explicación. Ninguna con ejemplos de negocio local.",
+    "huecos": "Botones ya preparados para un negocio local: «enlace para la ficha de Google», «para la bio de Instagram», «para el QR del mostrador», «para WhatsApp»; explicar en una frase dónde se ve el resultado en Google Analytics 4; y un QR del enlace al momento (reutilizar el generador de QR).",
+    "titulo_sugerido": "Generador de enlaces UTM gratis para tu negocio",
+    "descripcion_sugerida": "Crea enlaces UTM para tu ficha de Google, Instagram, WhatsApp o un cartel y mira en Google Analytics de dónde llegan tus clientes. Gratis.",
+    "slug_sugerido": "generador-enlaces-utm",
+    "enlaces_internos": [
+      "/herramientas/generador-codigo-qr",
+      "/herramientas/generador-enlace-whatsapp",
+      "/academia/guias/medir-tu-web-search-console-y-analytics"
+    ],
+    "faqs": [
+      "¿Qué es un enlace UTM?",
+      "¿Dónde veo las visitas en Google Analytics 4?",
+      "¿Sirve para el enlace de mi ficha de Google?"
+    ],
+    "prioridad": 20,
+    "dia_mher": "2027-01-30 (sábado)",
+    "por_que_ahora": "Fácil de hacer, sube y encaja con la mejora de la guía de Analytics (15-feb).",
+    "actualizado_romu": "2026-12-12 01:17"
+  }
 ]
