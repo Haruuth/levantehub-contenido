@@ -94,3 +94,7 @@
 ## ALUA Catering · 11-dic-2026 (Romu, 13:17)
 - Comuniones: «mesa dulce comunion» se busca 210 veces al mes en Valencia y sube a 390 en marzo y 590 en abril (Keyword Planner, 11-dic). Idea para enero-febrero: una novedad en la ficha con fotos de mesa dulce y «reservas de comuniones 2027 abiertas», y añadir «mesa dulce» en los servicios de la ficha si ALUA la ofrece (la web de bautizos dice que sí).
 - «restaurantes comuniones valencia» 40-50/mes (90 de enero a marzo): es búsqueda de mapa; ALUA no es restaurante, así que no forzarlo en la ficha.
+
+### Fachadas Levante · Romu 12-dic-2026
+- «pintores en valencia» se busca 1.900 veces al mes en Valencia (5.400 en junio y julio), «pintores valencia» 390 y «empresa de pintores valencia» 90, con poca competencia en anuncios (Keyword Planner 12-dic). Son búsquedas de mapa. Si la ficha no la tiene, añadir una categoría secundaria de pintor y el servicio «Pintura de fachadas y edificios», con fotos reales de fachadas pintadas antes de la primavera.
+- Época de lluvias (enero-marzo): «humedad por capilaridad» 210/mes en Valencia (320 en enero). Idea de publicación en enero: «¿Manchas de humedad en la fachada después de llover?» con enlace https a /rehabilitacion-de-edificios-valencia/ (y a la guía de humedades cuando se publique, 1-mar).
