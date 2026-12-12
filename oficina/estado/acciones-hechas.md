@@ -146,3 +146,4 @@ Una línea por acción: fecha | web | acción | enlace
 2026-12-12 | toby.am | Envío 1.000 ֏ por debajo de 15.000 ֏ en Ereván, devoluciones 15 días sin abrir con ticket, y datos de producto con envío y devoluciones | https://toby.am/
 2026-12-12 | oficina | Romu: en LevanteHUB solo páginas que venden (instrucciones cambiadas con OK del dueño) | -
 2026-12-12 | fachadaslevante.es | Precio de pintura unificado en trabajos verticales: desde unos 28 €/m² (entre 28 y 40 con preparación), igual que el complemento y el simulador | https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/
+2026-12-12 | aluacatering.es | Menú de Navidad a domicilio: plazo hasta el 28-dic y 6 preguntas frecuentes con datos estructurados | https://aluacatering.es/menu-navidad-a-domicilio-valencia/

@@ -290,5 +290,25 @@
  {
   "id": "2026-12-12-claude-alua-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-12-claude-alua-navidad-plazo",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "Desde 4 personas, a 35 € por persona. Para fechas de entrega y plazo de pedido, consúltanos por WhatsApp.",
+  "poner": "Desde 4 personas, a 35 € por persona. Disponible hasta el 28 de diciembre de 2026: consúltanos la fecha por WhatsApp.",
+  "nota": "Orden del dueño 12-dic: menú de Navidad disponible hasta el 28-dic; preguntas frecuentes con datos ya publicados en la página (35 €, mínimo 4, IVA y transporte, empresas, WhatsApp)."
+ },
+ {
+  "id": "2026-12-12-claude-alua-navidad-faq",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "<!-- wp:paragraph {\"className\":\"nav-related\"} -->",
+  "poner": "<!-- wp:html -->\n<section class=\"alua-faq\" aria-labelledby=\"alua-faq-t\"><style>.alua-faq{max-width:1240px;margin:48px auto 0;padding:0 20px}.alua-faq h2{margin:0 0 18px}.alua-faq-i{border-bottom:1px solid rgba(127,127,127,.3);padding:14px 0}.alua-faq-i summary{cursor:pointer;font-weight:700;font-size:1.05rem}.alua-faq-i p{margin:.6em 0 0;line-height:1.6}</style><h2 id=\"alua-faq-t\">Preguntas frecuentes del menú de Navidad a domicilio</h2><details class=\"alua-faq-i\"><summary>¿Cuánto cuesta el menú de Navidad a domicilio?</summary><p>35 € por persona, con IVA y transporte incluidos. Incluye entrantes, guarniciones, un segundo a elegir por persona y postre de Navidad.</p></details><details class=\"alua-faq-i\"><summary>¿Hasta cuándo se puede pedir?</summary><p>El menú de Navidad está disponible hasta el 28 de diciembre de 2026. Escríbenos por WhatsApp con la fecha que quieras y te confirmamos la disponibilidad.</p></details><details class=\"alua-faq-i\"><summary>¿Cuál es el mínimo de personas?</summary><p>El mínimo es de 4 personas. No hay máximo: también lo llevamos a empresas y oficinas.</p></details><details class=\"alua-faq-i\"><summary>¿Lo lleváis a empresas y oficinas de Valencia?</summary><p>Sí. Llevamos el mismo menú a tu empresa en Valencia, al mismo precio. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos.</p></details><details class=\"alua-faq-i\"><summary>¿Cómo se hace el pedido?</summary><p>Por WhatsApp: dinos la fecha, la dirección de entrega, el número de personas y los segundos elegidos, y te confirmamos el pedido.</p></details><details class=\"alua-faq-i\"><summary>¿Puedo pedir si alguien tiene alergias o intolerancias?</summary><p>Sí, avísanos al hacer el pedido de las alergias o intolerancias de cada persona y te decimos qué platos del menú puede tomar.</p></details><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuánto cuesta el menú de Navidad a domicilio?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"35 € por persona, con IVA y transporte incluidos. Incluye entrantes, guarniciones, un segundo a elegir por persona y postre de Navidad.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hasta cuándo se puede pedir?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El menú de Navidad está disponible hasta el 28 de diciembre de 2026. Escríbenos por WhatsApp con la fecha que quieras y te confirmamos la disponibilidad.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuál es el mínimo de personas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El mínimo es de 4 personas. No hay máximo: también lo llevamos a empresas y oficinas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo lleváis a empresas y oficinas de Valencia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí. Llevamos el mismo menú a tu empresa en Valencia, al mismo precio. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cómo se hace el pedido?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Por WhatsApp: dinos la fecha, la dirección de entrega, el número de personas y los segundos elegidos, y te confirmamos el pedido.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo pedir si alguien tiene alergias o intolerancias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, avísanos al hacer el pedido de las alergias o intolerancias de cada persona y te decimos qué platos del menú puede tomar.\"}}]}</script></section>\n<!-- /wp:html -->\n\n<!-- wp:paragraph {\"className\":\"nav-related\"} -->",
+  "nota": "Orden del dueño 12-dic: menú de Navidad disponible hasta el 28-dic; preguntas frecuentes con datos ya publicados en la página (35 €, mínimo 4, IVA y transporte, empresas, WhatsApp)."
+ },
+ {
+  "id": "2026-12-12-claude-alua-purgar-2",
+  "accion": "purgar"
  }
 ]
