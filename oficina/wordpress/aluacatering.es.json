@@ -270,5 +270,25 @@
  {
   "id": "2026-12-11-lumen-v19-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-12-claude-alua-faq-jsonld",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "\"text\":\"Preparamos coffee breaks, <a href=\"https://aluacatering.es/coffee-break-valencia/\">desayunos de empresa</a>",
+  "poner": "\"text\":\"Preparamos coffee breaks, desayunos de empresa",
+  "nota": "Arreglo 12-dic (OK del dueño): el enlace del 8-dic rompió el dato estructurado FAQ (aviso de Search Console). Se quita el enlace SOLO dentro del JSON-LD; el texto visible lo mantiene."
+ },
+ {
+  "id": "2026-12-12-claude-alua-faq-jsonld-json",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "\\\"text\\\":\\\"Preparamos coffee breaks, <a href=\\\"https://aluacatering.es/coffee-break-valencia/\\\">desayunos de empresa<\\/a>",
+  "poner": "\\\"text\\\":\\\"Preparamos coffee breaks, desayunos de empresa",
+  "nota": "Arreglo 12-dic (OK del dueño): el enlace del 8-dic rompió el dato estructurado FAQ (aviso de Search Console). Se quita el enlace SOLO dentro del JSON-LD; el texto visible lo mantiene."
+ },
+ {
+  "id": "2026-12-12-claude-alua-purgar",
+  "accion": "purgar"
  }
 ]
