@@ -106,3 +106,7 @@
 
 ### Fachadas Levante · Romu 13-dic-2026
 - «trabajos verticales cerca de mi» se busca 210 veces al mes en España y 30 en Valencia (70 en enero y febrero), con competencia baja en anuncios (Keyword Planner 13-dic). Las búsquedas «cerca de mí» las gana el mapa: la ficha ya sale en el puesto 2-3 para «trabajos verticales» (105 impresiones en 28 días, Search Console). Que la categoría principal sea la de trabajos verticales o rehabilitación de fachadas (la que más se acerque) y que la zona de servicio incluya Valencia y los pueblos del área; en enero, una publicación con fotos reales de un trabajo en cuerda.
+
+### ÚNICO + ICONIC · Romu 13-dic-2026
+- Solo si ÚNICO hace (o decide hacer) una noche de intercambio de idiomas: «language exchange valencia» se busca 1.600 veces al mes en Valencia (abril 1.900) e «intercambio de idiomas valencia» 170 (enero 320) (Keyword Planner 13-dic). Hoy lo ganan Meetup y Eventbrite. Publicación semanal en la ficha tipo «evento» («Language exchange · <día> · 21:00») y el evento también en Meetup. Si no se hace, no publicar nada.
+- Nochevieja: la web ya tiene los horarios del 31 (ÚNICO 00:15-03:30, ICONIC 00:15-05:00) y la mesa de 50 €. Si la ficha aún no tiene los horarios especiales del 24, 25, 31-dic y 1-ene, es lo más urgente (quedan 18 días).

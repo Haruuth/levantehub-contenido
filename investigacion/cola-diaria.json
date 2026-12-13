@@ -818,7 +818,8 @@
         "Juegos para Navidad con amigos y en familia",
         "Preguntas frecuentes"
       ],
-      "nota_romu_10dic": "Adelantado del 16-feb al 15-dic: el pico es 24-dic a 6-ene. El título y la descripción siguen sin cambiar hoy (comprobado 10-dic); si Lumen puede ponerlos antes, mejor."
+      "nota_romu_10dic": "Adelantado del 16-feb al 15-dic: el pico es 24-dic a 6-ene. El título y la descripción siguen sin cambiar hoy (comprobado 10-dic); si Lumen puede ponerlos antes, mejor.",
+      "nota_romu_13dic": "Comprobado el 13-dic: el título sigue siendo «Juego del Impostor online gratis | ÚNICO PLAY - UNICO Valencia» y la página tiene 3 subtítulos H2 vacíos. El pico es del 24-dic al 6-ene: publicar el 15-dic sin falta."
     },
     {
       "web": "erevanprint",
@@ -2282,7 +2283,8 @@
         "Horarios y cómo reservar en ICONIC Club",
         "ICONIC y ÚNICO: dos ambientes en Joan Llorenç"
       ],
-      "nota_romu_11dic": "Adelantado del 9-feb al 26-ene por el pico de «remember valencia» en febrero. Fallas pasa al 9-feb."
+      "nota_romu_11dic": "Adelantado del 9-feb al 26-ene por el pico de «remember valencia» en febrero. Fallas pasa al 9-feb.",
+      "nota_romu_13dic": "Keyword Planner 13-dic (Valencia): «pub rock valencia» 50/mes (marzo 90) y «bar rock valencia» 50: se puede nombrar el pop-rock español en un H2, sin cambiar la búsqueda principal. Sin volumen: «bares para bailar valencia», «bar musica española valencia», «bar pop español valencia», «fiesta 2000 valencia» (0); «donde bailar en valencia» 20. Competencia directa en Google para pop español de los 80-90 en Valencia: The Blue Iguana (blueiguana.es, tardeo y noche), Betty Pop y las fiestas itinerantes Popes80. En los resultados de Google la página aún sale con el título viejo «Pub en Valencia centro - ICONIC Club»: Google tardará en mostrar el nuevo."
     },
     {
       "web": "erevanprint",
@@ -3460,6 +3462,42 @@
         "¿Cómo se limpia una fachada de piedra sin dañarla?"
       ],
       "nota": "Nada inventado: precios y trabajos solo si los da la empresa o salen de una fuente citada. No pisar a rehabilitación (21-dic): esta página es «restauración/antiguas/piedra», aquella «rehabilitación de fachadas/comunidades»."
+    },
+    {
+      "web": "unicovalencia",
+      "fecha": "2027-03-02",
+      "fecha_objetivo": "2027-03-02",
+      "tipo": "nueva página (SOLO si el dueño confirma que ÚNICO organiza o quiere organizar un intercambio de idiomas)",
+      "tema": "Intercambio de idiomas en Valencia en ÚNICO (language exchange): qué noche es, cómo funciona (mesas por idioma, sin pagar entrada o con consumición), cómo llegar a Joan Llorenç 55 y cómo apuntarse por WhatsApp. Página en español con un bloque en inglés (o la versión inglesa enlazada con hreflang). Si el dueño no lo hace, este tema se borra: no se inventa un evento.",
+      "keyword_principal": "language exchange valencia",
+      "busqueda": "language exchange valencia",
+      "volumen": "Keyword Planner 13-dic (Valencia): «language exchange valencia» 1.600/mes (abril 1.900; diciembre 2025 1.000), «intercambio de idiomas valencia» 170 (enero 320). Sin volumen: «quiz night valencia», «trivial bar valencia», «bares para solteros valencia», «bares para ir solo valencia» (0).",
+      "intencion": "ir a un plan concreto (estudiantes Erasmus, extranjeros que viven en Valencia y valencianos que practican inglés)",
+      "competencia": "Google enseña eventos, no bares: Meetup (Valencia Language Club, Valencia Expat Meetup en Cracovia Bar), Eventbrite («Friday/Saturday Language Exchange & Party») y valenciaevents.es. Ningún bar tiene una página propia bien hecha: hueco claro si el evento existe.",
+      "por_que": "Es la búsqueda con más volumen que he encontrado hoy para ÚNICO (1.600 al mes, más que «cachimba valencia» 390 o «tardeo valencia» 1.000) y la competencia son plataformas de eventos. Trae gente nueva entre semana. El pico es en abril: publicado a primeros de marzo llega a tiempo.",
+      "fuentes": "Google Ads Keyword Planner (API) 13-dic-2026; búsqueda en Google «language exchange Valencia bar weekly» 13-dic; Search Console 28 d (11-nov a 10-dic): hoy 0 búsquedas de este tipo nos llegan.",
+      "titulo_sugerido": "Intercambio de idiomas en Valencia (language exchange) | ÚNICO",
+      "descripcion_sugerida": "Language exchange en Valencia cada <día> en ÚNICO, Joan Llorenç 55: practica inglés y español con gente de todo el mundo entre cócteles y futbolín. Apúntate por WhatsApp.",
+      "slug_sugerido": "/intercambio-de-idiomas-valencia/",
+      "h2": [
+        "Intercambio de idiomas en Valencia: cómo funciona en ÚNICO",
+        "Language exchange in Valencia (in English)",
+        "Qué noche es y a qué hora",
+        "Cómo apuntarte y llegar a Joan Llorenç 55"
+      ],
+      "enlaces_internos": [
+        "https://unicovalencia.com/",
+        "https://unicovalencia.com/cocktails/",
+        "https://unicovalencia.com/torneo-futbolin-valencia/",
+        "https://unicovalencia.com/reservas-para-grupos-valencia/"
+      ],
+      "faqs": [
+        "¿Hay que pagar para ir al intercambio de idiomas?",
+        "¿Qué idiomas se practican?",
+        "¿Tengo que ir con alguien?",
+        "¿Hace falta reservar?"
+      ],
+      "pendiente_dueño": "Confirmar si ÚNICO hace o quiere hacer una noche de intercambio de idiomas (qué día). Sin eso, no se publica."
     }
   ],
   "plan_semana_2026-12-07": {
