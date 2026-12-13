@@ -1073,10 +1073,11 @@
         "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)",
         "Google Ads Keyword Planner (API), Ereván, 7-dic-2026",
         "Google Ads Keyword Planner (API), Armenia, 9-dic-2026 («xerox», «printer»)",
-        "Google Ads Keyword Planner (API), Armenia, 11-dic-2026 (копицентр, сканирование, estudiantes)"
+        "Google Ads Keyword Planner (API), Armenia, 11-dic-2026 (копицентр, сканирование, estudiantes)",
+        "Google Ads Keyword Planner (API), Armenia, 13-dic-2026"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
-      "volumen": "1.300 / 170 / 390 / 50 (110 en dic-2025) / 30 / 30 / 30 / 10 al mes (Keyword Planner, Armenia y Ereván, 7, 8 y 9-dic) · NUEVO 11-dic (Keyword Planner, Armenia): «копицентр» 50/mes (sube: 70-90 en ago-nov), «printing services near me» 30, «сканирование документов» 20, «копицентр ереван» 10, «печать фото на документы» 10; «распечатать курсовую», «печать реферата», «переплет диплома ереван», «scan documents yerevan», «xerox erevan», «tparan mot»: 0",
+      "volumen": "1.300 / 170 / 390 / 50 (110 en dic-2025) / 30 / 30 / 30 / 10 al mes (Keyword Planner, Armenia y Ereván, 7, 8 y 9-dic) · NUEVO 11-dic (Keyword Planner, Armenia): «копицентр» 50/mes (sube: 70-90 en ago-nov), «printing services near me» 30, «сканирование документов» 20, «копицентр ереван» 10, «печать фото на документы» 10; «распечатать курсовую», «печать реферата», «переплет диплома ереван», «scan documents yerevan», «xerox erevan», «tparan mot»: 0 · NUEVO 13-dic (Keyword Planner, Armenia): «laminacia» (plastificar, armenio con letras latinas) 70/mes y estable todo el año (50-90), «ламинирование документов» 10, «переплет» 20, «переплет документов» 10, «lamination near me» 10",
       "tipo": "pagina-servicio",
       "fecha_objetivo": "2026-12-23",
       "accion": "nueva (comprobado 6-dic: no existe página)",
@@ -1085,7 +1086,7 @@
       "tema": "Xerox (ksérox), impresión de documentos, copias y encuadernación en Ereván: formatos A4/A3, color y B/N, plazos, precio orientativo y envío del archivo por WhatsApp",
       "intencion": "compra",
       "competencia": "Comprobado 9-dic en Google: para «ксерокс ереван распечатать документы» solo salen fichas del directorio spyur.am (UPrint, Express Print); ninguna copistería tiene página propia que responda precios y plazos. Hueco claro.",
-      "por_que": "En Armenia «xerox» es la palabra para fotocopiar e imprimir: 1.300 búsquedas al mes y estable todo el año (1.000-1.600; parte es la marca de impresoras). Junto a «ксерокс» 170, «printer» 390 y «печать документов» 50 (110 en diciembre) es la búsqueda con más volumen de todas las de la imprenta. En Search Console ya salimos para «распечатать документы ереван» (12 impresiones, puesto 9,3) sin tener página. La portada no menciona ni xerox ni documentos (comprobado 9-dic). Añadido 11-dic: «копицентр» (50/mes y subiendo, 90 en noviembre) es la otra palabra rusa para lo mismo: debe ir en un H2 («Копицентр в Ереване: ксерокс, скан, печать») junto con el escaneo («сканирование документов» 20/mes). Las búsquedas de estudiantes (курсовая, реферат, диплом) dan 0 en Armenia: una línea en el texto, sin apartado propio.",
+      "por_que": "En Armenia «xerox» es la palabra para fotocopiar e imprimir: 1.300 búsquedas al mes y estable todo el año (1.000-1.600; parte es la marca de impresoras). Junto a «ксерокс» 170, «printer» 390 y «печать документов» 50 (110 en diciembre) es la búsqueda con más volumen de todas las de la imprenta. En Search Console ya salimos para «распечатать документы ереван» (12 impresiones, puesto 9,3) sin tener página. La portada no menciona ni xerox ni documentos (comprobado 9-dic). Añadido 11-dic: «копицентр» (50/mes y subiendo, 90 en noviembre) es la otra palabra rusa para lo mismo: debe ir en un H2 («Копицентр в Ереване: ксерокс, скан, печать») junto con el escaneo («сканирование документов» 20/mes). Las búsquedas de estudiantes (курсовая, реферат, диплом) dan 0 en Armenia: una línea en el texto, sin apartado propio. Añadido 13-dic: «laminacia» es la búsqueda más grande de esta ronda (70/mes, 12 meses seguidos con datos) y en Google solo salen directorios (spyur.am, kompass): poner un H2 «Ламинирование и переплет документов» / «Լամինացիա (laminacia) և կազմարարություն» y la palabra «laminacia» escrita así en el texto armenio. Confirmar con el dueño que plastifican y encuadernan documentos sueltos (la web solo nombra laminación en folletos).",
       "titulo_sugerido": "ru: Ксерокс, копицентр и распечатка документов в Ереване | Erevan Print · hy: Xerox և փաստաթղթերի տպագրություն Երևանում | Erevan Print · en: Xerox & Document Printing in Yerevan | Erevan Print",
       "descripcion_sugerida": "ru: Ксерокс, печать документов A4 и A3, цветная и ч/б, переплёт. Ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Пришлите файл в WhatsApp. (traducir a hy y en; máx. 155 caracteres)",
       "enlaces_internos": [
@@ -1109,7 +1110,8 @@
         "Сколько стоит распечатать страницу A4?",
         "Вы работаете поздно вечером?",
         "Делаете переплёт документов?"
-      ]
+      ],
+      "nota_marta": "13-dic: H2 de plastificado y encuadernado (laminacia 70/mes)."
     },
     {
       "web": "levantehub",
@@ -1589,14 +1591,16 @@
       "keyword_principal": "booklet printing yerevan / печать буклетов ереван / spiral binding",
       "tema": "Impresión de folletos, catálogos y encuadernación en espiral en Ereván: formatos (A5, A4), papel, tiradas pequeñas, plazos y pedido por WhatsApp (hy, ru, en)",
       "busqueda": "booklet printing / spiral binding (+ «in armenian»)",
-      "volumen": "pequeño: «брошюровка» 10/mes; «печать буклетов ереван», «booklet printing yerevan» y «spiral binding yerevan» 0 (Keyword Planner, Ereván)",
+      "volumen": "pequeño: «брошюровка» 10/mes; «печать буклетов ереван», «booklet printing yerevan» y «spiral binding yerevan» 0 (Keyword Planner, Ereván) · NUEVO 13-dic (Keyword Planner, Armenia): «флаеры» 30/mes (estable 20-40), «переплет» 20, «печать журналов» 10, «печать брошюр» 10, «catalog printing» 10 (competencia media); «печать каталогов» y «печать каталогов/брошюр ереван» 0",
       "intencion": "compra",
       "competencia": "no sale nadie local fuerte en estas consultas en inglés; en ruso/armenio, fichas de spyur.am",
-      "por_que": "En 28 días: 8 búsquedas de «booklet» (31 impr.), 6 de «spiral» (30) y 10 de «binding» (23), todas con 0 clics y posición 30-75 porque no hay página. La portada lista folletos sin página propia.",
+      "por_que": "En 28 días: 8 búsquedas de «booklet» (31 impr.), 6 de «spiral» (30) y 10 de «binding» (23), todas con 0 clics y posición 30-75 porque no hay página. La portada lista folletos sin página propia. Añadido 13-dic: «флаеры» (30/mes, estable) es la forma rusa que más se busca de esta familia: ponerla en el H1 o en el primer H2 ruso («Печать флаеров, буклетов и каталогов в Ереване»). En Google, para «печать каталогов брошюр Ереван» solo salen fichas de spyur.am (Print It, Las Print, Master Print, Mineh, 1 Print, Tparan.am): ninguna imprenta con página propia. La portada ya tiene los apartados «Флаеры и листовки» y «Каталоги и брошюры» sin página a la que enlazar: esta página debe ser su destino.",
       "fuentes": [
         "Search Console erevanprint.com 28 días (6-nov a 3-dic)",
         "sitemap leído el 6-dic",
-        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026"
+        "Google Ads Keyword Planner (API), Ereván, 7-dic-2026",
+        "Google Ads Keyword Planner (API), Armenia, 13-dic-2026",
+        "WebSearch 13-dic «печать каталогов брошюр Ереван типография»"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-06.md (repo privado levantehub-web)",
       "titulo_sugerido": "Booklet & Catalogue Printing and Spiral Binding in Yerevan | Erevan Print",
@@ -3521,6 +3525,46 @@
         "¿Hace falta reservar?"
       ],
       "pendiente_dueño": "Confirmar si ÚNICO hace o quiere hacer una noche de intercambio de idiomas (qué día). Sin eso, no se publica."
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "ru",
+        "hy",
+        "en"
+      ],
+      "fecha": "2027-02-24",
+      "fecha_objetivo": "2027-02-24",
+      "tipo": "pagina-servicio",
+      "accion": "nueva (comprobado 13-dic: no hay página; la portada no nombra ценники ni бейджи)",
+      "department": "seo-romu",
+      "area": "SEO local Ereván",
+      "tema": "Ценники, бейджи и дисконтные карты для магазинов и мероприятий в Ереване: etiquetas de precio, acreditaciones con cinta y tarjetas de descuento/fidelidad, con tiradas pequeñas y pedido por WhatsApp",
+      "busqueda": "ценники / печать ценников / бейджи на заказ / печать бейджей / дисконтные карты / пластиковые карты / badge printing / plastic card printing",
+      "volumen": "40 / 10 / 10 / 10 / 10 / 10 / 10 / 10 al mes; «ценники» 20-50 todos los meses, «дисконтные карты» 10 en 11 de 12 meses, «бейджи на заказ» 10 en 8 de 12 (Keyword Planner, Armenia, 13-dic-2026)",
+      "intencion": "compra (tiendas, farmacias, organizadores de eventos)",
+      "competencia": "baja (Keyword Planner LOW, salvo plastic card printing MEDIUM); sin dato de quién sale arriba en ruso para Ereván: mirarlo antes de escribir",
+      "por_que": "«ценники» (40/mes) es la búsqueda rusa estable más grande de esta ronda y Erevan Print no tiene nada que la trabaje. Junta en una página tres cosas que compran las mismas empresas (tiendas y eventos), suma unas 110 búsquedas al mes y no compite con ninguna página nuestra. Ojo: parte de «ценники» puede ser gente que busca precios; por eso el título lleva «печать ценников» y «на заказ».",
+      "condicion": "Solo si Erevan Print hace ценники, бейджи y tarjetas de plástico: confirmar con el dueño antes de escribir. Si no hace tarjetas de plástico, quitar ese apartado.",
+      "h2": [
+        "Печать ценников для магазинов и аптек",
+        "Бейджи на заказ для конференций и персонала",
+        "Дисконтные и пластиковые карты с логотипом",
+        "Сроки, тиражи и заказ в WhatsApp"
+      ],
+      "titulo_sugerido": "Печать ценников, бейджей и дисконтных карт в Ереване | Erevan Print",
+      "descripcion_sugerida": "Ценники для магазинов, бейджи для мероприятий и дисконтные карты с логотипом в Ереване. Малые тиражи, работаем с 07:00 до 00:00, расчёт в WhatsApp.",
+      "slug_sugerido": "ru: /ru/pechat-cennikov-bejdzhej-erevan/ · hy: /gnapitakner-bejer-tpagrutyun-erevan/ · en: /en/price-tags-badges-cards-printing-yerevan/",
+      "enlaces_internos": [
+        "/ru/ (apartado «Вывески и таблички»)",
+        "/ru/pechat-nakleek-etiketok-erevan/",
+        "página de papelería de empresa (3-feb)",
+        "página de roll up y rótulos (27-ene)"
+      ],
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Armenia, 13-dic-2026"
+      ],
+      "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-13.md (repo privado levantehub-web)"
     }
   ],
   "plan_semana_2026-12-07": {

@@ -28,7 +28,7 @@
         "Есть ли у Toby.am магазин, куда можно прийти?"
       ],
       "prioridad": 1,
-      "por_que": "Sin diferenciarnos, las 140 búsquedas al mes de «toby» siguen yendo a la otra tienda, que tiene ficha en mapas y valoraciones. Datos estructurados: name «Toby.am», url, logo, y quitar «Toby» a secas de alternateName. Ojo: la respuesta sobre tienda física debe confirmarla el dueño.",
+      "por_que": "Sin diferenciarnos, las 140 búsquedas al mes de «toby» siguen yendo a la otra tienda, que tiene ficha en mapas y valoraciones. Datos estructurados: name «Toby.am», url, logo, y quitar «Toby» a secas de alternateName. Ojo: la respuesta sobre tienda física debe confirmarla el dueño. 13-dic: los H1 siguen diciendo «Кенդանիների խանութ Toby» y «Зоомагазин Toby» sin «.am» (leído hoy). Search Console aún sin búsquedas de marca.",
       "fecha_propuesta": "2026-12-10",
       "propuesto_por": "Romu (marta)"
     },
@@ -307,7 +307,7 @@
         "Есть ли беззерновой Brit?"
       ],
       "prioridad": 3,
-      "por_que": "Toby es la tienda de Brit: la marca es suya. Hoy 2 H2 y ~250 palabras; falta explicar las líneas con productos y precios visibles.",
+      "por_que": "Toby es la tienda de Brit: la marca es suya. Hoy 2 H2 y ~250 palabras; falta explicar las líneas con productos y precios visibles. Añadido 13-dic: «brit premium by nature» 10/mes (8 de 12 meses), «brit care mini» 10, «brit fresh» 10 (Keyword Planner, Armenia): un H2 por línea (Brit Care, Brit Premium by Nature, Brit Fresh) con enlace a sus productos.",
       "fecha_propuesta": "2026-12-07",
       "propuesto_por": "Romu (marta)"
     },
@@ -594,6 +594,81 @@
       "prioridad": 5,
       "fecha": "2026-12-12",
       "nota": "Toby ya tiene piensos Senior 7+ en el catálogo. Prioridad baja: primero las categorías."
+    },
+    {
+      "tema": "Guía con calculadora: Сколько корма давать собаке и кошке в день (tabla por peso y edad + cuántos kg al mes → tamaño de Toby Box)",
+      "idioma": "ru (después hy y en)",
+      "busqueda": "сколько корма давать собаке / сколько корма давать кошке / норма корма для собаки / калькулятор корма для собак / калькулятор корма для кошек / сколько раз в день кормить собаку / сколько раз в день кормить кошку / можно ли смешивать сухой и влажный корм / dog food calculator / how much to feed a cat",
+      "volumen": "10 cada una al mes (unas 100 entre todas); «сколько корма давать кошке» 10 en 7 de 12 meses, «норма корма для собаки» 10 en 6 de 12, «сколько раз в день кормить кошку» 10 en sep-nov; «норма корма для кошки», «how much to feed a dog» y «как хранить сухой корм» 0 (Keyword Planner, Armenia, 13-dic y 9-dic-2026)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 13-dic-2026",
+      "intencion": "informativa justo antes de comprar (quien calcula la ración está decidiendo cuánto saco comprar)",
+      "competencia": "En Google (WebSearch 13-dic) salen las calculadoras de Royal Canin (Kazajistán, Ucrania, Letonia), Rambler y vetsaglik.com: ninguna tienda de Armenia. Hueco libre en ruso para Ereván.",
+      "accion": "nueva",
+      "titulo_sugerido": "Сколько корма давать собаке и кошке в день: таблица и калькулятор | Toby.am",
+      "descripcion_sugerida": "Норма сухого и влажного корма по весу и возрасту собаки или кошки, сколько раз кормить и сколько кг нужно в месяц. Доставка корма по Еревану.",
+      "slug_sugerido": "ru: /ru/blog/skolko-korma-davat/ · hy: /blog/vorqan-ker-tal/ · en: /en/blog/how-much-to-feed/",
+      "h2": [
+        "Сколько сухого корма давать собаке: таблица по весу",
+        "Сколько корма давать кошке и котёнку",
+        "Сколько раз в день кормить собаку и кошку",
+        "Можно ли смешивать сухой и влажный корм",
+        "Калькулятор: сколько килограммов корма нужно в месяц",
+        "Toby Box: нужный мешок каждый месяц в один и тот же день"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-sobak/",
+        "/ru/korm-dlya-koshek/",
+        "/ru/suhoj-korm/",
+        "/ru/vlazhnyj-korm/",
+        "/ru/#box",
+        "/ru/blog/chem-kormit-shchenka/",
+        "/ru/blog/chem-kormit-koshku/"
+      ],
+      "faqs": [
+        "Сколько граммов сухого корма давать собаке 10 кг?",
+        "Сколько корма давать кошке 4 кг в день?",
+        "Сколько раз в день кормить взрослую собаку?",
+        "Можно ли смешивать сухой и влажный корм?",
+        "На сколько хватит мешка 12 кг?"
+      ],
+      "prioridad": 3,
+      "por_que": "Una sola página recoge unas 10 búsquedas pequeñas pero vivas todo el año y lleva directo a Toby Box: si el cliente ve «tu perro de 25 kg gasta unos 10 kg al mes», el siguiente paso es suscribirse. La web ya tiene el buscador de razas: la calculadora reutiliza esa idea. Las tablas deben salir de las raciones que ponen Brit y Carnilove en sus sacos (no inventar gramos).",
+      "fecha_propuesta": "2026-12-13",
+      "propuesto_por": "Romu (marta)"
+    },
+    {
+      "tema": "Página de marca Ontario (y una línea de Vincent dentro), como las de Brit y Carnilove",
+      "idioma": "ru (después hy y en)",
+      "busqueda": "ontario корм для кошек / ontario для кошек / ontario cat food / ontario корм / vincent dog food",
+      "volumen": "10 / 10 / 10 / 10 / 10 al mes; «ontario корм для кошек» 10 en 9 de 12 meses (Keyword Planner, Armenia, 13-dic y días anteriores). «ontario» solo da 210 pero mezcla la provincia de Canadá: no contar con ella. «vincent корм» 0.",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 13-dic-2026",
+      "intencion": "compra de marca",
+      "competencia": "sin dato de quién sale arriba en Armenia; Keyword Planner LOW",
+      "accion": "nueva (comprobado 13-dic: solo existen /brit/ y /carnilove/ en hy, ru y en)",
+      "titulo_sugerido": "Корм Ontario для кошек и собак в Ереване с доставкой | Toby.am",
+      "descripcion_sugerida": "Сухой и влажный корм Ontario для кошек и собак в Ереване: состав, для кого подходит, доставка на дом и Toby Box каждый месяц.",
+      "slug_sugerido": "ru: /ru/ontario/ · hy: /ontario/ · en: /en/ontario/",
+      "h2": [
+        "Ontario для кошек",
+        "Ontario для собак",
+        "Чем Ontario отличается от Brit и Carnilove",
+        "Доставка по Еревану и Toby Box"
+      ],
+      "enlaces_internos": [
+        "/ru/brit/",
+        "/ru/carnilove/",
+        "/ru/korm-dlya-koshek/",
+        "/ru/korm-dlya-sobak/"
+      ],
+      "faqs": [
+        "Ontario — это какой класс корма?",
+        "Где купить Ontario в Ереване?",
+        "Есть ли Ontario для стерилизованных кошек?"
+      ],
+      "prioridad": 4,
+      "por_que": "Las tres palabras de Ontario para gatos salen casi todos los meses y Toby ya vende la marca (está en las portadas y en las categorías), pero no tiene página propia: hoy esas búsquedas no tienen a dónde llegar. Mismo molde que /brit/ y /carnilove/, poco esfuerzo.",
+      "fecha_propuesta": "2026-12-13",
+      "propuesto_por": "Romu (marta)"
     }
   ]
 }
