@@ -1,0 +1,48 @@
+[
+  {
+    "id": "tareas/2026-12-13_seo_oportunidades-erevanprint",
+    "fecha": "2026-12-13",
+    "hora": "17:41",
+    "depto": "seo",
+    "agente": "marta",
+    "web": "erevanprint",
+    "tipo": "informe",
+    "estado": "hecho",
+    "tarea": "Romu · SEO a fondo · Erevan Print",
+    "resumen": "Mejor hallazgo: «laminacia» (plastificar, armenio con letras latinas) 70 búsquedas al mes y estable; en Google solo salen directorios. Va a la página de copistería del 23-dic.",
+    "texto": "Datos: Search Console 7 días (4-10 dic): 28 clics y 838 impresiones, puesto 8,6 (semana anterior 49 clics): baja por diciembre, el puesto no empeora. Contactos en 28 días: 20 clics en WhatsApp y 8 formularios enviados.\n\nBúsquedas (volumen Keyword Planner, Armenia, 13-dic · intención · competencia · qué hacer):\n- laminacia · 70/mes, estable · compra · solo directorios · H2 de plastificado en la página de copistería (23-dic)\n- ценники (etiquetas de precio) · 40/mes · compra · baja · página nueva 24-feb\n- photo book · 40/mes · compra · baja · preguntar si hacen fotolibros\n- флаеры · 30/mes · compra · baja · H1/H2 de la página de folletos (6-ene)\n- переплет (encuadernar) · 20/mes · compra · baja · página de copistería\n- car wrap · 20/mes · dudosa · baja · solo nombrarla en vinilo\n- бейджи, дисконтные карты, пластиковые карты · 10 cada una · compra · baja · página 24-feb\n- печать журналов/брошюр, catalog printing · 10 cada una · compra · baja · página de folletos\n- плоттерная резка, таблички на дверь · 10 · compra · baja · página de rótulos (27-ene)\n\nPlan SEO: 1) plastificado y encuadernado en la copistería; 2) folletos con «флаеры»; 3) quitar los textos en español de las portadas (Ir al contenido, cookies, Desarrollado por); 4) página de ценники y бейджи si las hacen; 5) fotolibros si los hacen; 6) el título inglés de la portada ya está cambiado: medir «print yerevan» el 20-dic.\n\nCola de Monika (miércoles): 23-dic y 6-ene ampliados; nuevo 24-feb «Печать ценников, бейджей и дисконтных карт в Ереване» (solo si Erevan Print lo hace). Cola fijada hasta el 24-feb.",
+    "enlaces": [
+      {
+        "t": "Informe completo",
+        "u": "https://github.com/Haruuth/levantehub-web/blob/main/seguimiento/oportunidades/erevanprint/2026-12-13.md"
+      },
+      {
+        "t": "Cola de temas",
+        "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/cola-diaria.json"
+      }
+    ]
+  },
+  {
+    "id": "tareas/2026-12-13_seo_oportunidades-toby",
+    "fecha": "2026-12-13",
+    "hora": "17:41",
+    "depto": "seo",
+    "agente": "marta",
+    "web": "toby",
+    "tipo": "informe",
+    "estado": "hecho",
+    "tarea": "Romu · SEO a fondo · Toby.am",
+    "resumen": "Toby.am duplica impresiones cada día (4→11→17) y ya hay 12 clics en carrito y 11 en Toby Box. Idea nueva: guía-calculadora de raciones que lleve a Toby Box.",
+    "texto": "Datos: Search Console hasta 10-dic: 32 impresiones, 0 clics, puesto 23 (web de 6 días en Google). Analytics 28 días: 61 usuarios, 2 desde Google, 12 clics en «añadir al carrito», 11 en Toby Box.\n\nBúsquedas (volumen Keyword Planner, Armenia, 13-dic · intención · competencia · qué hacer):\n- сколько корма давать кошке / норма корма для собаки / калькулятор корма (perros y gatos) / сколько раз в день кормить / можно ли смешивать сухой и влажный · 10 cada una, unas 100 entre todas · antes de comprar · solo Royal Canin y webs rusas · guía-calculadora nueva\n- ontario корм для кошек · 10/mes, 9 de 12 meses · compra de marca · baja · página de marca Ontario nueva\n- brit premium by nature, brit care mini, brit fresh · 10 cada una · compra de marca · baja · H2 en /brit/\n- carnilove для кошек · 10/mes · compra · baja · H2 en /carnilove/\n- peso, light, gatos de casa, gatitos hasta 1 año: 0 · no trabajar\n\nPlan SEO: 1) diferenciar Toby.am de la tienda Toby de Gai (los H1 siguen diciendo «Зоомагазин Toby»); 2) quitar el H2 vacío de las portadas; 3) apartados por tipo en las categorías rusas; 4) guía-calculadora; 5) página Ontario; 6) H2 por línea en Brit y Carnilove.\n\nTemas nuevos en toby-temas.json: «Сколько корма давать собаке и кошке: таблица и калькулятор» (prioridad 3) y «Página de marca Ontario» (prioridad 4), con títulos, descripciones, slugs, H2, enlaces y preguntas.",
+    "enlaces": [
+      {
+        "t": "Informe completo",
+        "u": "https://github.com/Haruuth/levantehub-web/blob/main/seguimiento/oportunidades/toby/2026-12-13.md"
+      },
+      {
+        "t": "Temas de Toby.am",
+        "u": "https://github.com/Haruuth/levantehub-contenido/blob/main/investigacion/toby-temas.json"
+      }
+    ]
+  }
+]
