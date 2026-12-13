@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 1.9 (11-dic-2026)
+ * Version: 2.0 (13-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -46,6 +46,11 @@ function lh_seo_ajuste() {
             '/cumpleanos-en-valencia/' => [
                 't' => 'Celebrar tu cumpleaños en Valencia: bar con zona reservada | ÚNICO',
                 'd' => 'Celebrar tu cumpleaños en Valencia en ÚNICO (Juan Llorens 55): zona reservada para tu grupo, catering, cócteles, futbolín y dardos. Reserva por WhatsApp.',
+            ],
+            // 13-dic (Lumen, recomendación 2 de Álex): grupos en el puesto 18,9 con 627 impresiones y 3 clics (Search Console 13-nov a 10-dic); temporada de Navidad.
+            '/reservas-para-grupos-valencia/' => [
+                't' => 'Reservas para grupos y Navidad en Valencia | ÚNICO e ICONIC',
+                'd' => 'Reserva para tu grupo en ÚNICO o ICONIC Club (Juan Llorens): copas de Navidad con amigos o de empresa, cumpleaños de adultos, quedadas y afterworks. Por WhatsApp.',
             ],
             // 8-dic (orden del dueño, artículo de Monika): «nochevieja valencia» (2.900 búsquedas en diciembre).
             '/navidad-y-nochevieja-en-valencia/' => [
