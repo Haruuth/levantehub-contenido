@@ -33,3 +33,4 @@ fecha | ficha | tema | enlace del botón
 2026-12-10 | Vahe Photo | No solo bodas: sesiones de pareja, familia y grupos, retratos, eventos y fotografía corporativa | https://wa.me/34633878699?text=Hola%20Vahe%2C%20quiero%20pedir%20presupuesto%20para%20mi%20boda
 2026-12-11 | LevanteHUB | Herramienta gratis: calculadora de precio de venta y margen (con IVA, markup y ventas para cubrir gastos fijos) | https://levantehub.es/herramientas/calculadora-margen-precio-venta
 2026-12-12 | LevanteHUB | Guía: cierre de año para autónomos (antes del 31-dic y modelos 303/130 en enero, RDL 43/2026) | https://levantehub.es/servicios-web/cierre-de-ano-autonomos
+2026-12-13 | LevanteHUB | Herramienta gratis: generador de respuestas a reseñas de Google (negativas, positivas y falsas; tono cercano o formal) | https://levantehub.es/herramientas/respuestas-resenas-google
