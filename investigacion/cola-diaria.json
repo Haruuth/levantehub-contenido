@@ -1481,12 +1481,13 @@
       "volumen": "30/mes «impermeabilizacion de fachadas» en zona Valencia (pico 40 en ene-2026) y 320/mes en España (pico 590 en feb-2026), competencia alta, CPC 0,62-3,36 € Valencia y 0,64-5,32 € España (se paga caro: es búsqueda de cliente); «impermeabilizar fachada precio» 10; «pintura impermeabilizante fachada» 10 Valencia / 90 España. KP ideas 9-dic: «impermeabilización de fachadas» 30, «impermeabilizar fachadas exteriores» 20, «impermeabilizacion fachada» 20 (familia ~100/mes en Valencia). Fuente: Keyword Planner 9-dic.",
       "intencion": "compra / presupuesto (filtraciones y humedad que entra por la fachada)",
       "competencia": "Arriba salen directorios: Habitissimo (guía de precios act. 16-sep-2026, sin preguntas frecuentes y con precios que se contradicen: 35 € vs 80 €/m²) y listados de empresas de Habitissimo/Cronoshare; OCU tiene un hilo (5-jun-2026) con un «ranking» de 5 empresas de impermeabilización de Valencia hecho por administradores de fincas. Ninguna explica cómo se hace sin andamio ni cómo saber si la humedad viene de la fachada, de la terraza o de una bajante.",
-      "por_que": "Ninguna página nuestra usa la frase «impermeabilización de fachadas» (comprobado 9-dic en portada, pintura, rehabilitación y restauración); la de terrazas es de terrazas y cubiertas. Es la búsqueda de servicio con el CPC más alto del nicho (hasta 5,32 €) y su pico es enero-febrero, justo cuando llueve y aparecen las manchas: publicar el 4-ene llega antes del pico. Diferenciar de pintura: aquí el problema es el agua (filtraciones, humedades, fisuras), allí la estética.",
+      "por_que": "Ninguna página nuestra usa la frase «impermeabilización de fachadas» (comprobado 9-dic en portada, pintura, rehabilitación y restauración); la de terrazas es de terrazas y cubiertas. Es la búsqueda de servicio con el CPC más alto del nicho (hasta 5,32 €) y su pico es enero-febrero, justo cuando llueve y aparecen las manchas: publicar el 4-ene llega antes del pico. Diferenciar de pintura: aquí el problema es el agua (filtraciones, humedades, fisuras), allí la estética. · 13-dic (Romu): «hidrofugante fachada» 110/mes en España (pico 170 en feb-abr, competencia alta) y 10 en Valencia; «pintura elastomerica fachada» 10. «pintura impermeable fachada», «pintura siloxano fachada» y «tratamiento hidrofugo fachada» dan 0: usar las palabras «hidrofugante» y «elástica» en un H2 («Hidrofugante, siloxano o pintura elástica: cuál elegir»), no en el título.",
       "fuentes": [
         "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 9-dic-2026 04:21 (pedida de Romu), zona Valencia salvo que se diga España",
         "habitissimo.es/presupuestos/impermeabilizar-fachada (act. 16-sep-2026), leída 9-dic",
         "ocu.org hilo 20511 (5-jun-2026), leído 9-dic",
-        "fachadaslevante.es: portada, pintura, rehabilitación, restauración y terrazas leídas 9-dic"
+        "fachadaslevante.es: portada, pintura, rehabilitación, restauración y terrazas leídas 9-dic",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 13-dic-2026 05:22 (pedida de Romu), zona Valencia salvo que se diga España"
       ],
       "titulo_sugerido": "Impermeabilización de fachadas en Valencia: sistemas y precio",
       "descripcion_sugerida": "¿Entra agua o humedad por la fachada? Te explicamos qué sistema conviene en tu edificio, cuánto cuesta por m² y cómo se hace sin andamio en Valencia.",
@@ -3169,7 +3170,9 @@
         "Search Console 5-nov a 2-dic-2026 (recolector, levantehub-web)",
         "Web pública fachadaslevante.es leída el 5-dic-2026 (títulos, H1, sitemap)",
         "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España",
-        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 10-dic-2026 04:24 (pedida de Romu), zona Valencia salvo que se diga España"
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 10-dic-2026 04:24 (pedida de Romu), zona Valencia salvo que se diga España",
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 13-dic-2026 05:22 (pedida de Romu), zona Valencia salvo que se diga España",
+        "habitissimo.es/presupuestos/quitar-graffiti (act. 16-sep-2026), leída 13-dic con el lector por GitHub"
       ],
       "fecha_objetivo": "2027-03-08",
       "fecha": "2027-03-08",
@@ -3178,7 +3181,7 @@
       "tema": "Limpieza de fachadas en Valencia sin andamio: precio y cuándo conviene",
       "keyword_principal": "limpieza de fachadas valencia",
       "competencia": "No hay página propia: la búsqueda cae en la portada (pos. 60-68). Competencia por leer.",
-      "por_que": "Search Console (28 d): «limpieza de fachadas valencia» 81 impr. (pos. 67,5) + 20 (pos. 63,5) + «limpieza fachadas sin andamios valencia» 21 (pos. 60): unas 120 impr., 0 clics, todas en la portada. · 8-dic (Romu): pasa del 28-dic al 1-feb porque «aluminosis» (720/mes en Valencia) tiene 36 veces más demanda; la limpieza (10-20/mes) no tiene pico en enero. · 10-dic (Romu): pasa del 1-feb al 22-feb para dejar sitio a la monocapa (320/mes en Valencia frente a 10-20/mes de limpieza). KP 10-dic: «limpieza de fachadas precio», «lavado de fachadas» y «limpieza de ladrillo caravista» 10/mes cada una; «hidrofugar fachada» 10 Valencia / 110 España (pico 170 en feb): meter un H2 de hidrofugar tras limpiar el ladrillo. · 11-dic (Romu): pasa del 22-feb al 1-mar para dejar sitio a «colores para fachadas» (170/mes en España, pico 210 en marzo), que tiene pico en marzo y necesita publicarse antes; la limpieza (10-20/mes) no tiene pico. · 12-dic: pasa al 8-mar para dejar el 1-mar a la guía de humedades (más volumen y su pico es ene-mar).",
+      "por_que": "Search Console (28 d): «limpieza de fachadas valencia» 81 impr. (pos. 67,5) + 20 (pos. 63,5) + «limpieza fachadas sin andamios valencia» 21 (pos. 60): unas 120 impr., 0 clics, todas en la portada. · 8-dic (Romu): pasa del 28-dic al 1-feb porque «aluminosis» (720/mes en Valencia) tiene 36 veces más demanda; la limpieza (10-20/mes) no tiene pico en enero. · 10-dic (Romu): pasa del 1-feb al 22-feb para dejar sitio a la monocapa (320/mes en Valencia frente a 10-20/mes de limpieza). KP 10-dic: «limpieza de fachadas precio», «lavado de fachadas» y «limpieza de ladrillo caravista» 10/mes cada una; «hidrofugar fachada» 10 Valencia / 110 España (pico 170 en feb): meter un H2 de hidrofugar tras limpiar el ladrillo. · 11-dic (Romu): pasa del 22-feb al 1-mar para dejar sitio a «colores para fachadas» (170/mes en España, pico 210 en marzo), que tiene pico en marzo y necesita publicarse antes; la limpieza (10-20/mes) no tiene pico. · 12-dic: pasa al 8-mar para dejar el 1-mar a la guía de humedades (más volumen y su pico es ene-mar). · 13-dic (Romu): «pintura antigraffiti» 170/mes en España (estable 140-260, competencia alta) y 20 en Valencia; «limpieza de graffitis valencia» y «quitar graffitis fachada» 0. Habitissimo «quitar graffiti» (act. 16-sep-2026): media 50 €/m² (30-70). SOLO si la empresa limpia pintadas o aplica antigraffiti (confirmar con el dueño): una pregunta frecuente «¿Quitáis pintadas y ponéis protección antigraffiti?»; si no lo hace, no mencionarlo.",
       "titulo_sugerido": "Limpieza de fachadas en Valencia sin andamio: cuándo y cuánto cuesta",
       "descripcion_sugerida": "Limpieza de fachadas de edificios y comunidades en Valencia con trabajos verticales. Precio orientativo y presupuesto en 1 minuto.",
       "enlaces_internos": [
@@ -3412,6 +3415,51 @@
         "página de mantenimiento web (29-dic)",
         "/clientes"
       ]
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "fecha": "2027-03-15",
+      "fecha_objetivo": "2027-03-15",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/reformas-y-restauracion-valencia/ (no crear página nueva)",
+      "tema": "Mejorar la página de restauración: restauración de fachadas antiguas y de piedra en Valencia (molduras, cornisas, balcones, sillería)",
+      "keyword_principal": "restauracion de fachadas valencia",
+      "busqueda": "restauración de fachadas valencia / restauración de fachadas antiguas valencia / fachada de piedra / reforma de fachadas valencia",
+      "volumen": "«restauracion de fachadas valencia» 10/mes (pico 40 en ene-2026, competencia alta); «fachada de piedra» 90/mes en Valencia (pico 140 en junio). Fuente: Keyword Planner 13-dic. Search Console (28 d, 12-nov a 9-dic): la familia «restauración/reforma de fachadas (antiguas) valencia» suma unas 230 impresiones en la página de restauración, todas en el puesto 63-83 y 0 clics.",
+      "intencion": "compra / presupuesto (comunidades y propietarios de edificios antiguos); «fachada de piedra» es mixta (ideas y limpieza)",
+      "competencia": "Arriba, directorios (Habitissimo «empresas de rehabilitación de fachadas en Valencia» y listados por pueblos). Certicalia no se pudo leer (403). Ninguno explica la restauración de fachadas antiguas de Valencia (molduras, cornisas, piedra, edificios de Ciutat Vella, Ruzafa o el Cabanyal) ni cómo se hace sin andamio.",
+      "por_que": "La página tiene el H1 «Reformas y restauración en Valencia» (sin «fachadas») y la plantilla repetida de H2 («Qué conviene revisar.», «Primero definir. Después ejecutar.»…), y Google la tiene en el puesto 70-80 para todas sus búsquedas (450 impresiones en 28 días, 0 clics). Su título ya es bueno («Restauración de fachadas en Valencia | Empresa y precios»): falta que el H1 y los H2 digan lo mismo y contenido propio sobre fachadas antiguas y de piedra. «fachada de piedra» (90/mes) es la búsqueda con más volumen de la familia y la página no la nombra. Se publica en marzo, antes del pico de junio de «fachada de piedra». Si el H1 se arregla antes (lo tiene apuntado Lumen/Tuerca), Monika solo hace el contenido.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 13-dic-2026 05:22 (pedida de Romu), zona Valencia salvo que se diga España",
+        "Search Console, seguimiento/datos/ultimo/search_console.json (28 d: 12-nov a 9-dic-2026), cruce búsqueda-página",
+        "fachadaslevante.es/reformas-y-restauracion-valencia/ leída 13-dic con el lector por GitHub (título, H1, H2)",
+        "Informe Romu 11-dic: «edificios históricos», «Ciutat Vella», «Ruzafa», «Cabanyal» dan 0-10/mes: usarlos solo en el texto"
+      ],
+      "titulo_sugerido": "Restauración de fachadas en Valencia | Empresa y precios (mantener)",
+      "h1_sugerido": "Restauración de fachadas en Valencia",
+      "h2": [
+        "Restauración de fachadas antiguas: molduras, cornisas y balcones",
+        "Fachadas de piedra y ladrillo visto: limpieza, juntas y protección",
+        "Edificios antiguos de Valencia (Ciutat Vella, Ruzafa, Cabanyal): qué tener en cuenta",
+        "Restaurar sin andamio: cuándo se puede con trabajos verticales",
+        "Precio de restaurar una fachada en Valencia"
+      ],
+      "descripcion_sugerida": "Restauración de fachadas antiguas y de piedra en Valencia: molduras, cornisas y balcones, con o sin andamio. Calcula gratis el precio orientativo en 1 minuto.",
+      "enlaces_internos": [
+        "/rehabilitacion-de-edificios-valencia/",
+        "/pintura-de-fachadas-valencia/",
+        "/reparacion-de-grietas-valencia/",
+        "/presupuesto-fachadas-valencia/",
+        "/trabajos-realizados/"
+      ],
+      "faqs": [
+        "¿Se puede restaurar una fachada antigua sin andamio?",
+        "¿Qué diferencia hay entre rehabilitar y restaurar una fachada?",
+        "¿Hace falta permiso del Ayuntamiento para restaurar la fachada de un edificio antiguo en Valencia?",
+        "¿Cómo se limpia una fachada de piedra sin dañarla?"
+      ],
+      "nota": "Nada inventado: precios y trabajos solo si los da la empresa o salen de una fuente citada. No pisar a rehabilitación (21-dic): esta página es «restauración/antiguas/piedra», aquella «rehabilitación de fachadas/comunidades»."
     }
   ],
   "plan_semana_2026-12-07": {
