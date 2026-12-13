@@ -3231,7 +3231,8 @@
       "descripcion_sugerida": "Tu ficha de Google optimizada y activa cada semana para salir en Google Maps en Valencia. Casos reales: ÚNICO 818 reseñas, Charlie Brownie 830.",
       "estado": "pendiente",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
-      "quien": "Claude (chat del dueño) — no Monika"
+      "quien": "Claude (chat del dueño) — no Monika",
+      "notas_romu": "Romu 13-dic: OJO, no poner «Alta en Google Maps» en el título de /google-business. Para «alta en google maps valencia» (156 impresiones) compiten 6 páginas nuestras y la que mejor va es la guía /google-business/guias/alta-google-maps-valencia (puesto 15,3); /google-business está en el 63,6. Si /google-business se titula igual, puede hundir a la guía. Propuesta: /google-business trabaja «posicionamiento en Google Maps» (70/mes España, 210 de máximo; puja hasta 10 € por clic) y «gestión de la ficha»; título sugerido «Posicionamiento en Google Maps en Valencia · 74,95 €/mes». Y la guía de alta enlaza a /google-business dentro del texto con «te la llevamos nosotros»."
     },
     {
       "web": "levantehub",
@@ -3246,7 +3247,8 @@
       "descripcion_sugerida": "Más reservas desde Google para tu restaurante o bar en Valencia: web, carta, reservas y ficha de Google. Casos reales de restaurantes de Valencia.",
       "estado": "pendiente",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
-      "quien": "Claude (chat del dueño) — no Monika"
+      "quien": "Claude (chat del dueño) — no Monika",
+      "notas_romu": "Romu 13-dic: añadir H2 «Carta digital con QR» (carta digital restaurante 260/mes España, 40 Valencia) y «Reservas online desde Google» (reservas online restaurante 480/mes España, 880 en dic-2025). Enlazar la futura herramienta de carta digital de Mher."
     },
     {
       "web": "levantehub",
@@ -3261,7 +3263,8 @@
       "descripcion_sugerida": "Precios reales de una web para un negocio pequeño en 2026: plantilla, autónomo, agencia y cuota mensual. Qué incluye cada opción y qué no.",
       "estado": "pendiente",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
-      "quien": "Claude (chat del dueño) — no Monika"
+      "quien": "Claude (chat del dueño) — no Monika",
+      "notas_romu": "Romu 13-dic: incluir la palabra «presupuesto» en un H2 («Presupuesto de una página web: qué pedir y qué comparar»): presupuesto pagina web 260/mes España, puja hasta 7,24 € por clic. Rivales: Cronoshare (precio medio 800 €) y Trustlocal, directorios que piden tus datos; nuestra ventaja es el precio publicado sin pedir nada."
     },
     {
       "web": "levantehub",
@@ -3276,7 +3279,8 @@
       "descripcion_sugerida": "Tu web siempre actualizada, con copias de seguridad y protegida contra hackeos. Incluido en el Plan Web de 99 €/mes.",
       "estado": "pendiente",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
-      "quien": "Claude (chat del dueño) — no Monika"
+      "quien": "Claude (chat del dueño) — no Monika",
+      "notas_romu": "Romu 13-dic: añadir H2 «¿Te han hackeado la web?»: wordpress hackeado 40/mes España (110 en nov-2026, sube), copias de seguridad wordpress 70, seguridad wordpress 50. Usar el caso real del 11-dic sin dar el nombre del cliente si no lo autoriza."
     },
     {
       "web": "erevanprint",
@@ -3316,6 +3320,98 @@
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-12.md (repo privado levantehub-web)",
       "nota_marta": "Ojo: el título actual funciona (pos. 5-6). Cambiar solo si se mantiene «печать наклеек» y «Ереван» al principio."
+    },
+    {
+      "web": "levantehub",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "intencion": "compra (servicio)",
+      "origen": "romu-13dic",
+      "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
+      "fecha": "2026-12-31",
+      "tema": "mejorar https://levantehub.es/servicios-web para «diseñador web Valencia»",
+      "busqueda": "diseñador web valencia / diseñador web freelance valencia / programador web valencia",
+      "volumen": "diseñador web valencia 1.300/mes Valencia (1.900 en nov-2026, sube; 880 en dic-2025), competencia MEDIA, puja hasta 7 € por clic; diseñador web freelance valencia 30; programador web valencia 30",
+      "competencia": "Los que buscan «diseñador» quieren una persona, no una gran agencia: salen diseñadores freelance y directorios (Trustlocal, Proveedores.com)",
+      "por_que": "Es tan buscada como «diseño web valencia» (1.300) y sube. No es una página nueva: misma intención que /servicios-web. Hoy esa página no dice «diseñador web» en ningún título ni encabezado.",
+      "titulo_sugerido": "(mantener el título actual) + H2 «Tu diseñador web en Valencia: una persona que te atiende»",
+      "descripcion_sugerida": "(mantener) · añadir foto y nombre de quién hace la web, WhatsApp directo y 2-3 webs hechas",
+      "enlaces_internos": [
+        "/equipo",
+        "/clientes",
+        "/seo-valencia",
+        "/contacto"
+      ]
+    },
+    {
+      "web": "levantehub",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "intencion": "compra (servicio)",
+      "origen": "romu-13dic",
+      "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
+      "fecha": "2027-01-05",
+      "tema": "mejorar https://levantehub.es/seo-valencia para «consultor SEO Valencia»",
+      "busqueda": "consultor seo valencia / consultor seo local valencia / auditoria seo valencia",
+      "volumen": "consultor seo valencia 390/mes Valencia (880 de máximo; 480 en dic-2025), competencia BAJA, puja hasta 7,82 € por clic; auditoria seo valencia 20 (110 de máximo). Ya salimos: «consultor seo valencia» puesto 39 con la página inglesa /en/web-design-seo-valencia",
+      "competencia": "Consultores freelance con su nombre y fichas en directorios (Semrush Agency Partners, Trustlocal)",
+      "por_que": "390 búsquedas al mes con competencia BAJA y Google ya nos asocia (puesto 39) pero con la página en inglés. La página española /seo-valencia (nueva) debe recoger esa búsqueda.",
+      "titulo_sugerido": "(mantener «Agencia SEO en Valencia…») + H2 «Consultor SEO en Valencia: quién lleva tu proyecto» y pregunta frecuente «¿Hacéis auditoría SEO?»",
+      "descripcion_sugerida": "(mantener)",
+      "enlaces_internos": [
+        "/diagnostico (auditoría gratis)",
+        "/equipo",
+        "/clientes",
+        "/academia/guias/seo-local-valencia-negocio-pequeno (que enlace a /seo-valencia dentro del texto)"
+      ]
+    },
+    {
+      "web": "levantehub",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "intencion": "compra (servicio)",
+      "origen": "romu-13dic",
+      "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
+      "fecha": "2027-01-07",
+      "tema": "Cuánto cuesta el SEO en 2026: precio del SEO local, la auditoría y la cuota mensual (página nueva de precios)",
+      "busqueda": "precio seo / auditoria seo precio / cuanto cuesta el seo / precio seo local / cuanto cuesta posicionar una web",
+      "volumen": "precio seo 170/mes España (260 de máximo); auditoria seo precio 70 (210 de máximo); cuanto cuesta el seo 30; precio seo local 10; cuanto cuesta posicionar una web 10 · Valencia: precio seo 20",
+      "competencia": "Guías de agencias grandes y directorios con rangos de precio muy amplios y sin precio propio",
+      "por_que": "Quien busca el precio del SEO está comparando para contratar. Nadie publica un precio cerrado; LevanteHUB sí (Plan Web 99 €/mes y Plan Ficha 74,95 €/mes). La FAQ de /seo-valencia lo toca en una línea: una página propia puede salir para las 5 búsquedas sin pisar «agencia SEO Valencia».",
+      "titulo_sugerido": "Cuánto cuesta el SEO en 2026: precios reales para un negocio",
+      "descripcion_sugerida": "Precio del SEO local, de una auditoría y de la cuota mensual en 2026: qué incluye cada opción, qué es caro y qué es barato. Con nuestro precio publicado.",
+      "enlaces_internos": [
+        "/seo-valencia",
+        "/google-business",
+        "página «Cuánto cuesta una página web» (24-dic)",
+        "/diagnostico"
+      ]
+    },
+    {
+      "web": "levantehub",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "intencion": "compra (servicio)",
+      "origen": "romu-13dic",
+      "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
+      "fecha": "2027-01-12",
+      "tema": "Rediseño de página web en Valencia: renueva tu web antigua sin perder Google (página de servicio)",
+      "busqueda": "rediseño web / rediseño pagina web / renovar pagina web / migrar web a wordpress",
+      "volumen": "rediseño web 50/mes España (140 en nov-2026, sube) y 10 Valencia; rediseño pagina web 10; renovar pagina web 10; migrar web a wordpress 10",
+      "competencia": "Agencias con páginas genéricas de «rediseño» sin precio ni explicación de cómo no perder posiciones",
+      "por_que": "Volumen pequeño pero con intención de compra clara y subiendo; además es lo que necesitan los negocios que ya tienen una web vieja (la mayoría de los que vemos en el diagnóstico). Ventaja: explicar cómo se cambia de web sin perder lo que ya sale en Google (redirecciones), que es lo que da miedo.",
+      "titulo_sugerido": "Rediseño de página web en Valencia sin perder Google",
+      "descripcion_sugerida": "Renovamos tu web antigua manteniendo lo que ya te funciona en Google: mismas direcciones, más rápida y lista para móvil. 600 € + 99 €/mes.",
+      "enlaces_internos": [
+        "/servicios-web",
+        "/diagnostico",
+        "página de mantenimiento web (29-dic)",
+        "/clientes"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {

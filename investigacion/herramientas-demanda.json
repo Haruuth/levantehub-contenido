@@ -509,5 +509,62 @@
     "dia_mher": "2027-01-30 (sábado)",
     "por_que_ahora": "Fácil de hacer, sube y encaja con la mejora de la guía de Analytics (15-feb).",
     "actualizado_romu": "2026-12-12 01:17"
+  },
+  {
+    "herramienta": "Carta digital con QR para restaurantes y bares (crea la carta, descarga el QR para las mesas)",
+    "busqueda": "carta digital restaurante / carta qr restaurante / codigo qr menu restaurante / reservas online restaurante",
+    "volumen": "carta digital restaurante 260/mes España (320 en nov-2026) y 40/mes Valencia; carta qr restaurante 50 España; codigo qr menu restaurante 10 (dato 8-dic); reservas online restaurante 480 España (880 en dic-2025, pico de Navidad)",
+    "fuente": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Estable todo el año, sube en noviembre-diciembre (menús de Navidad). Competencia de anuncios MEDIA y puja de 2,2 € por clic: hay negocios pagando por esta búsqueda",
+    "competencia": "Plataformas de carta digital de pago o con registro (tipo apps de menú QR) y guías de hostelería genéricas. Lectura del SERP real pendiente: WebSearch solo da resultados de EE. UU.",
+    "huecos": "Una carta sencilla hecha en el navegador, sin registro y sin cuota: platos, precios, alérgenos y foto opcional, en español e inglés, con un QR para imprimir y poner en las mesas. Al final: «¿Quieres que tu carta salga también en Google Maps y en tu web?» → Plan Ficha y página de restaurantes. Cada restaurante que la usa es un posible cliente de LevanteHUB.",
+    "titulo_sugerido": "Carta digital con QR gratis para tu restaurante o bar",
+    "descripcion_sugerida": "Crea la carta de tu restaurante o bar con precios y alérgenos y descarga un código QR para las mesas. Gratis, sin registro y lista en 5 minutos.",
+    "slug_sugerido": "carta-digital-qr",
+    "enlaces_internos": [
+      "/herramientas/generador-codigo-qr (QR genérico: no pisarlo, enlazarlo)",
+      "página de restaurantes y bares (cola 22-dic)",
+      "/google-business (añadir la carta a la ficha de Google)",
+      "/servicios-web",
+      "/herramientas/qr-resenas-google"
+    ],
+    "faqs": [
+      "¿La carta digital es obligatoria en España?",
+      "¿Cómo pongo los alérgenos en la carta?",
+      "¿Puedo cambiar los precios sin imprimir otro QR?",
+      "¿Cómo subo la carta a mi ficha de Google?"
+    ],
+    "prioridad": 21,
+    "dia_mher": "2027-02-03 (miércoles) — adelantar si hay hueco: es la herramienta que más vende a restaurantes",
+    "por_que_ahora": "Hostelería es el sector con más casos reales de LevanteHUB (ÚNICO, Charlie Brownie, La Pizca de Sal) y estas búsquedas las hacen dueños de bares y restaurantes: el cliente exacto que queremos.",
+    "actualizado_romu": "2026-12-13 01:17"
+  },
+  {
+    "herramienta": "Calculadora de presupuesto de página web: cuánto cuesta tu web según lo que necesitas",
+    "busqueda": "presupuesto pagina web / cuanto cuesta una pagina web / precio pagina web",
+    "volumen": "presupuesto pagina web 260/mes España (480 de máximo; puja de anuncios hasta 7,24 € por clic) y 20 Valencia; cuanto cuesta una pagina web 210 España; precio pagina web 210 España. «calculadora precio pagina web»: 0 (la gente no lo busca con la palabra calculadora)",
+    "fuente": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Estable; competencia de anuncios MEDIA",
+    "competencia": "Cronoshare («¿Cuánto cuesta diseñar una página web? Precios en 2026», precio medio 800 €) y Trustlocal («Precio y presupuesto de una página web en 2026»): directorios que piden tus datos para pasarlos a varias agencias.",
+    "huecos": "Que te dé una cifra al momento, sin dejar el teléfono: marcas lo que necesitas (páginas, tienda, reservas, idiomas, ficha de Google) y ves el rango de precio del mercado y el de LevanteHUB (600 € + 99 €/mes) con lo que incluye. Ojo: no pisar la página «Cuánto cuesta una página web» (cola 24-dic): la herramienta va dentro de esa página o enlazada desde ella.",
+    "titulo_sugerido": "Presupuesto de página web: calcula cuánto cuesta tu web",
+    "descripcion_sugerida": "Marca lo que necesita tu negocio y mira al momento cuánto cuesta tu página web y qué incluye. Sin dejar tus datos.",
+    "slug_sugerido": "presupuesto-pagina-web",
+    "enlaces_internos": [
+      "página «Cuánto cuesta una página web» (cola 24-dic)",
+      "/servicios-web",
+      "/diagnostico",
+      "/seo-valencia"
+    ],
+    "faqs": [
+      "¿Cuánto cuesta una web para un negocio pequeño?",
+      "¿Por qué algunas webs tienen cuota mensual?",
+      "¿Qué incluye el precio de LevanteHUB?",
+      "¿Cuánto cuesta mantener una web al año?"
+    ],
+    "prioridad": 22,
+    "dia_mher": "2027-02-06 (sábado) — o integrarla en la página de precios del 24-dic si Claude la construye antes",
+    "por_que_ahora": "Quien pide un presupuesto de web está a punto de contratar: es la herramienta más cercana a una venta de LevanteHUB.",
+    "actualizado_romu": "2026-12-13 01:17"
   }
 ]
