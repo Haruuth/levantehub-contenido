@@ -1651,8 +1651,8 @@
         "Búsqueda en Google 7-dic-2026",
         "Google Ads Keyword Planner (API), pedido de Romu 11-dic-2026 (Valencia y España)"
       ],
-      "fecha_objetivo": "2027-01-07",
-      "fecha": "2027-01-07",
+      "fecha_objetivo": "2027-01-28",
+      "fecha": "2027-01-28",
       "tipo": "guia",
       "accion": "nuevo (comprobar antes en el sitemap que no exista página de comuniones)",
       "tema": "Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
@@ -1675,7 +1675,8 @@
         "Comunión en casa, en finca o en un local: cómo lo montamos",
         "¿Cuánto cuesta? (solo el «desde» que confirme ALUA)",
         "Preguntas frecuentes: niños, alergias, municipios, reserva"
-      ]
+      ],
+      "nota_romu_13dic": "Cambiada del 7-ene al 28-ene para dejar el 7-ene a cumpleaños (su pico es enero). El 28-ene sigue dando 6-8 semanas antes del pico de comuniones (marzo-mayo)."
     },
     {
       "web": "levantehub",
@@ -2359,23 +2360,23 @@
     {
       "web": "aluacatering",
       "department": "seo-romu",
-      "fecha": "2027-01-28",
-      "fecha_objetivo": "2027-01-28",
+      "fecha": "2027-01-07",
+      "fecha_objetivo": "2027-01-07",
       "tipo": "mejora",
-      "accion": "mejorar https://aluacatering.es/catering-cumpleanos-valencia/",
-      "tema": "Mejorar catering para cumpleaños en Valencia: menús por número de invitados y precio",
+      "accion": "mejorar https://aluacatering.es/catering-cumpleanos-valencia/ (rehacer en la MISMA dirección: hoy da 404 y Google la sigue enseñando; no crear otra)",
+      "tema": "Catering para cumpleaños en Valencia: infantiles con merienda, de adultos (40 y 50) y picoteo en casa",
       "busqueda": "catering cumpleaños valencia",
       "keyword_principal": "catering cumpleaños valencia",
-      "volumen": "«catering cumpleaños valencia» 90/mes y «catering valencia cumpleaños» 90 (pico 140 en enero); «catering en valencia para cumpleaños» 40; «catering para cumpleaños valencia precio» 20",
+      "volumen": "Valencia (Keyword Planner 13-dic): «catering valencia cumpleaños» 90/mes (pico 140 en enero), «catering para cumpleaños» 50, «merienda cumpleaños infantil» 50 (70 en marzo), «catering cumpleaños infantil» 30, «picoteo cumpleaños» 30, «catering en valencia para cumpleaños» 30, «merienda a domicilio valencia» 20, «fiesta 50 cumpleaños» 20, «catering cumpleaños adultos» 10. España: «merienda cumpleaños infantil» 390 (480 en enero), «picoteo para cumpleaños» 390, «catering cumpleaños infantil» 260 (390 en enero), «merienda a domicilio» 210, «fiesta 40 cumpleaños» 170, «fiesta 50 cumpleaños» 170 (320 en enero), «catering cumpleaños adultos» 110. Con 0: bandejas cumpleaños valencia, catering 18 cumpleaños, catering cumpleaños precio por persona.",
       "intencion": "compra",
-      "competencia": "sin analizar a fondo; directorios y caterings grandes",
-      "por_que": "La página ya sale en el puesto 5,8 (45 impresiones, 1 clic). Con menús por invitados y precio puede ganar clics; el pico es en enero.",
-      "titulo_sugerido": "Catering para cumpleaños en Valencia | Menús por invitados",
-      "descripcion_sugerida": "Catering para cumpleaños en Valencia: bandejas, canapés y jamón al corte, a domicilio. Dinos fecha e invitados y te pasamos presupuesto por WhatsApp.",
+      "competencia": "13-dic: en Google para «catering cumpleaños infantil Valencia» y «merienda cumpleaños infantil» salen directorios (Trustlocal, Cronoshare, bodas.net), sitios para celebrar (Venuu con 50 locales, Salir.com, Aquopolis) y Airbnb. Ningún catering de Valencia tiene una página clara de merienda infantil o fiesta de 40-50 años en casa.",
+      "por_que": "Es lo más buscado de las fiestas privadas y su pico es enero (España: catering cumpleaños infantil 390 y merienda 480 en enero; Valencia: catering valencia cumpleaños 140 en enero). La dirección /catering-cumpleanos-valencia/ da 404 desde hace días pero Google la sigue enseñando (56 impresiones en 28 días, puesto 5,9, 3 clics): si no se rehace pronto, Google la quitará y se pierde ese puesto.",
+      "titulo_sugerido": "Catering para cumpleaños en Valencia: infantil y adultos",
+      "descripcion_sugerida": "Catering para cumpleaños en Valencia: merienda infantil, picoteo y bandejas para 40 o 50 años, a domicilio. Dinos fecha e invitados por WhatsApp.",
       "enlaces_internos": [
         "/",
         "/catering-a-domicilio-en-valencia/",
-        "/catering-canapes-valencia/",
+        "/canapes-para-eventos-valencia/",
         "/contacto/"
       ],
       "fuentes": [
@@ -2383,9 +2384,31 @@
         "Search Console 7-nov a 4-dic-2026 (recolector)",
         "Analytics 28 d",
         "Web pública leída 7-dic-2026",
-        "Búsqueda en Google 7-dic-2026"
+        "Búsqueda en Google 7-dic-2026",
+        "Google Ads Keyword Planner (API), pedido de Romu 13-dic-2026 (Valencia y España)",
+        "Search Console 13-nov a 10-dic-2026 (recolector)",
+        "Web pública leída 13-dic-2026 (404 comprobado)",
+        "Búsquedas en Google 13-dic-2026"
       ],
-      "nota_romu_9dic": "Arreglo previo (no esperar al artículo): la página /catering-cumpleanos-valencia/ está huérfana: no sale en el menú y el enlace «Catering para cumpleaños en Valencia» de /catering-a-domicilio-en-valencia/ apunta a /pedir-presupuesto/. Por eso Google enseña la portada (pos. 34,5) y la de domicilio (pos. 29,5) para «catering cumpleaños valencia» en vez de la de cumpleaños. Al reescribirla: enlazarla desde menú, portada y domicilio; incluir «catering para cumpleaños en casa» (3 impr., pos. 54,7, hoy va a domicilio). Fuente: Search Console 9-nov a 6-dic-2026."
+      "nota_romu_9dic": "Arreglo previo (no esperar al artículo): la página /catering-cumpleanos-valencia/ está huérfana: no sale en el menú y el enlace «Catering para cumpleaños en Valencia» de /catering-a-domicilio-en-valencia/ apunta a /pedir-presupuesto/. Por eso Google enseña la portada (pos. 34,5) y la de domicilio (pos. 29,5) para «catering cumpleaños valencia» en vez de la de cumpleaños. Al reescribirla: enlazarla desde menú, portada y domicilio; incluir «catering para cumpleaños en casa» (3 impr., pos. 54,7, hoy va a domicilio). Fuente: Search Console 9-nov a 6-dic-2026.",
+      "slug_sugerido": "/catering-cumpleanos-valencia/",
+      "h2": [
+        "Merienda y catering para cumpleaños infantiles",
+        "Picoteo y bandejas para cumpleaños de adultos (40, 50 años, fiesta sorpresa)",
+        "Cumpleaños en casa, en un local o en el jardín",
+        "Cuántas bandejas por invitado",
+        "Cómo pedirlo por WhatsApp",
+        "Preguntas frecuentes"
+      ],
+      "faqs": [
+        "¿Hacéis merienda para cumpleaños infantiles a domicilio?",
+        "¿Cuánta comida hace falta para 20 o 30 invitados?",
+        "¿Con cuánta antelación hay que pedirlo?",
+        "¿Lleváis a pueblos de alrededor de Valencia?",
+        "¿Hay opciones sin gluten o para alergias?"
+      ],
+      "pendiente_dueño": "Confirmar que ALUA hace merienda infantil y qué bandejas o menús ofrece (sin precio inventado).",
+      "nota_romu_13dic": "Adelantada del 28-ene al 7-ene por el pico de enero. /catering-canapes-valencia/ hoy está enfocada también a cumpleaños y se pisaría: al rehacer la de cumpleaños, la de canapés debe volver a ser solo de canapés (o redirigir a /canapes-para-eventos-valencia/) — decisión de Tuerca/dueño."
     },
     {
       "web": "levantehub",
