@@ -294,5 +294,23 @@
     "id": "2026-12-14-ejecutor-unico-plantillas-hf-v11",
     "accion": "actualizar_archivo",
     "archivo": "lh-plantillas-hf.php"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-h2-elementor-actualidad",
+    "accion": "reemplazar",
+    "post_id": 19895,
+    "buscar": "<h1 class=\"wp-block-heading\">Valencia: hosteler",
+    "poner": "<h2 class=\"wp-block-heading uv-h1\" style=\"font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px\">Valencia: hosteler"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-h2-elementor-abrir-bar",
+    "accion": "reemplazar",
+    "post_id": 19898,
+    "buscar": "<h1 class=\"wp-block-heading\">Abrir un bar en Valencia",
+    "poner": "<h2 class=\"wp-block-heading uv-h1\" style=\"font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px\">Abrir un bar en Valencia"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-purgar-h2-elementor",
+    "accion": "purgar"
   }
 ]
