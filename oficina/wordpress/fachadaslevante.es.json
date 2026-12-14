@@ -237,5 +237,18 @@
   {
     "id": "2026-12-14-monika-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-monika-guia-ite-titulo",
+    "accion": "meta",
+    "post_id": 2299,
+    "meta": {
+      "site-post-title": "disabled"
+    },
+    "nota": "Ocultar el título de la plantilla (salía un segundo H1); la guía ya lleva su propio H1"
+  },
+  {
+    "id": "2026-12-14-monika-purgar-2",
+    "accion": "purgar"
   }
 ]
