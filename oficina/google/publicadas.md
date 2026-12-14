@@ -34,3 +34,6 @@ fecha | ficha | tema | enlace del botón
 2026-12-11 | LevanteHUB | Herramienta gratis: calculadora de precio de venta y margen (con IVA, markup y ventas para cubrir gastos fijos) | https://levantehub.es/herramientas/calculadora-margen-precio-venta
 2026-12-12 | LevanteHUB | Guía: cierre de año para autónomos (antes del 31-dic y modelos 303/130 en enero, RDL 43/2026) | https://levantehub.es/servicios-web/cierre-de-ano-autonomos
 2026-12-13 | LevanteHUB | Herramienta gratis: generador de respuestas a reseñas de Google (negativas, positivas y falsas; tono cercano o formal) | https://levantehub.es/herramientas/respuestas-resenas-google
+2026-12-14 | LevanteHUB | Curso gratis: SEO para tu negocio local (6 lecciones, 1 h, ejemplos de Valencia) | https://levantehub.es/cursos/curso-seo-gratis-negocio-local
+2026-12-14 | Fachadas Levante | ITE en Valencia (IEEV.CV): edificios de más de 50 años, guía nueva en la web + presupuesto de las deficiencias sin andamio | https://fachadaslevante.es/presupuesto-fachadas-valencia/
+2026-12-14 | Reformanova SL | Trabajos verticales y en altura sin andamio: qué hacemos (tejados, goteras, cubiertas, terrazas, bajantes, patios) | Llamar 642 58 00 70
