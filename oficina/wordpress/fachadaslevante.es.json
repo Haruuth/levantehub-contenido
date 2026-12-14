@@ -250,5 +250,17 @@
   {
     "id": "2026-12-14-monika-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-monika-guia-ite-sticky",
+    "accion": "reemplazar",
+    "post_id": 2299,
+    "buscar": ".fl26 .fl-aside{position:sticky;top:30px;",
+    "poner": ".fl26 .fl-aside{position:sticky;top:120px;",
+    "nota": "La columna lateral fija quedaba debajo de la cabecera"
+  },
+  {
+    "id": "2026-12-14-monika-purgar-3",
+    "accion": "purgar"
   }
 ]
