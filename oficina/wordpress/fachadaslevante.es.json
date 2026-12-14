@@ -274,5 +274,14 @@
   {
     "id": "2026-12-14-ejecutor-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-ejecutor-fachadas-plantillas-hf",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-plantillas-hf.php"
+  },
+  {
+    "id": "2026-12-14-ejecutor-fachadas-purgar-propuestas",
+    "accion": "purgar"
   }
 ]

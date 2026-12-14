@@ -322,5 +322,20 @@
   {
     "id": "2026-12-12-lumen-alua-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-ejecutor-alua-plantillas-hf",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-plantillas-hf.php"
+  },
+  {
+    "id": "2026-12-14-ejecutor-alua-redir-menus",
+    "accion": "redireccion",
+    "de": "/menus/",
+    "a": "/catering-canapes-valencia/"
+  },
+  {
+    "id": "2026-12-14-ejecutor-alua-purgar-propuestas",
+    "accion": "purgar"
   }
 ]

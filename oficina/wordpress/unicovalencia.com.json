@@ -234,5 +234,28 @@
   {
     "id": "2026-12-13-lumen-v20-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-plantillas-hf",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-plantillas-hf.php"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-h1-actualidad",
+    "accion": "reemplazar",
+    "post_id": 19895,
+    "buscar": "<!-- wp:heading {\"level\":1} --><h2 class=uv-h1",
+    "poner": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-h1-abrir-bar",
+    "accion": "reemplazar",
+    "post_id": 19898,
+    "buscar": "<!-- wp:heading {\"level\":1} --><h2 class=uv-h1",
+    "poner": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-purgar-propuestas",
+    "accion": "purgar"
   }
 ]

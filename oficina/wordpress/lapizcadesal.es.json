@@ -154,5 +154,20 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-seguridad.php",
   "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."
+ },
+ {
+  "id": "2026-12-14-ejecutor-pizca-plantillas-hf",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-14-ejecutor-pizca-carta-vinos",
+  "accion": "reemplazar",
+  "buscar": "https://lapizcadesal.es/wp-content/uploads/2026/09/CARTA-VINOS-PDF.pdf",
+  "poner": "https://lapizcadesal.es/wp-content/uploads/2026/10/Carta_Vinos_La_Pizca_de_Sal.pdf"
+ },
+ {
+  "id": "2026-12-14-ejecutor-pizca-purgar-propuestas",
+  "accion": "purgar"
  }
 ]
