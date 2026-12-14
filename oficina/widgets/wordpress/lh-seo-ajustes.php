@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 2.0 (13-dic-2026)
+ * Version: 2.1 (14-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -14,6 +14,10 @@ function lh_seo_ajuste() {
     $mapa = [
         'fachadaslevante.es' => [
             '/' => ['t' => 'Fachadas en Valencia: rehabilitación, pintura y trabajos verticales'],
+            // 14-dic (Lumen, recomendación 3 de Álex): «precio de restauración de fachadas sin andamios en valencia» 60 impresiones sin clics (Search Console 14-nov a 11-dic); precios que ya publica la página.
+            '/servicios-de-trabajos-verticales-en-valencia/' => [
+                'd' => 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.',
+            ],
         ],
         'aluacatering.es' => [
             '/comida-casera-para-llevar-en-valencia/' => [
@@ -90,7 +94,8 @@ function lh_seo_ajuste() {
             ],
             '/en/' => [
                 't' => 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print',
-                'd' => 'Print shop in Yerevan at 45/2 Tigran Petrosyan St, open 07:00–00:00: business cards, booklets, stickers, labels and large-format printing. Message us on WhatsApp.',
+                // 14-dic (Lumen, recomendación 3 de Álex): «print near me» 66 impresiones en el puesto 10,3 con 1 clic.
+                'd' => 'Print shop in Yerevan near you: 45/2 Tigran Petrosyan St, open 07:00–00:00. Business cards, booklets, stickers, labels and large-format printing. WhatsApp us.',
             ],
         ],
     ];

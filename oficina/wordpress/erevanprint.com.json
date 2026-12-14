@@ -270,5 +270,15 @@
   {
     "id": "2026-12-13-lumen-en-enlace-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-lumen-erevan-seo-ajustes-v21",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Lumen (recomendación 3 de Álex): descripción de Google con la búsqueda que ya sale"
+  },
+  {
+    "id": "2026-12-14-lumen-erevan-v21-purgar",
+    "accion": "purgar"
   }
 ]
