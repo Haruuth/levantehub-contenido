@@ -123,3 +123,7 @@
 ### ÚNICO + ICONIC · Romu 14-dic-2026
 - Cumpleaños de adultos: «donde celebrar cumpleaños en valencia para adultos» 140 búsquedas al mes en Valencia con pico en enero (320) y «donde celebrar 18 cumpleaños en valencia» 50 (enero 110) (Keyword Planner 14-dic). Idea para la ficha de ÚNICO en la primera semana de enero: publicación «¿Cumpleaños en enero? Zona reservada para tu grupo» con foto real de un cumpleaños y botón a /cumpleanos-en-valencia/.
 - Horario de Nochevieja que ya dice la web (comprobado hoy): ÚNICO 31-dic de 00:15 a 03:30 e ICONIC de 00:15 a 05:00; 25-dic y 1-ene cerrados. Que la ficha diga lo mismo.
+
+### ALUA Catering · Romu 14-dic-2026
+- «catering cerca de mi» es la búsqueda más grande del nicho: 170 al mes en Valencia y 1.900 en España (Valencia sube a 210-320 en verano y octubre) (Keyword Planner 14-dic). La gana el mapa, no la web. Que la ficha de ALUA tenga la categoría de servicio de catering, zona de servicio con Valencia y los pueblos del área, los servicios reales (empresas, domicilio, coffee break, bautizos, cumpleaños, cortador de jamón) y fotos reales recientes, y pedir reseña a los clientes de las comidas de Navidad de esta semana.
+- Marca: «dalua catering» (otro catering) se busca 170 veces al mes en Valencia y Google nos enseña la portada 48 veces para «dalua catering contemporaneo» (Search Console 28 días). El nombre de la ficha debe escribirse igual que en la web e Instagram (ALUA o ALÚA, una sola forma) para que Google no nos mezcle.
