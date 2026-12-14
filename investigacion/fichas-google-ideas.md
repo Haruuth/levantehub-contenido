@@ -119,3 +119,7 @@
 
 ### Fachadas Levante · Romu 14-dic-2026
 - «impermeabilizaciones valencia» se busca 110 veces al mes en Valencia y va subiendo (40 en julio-agosto → 260 en noviembre de 2026); «goteras valencia» 30 (Keyword Planner 14-dic). La ficha ya sale en el puesto 2-4 para «reparación de filtraciones en terrazas», «impermeabilización de medianeras valencia» e «impermeabilizaciones levante» (Search Console 28 días). Si la ficha no tiene el servicio «Impermeabilización de terrazas y azoteas», añadirlo. Publicación para enero (época de lluvias): «¿Gotera bajo la terraza o la azotea después de llover?» con foto real y enlace https a /impermeabilizacion-de-terrazas-valencia/.
+
+### ÚNICO + ICONIC · Romu 14-dic-2026
+- Cumpleaños de adultos: «donde celebrar cumpleaños en valencia para adultos» 140 búsquedas al mes en Valencia con pico en enero (320) y «donde celebrar 18 cumpleaños en valencia» 50 (enero 110) (Keyword Planner 14-dic). Idea para la ficha de ÚNICO en la primera semana de enero: publicación «¿Cumpleaños en enero? Zona reservada para tu grupo» con foto real de un cumpleaños y botón a /cumpleanos-en-valencia/.
+- Horario de Nochevieja que ya dice la web (comprobado hoy): ÚNICO 31-dic de 00:15 a 03:30 e ICONIC de 00:15 a 05:00; 25-dic y 1-ene cerrados. Que la ficha diga lo mismo.
