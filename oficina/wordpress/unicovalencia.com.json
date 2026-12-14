@@ -257,5 +257,37 @@
   {
     "id": "2026-12-14-ejecutor-unico-purgar-propuestas",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-h2-html-actualidad",
+    "accion": "reemplazar",
+    "post_id": 19895,
+    "buscar": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1",
+    "poner": "<!-- wp:html --><h2 class=uv-h1"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-h2-cierre-actualidad",
+    "accion": "reemplazar",
+    "post_id": 19895,
+    "buscar": "hostelería, ocio y normativa.</h2><!-- /wp:heading -->",
+    "poner": "hostelería, ocio y normativa.</h2><!-- /wp:html -->"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-h2-html-abrir-bar",
+    "accion": "reemplazar",
+    "post_id": 19898,
+    "buscar": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1",
+    "poner": "<!-- wp:html --><h2 class=uv-h1"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-h2-cierre-abrir-bar",
+    "accion": "reemplazar",
+    "post_id": 19898,
+    "buscar": "declaración responsable y pasos</h2><!-- /wp:heading -->",
+    "poner": "declaración responsable y pasos</h2><!-- /wp:html -->"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-purgar-h2",
+    "accion": "purgar"
   }
 ]
