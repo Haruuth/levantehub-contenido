@@ -8,6 +8,8 @@
 >
 > **Volúmenes de búsqueda (Keyword Planner) SIN Chrome (5-dic-2026):** los saca cada día a las 6:37 la API de Google Ads con la cuenta Recolector (solo lectura). Resultado en `Haruuth/levantehub-web` → `seguimiento/datos/keywords/ultimo.json`; para pedir palabras exactas, añádelas en `pedidas` de `seguimiento/keywords-semillas.json` y haz push. Solo si `ultimo.json` está en `error` se usa el Planificador con Chrome.
 
+> **CORREO PARA LAURIK (14-dic-2026, decisión del dueño):** el lector del buzón secretaria@levantehub.es está en **https://levantehub.es/oficina/api/correo-13d14b4c9d97.php** (parámetros `?dias=N&limite=N&carpeta=todas|entrada`; devuelve JSON con de, para, asunto, fecha, adjuntos, texto, carpeta y no_leido). Lee el buzón directamente del servidor: no hacen falta contraseñas. El antiguo de erevanprint.com YA NO EXISTE: erevanprint.com es la web de un cliente y no se guarda nada de la oficina ahí. Código en `Haruuth/levantehub-web` → `sitios/oficina/web/api/`.
+
 Mapa de la oficina de agentes de LevanteHUB. Cada departamento es un agente (tarea programada en la nube) que trabaja para las webs de la cartera y deja su trabajo en el **panel visual**:
 
 **Panel:** https://claude.ai/artifact/V3xEN4BoGpEmcp5S9KoRg4
