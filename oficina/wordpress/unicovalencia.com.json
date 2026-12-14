@@ -312,5 +312,10 @@
   {
     "id": "2026-12-14-ejecutor-unico-purgar-h2-elementor",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-ejecutor-unico-plantillas-hf-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-plantillas-hf.php"
   }
 ]
