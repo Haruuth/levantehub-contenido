@@ -1,0 +1,210 @@
+{
+ "slug": "curso-seo-gratis-negocio-local",
+ "title": "Curso de SEO gratis para tu negocio: aparece en Google sin pagar",
+ "description": "Curso gratis en 6 lecciones: palabras que busca tu cliente, ficha de Google, reseñas, web y medición, con ejemplos de negocios de Valencia.",
+ "date": "2026-12-14",
+ "area": "SEO",
+ "character": "lumen",
+ "nivel": "Inicial",
+ "duracion": "1 h en total",
+ "busqueda": "curso seo gratis / qué es el seo / seo local",
+ "resultado": "Tendrás tus palabras clave elegidas, tu ficha de Google completa, un sistema de reseñas, una página de servicio bien hecha, tus datos coherentes en directorios y una rutina semanal de medición con Search Console.",
+ "intro": "Muchos cursos de SEO son de pago o están pensados para grandes webs. Este es gratis y para quien tiene un negocio con clientes cerca: fontanero, clínica, peluquería, gestoría. Nadie puede prometerte una posición en Google, pero sí puedes hacer cada semana lo que se sabe que ayuda, y medirlo. Hemos comparado las guías que hoy salen en Google sobre el tema y hemos rellenado lo que les falta: ejemplos de Valencia, zona de servicio, la búsqueda «cerca de mí» y una rutina concreta.",
+ "para_quien": [
+  "Dueños de negocios locales y autónomos que quieren más clientes desde Google",
+  "Quien oye «hay que hacer SEO» y no sabe por dónde empezar",
+  "Quien paga a una agencia y quiere entender qué le hacen"
+ ],
+ "materiales": [
+  "Una cuenta de Google",
+  "Tu ficha de Perfil de Empresa de Google (gratis)",
+  "Acceso a tu web",
+  "Google Search Console (gratis)",
+  "Una hoja de cálculo (Google Sheets, gratis)"
+ ],
+ "lecciones": [
+  {
+   "titulo": "Qué es el SEO y cómo decide Google a quién enseñar en tu zona",
+   "resumen": "Entiende qué es el SEO y los tres criterios con los que Google ordena a los negocios locales.",
+   "minutos": 8,
+   "pasos": [
+    "Quédate con la definición simple: el SEO es hacer que tu negocio sea fácil de encontrar y de elegir cuando alguien lo busca en Google, sin pagar por salir.",
+    "Aprende los tres criterios que explican las guías de SEO local (Semrush, 2024): relevancia (¿encajas con lo que se busca?), distancia (¿estás cerca de quien busca?) y prominencia (¿se te conoce y se habla bien de ti?).",
+    "Distingue los dos sitios donde puedes salir: el mapa con negocios cercanos y los resultados normales de la web (Ahrefs). Cada uno se trabaja distinto: el mapa, con tu ficha y reseñas; los resultados, con tu web.",
+    "Entiende lo que no controlas: la distancia. Si el cliente está lejos de tu local, Google puede enseñar a otro. Tu trabajo es ganar en relevancia y prominencia.",
+    "Haz tu punto de partida: busca en Google tres frases como las haría un cliente (por ejemplo «fisioterapeuta en Ruzafa», «fontanero urgente Valencia», «peluquería cerca de mí») y anota quién sale primero en el mapa y en los resultados, y si sales tú.",
+    "Apunta la fecha: dentro de un mes repetirás la prueba."
+   ],
+   "aplicacion": "Una peluquería de Benimaclet quiere más clientas nuevas. Antes de tocar nada, busca desde el móvil, cerca de su local y desde otro barrio, «peluquería Benimaclet». Comprueba que los resultados cambian con el lugar desde donde se busca: eso es la distancia en acción.",
+   "tarea": "Crea una hoja con 3 búsquedas de cliente, 2 columnas (mapa y resultados normales), la fecha de hoy y si apareces o no. Se comprueba: 6 casillas rellenas.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-14_curso-seo-gratis-negocio-local/leccion-1.mp4",
+    "titulo": "Qué es el SEO y cómo decide Google a quién enseñar en tu zona"
+   }
+  },
+  {
+   "titulo": "Palabras clave: cómo averiguar qué busca de verdad tu cliente",
+   "resumen": "Encuentra las 10 frases que usa tu cliente y asigna una a cada página de tu web.",
+   "minutos": 10,
+   "pasos": [
+    "Escribe 10 frases con las que crees que te buscan, en el lenguaje del cliente, no el tuyo: «arreglar persiana», no «reparación de cerramientos».",
+    "Añade el sitio: ciudad, barrio o zona (Ahrefs y Semrush recomiendan palabras con intención local). Ejemplo: «cerrajero urgente Valencia».",
+    "Completa con el autocompletado de Google: escribe el principio de la frase y apunta lo que sugiere. Así ves las dudas reales (precio, urgencia, 24 horas…).",
+    "Mira el volumen aproximado en Planificador de palabras clave de Google Ads (gratis con una cuenta de Google Ads; no hace falta lanzar anuncios). Como referencia, en España «qué es el SEO» se busca unas 1.300 veces al mes y «palabras clave» unas 880 (Keyword Planner, 12 meses a oct-2026). En una frase de barrio el número será pequeño, y es normal: son clientes con ganas de comprar.",
+    "Entiende «cerca de mí»: la gente lo escribe, pero tu web no necesita repetirlo. Nuestra lectura: Google ya sabe dónde está quien busca y usa la distancia (Semrush). Lo que puedes hacer es dejar claro dónde estás y a qué zonas llegas.",
+    "Asigna UNA frase principal a cada página (Ahrefs lo llama asignar palabras clave a páginas): inicio, cada servicio, contacto. Una página, una idea."
+   ],
+   "aplicacion": "Un fontanero de Valencia apunta «fontanero urgente Valencia», «desatascos Valencia», «fontanero 24 horas Russafa» y «cambiar grifo precio». Las dos primeras serán páginas de servicio; la cuarta, una pregunta que responder en una página de precios.",
+   "tarea": "Rellena una tabla con 10 frases: columna frase, columna página donde irá. Se comprueba: 10 filas, y ninguna página tiene más de una frase principal.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-14_curso-seo-gratis-negocio-local/leccion-2.mp4",
+    "titulo": "Palabras clave: cómo averiguar qué busca de verdad tu cliente"
+   }
+  },
+  {
+   "titulo": "Tu ficha de Google: lo que más pesa en el mapa",
+   "resumen": "Deja tu ficha completa y bien elegida: categoría, horario, dirección o zona, servicios y fotos.",
+   "minutos": 12,
+   "pasos": [
+    "Entra en tu Perfil de Empresa de Google (antes «Google My Business»; muchas guías aún usan el nombre antiguo). Si no está verificado, hazlo primero: tienes el curso gratis «Cómo dar de alta tu negocio en Google Maps y verificarlo».",
+    "Elige bien la categoría principal: es lo que más dice a Google a qué te dedicas (Ahrefs la pone entre los primeros pasos). Añade solo categorías secundarias que sean reales.",
+    "Revisa horario, incluidos festivos, teléfono y web. Un horario falso o desfasado es la queja más fácil de evitar.",
+    "Si recibes a clientes en tu local, pon la dirección. Si vas tú a casa del cliente (fontanero, electricista, tutor), define tu zona de servicio en lugar de enseñar una dirección que no atiende al público (Ahrefs lo menciona de pasada: «define tu área de servicio»).",
+    "Añade tus servicios o productos con una descripción real y 8-10 fotos propias: fachada, interior, equipo, trabajos.",
+    "Evita palabras de relleno en el nombre del negocio: pon el nombre real tal y como está en tu fachada y en tus facturas."
+   ],
+   "aplicacion": "Una clínica de fisioterapia de Valencia descubre que tiene como categoría principal «Centro de salud». La cambia a «Fisioterapeuta» y añade «Clínica de rehabilitación» como secundaria, y sube fotos de la sala y del equipo.",
+   "tarea": "Haz capturas «antes» y «después» de tu ficha con categoría, horario, servicios y fotos. Se comprueba: la ficha tiene categoría principal, horario con festivos, al menos 5 servicios y 8 fotos.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-14_curso-seo-gratis-negocio-local/leccion-3.mp4",
+    "titulo": "Tu ficha de Google: lo que más pesa en el mapa"
+   }
+  },
+  {
+   "titulo": "Reseñas: cómo conseguirlas y responderlas sin meterte en líos",
+   "resumen": "Monta un sistema simple para pedir reseñas reales y responder a todas.",
+   "minutos": 8,
+   "pasos": [
+    "Entiende por qué importan: Shopify las considera el factor principal del SEO local; Ahrefs las incluye en sus 6 pasos. Nuestra lectura: cuentan porque aportan prominencia y también convencen al cliente que duda entre dos fichas.",
+    "Crea tu enlace directo para reseñas desde tu ficha («Pedir reseñas»), y un QR para el mostrador. Mira la guía gratis «Enlace y QR para pedir reseñas en Google».",
+    "Pídelas en el momento bueno: justo cuando el cliente sale contento. No pidas 20 de golpe (Neil Patel aconseja no abusar).",
+    "No ofrezcas dinero, descuentos ni regalos a cambio, y no desanimes a quien está descontento (Ahrefs). Las reseñas falsas o pagadas se penalizan (Shopify).",
+    "Responde a todas, también a las malas, con calma y sin datos personales. Para responder, tu perfil debe estar verificado (Ahrefs).",
+    "Fija una rutina: una vez a la semana, 10 minutos para contestar."
+   ],
+   "aplicacion": "Una gestoría de Valencia pega el QR en la mesa de reuniones y manda un mensaje corto a cada cliente al terminar un trámite. A las dos semanas contesta todas las reseñas nuevas con una frase personal.",
+   "tarea": "Genera tu enlace de reseñas, imprime o guarda el QR y responde a las 3 últimas reseñas. Se comprueba: enlace guardado y 3 respuestas publicadas.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-14_curso-seo-gratis-negocio-local/leccion-4.mp4",
+    "titulo": "Reseñas: cómo conseguirlas y responderlas sin meterte en líos"
+   }
+  },
+  {
+   "titulo": "Tu web: una página por servicio y zona que Google pueda leer",
+   "resumen": "Prepara las páginas clave de tu web con el título, el contenido y los datos de contacto que necesita Google.",
+   "minutos": 12,
+   "pasos": [
+    "Comprueba que Google conoce tus páginas: en Google escribe site:tudominio.es. Para que Google pueda mostrar una página, debe estar indexada y poder enseñarse con un fragmento (Google Search Central, guía para funciones de IA, act. 2-dic-2026).",
+    "Crea una página por cada servicio principal, con la frase de la lección 2 en el título de la página y en el encabezado principal (H1).",
+    "Escribe para una persona: qué haces, para quién, en qué zonas, cuánto tardas, cómo contratar y 2 o 3 preguntas frecuentes. Evita copiar el mismo texto cambiando solo la ciudad. Esto es criterio nuestro, no una regla citada.",
+    "Pon en cada página tu nombre, dirección o zona y teléfono (NAP) igual que en la ficha. Teléfono clicable y mapa, como proponen Neil Patel y Ahrefs.",
+    "Añade testimonios reales de clientes y fotos propias.",
+    "Comprueba que la web carga bien en el móvil con PageSpeed Insights (gratis)."
+   ],
+   "aplicacion": "Una clínica de fisioterapia de Valencia tenía una sola página de «servicios». Crea tres: «Fisioterapia deportiva en Ruzafa», «Fisioterapia para dolor de espalda» y «Fisioterapia para embarazadas», cada una con su frase, sus fotos y su teléfono.",
+   "tarea": "Escribe o mejora UNA página de servicio con título, H1, texto, teléfono clicable y mapa, y publícala. Se comprueba: la URL abre bien en el móvil y en site:tudominio.es aparece al cabo de unos días.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-14_curso-seo-gratis-negocio-local/leccion-5.mp4",
+    "titulo": "Tu web: una página por servicio y zona que Google pueda leer"
+   }
+  },
+  {
+   "titulo": "Directorios, medición y rutina semanal con Search Console",
+   "resumen": "Haz tus datos coherentes en directorios, mide con Search Console y fija tu rutina de 1-2 horas a la semana.",
+   "minutos": 10,
+   "pasos": [
+    "Haz una lista de dónde sale tu negocio: Páginas Amarillas, Apple Maps, Bing, Facebook, Instagram, directorios de tu gremio. Ahrefs y Semrush recomiendan mantener nombre, dirección y teléfono idénticos (NAP) en todos.",
+    "Corrige las diferencias: abreviaturas, teléfonos viejos, direcciones antiguas.",
+    "Da de alta tu web en Google Search Console (gratis) y espera unos días a que lleguen datos.",
+    "Mira cada semana tres cifras (Shopify las cita): impresiones, clics y posición media, y qué consultas te traen gente.",
+    "Mira también en tu ficha, «Rendimiento»: llamadas, indicaciones y visitas a la web.",
+    "Fija tu rutina: Shopify cifra entre 1 y 10 horas a la semana; al principio más (8-10) y luego 1 o 2. Nuestra recomendación: empieza con 2 horas fijas el mismo día."
+   ],
+   "aplicacion": "Una peluquería de Valencia descubre que su teléfono antiguo sigue en dos directorios. Lo corrige y, tres semanas después, en Rendimiento ve cuántas llamadas llegan desde Google y en Search Console qué frases le traen visitas.",
+   "tarea": "Rellena una hoja con tus 5 directorios y comprueba nombre, dirección y teléfono. Se comprueba: 5 filas con «coincide» o «corregido», y Search Console con la web añadida.",
+   "video": {
+    "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-14_curso-seo-gratis-negocio-local/leccion-6.mp4",
+    "titulo": "Directorios, medición y rutina semanal con Search Console"
+   }
+  }
+ ],
+ "seguimiento": [
+  "A los 7 días: repite tus 3 búsquedas de la lección 1, comprueba que la ficha y la página de servicio están publicadas y que has respondido a las reseñas nuevas. Anota qué ha cambiado.",
+  "A los 30 días: compara en Search Console los últimos 28 días con el periodo anterior (impresiones, clics, posición), mira en «Rendimiento» de tu ficha llamadas e indicaciones y pregunta a tus clientes nuevos cómo te encontraron. Elige el siguiente cambio."
+ ],
+ "faq": [
+  {
+   "q": "¿Funciona el SEO para un negocio pequeño?",
+   "a": "Shopify sostiene que sí, porque los buscadores dan peso a los negocios cercanos en búsquedas con componente local. Nadie puede garantizar una posición: lo que sí puedes es hacer cada semana lo que ayuda y medir el resultado."
+  },
+  {
+   "q": "¿Puedo hacerlo yo solo o necesito una agencia?",
+   "a": "Lo básico (ficha, reseñas, palabras clave, una página de servicio) se puede hacer por tu cuenta, como recoge Shopify. Para frases muy competidas puede merecer la pena un experto, pero con este curso sabrás qué pedirle y cómo revisarlo."
+  },
+  {
+   "q": "¿Cuánto tiempo hay que dedicarle?",
+   "a": "Shopify habla de entre 1 y 10 horas a la semana: más al principio y luego 1 o 2. Nuestra propuesta: 2 horas fijas el mismo día de la semana."
+  },
+  {
+   "q": "¿Cómo salgo en las búsquedas «cerca de mí»?",
+   "a": "Google conoce la ubicación de quien busca y pesan la relevancia, la distancia y la prominencia (Semrush). Lo que sí puedes trabajar: una ficha completa y verificada, reseñas reales y una web que deja claro dónde estás."
+  },
+  {
+   "q": "Mi negocio no tiene local. ¿Sirve?",
+   "a": "Sí. En la ficha puedes definir una zona de servicio en lugar de enseñar una dirección (Ahrefs lo menciona). Es un hueco en casi todas las guías: tenlo claro en la ficha y en tu web."
+  },
+  {
+   "q": "¿Cuánto tarda en notarse?",
+   "a": "No hay un plazo garantizado. Mide a los 7 y a los 30 días en Search Console y en el Rendimiento de tu ficha y decide el siguiente cambio con datos."
+  },
+  {
+   "q": "¿Y con la inteligencia artificial?",
+   "a": "Google dice que optimizar para sus funciones de IA sigue siendo SEO. Para entenderlo mejor, mira nuestro curso gratis «SEO para IA»."
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Semrush: SEO local, qué es y cómo hacerlo (2-ago-2024)",
+   "url": "https://es.semrush.com/blog/que-es-local-seo/"
+  },
+  {
+   "nombre": "Ahrefs: SEO local, la guía completa",
+   "url": "https://ahrefs.com/blog/es/seo-local"
+  },
+  {
+   "nombre": "Shopify: SEO para pequeños negocios (26-nov-2024)",
+   "url": "https://www.shopify.com/es/blog/seo-para-pequenos-negocios"
+  },
+  {
+   "nombre": "Semrush: SEO para pequeñas empresas, 10 pasos (2020, contrastada)",
+   "url": "https://es.semrush.com/blog/seo-para-pequenas-empresas/"
+  },
+  {
+   "nombre": "Neil Patel: Guía definitiva de SEO local (contrastada)",
+   "url": "https://neilpatel.com/es/blog/la-guia-definitiva-de-seo-local/"
+  },
+  {
+   "nombre": "Google Search Central: Optimizing your website for generative AI features on Google Search (act. 2-dic-2026)",
+   "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+  }
+ ],
+ "tags": [
+  "seo",
+  "seo local",
+  "curso seo gratis",
+  "google",
+  "ficha de google",
+  "negocio local",
+  "valencia"
+ ]
+}
