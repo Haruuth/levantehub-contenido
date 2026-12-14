@@ -1,0 +1,26 @@
+{
+ "_nota": "db_write no disponible en esta ejecución (herramienta mcp__claude-artifacts__db_write ausente). Tarjeta para volcar al artefacto e329682e-9a42-4a74-8d51-b71a934fbac9.",
+ "ops": [
+  {
+   "op": "set",
+   "path": "tareas/2026-12-14_contenido_curso",
+   "data": {
+    "fecha": "2026-12-14",
+    "hora": "05:05",
+    "depto": "contenido",
+    "agente": "teo",
+    "web": "levantehub",
+    "tipo": "curso",
+    "estado": "hecho",
+    "tarea": "Curso gratis: SEO para tu negocio local (6 lecciones)",
+    "resumen": "Curso de SEO gratis con 6 lecciones, 6 ejercicios, FAQ de 7 y 6 vídeos con voz de Lumen. Publicado (200). No se pudo leer la ayuda oficial de Google: no se cita.",
+    "enlaces": [
+     {
+      "t": "Ver el curso",
+      "u": "https://levantehub.es/cursos/curso-seo-gratis-negocio-local"
+     }
+    ]
+   }
+  }
+ ]
+}
