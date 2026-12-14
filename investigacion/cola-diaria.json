@@ -1814,7 +1814,9 @@
    "area": "SEO local Ereván",
    "fuentes": [
     "Search Console erevanprint.com 28 días (5-nov a 2-dic, datos del 5-dic)",
-    "Google Ads Keyword Planner (API), Ereván, 7-dic-2026"
+    "Google Ads Keyword Planner (API), Ereván, 7-dic-2026",
+    "Google Ads Keyword Planner (API), Armenia, 14-dic-2026",
+    "Search Console erevanprint.com, 28 días hasta 11-dic"
    ],
    "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-05.md (repo privado levantehub-web)",
    "volumen": "«наклейки» 70/mes, «sticker printing» 10, «печать наклеек» 10, «наклейки на заказ» 10 (Keyword Planner, Ereván)",
@@ -1831,7 +1833,8 @@
     "/en/",
     "/en/new-year-printing-yerevan/"
    ],
-   "fecha": "2027-01-13"
+   "fecha": "2027-01-13",
+   "nota_romu_14dic": "Ampliar también con lo que se busca todo el año en Armenia (Keyword Planner, 14-dic): «stikerner» 40/mes (armenio con letras latinas, estable 30-50 los 12 meses: escribirlo tal cual en el texto armenio, como «tparan»), «nakleyka» 20, y 10/mes cada una, estables: vinyl stickers, holographic stickers, die cut stickers, sticker shop, виниловые/голографические/прозрачные/круглые наклейки, наклейки на стекло. H2 sugerido en inglés: «Vinyl, holographic and die-cut stickers». Search Console (28 d hasta 11-dic): en 171 impr., 7 clics, pos. 17,9; hy 174 · 20 · 6,2; ru 143 · 11 · 6,0. No tocar los títulos hy y ru, que funcionan."
   },
   {
    "web": "levantehub",
@@ -2046,7 +2049,8 @@
    "enlaces_internos": [
     "/sticker-label-printing-yerevan/"
    ],
-   "department": "seo-romu"
+   "department": "seo-romu",
+   "nota_romu_14dic": "«трндез» (Trndez, fiesta armenia del 13-14 de febrero): 110/mes de media, 1.000 en febrero de 2026 y 170 en enero (Keyword Planner, Armenia, 14-dic). Es búsqueda informativa de la fiesta («открытки на трндез» 0): basta una frase o un H3 en ruso y armenio que la nombre junto a San Valentín, sin prometer productos nuevos."
   },
   {
    "web": "levantehub",
@@ -3349,7 +3353,9 @@
    "h2": [
     "Этикетки для вина и коньяка",
     "Этикетки на бутылки и банки для домашнего производства",
-    "Материалы: бумага, плёнка, водостойкие этикетки"
+    "Материалы: бумага, плёнка, водостойкие этикетки",
+    "Бирки и ярлыки для одежды (si lo hacen)",
+    "Наклейки со штрихкодом и QR-кодом"
    ],
    "titulo_sugerido": "Печать наклеек и этикеток в Ереване: для бутылок, вина и продукции | Erevan Print",
    "descripcion_sugerida": "Наклейки и этикетки на заказ в Ереване: для вина, коньяка, банок и упаковки. Любой тираж, расчёт в WhatsApp.",
@@ -3361,10 +3367,13 @@
    "fuentes": [
     "Google Ads Keyword Planner (API), Armenia, 12-dic-2026",
     "Search Console erevanprint.com, 28 días hasta 9-dic",
-    "WebSearch 12-dic «этикетки для вина печать Ереван»"
+    "WebSearch 12-dic «этикетки для вина печать Ереван»",
+    "Google Ads Keyword Planner (API), Armenia, 14-dic-2026",
+    "WebSearch 14-dic «печать этикеток для Wildberries Ереван штрихкод»"
    ],
    "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-12.md (repo privado levantehub-web)",
-   "nota_marta": "Ojo: el título actual funciona (pos. 5-6). Cambiar solo si se mantiene «печать наклеек» y «Ереван» al principio."
+   "nota_marta": "Ojo: el título actual funciona (pos. 5-6). Cambiar solo si se mantiene «печать наклеек» y «Ереван» al principio.",
+   "nota_romu_14dic": "Sumar dos H2 solo si Erevan Print lo hace (preguntar al dueño): «Бирки и ярлыки для одежды» (бирки для одежды 10/mes los 12 meses; clothing labels 10, woven labels 10, hang tags 10, todas estables; ярлыки для одежды, тканевые и навесные бирки 10 algunos meses; no prometer etiquetas tejidas si no las hacen) y «Наклейки со штрихкодом и QR-кодом» (маркировка товаров 10, печать штрихкодов 10, barcode labels 10, наклейки с QR кодом 10, табличка с QR кодом 10; «этикетки для wildberries» solo 10 un mes). Keyword Planner, Armenia, 14-dic-2026. En Google solo salen guías rusas de Wildberries (moysklad, tochka, sravni): ninguna imprenta de Ereván."
   },
   {
    "web": "levantehub",
