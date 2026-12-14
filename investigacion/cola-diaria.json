@@ -3264,7 +3264,7 @@
       "estado": "pendiente",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
       "quien": "Claude (chat del dueño) — no Monika",
-      "notas_romu": "Romu 13-dic: OJO, no poner «Alta en Google Maps» en el título de /google-business. Para «alta en google maps valencia» (156 impresiones) compiten 6 páginas nuestras y la que mejor va es la guía /google-business/guias/alta-google-maps-valencia (puesto 15,3); /google-business está en el 63,6. Si /google-business se titula igual, puede hundir a la guía. Propuesta: /google-business trabaja «posicionamiento en Google Maps» (70/mes España, 210 de máximo; puja hasta 10 € por clic) y «gestión de la ficha»; título sugerido «Posicionamiento en Google Maps en Valencia · 74,95 €/mes». Y la guía de alta enlaza a /google-business dentro del texto con «te la llevamos nosotros»."
+      "notas_romu": "Romu 13-dic: OJO, no poner «Alta en Google Maps» en el título de /google-business. Para «alta en google maps valencia» (156 impresiones) compiten 6 páginas nuestras y la que mejor va es la guía /google-business/guias/alta-google-maps-valencia (puesto 15,3); /google-business está en el 63,6. Si /google-business se titula igual, puede hundir a la guía. Propuesta: /google-business trabaja «posicionamiento en Google Maps» (70/mes España, 210 de máximo; puja hasta 10 € por clic) y «gestión de la ficha»; título sugerido «Posicionamiento en Google Maps en Valencia · 74,95 €/mes». Y la guía de alta enlaza a /google-business dentro del texto con «te la llevamos nosotros». · Romu 14-dic: el título de /google-business ya es «Google Business Profile en Valencia: tu ficha por 74,95 €/mes» (leído hoy). No poner «Alta en Google Maps» en el título para no pisar a la guía de alta (puesto 41 hoy). Sigue en el puesto 56,4 con 136 impresiones y 1 clic (Search Console hasta el 10-dic)."
     },
     {
       "web": "levantehub",
@@ -3280,7 +3280,7 @@
       "estado": "pendiente",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
       "quien": "Claude (chat del dueño) — no Monika",
-      "notas_romu": "Romu 13-dic: añadir H2 «Carta digital con QR» (carta digital restaurante 260/mes España, 40 Valencia) y «Reservas online desde Google» (reservas online restaurante 480/mes España, 880 en dic-2025). Enlazar la futura herramienta de carta digital de Mher."
+      "notas_romu": "Romu 13-dic: añadir H2 «Carta digital con QR» (carta digital restaurante 260/mes España, 40 Valencia) y «Reservas online desde Google» (reservas online restaurante 480/mes España, 880 en dic-2025). Enlazar la futura herramienta de carta digital de Mher. · Romu 14-dic: las frases de hostelería casi no se buscan con la palabra «web» o «Google» (pagina web para bares, google maps para restaurantes, seo restaurantes valencia: 0). Lo que sí se busca: «marketing gastronomico» 170/mes en España (590 en dic-2025, pico de Navidad), «agencia marketing restaurantes» 70 (hasta 8,98 € por clic), «carta online restaurante» 40. Usar «marketing gastronómico» en un H2 y en la descripción, no en el título (el título sigue siendo restaurantes + Valencia)."
     },
     {
       "web": "levantehub",
@@ -3565,6 +3565,43 @@
         "Google Ads Keyword Planner (API), Armenia, 13-dic-2026"
       ],
       "investigacion": "seguimiento/oportunidades/erevanprint/2026-12-13.md (repo privado levantehub-web)"
+    },
+    {
+      "web": "levantehub",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "intencion": "compra (servicio, búsqueda «cerca de mí»)",
+      "origen": "romu-14dic",
+      "fuentes": "Google Ads Keyword Planner (API), consultado 14-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (13-nov a 10-dic); lector de la oficina (levantehub.es/seo-valencia y /servicios-web, 14-dic)",
+      "fecha": "2026-12-26",
+      "tema": "mejorar https://levantehub.es/seo-valencia y https://levantehub.es/servicios-web para «agencia SEO cerca de mí», «diseño web cerca de mí» y los pueblos del área (Alzira, Torrent, Paterna, Gandía, Sagunto)",
+      "busqueda": "agencia seo cerca de mi / diseño web cerca de mi / diseño web alzira / diseño web paterna / diseño web gandia / diseño web sagunto",
+      "volumen": "agencia seo cerca de mi: 90/mes de media en Valencia (320 en sep y nov-2026; 10 en dic-2025) y 590 en España (4.400 en nov-2026; 30 en dic-2025). diseño web cerca de mi: 50 Valencia (140 en oct-2026) y 880 España (3.600 en oct y nov-2026; 260 en dic-2025). diseño web alzira 50 (260 en sep-2026); paterna, gandia, sagunto, xativa y ontinyent 20 cada una; torrent, manises, burjassot y mislata 10",
+      "competencia": "«cerca de mí» lo gana el mapa de Google y los directorios (Trustlocal, Cronoshare: «Top 10 diseñadores web en Torrent»). Competencia de anuncios BAJA en las dos búsquedas",
+      "por_que": "Es la búsqueda de compra que más crece de todo lo investigado: «agencia seo cerca de mi» ha pasado de 30 a 4.400 búsquedas al mes en España en un año. Ninguna de nuestras páginas dice dónde estamos ni a qué pueblos damos servicio, y la web no tiene datos estructurados de negocio local (solo Organization y Service). No hace falta una página por pueblo (10-50 búsquedas cada uno): basta con un bloque de zonas en las dos páginas.",
+      "titulo_sugerido": "(no cambiar los títulos actuales, que ya trabajan «agencia seo valencia» y «diseño web valencia»)",
+      "descripcion_sugerida": "(sin cambios)",
+      "h2": [
+        "Agencia SEO y diseño web cerca de ti: Valencia y su área (Torrent, Paterna, Alzira, Gandía, Sagunto, Xàtiva…)",
+        "¿Nos vemos en persona o lo hacemos por WhatsApp?"
+      ],
+      "faqs": [
+        "¿Trabajáis con negocios de Alzira, Torrent, Paterna o Gandía?",
+        "¿Tenéis oficina en Valencia donde ir a veros?"
+      ],
+      "cambios": [
+        "Bloque de zonas con los pueblos del área en /seo-valencia y /servicios-web (texto real, sin listas de 50 pueblos)",
+        "Datos estructurados ProfessionalService con areaServed (Valencia y pueblos) y, si LevanteHUB tiene dirección pública, address y geo; si tiene ficha de Google, enlazarla con sameAs",
+        "Si LevanteHUB tiene ficha propia en Google, que la web y la ficha usen el mismo nombre, teléfono y zona"
+      ],
+      "enlaces_internos": [
+        "/seo-valencia",
+        "/servicios-web",
+        "/google-business",
+        "/clientes",
+        "/contacto"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {
