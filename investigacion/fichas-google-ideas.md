@@ -127,3 +127,7 @@
 ### ALUA Catering · Romu 14-dic-2026
 - «catering cerca de mi» es la búsqueda más grande del nicho: 170 al mes en Valencia y 1.900 en España (Valencia sube a 210-320 en verano y octubre) (Keyword Planner 14-dic). La gana el mapa, no la web. Que la ficha de ALUA tenga la categoría de servicio de catering, zona de servicio con Valencia y los pueblos del área, los servicios reales (empresas, domicilio, coffee break, bautizos, cumpleaños, cortador de jamón) y fotos reales recientes, y pedir reseña a los clientes de las comidas de Navidad de esta semana.
 - Marca: «dalua catering» (otro catering) se busca 170 veces al mes en Valencia y Google nos enseña la portada 48 veces para «dalua catering contemporaneo» (Search Console 28 días). El nombre de la ficha debe escribirse igual que en la web e Instagram (ALUA o ALÚA, una sola forma) para que Google no nos mezcle.
+
+## LevanteHUB · Romu 15-dic-2026 (01:17)
+- Servicios para la ficha propia de LevanteHUB (si existe; si no, es decisión del dueño): «Recuperar ficha de Google suspendida», «Quitar o denunciar reseñas falsas», «Alta y verificación en Google Maps». Búsquedas en España (Keyword Planner, 15-dic): denunciar reseña google 170/mes, borrar reseña google 140, reseñas falsas google 50, mi negocio no aparece en google maps 40 (170 en febrero).
+- Enero es buen mes para pedir reseñas tras la Navidad: en las fichas de clientes, cartel con el QR de reseñas (herramienta gratis https://levantehub.es/herramientas/qr-resenas-google).

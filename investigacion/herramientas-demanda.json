@@ -566,5 +566,59 @@
     "dia_mher": "2027-02-06 (sábado) — o integrarla en la página de precios del 24-dic si Claude la construye antes",
     "por_que_ahora": "Quien pide un presupuesto de web está a punto de contratar: es la herramienta más cercana a una venta de LevanteHUB.",
     "actualizado_romu": "2026-12-13 01:17"
+  },
+  {
+    "herramienta": "Comprobar quién es el dueño de un dominio (WHOIS) y si está libre",
+    "busqueda": "whois dominio / whois / quien es el dueño de un dominio",
+    "volumen": "whois dominio 1.600/mes España (1.900 en ene-2026) y 170 en Valencia (210 de máximo)",
+    "fuente": "Google Ads Keyword Planner (API), consultado 15-dic-2026 00:19 (Valencia provincia y España); medias de 12 meses dic-2025 a nov-2026",
+    "tendencia": "Estable todo el año, con pico en enero (cuando se abren negocios)",
+    "competencia": "Anuncios ALTA en Valencia y MEDIA en España (puja hasta 2,15 €). Arriba salen registradores (Dondominio, Arsys, IONOS) y whois.com, que buscan venderte el dominio.",
+    "huecos": "Ya tenemos /dominios («Comprueba si el dominio de tu negocio está libre»), pero no dice «whois» en ningún sitio. Falta: explicar en sencillo qué significa cada dato (fecha de caducidad, registrador, si está a la venta), qué hacer si el dominio que quieres está ocupado y cuándo caduca para intentar cogerlo.",
+    "titulo_sugerido": "Whois de dominio gratis: mira quién tiene un dominio",
+    "descripcion_sugerida": "Escribe un dominio y mira si está libre, cuándo caduca y en qué empresa está registrado. Gratis y explicado en sencillo.",
+    "slug_sugerido": "whois-dominio",
+    "enlaces_internos": [
+      "/dominios",
+      "/servicios-web",
+      "/servicios-web/comprar-dominio-es",
+      "/herramientas"
+    ],
+    "faqs": [
+      "¿Qué es el whois de un dominio?",
+      "¿Puedo saber quién es el dueño de un dominio .es?",
+      "¿Qué hago si el dominio que quiero está ocupado?",
+      "¿Cuándo se libera un dominio caducado?"
+    ],
+    "prioridad": 8,
+    "dia_mher": "Mejor como mejora de /dominios (añadir «whois» al título y un bloque con los datos) que como herramienta nueva: así no se pisan. Si se hace aparte, el miércoles 30-dic o el 6-ene, y enlazada desde /dominios.",
+    "por_que_ahora": "1.600 búsquedas al mes y lleva directamente al servicio de dominio + web de LevanteHUB (Plan Web 600 € + 99 €/mes).",
+    "actualizado_romu": "2026-12-15 01:17"
+  },
+  {
+    "herramienta": "MEJORAR la herramienta que ya existe: QR para pedir reseñas de Google (https://levantehub.es/herramientas/qr-resenas-google)",
+    "busqueda": "qr reseñas google / enlace para reseñas google / codigo qr para reseñas de google",
+    "volumen": "qr reseñas google 260/mes España (320 en feb-2026) y 30 en Valencia; enlace para reseñas google 30 España",
+    "fuente": "Google Ads Keyword Planner (API), consultado 15-dic-2026 00:19 (Valencia provincia y España); medias de 12 meses dic-2025 a nov-2026 · Search Console 14-nov a 11-dic: la página de la herramienta no aparece en Google; «qr reseñas google» sí sale en la guía /google-business/guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos (10 impresiones, puesto 63,4). Analytics 28 días: 1 visita a la herramienta.",
+    "tendencia": "Estable (210-320 al mes)",
+    "competencia": "Anuncios ALTA (puja 1,68 €): es buena señal de que lo buscan negocios.",
+    "huecos": "El título tiene 84 caracteres (Google corta a ~60) y no lleva datos estructurados de herramienta (solo FAQPage). La guía y la herramienta compiten por la misma búsqueda.",
+    "titulo_sugerido": "QR de reseñas de Google gratis, con cartel para imprimir",
+    "descripcion_sugerida": "Pega el enlace de tu ficha y descarga gratis el QR para pedir reseñas de Google en PNG, SVG o cartel A4. Sin registro y no caduca.",
+    "slug_sugerido": "qr-resenas-google (no cambiar)",
+    "enlaces_internos": [
+      "desde /google-business/guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos con el texto «crear QR de reseñas de Google gratis»",
+      "/google-business",
+      "/google-business/guias/conseguir-resenas-google",
+      "/herramientas (que aparezca en la lista: hoy la descripción del Taller no la nombra)"
+    ],
+    "faqs": [
+      "¿Cómo consigo el enlace para que me dejen reseñas en Google?",
+      "¿Puedo poner el QR en el ticket o en la mesa?"
+    ],
+    "prioridad": 5,
+    "dia_mher": "Mejora rápida: miércoles 16-dic o sábado 19-dic",
+    "por_que_ahora": "Ya está hecha: solo hay que dejarla bien en Google. En enero los negocios piden reseñas tras la campaña de Navidad.",
+    "actualizado_romu": "2026-12-15 01:17"
   }
 ]
