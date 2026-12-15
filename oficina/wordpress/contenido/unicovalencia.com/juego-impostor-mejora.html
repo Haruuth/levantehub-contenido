@@ -1,0 +1,113 @@
+<!-- MEJORA 15-dic-2026 (Monika): reglas, palabras por temas, Navidad y preguntas frecuentes, debajo del juego -->
+<style>
+.uimp{--bg:#0d0b0b;--bg2:#161212;--bg3:#211a1a;--ink:#f5efe6;--mute:#b9aea3;--line:#3a302d;--red:#e1151b;--amber:#ffb547;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:var(--bg);color:var(--ink);font-family:inherit;text-align:left}
+html,body{overflow-x:clip}
+.uimp *{box-sizing:border-box}
+.uimp .uimp-in{max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(18px,4vw,48px)}
+.uimp .uimp-kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid var(--line);padding:.4em .9em;border-radius:99px;margin-bottom:14px}
+.uimp h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;font-weight:800;margin:0 0 .6em;color:var(--ink)}
+.uimp h3{font-size:1.15rem;line-height:1.3;font-weight:800;margin:0 0 .4em;color:var(--ink)}
+.uimp p,.uimp li{color:var(--mute);font-size:1.05rem;line-height:1.7}
+.uimp strong{color:var(--ink)}
+.uimp a{color:var(--amber)}
+.uimp .uimp-lead{max-width:860px}
+.uimp .uimp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 0;padding:0;list-style:none;counter-reset:paso}
+.uimp .uimp-steps li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:paso}
+.uimp .uimp-steps li::before{content:counter(paso);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;margin-bottom:10px}
+.uimp .uimp-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.uimp .uimp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.uimp .uimp-card{background:var(--bg3);border:1px solid var(--line);border-radius:18px;padding:22px}
+.uimp .uimp-card p{margin:0}
+.uimp .uimp-xmas{background:radial-gradient(90% 80% at 0% 0%,rgba(225,21,27,.18),transparent 60%),var(--bg)}
+.uimp .uimp-tips{margin:14px 0 0;padding-left:1.2em}
+.uimp details{background:var(--bg3);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 12px}
+.uimp summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:1.05rem}
+.uimp details p{margin:.7em 0 0}
+.uimp .uimp-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px)}
+.uimp .uimp-btns{display:flex;flex-wrap:wrap;gap:12px}
+.uimp .uimp-btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.4em;border-radius:99px;font-weight:700;text-decoration:none!important}
+.uimp .uimp-btn--red{background:var(--red);color:#fff!important}
+.uimp .uimp-btn--wa{background:#25d366;color:#08130c!important}
+.uimp .uimp-btn--line{border:1px solid var(--line);color:var(--ink)!important}
+@media (max-width:980px){.uimp .uimp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.uimp .uimp-cards,.uimp .uimp-cta{grid-template-columns:1fr}}
+@media (max-width:560px){.uimp .uimp-steps{grid-template-columns:1fr}}
+body.unico-game-fullscreen .uimp{display:none!important}
+</style>
+<div class="uimp">
+
+<section class="uimp-in">
+<span class="uimp-kicker">Reglas · 3 a 16 jugadores</span>
+<h2>Cómo se juega al Impostor</h2>
+<p class="uimp-lead">El <strong>juego del Impostor</strong> es un juego de palabras y faroles para grupos: todos reciben la misma palabra secreta menos uno (o varios), el impostor, que no la sabe y tiene que disimular. Con este juego online solo necesitáis <strong>un móvil que os vais pasando</strong>, sin descargar nada.</p>
+<ol class="uimp-steps">
+<li><h3>Reparte las palabras</h3><p>Añadid vuestros nombres arriba. Cada jugador mantiene pulsada su tarjeta, mira su palabra a escondidas y pasa el móvil.</p></li>
+<li><h3>Una pista por cabeza</h3><p>Por turnos, cada uno dice una palabra o frase corta relacionada con la secreta, sin decirla. Ni muy obvia ni muy rara.</p></li>
+<li><h3>El impostor improvisa</h3><p>No sabe la palabra: escucha a los demás e intenta decir algo que encaje para que no le pillen.</p></li>
+<li><h3>Votad al sospechoso</h3><p>Tras una o dos rondas de pistas, votad. Si pilláis al impostor, gana el grupo; si se libra, gana él.</p></li>
+</ol>
+<ul class="uimp-tips">
+<li><strong>¿Cuántos impostores?</strong> Con 3 a 6 jugadores, uno. A partir de 7 u 8 jugadores, dos o tres se lo ponen más difícil al grupo.</li>
+<li><strong>Pista para el impostor:</strong> si sois nuevos o hay niños, activadla; si sois expertos, quitadla.</li>
+<li><strong>Regla de oro:</strong> nadie puede repetir una pista que ya se ha dicho.</li>
+</ul>
+</section>
+
+<section class="uimp-band"><div class="uimp-in">
+<h2>Palabras para el Impostor por temas</h2>
+<p class="uimp-lead">Si jugáis sin móvil (con papelitos) o queréis ideas para vuestras propias rondas, aquí tenéis listas listas para usar. Elegid un tema y que alguien que no juegue escriba las palabras.</p>
+<div class="uimp-cards">
+<div class="uimp-card"><h3>🍕 Comida</h3><p>Paella, croqueta, pizza, sushi, churros, tortilla de patatas, gazpacho, hamburguesa, horchata, palomitas, kebab, fartons.</p></div>
+<div class="uimp-card"><h3>🎬 Películas y series</h3><p>Titanic, Shrek, El Rey León, Harry Potter, Star Wars, Toy Story, Frozen, Jurassic Park, Mamma Mia, Spiderman, Batman, Los Simpson.</p></div>
+<div class="uimp-card"><h3>⭐ Famosos y personajes</h3><p>Futbolista, cantante de reguetón, youtuber, presidente, astronauta, superhéroe, pirata, mago, vampiro, Papá Noel, cocinero de la tele, influencer.</p></div>
+<div class="uimp-card"><h3>📍 Lugares</h3><p>Playa, aeropuerto, hospital, gimnasio, biblioteca, discoteca, supermercado, estadio, museo, zoo, cine, mercado.</p></div>
+<div class="uimp-card"><h3>🐾 Animales</h3><p>Pingüino, jirafa, delfín, murciélago, canguro, pulpo, camello, búho, tiburón, koala, flamenco, caracol.</p></div>
+<div class="uimp-card"><h3>🎉 Valencia</h3><p>Fallas, mascletà, Turia, Ciudad de las Artes, horchata, Mestalla, La Malvarrosa, El Carmen, ninot, buñuelos, Mercado Central, Albufera.</p></div>
+</div>
+</div></section>
+
+<section class="uimp-in uimp-xmas">
+<h2>Palabras de Navidad para el Impostor</h2>
+<p class="uimp-lead">Las fiestas son el mejor momento para jugar: muchos en la mesa y sobremesas largas. Estas palabras funcionan con familia, amigos o la cena de empresa:</p>
+<div class="uimp-cards">
+<div class="uimp-card"><h3>🎄 Fiestas</h3><p>Nochebuena, Nochevieja, Reyes Magos, Papá Noel, árbol de Navidad, belén, campanadas, cabalgata, villancico, amigo invisible, lotería, calendario de Adviento.</p></div>
+<div class="uimp-card"><h3>🍬 Mesa de Navidad</h3><p>Turrón, polvorón, mazapán, roscón de Reyes, uvas, marisco, cordero, cava, mantecado, bombones, peladillas, cena de empresa.</p></div>
+<div class="uimp-card"><h3>❄️ Invierno</h3><p>Muñeco de nieve, bufanda, chimenea, trineo, reno, estrella, regalo, papel de regalo, guirnalda, jersey feo, chocolate caliente, pista de hielo.</p></div>
+</div>
+</section>
+
+<section class="uimp-band"><div class="uimp-in">
+<h2>Juegos para Navidad con amigos y en familia</h2>
+<p class="uimp-lead">El Impostor es de los <strong>juegos para jugar con amigos</strong> que mejor funcionan en grupo grande porque no necesita tablero ni preparación. Algunas ideas para que la noche no decaiga:</p>
+<div class="uimp-cards">
+<div class="uimp-card"><h3>🕵️ Impostor por equipos</h3><p>Jugad varias rondas y apuntad quién ha pillado más impostores. El que menos acierte, elige el tema de la siguiente.</p></div>
+<div class="uimp-card"><h3>🎁 Edición amigo invisible</h3><p>Usad como palabras los regalos que os habéis hecho. Las pistas dan muchas risas.</p></div>
+<div class="uimp-card"><h3>🎯 Del móvil al pub</h3><p>Si salís en grupo, completad la noche con <a href="https://unicovalencia.com/dardos-en-valencia/">dardos</a> o una partida de <a href="https://unicovalencia.com/torneo-futbolin-valencia/">futbolín</a> en ÚNICO.</p></div>
+</div>
+</div></section>
+
+<section class="uimp-in">
+<h2>Preguntas frecuentes sobre el juego del Impostor</h2>
+<details><summary>¿El juego del Impostor online es gratis?</summary><p>Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.</p></details>
+<details><summary>¿Cuántas personas hacen falta para jugar al Impostor?</summary><p>Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.</p></details>
+<details><summary>¿Cuántos impostores pongo?</summary><p>Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.</p></details>
+<details><summary>¿Qué palabras son buenas para jugar al Impostor?</summary><p>Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.</p></details>
+<details><summary>¿Cómo gana el impostor?</summary><p>Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.</p></details>
+<details><summary>¿Se puede jugar con niños o en familia?</summary><p>Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.</p></details>
+</section>
+
+<section class="uimp-in" style="padding-top:0">
+<div class="uimp-cta">
+<div>
+<h2>¿Jugáis en persona? Reserva para tu grupo en ÚNICO</h2>
+<p>Si queréis quedar con vuestro grupo, en <strong>ÚNICO</strong> (Calle Joan Llorenç / Juan Llorens 55, Extramurs) tenéis cócteles, cachimbas, dardos y futbolines. Para grupos y cumpleaños, reserva tu mesa y te confirmamos la disponibilidad. Más información en <a href="https://unicovalencia.com/reservas-para-grupos-valencia/">reservas para grupos en Valencia</a>.</p>
+</div>
+<div class="uimp-btns">
+<a class="uimp-btn uimp-btn--red" href="https://unicovalencia.com/reserva-unico/?modo=mesa">📅 Reservar mesa</a>
+<a class="uimp-btn uimp-btn--wa" href="https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20mi%20grupo" target="_blank" rel="noopener">💬 WhatsApp 637 030 809</a>
+</div>
+</div>
+</section>
+
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿El juego del Impostor online es gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse."}},{"@type":"Question","name":"¿Cuántas personas hacen falta para jugar al Impostor?","acceptedAnswer":{"@type":"Answer","text":"Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra."}},{"@type":"Question","name":"¿Cuántos impostores pongo?","acceptedAnswer":{"@type":"Answer","text":"Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres."}},{"@type":"Question","name":"¿Qué palabras son buenas para jugar al Impostor?","acceptedAnswer":{"@type":"Answer","text":"Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página."}},{"@type":"Question","name":"¿Cómo gana el impostor?","acceptedAnswer":{"@type":"Answer","text":"Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta."}},{"@type":"Question","name":"¿Se puede jugar con niños o en familia?","acceptedAnswer":{"@type":"Answer","text":"Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida."}}]}</script>
