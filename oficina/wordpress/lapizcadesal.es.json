@@ -194,5 +194,15 @@
   {
     "id": "2026-12-16-tuerca-pizca-clarity-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-pizca-clarity-siguiente-paso-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-siguiente-paso.php",
+    "nota": "v1.1 botones alineados en móvil"
+  },
+  {
+    "id": "2026-12-16-tuerca-pizca-clarity-purgar-v11",
+    "accion": "purgar"
   }
 ]
