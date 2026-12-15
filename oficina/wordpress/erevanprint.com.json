@@ -304,5 +304,37 @@
   {
     "id": "2026-12-16-tuerca-erevan-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-near-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<!-- SERVICES -->",
+    "poner": "<section class=\"section\" id=\"near-you\" aria-label=\"Print shop near you\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Print shop near you in Yerevan</h2><p class=\"sectionSub\">Looking for a print shop near you? Erevan Print is at <b>45/2 Tigran Petrosyan St, Yerevan 0054</b>, open from 07:00 to 00:00. Send your file by WhatsApp (+374 41 620002) and we print business cards, stickers, brochures, banners and office documents.</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Call</a></div></div><details class=\"mini\"><summary><h3>Where is Erevan Print?</h3></summary><p>At 45/2 Tigran Petrosyan St, Yerevan 0054, Armenia. Working hours: 07:00 to 00:00.</p></details><details class=\"mini\"><summary><h3>Can I print today?</h3></summary><p>Write to us on WhatsApp and we will tell you the time.</p></details></section>\n<!-- SERVICES -->"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-near-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<!-- SERVICIOS -->",
+    "poner": "<section class=\"section\" id=\"ryadom\" aria-label=\"Типография рядом\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Типография рядом: ул. Тиграна Петросяна 45/2</h2><p class=\"sectionSub\">Ищете типографию рядом? Erevan Print находится по адресу <b>ул. Тиграна Петросяна 45/2, Ереван 0054</b>, работаем с 07:00 до 00:00. Отправьте файл в WhatsApp (+374 41 620002) — напечатаем визитки, наклейки, буклеты, баннеры и документы.</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Позвонить</a></div></div><details class=\"mini\"><summary><h3>Где находится Erevan Print?</h3></summary><p>Ул. Тиграна Петросяна 45/2, Ереван 0054, Армения. Часы работы: с 07:00 до 00:00.</p></details><details class=\"mini\"><summary><h3>Можно напечатать сегодня?</h3></summary><p>Напишите нам в WhatsApp, и мы скажем срок.</p></details></section>\n<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-near-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<!-- SERVICIOS -->",
+    "poner": "<section class=\"section\" id=\"motakayqum\" aria-label=\"Տպարան ձեր մոտակայքում\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Տպարան ձեր մոտակայքում</h2><p class=\"sectionSub\">Փնտրում եք տպարան ձեր մոտակայքում։ Erevan Print-ը գտնվում է <b>Տիգրան Պետրոսյան 45/2, Երևան 0054</b> հասցեում, աշխատում ենք 07:00–00:00։ Ուղարկեք ֆայլը WhatsApp-ով (+374 41 620002)՝ կտպենք այցեքարտեր, պիտակներ, բուկլետներ, պաստառներ և փաստաթղթեր։</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Զանգել</a></div></div><details class=\"mini\"><summary><h3>Որտե՞ղ է գտնվում Erevan Print-ը</h3></summary><p>Տիգրան Պետրոսյան 45/2, Երևան 0054, Հայաստան։ Աշխատանքային ժամեր՝ 07:00–00:00։</p></details><details class=\"mini\"><summary><h3>Կարո՞ղ եմ տպել այսօր</h3></summary><p>Գրեք մեզ WhatsApp-ով, և մենք կասենք ժամկետը։</p></details></section>\n<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-tparan-sin-dias",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "45/2-ում ենք, ամեն օր 07:00–00:00։",
+    "poner": "45/2-ում ենք, աշխատում ենք 07:00–00:00։"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-purgar-2",
+    "accion": "purgar"
   }
 ]
