@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 2.2 (15-dic-2026)
+ * Version: 2.3 (16-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -89,7 +89,8 @@ function lh_seo_ajuste() {
         'erevanprint.com' => [
             '/' => [
                 't' => 'Տպարան Երևանում՝ այցեքարտեր, բուկլետներ, պիտակներ | Erevan Print',
-                'd' => 'Տպարան Երևանում՝ Տիգրան Պետրոսյան 45/2, աշխատանքային ժամեր՝ 07:00–00:00։ Այցեքարտեր, բուկլետներ, պիտակներ, գովազդային և մեծ ֆորմատի տպագրություն։ Գրեք WhatsApp-ով։',
+                // 16-dic (Tuerca, propuesta de Romu aplicada por el dueño): «tparan» 210/mes y «tpagrutyun» 210/mes (Keyword Planner Armenia, 15-dic); con «tparan» puesto 9,7 sin tener la palabra.
+                'd' => 'Տպարան Երևանում (tparan, tpagrutyun)՝ Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Այցեքարտեր, պիտակներ, բուկլետներ։ Գրեք WhatsApp-ով։',
             ],
             '/ru/' => [
                 't' => 'Типография в Ереване: визитки, буклеты, наклейки | Erevan Print',

@@ -381,5 +381,16 @@
   {
     "id": "2026-12-15-lumen-unico-purgar-v22",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-unico-horarios-enlace-navidad",
+    "accion": "reemplazar",
+    "post_id": 19896,
+    "buscar": "Esta comprobación es especialmente útil al preparar las campañas de Navidad.",
+    "poner": "Esta comprobación es especialmente útil al preparar las campañas de Navidad. Si buscas plan para esas fechas, mira <a href=\"https://unicovalencia.com/navidad-y-nochevieja-en-valencia/\">Navidad y Nochevieja en ÚNICO</a>."
+  },
+  {
+    "id": "2026-12-16-tuerca-unico-purgar",
+    "accion": "purgar"
   }
 ]

@@ -280,5 +280,29 @@
   {
     "id": "2026-12-14-lumen-erevan-v21-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-tparan-frase",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "ուղարկեք դիզայնը կամ գրեք՝ մենք արագ կհաշվարկենք։",
+    "poner": "ուղարկեք դիզայնը կամ գրեք՝ մենք արագ կհաշվարկենք։ Փնտրում եք tparan կամ tpagrutyun Երևանում՝ մենք Տիգրան Պետրոսյան 45/2-ում ենք, ամեն օր 07:00–00:00։"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-tparan-alt",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "alt=\"Տպարան Երևան\"",
+    "poner": "alt=\"Tparan Erevan Print — tpagrutyun Yerevan\""
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-seo-ajustes-v23",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca (propuesta de Romu): descripción de la portada armenia con tparan y tpagrutyun"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-purgar",
+    "accion": "purgar"
   }
 ]

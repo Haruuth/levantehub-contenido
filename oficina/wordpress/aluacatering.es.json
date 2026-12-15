@@ -394,5 +394,16 @@
   {
     "id": "2026-12-15-lumen-alua-purgar-v22",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-alua-navidad-plazo-precio",
+    "accion": "reemplazar",
+    "post_id": 2893,
+    "buscar": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos</p>",
+    "poner": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos<br>Pide hasta el 28 de diciembre</p>"
+  },
+  {
+    "id": "2026-12-16-tuerca-alua-purgar",
+    "accion": "purgar"
   }
 ]
