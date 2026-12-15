@@ -336,5 +336,16 @@
   {
     "id": "2026-12-16-tuerca-erevan-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-clarity-sticker-final",
+    "accion": "reemplazar",
+    "post_id": 653,
+    "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
+    "poner": "<!-- wp:buttons --><div class=\"wp-block-buttons\"><!-- wp:button --><div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"https://wa.me/37441620002?text=%D5%8D%D5%A9%D5%AB%D6%84%D5%A5%D6%80%D5%B6%D5%A5%D6%80%D5%AB%20%D6%87%20%D5%BA%D5%AB%D5%BF%D5%A1%D5%AF%D5%B6%D5%A5%D6%80%D5%AB%20%D5%BF%D5%BA%D5%A1%D5%A3%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%20%D4%B5%D6%80%D6%87%D5%A1%D5%B6%D5%B8%D6%82%D5%B4\">Ստանալ գնային առաջարկ</a></div><!-- /wp:button --><!-- wp:button {\"className\":\"ep-secondary\"} --><div class=\"wp-block-button ep-secondary\"><a class=\"wp-block-button__link wp-element-button\" href=\"tel:+37441620002\">Զանգահարել</a></div><!-- /wp:button --></div><!-- /wp:buttons --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-clarity-purgar",
+    "accion": "purgar"
   }
 ]
