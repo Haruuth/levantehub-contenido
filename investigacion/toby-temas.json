@@ -31,7 +31,13 @@
       "por_que": "Sin diferenciarnos, las 140 búsquedas al mes de «toby» siguen yendo a la otra tienda, que tiene ficha en mapas y valoraciones. Datos estructurados: name «Toby.am», url, logo, y quitar «Toby» a secas de alternateName. Ojo: la respuesta sobre tienda física debe confirmarla el dueño. 13-dic: los H1 siguen diciendo «Կենդանիների խանութ Toby» y «Зоомагазин Toby» sin «.am» (leído hoy). Search Console aún sin búsquedas de marca.",
       "fecha_propuesta": "2026-12-10",
       "propuesto_por": "Romu (marta)",
-      "nota_15dic": "15-dic: convertido en PROPUESTA DESTACADA (tareas/2026-12-15_propuesta_toby-h1-marca-cerca): H1 con «Toby.am» en las 3 portadas (línea 149 y clave «h1» del diccionario), el saludo de la cuenta (<h2 id=\"meHi\">, línea 215) pasa a <p> y frase «cerca de ti» (рядом / near you / ձեր տան մոտ). Si el dueño la aplica, este tema queda hecho."
+      "nota_15dic": "15-dic: convertido en PROPUESTA DESTACADA (tareas/2026-12-15_propuesta_toby-h1-marca-cerca): H1 con «Toby.am» en las 3 portadas (línea 149 y clave «h1» del diccionario), el saludo de la cuenta (<h2 id=\"meHi\">, línea 215) pasa a <p> y frase «cerca de ti» (рядом / near you / ձեր տան մոտ). Si el dueño la aplica, este tema queda hecho.",
+      "hecho": {
+        "fecha": "2026-12-16 01:00",
+        "por": "Tuerca",
+        "que": "H1 con Toby.am (00:20) y pregunta «¿Toby.am es la tienda de la avenida Gai?» en la FAQ y FAQPage de las 3 portadas (01:00)",
+        "enlace": "https://toby.am/"
+      }
     },
     {
       "tema": "Mejorar la portada rusa para «зоомагазин» y «зоомагазин ереван»",
@@ -72,7 +78,13 @@
       "por_que": "Hoy el título tiene 66 caracteres (Google corta hacia 60) y la descripción 189 (máx. ~155). Es la búsqueda con más volumen del sector en ruso.",
       "fecha_propuesta": "2026-12-07",
       "propuesto_por": "Romu (marta)",
-      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66)."
+      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66).",
+      "hecho": {
+        "fecha": "2026-12-16 01:00",
+        "por": "Tuerca",
+        "que": "Título «Зоомагазин в Ереване: корм для собак и кошек | Toby.am» (54), descripción propuesta y pregunta de la avenida Gai en FAQ/FAQPage",
+        "enlace": "https://toby.am/ru/"
+      }
     },
     {
       "tema": "Mejorar la portada en armenio para «kendanineri xanut»",
@@ -113,7 +125,13 @@
       "fecha_propuesta": "2026-12-07",
       "propuesto_por": "Romu (marta)",
       "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66).",
-      "cambio": "9-dic (Romu): usar «shner» y «katuner» (plural en letras latinas) en el texto armenio de la portada y en /shan-ker/ y /katvi-ker/, junto a «shan ker» y «katvi ker»."
+      "cambio": "9-dic (Romu): usar «shner» y «katuner» (plural en letras latinas) en el texto armenio de la portada y en /shan-ker/ y /katvi-ker/, junto a «shan ker» y «katvi ker».",
+      "hecho": {
+        "fecha": "2026-12-16 01:00",
+        "por": "Tuerca",
+        "que": "Descripción con kendanineri xanut, shner y katuner; kendanineri xanut, shan ker, katvi ker, shner y katuner en «Հաճախ փնտրում են»; línea en letras latinas en /shan-ker/ y /katvi-ker/; pregunta de la avenida Gai",
+        "enlace": "https://toby.am/"
+      }
     },
     {
       "tema": "Mejorar la portada inglesa para «pet shop» y «pet shop near me»",
@@ -153,7 +171,13 @@
       "por_que": "Título correcto (54); descripción de 204 caracteres: recortar. «pet shop near me» (320) es búsqueda de mapa: sin ficha de Google (decisión del dueño) solo podemos competir con la web.",
       "fecha_propuesta": "2026-12-07",
       "propuesto_por": "Romu (marta)",
-      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66)."
+      "nota": "AÑADIDO 8-dic (Romu): la portada no tiene la pregunta «¿Toby.am es la tienda de la avenida Gai?» que sí tienen las categorías; en Google, «toby.am зоомагазин» sigue enseñando primero la ficha de Yandex Maps de la tienda «Toby» física. Añadir esa pregunta a la FAQ de la portada (y a sus datos estructurados FAQPage). Siguen sin aplicar el título y la descripción propuestos el 7-dic (descripción hy 209, ru 189, en 204 caracteres; título ru 66).",
+      "hecho": {
+        "fecha": "2026-12-16 01:00",
+        "por": "Tuerca",
+        "que": "Descripción propuesta (Vincent, same-day, free from 15,000 AMD) y pregunta de la avenida Gai en FAQ/FAQPage (el título ya era el propuesto)",
+        "enlace": "https://toby.am/en/"
+      }
     },
     {
       "tema": "Guía: Чем кормить гампра, алабая и других крупных собак (доберман, ротвейлер, лабрадор, кавказская овчарка, немецкая овчарка, хаски)",
