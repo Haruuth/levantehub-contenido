@@ -360,5 +360,16 @@
   {
     "id": "2026-12-15-monika-impostor-purgar-v2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-15-monika-impostor-fondo-navidad",
+    "accion": "reemplazar",
+    "post_id": 19536,
+    "buscar": "<section class=\"uimp-in uimp-xmas\">",
+    "poner": "<section class=\"uimp-in\">"
+  },
+  {
+    "id": "2026-12-15-monika-impostor-purgar-v3",
+    "accion": "purgar"
   }
 ]
