@@ -430,5 +430,15 @@
   {
     "id": "2026-12-16-tuerca-alua-clarity-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-alua-negocio-local-seo-v24",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca (propuesta de Romu): datos de negocio local (FoodEstablishment) en la portada"
+  },
+  {
+    "id": "2026-12-16-tuerca-alua-negocio-local-purgar",
+    "accion": "purgar"
   }
 ]
