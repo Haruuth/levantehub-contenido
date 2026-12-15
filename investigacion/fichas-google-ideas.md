@@ -140,3 +140,7 @@
 ### ÚNICO + ICONIC · Romu 15-dic-2026 (09:17)
 - Enero sin alcohol («dry january»): 390 búsquedas en Valencia y 3.600 en España en enero (Keyword Planner 15-dic). ÚNICO tiene 6 cócteles sin alcohol a 8 € (San Francisco, Grenadine Ale, Pink Paradise, Passion Fever, Red Lips y Green Apple, según /cocteles/). Idea para la ficha de ÚNICO del 2 al 9 de enero: publicación «¿Enero sin alcohol? 6 cócteles sin alcohol a 8 €» con foto real y botón a https://unicovalencia.com/cocteles/.
 - Benimaclet: «bares benimaclet» se busca 320 veces al mes en Valencia y Google aún nos enseña para «pub unico benimaclet» (13 veces en 28 días). ÚNICO está en Joan Llorenç 55 (Extramurs), no en Benimaclet: comprobar que la ficha no tenga ninguna dirección, foto ni texto antiguo con Benimaclet.
+
+### ALUA Catering · Romu 15-dic-2026 (13:17)
+- «comida para llevar» se busca 12.100 veces al mes en Valencia y «comida para llevar valencia» 1.900 (Keyword Planner 15-dic). Eso lo gana el mapa de Google. Si ALUA vende comida casera para llevar o recoger, que la ficha lo diga en servicios y en la descripción («Comida casera para llevar y a domicilio para oficinas») y que el botón de la ficha lleve a https://aluacatering.es/comida-casera-para-llevar-en-valencia/ en las publicaciones de enero.
+- «desayunos a domicilio valencia» 880 al mes en Valencia, con pico en febrero (1.300, San Valentín) (Keyword Planner 15-dic). Solo si el dueño confirma que ALUA hace desayunos a domicilio: publicación en la ficha a finales de enero.
