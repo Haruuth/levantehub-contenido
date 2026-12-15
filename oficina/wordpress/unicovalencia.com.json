@@ -371,5 +371,15 @@
   {
     "id": "2026-12-15-monika-impostor-purgar-v3",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-15-lumen-unico-seo-ajustes-v22",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Lumen (recomendación 3 de Álex): título de cumpleaños «Dónde celebrar tu cumpleaños en Valencia | ÚNICO»"
+  },
+  {
+    "id": "2026-12-15-lumen-unico-purgar-v22",
+    "accion": "purgar"
   }
 ]

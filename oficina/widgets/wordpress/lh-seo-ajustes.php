@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 2.1 (14-dic-2026)
+ * Version: 2.2 (15-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -26,6 +26,8 @@ function lh_seo_ajuste() {
             ],
             '/menu-navidad-a-domicilio-valencia/' => [
                 't' => 'Menú de Navidad 2026 a domicilio en Valencia por 35 €/persona',
+                // 15-dic (Lumen, recomendación 1 de Álex): «menú navidad 2026 valencia» 36 impresiones en el puesto 5,4 sin clics; la página dice «hasta el 28 de diciembre».
+                'd' => 'Pide hasta el 28 de diciembre tu menú de Navidad a domicilio en Valencia: 35 € por persona con IVA y transporte, desde 4 personas. Fecha por WhatsApp.',
             ],
             // 8-dic (orden del dueño): coffee break es la página de «desayunos de empresa en Valencia»; catering para empresas deja de pisarla.
             '/coffee-break-valencia/' => [
@@ -48,7 +50,8 @@ function lh_seo_ajuste() {
         'unicovalencia.com' => [
             // 8-dic (Lumen, recomendación de Álex): «celebrar cumpleaños valencia» 260 búsquedas/mes; la página sale en el puesto 13,3.
             '/cumpleanos-en-valencia/' => [
-                't' => 'Celebrar tu cumpleaños en Valencia: bar con zona reservada | ÚNICO',
+                // 15-dic (Lumen, recomendación 3 de Álex): «bares para festejar cumpleaños valencia» 47 impresiones sin clics y «donde celebrar cumpleaños en valencia para adultos» 17 en el puesto 19,2.
+                't' => 'Dónde celebrar tu cumpleaños en Valencia | ÚNICO',
                 'd' => 'Celebrar tu cumpleaños en Valencia en ÚNICO (Juan Llorens 55): zona reservada para tu grupo, catering, cócteles, futbolín y dardos. Reserva por WhatsApp.',
             ],
             // 13-dic (Lumen, recomendación 2 de Álex): grupos en el puesto 18,9 con 627 impresiones y 3 clics (Search Console 13-nov a 10-dic); temporada de Navidad.
