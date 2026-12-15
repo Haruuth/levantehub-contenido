@@ -37,3 +37,6 @@ fecha | ficha | tema | enlace del botón
 2026-12-14 | LevanteHUB | Curso gratis: SEO para tu negocio local (6 lecciones, 1 h, ejemplos de Valencia) | https://levantehub.es/cursos/curso-seo-gratis-negocio-local
 2026-12-14 | Fachadas Levante | ITE en Valencia (IEEV.CV): edificios de más de 50 años, guía nueva en la web + presupuesto de las deficiencias sin andamio | https://fachadaslevante.es/presupuesto-fachadas-valencia/
 2026-12-14 | Reformanova SL | Trabajos verticales y en altura sin andamio: qué hacemos (tejados, goteras, cubiertas, terrazas, bajantes, patios) | Llamar 642 58 00 70
+2026-12-15 | LevanteHUB | Herramienta gratis: QR para pedir reseñas de Google (logo, PNG/SVG y cartel A4 para el mostrador) | https://levantehub.es/herramientas/qr-resenas-google
+2026-12-15 | Pub UNICO Valencia | Las 3 cachimbas de la semana 14-20 dic (Bonnie Clyde, Blaze Luv, Dozaj Huracan) + más de 70 sabores y 5 mezclas | https://unicovalencia.com/reserva-unico/?modo=mesa
+2026-12-15 | Pub ICONIC Club | Ambiente: pub de los 80 y 90, pop-rock español, afterwork, dardos; ÚNICO enfrente | https://unicovalencia.com/reserva-iconic/?modo=mesa
