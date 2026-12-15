@@ -392,5 +392,22 @@
   {
     "id": "2026-12-16-tuerca-unico-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-unico-clarity-reserva-aviso",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-reserva-aviso.php",
+    "nota": "Clarity 16-dic: aviso «Falta: …» visible en /reserva-unico/"
+  },
+  {
+    "id": "2026-12-16-tuerca-unico-clarity-barra-final",
+    "accion": "reemplazar",
+    "post_id": 18671,
+    "buscar": "<p class=\"uv-related\">Si buscáis un pub para reuniros",
+    "poner": "<div class=\"uv-final\" style=\"margin:2rem 0 1rem;padding:1.5rem;border-radius:14px;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)\"><p style=\"margin:0 0 .4rem;font-size:1.2rem;font-weight:700\">¿Hablamos de tu fiesta?</p><p style=\"margin:0 0 1rem\">Cuéntanos fecha, municipio, invitados y qué servicio quieres, y te pasamos presupuesto.</p><div style=\"display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center\"><a class=\"uv-btn\" href=\"https://wa.me/34637030809?text=Hola%2C%20%C3%9ANICO%20Valencia.%20Quiero%20pedir%20presupuesto%20para%20un%20evento%20privado%20en%20mi%20espacio.%20Fecha%2C%20municipio%2C%20invitados%20y%20servicio%3A%20\">Pedir presupuesto por WhatsApp</a><a class=\"uv-btn\" href=\"#presupuesto-barra\">Ir al formulario</a></div></div><p class=\"uv-related\">Si buscáis un pub para reuniros"
+  },
+  {
+    "id": "2026-12-16-tuerca-unico-clarity-purgar",
+    "accion": "purgar"
   }
 ]
