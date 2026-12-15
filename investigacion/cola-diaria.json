@@ -1930,8 +1930,8 @@
     {
       "web": "fachadaslevante",
       "department": "seo-romu",
-      "fecha": "2027-01-18",
-      "fecha_objetivo": "2027-01-18",
+      "fecha": "2027-03-29",
+      "fecha_objetivo": "2027-03-29",
       "tipo": "guia",
       "accion": "nuevo (enlaza a la calculadora /presupuesto-fachadas-valencia/, que es la página de presupuesto y no se duplica)",
       "tema": "Cuánto cuesta pintar o rehabilitar la fachada de una comunidad en Valencia: con andamio o con trabajos verticales sin andamio",
@@ -1957,7 +1957,8 @@
         "/servicios-de-trabajos-verticales-en-valencia/",
         "/rehabilitacion-de-edificios-valencia/",
         "/administradores-de-fincas-valencia/"
-      ]
+      ],
+      "nota_romu_15dic": "Movida del 18-ene al 29-mar (Romu 15-dic): Keyword Planner da 0 búsquedas a «pintura fachada comunidad precio» y «presupuesto fachada comunidad» (15-dic). Su hueco lo ocupa la segunda mejora de trabajos verticales (320/mes, pico 590 en febrero)."
     },
     {
       "web": "levantehub",
@@ -3754,6 +3755,50 @@
         "/contacto"
       ],
       "nota": "No duplicar: la guía /servicios-web/que-necesita-una-web-para-aparecer-en-google-y-en-las-ias explica; esta página vende. Si el dueño prefiere no hacer otra página, convertirlo en un H2 de /seo-valencia."
+    },
+    {
+      "web": "fachadaslevante",
+      "department": "seo-romu",
+      "fecha": "2027-01-18",
+      "fecha_objetivo": "2027-01-18",
+      "tipo": "mejora",
+      "accion": "mejorar https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/ (no crear página nueva) y que la portada deje de competir con ella",
+      "tema": "Segunda mejora de la página de trabajos verticales en Valencia antes del pico de febrero: H1 de empresa, zonas, casos reales y que la portada le pase la búsqueda",
+      "keyword_principal": "trabajos verticales valencia",
+      "busqueda": "trabajos verticales valencia / empresa de trabajos verticales valencia / trabajos en altura valencia / trabajo vertical valencia",
+      "volumen": "«trabajos verticales valencia» 320/mes en zona Valencia (480 en enero y 590 en febrero de 2026), competencia media, CPC 0,92-2,61 €; «trabajos en altura» 140/mes Valencia; «empresa trabajos verticales» 10; España «trabajos verticales» 2.400/mes (pico 3.600 en marzo). Fuente: Keyword Planner 15-dic. Search Console (28 d, 14-nov a 11-dic): la ficha de Google (enlace con utm) sale 1,1 con 174 impresiones y 1 clic; la portada sale 49,1 (146 impr.) y la página de servicio 67,9 (29 impr.): las dos páginas se pisan y ninguna llega a la primera página.",
+      "intencion": "compra / presupuesto (comunidades, administradores de fincas y particulares)",
+      "competencia": "Media. Arriba en orgánico (WebSearch 15-dic): directorios (Habitissimo, Cronoshare) y empresas locales: verticalia20.com (H1 «Empresa de trabajos verticales y rehabilitación de fachadas», +15 años, seguro y arquitecto técnico, 40 páginas por pueblo), trabajosvertikalesgabriel.com (24 páginas de servicio), verticalesvalencia.es, reparacionvertical.es (teléfono en la descripción), verticalxtremeworks.com. Ninguna enseña precio por m² con calculadora ni casos con fotos antes/después por barrio.",
+      "por_que": "Es la búsqueda de compra con más volumen del negocio (320/mes, 10 veces «rehabilitación de fachadas valencia») y su pico es enero-marzo. La mejora del 7-dic se mide el 21-dic (14 días); con ese dato, esta segunda vuelta llega 3-5 semanas antes del pico.",
+      "que_hacer": [
+        "H1 limpio «Empresa de trabajos verticales en Valencia» (hoy el H1 arrastra «Un edificio. Distintas soluciones.»)",
+        "Primer párrafo con «trabajos verticales en Valencia» + sin andamio + comunidades y administradores",
+        "H2 «Trabajos en altura en Valencia: qué hacemos» (fachadas, bajantes, terrazas, patios de luces, grietas) enlazando cada página de servicio",
+        "H2 «Dónde trabajamos»: un solo bloque con Valencia ciudad y pueblos del área (sin crear páginas por pueblo: son plantillas que Google no premia)",
+        "H2 con 2-3 trabajos reales de /trabajos-realizados/ (fotos antes/después, barrio, días de obra) solo con datos de la empresa",
+        "Seguro, formación y seguridad (si la empresa da los datos; no inventar)",
+        "Quitar la plantilla de H2 repetida («Las grandes obras empiezan con un buen plan.», «Tu edificio tiene un problema…»)",
+        "Portada: enlace visible «trabajos verticales en Valencia» hacia esta página y no repetir «trabajos verticales» en su H1; el título de la portada no se toca"
+      ],
+      "fuentes": [
+        "Keyword Planner API 15-dic (seguimiento/datos/keywords/ultimo.json)",
+        "Search Console 28 d hasta 11-dic",
+        "Lector GitHub 15-dic: fachadaslevante.es y verticalia20.com, trabajosvertikalesgabriel.com, verticalesvalencia.es, reparacionvertical.es, verticalxtremeworks.com"
+      ],
+      "titulo_sugerido": "Trabajos verticales en Valencia | Precio sin andamio (no tocar: ya está bien)",
+      "descripcion_sugerida": "(no tocar la actual: «Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m²…»)",
+      "enlaces_internos": [
+        "/ (portada → esta página con el texto «trabajos verticales en Valencia»)",
+        "/reparacion-de-bajantes-sin-obras-valencia/",
+        "/impermeabilizacion-de-terrazas-valencia/",
+        "/rehabilitacion-patios-de-luces-valencia/",
+        "/trabajos-verticales-o-andamios-valencia/",
+        "/ite-valencia-informe-evaluacion-edificio/",
+        "/presupuesto-fachadas-valencia/"
+      ],
+      "quien": "Monika (lo supervisa su jefe)",
+      "estado": "pendiente",
+      "creado": "2026-12-15 Romu"
     }
   ],
   "plan_semana_2026-12-07": {
