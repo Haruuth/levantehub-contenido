@@ -1,188 +1,198 @@
 [
- {
-  "id": "2026-12-05-prueba-instalacion",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-06-ejecutor-pizca-desc-portada",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 331,
-  "seo_desc": "Restaurante en Valencia centro, junto a las Torres de Quart: arroces, cocina mediterránea y terraza en Ciutat Vella. Reserva tu mesa y te confirmamos por WhatsApp."
- },
- {
-  "id": "2026-12-06-ejecutor-pizca-navidad-empresas",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 455,
-  "seo_titulo": "Cenas y comidas de empresa de Navidad en Valencia | La Pizca de Sal",
-  "seo_desc": "Menú de empresa para Navidad junto a las Torres de Quart: desde 42 € por persona, o 52 € con bebida incluida. Consulta disponibilidad para vuestra fecha."
- },
- {
-  "id": "2026-12-06-v12-comprobar",
-  "accion": "actualizar_archivo",
-  "archivo": "levantehub-oficina-cola.php"
- },
- {
-  "id": "2026-12-06-v13-elementor-seguro",
-  "accion": "actualizar_archivo",
-  "archivo": "levantehub-oficina-cola.php"
- },
- {
-  "id": "2026-12-06-v14-menus",
-  "accion": "actualizar_archivo",
-  "archivo": "levantehub-oficina-cola.php"
- },
- {
-  "id": "2026-12-07-estilo-paginas-v13",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-estilo-paginas.php"
- },
- {
-  "id": "2026-12-07-estilo-paginas-v13b",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-estilo-paginas.php"
- },
- {
-  "id": "2026-12-07-claude-clarity-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-clarity.php",
-  "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
- },
- {
-  "id": "2026-12-07-ejecutor-seo-ajustes-v14",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 7-dic): títulos de portada (Torres de Quart) y de arroces (desde 16 €)"
- },
- {
-  "id": "2026-12-07-ejecutor-seo-ajustes-v14-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-08-clarity-v12-interno",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-clarity.php",
-  "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
- },
- {
-  "id": "2026-12-08-clarity-v12-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-08-clarity-v13-interno",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-clarity.php",
-  "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
- },
- {
-  "id": "2026-12-08-clarity-v13-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-11-ejecutor-diagnostico-hackeo",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-diagnostico.php",
-  "nota": "Pedido por el dueño el 11-dic-2026: la web enseña a Google una tienda falsa en alemán (hackeo). Solo lectura, para encontrar el código malo."
- },
- {
-  "id": "2026-12-11-ejecutor-diagnostico-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-diagnostico.php",
-  "nota": "Diagnóstico v1.1 (solo lectura): ver archivos sospechosos del hackeo."
- },
- {
-  "id": "2026-12-11-ejecutor-diagnostico-v12",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-diagnostico.php",
-  "nota": "Diagnóstico v1.2 (solo lectura): comparar archivos con las huellas oficiales de WordPress."
- },
- {
-  "id": "2026-12-11-ejecutor-limpieza-hackeo",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-limpieza.php",
-  "nota": "Pedido por el dueño el 11-dic-2026: quitar el hackeo (wp-settings.php alterado, archivo malo en wp-includes, puertas traseras en el plugin insta-gallery). Todo a cuarentena, nada borrado."
- },
- {
-  "id": "2026-12-11-ejecutor-limpieza-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-limpieza.php",
-  "nota": "v1.1: revisar (solo mirar) las otras webs de la misma cuenta del hosting."
- },
- {
-  "id": "2026-12-11-ejecutor-spam-410",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-spam-410.php",
-  "nota": "Pedido por el dueño el 11-dic-2026: las páginas falsas del hackeo responden 410 para que Google las quite antes."
- },
- {
-  "id": "2026-12-11-ejecutor-spam-410-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-11-ejecutor-diagnostico-v13",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-diagnostico.php",
-  "nota": "Diagnóstico v1.3 (solo lectura): mirar el archivo raro de bodoria.com, pedido por el dueño."
- },
- {
-  "id": "2026-12-11-ejecutor-limpieza-v12",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-limpieza.php",
-  "nota": "v1.2 (solo mirar): buscar qué archivo carga el virus de bodoria.com."
- },
- {
-  "id": "2026-12-11-ejecutor-limpieza-v13",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-limpieza.php",
-  "nota": "v1.3: la copia de seguridad de octubre (con la contraseña de la base de datos) se podía descargar desde la web; a cuarentena fuera de la web."
- },
- {
-  "id": "2026-12-11-ejecutor-seguridad-v10",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seguridad.php",
-  "nota": "Pedido por el dueño el 11-dic-2026: sistema de seguridad y vigilante nocturno."
- },
- {
-  "id": "2026-12-11-ejecutor-seguridad-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seguridad.php",
-  "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
- },
- {
-  "id": "2026-12-11-ejecutor-seguridad-v11b",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seguridad.php",
-  "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."
- },
- {
-  "id": "2026-12-14-ejecutor-pizca-plantillas-hf",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-plantillas-hf.php"
- },
- {
-  "id": "2026-12-14-ejecutor-pizca-carta-vinos",
-  "accion": "reemplazar",
-  "buscar": "https://lapizcadesal.es/wp-content/uploads/2026/09/CARTA-VINOS-PDF.pdf",
-  "poner": "https://lapizcadesal.es/wp-content/uploads/2026/10/Carta_Vinos_La_Pizca_de_Sal.pdf"
- },
- {
-  "id": "2026-12-14-ejecutor-pizca-purgar-propuestas",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-14-ejecutor-pizca-plantillas-hf-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-plantillas-hf.php"
- },
- {
-  "id": "2026-12-14-ejecutor-pizca-plantillas-hf-v12",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-plantillas-hf.php"
- },
- {
-  "id": "2026-12-14-ejecutor-pizca-plantillas-hf-v13",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-plantillas-hf.php"
- }
+  {
+    "id": "2026-12-05-prueba-instalacion",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor-pizca-desc-portada",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 331,
+    "seo_desc": "Restaurante en Valencia centro, junto a las Torres de Quart: arroces, cocina mediterránea y terraza en Ciutat Vella. Reserva tu mesa y te confirmamos por WhatsApp."
+  },
+  {
+    "id": "2026-12-06-ejecutor-pizca-navidad-empresas",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 455,
+    "seo_titulo": "Cenas y comidas de empresa de Navidad en Valencia | La Pizca de Sal",
+    "seo_desc": "Menú de empresa para Navidad junto a las Torres de Quart: desde 42 € por persona, o 52 € con bebida incluida. Consulta disponibilidad para vuestra fecha."
+  },
+  {
+    "id": "2026-12-06-v12-comprobar",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-06-v13-elementor-seguro",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-06-v14-menus",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-07-estilo-paginas-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-estilo-paginas.php"
+  },
+  {
+    "id": "2026-12-07-estilo-paginas-v13b",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-estilo-paginas.php"
+  },
+  {
+    "id": "2026-12-07-claude-clarity-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php",
+    "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v14",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Aprobado por el dueño (botón Aplicar del panel de métricas, 7-dic): títulos de portada (Torres de Quart) y de arroces (desde 16 €)"
+  },
+  {
+    "id": "2026-12-07-ejecutor-seo-ajustes-v14-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-08-clarity-v12-interno",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php",
+    "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
+  },
+  {
+    "id": "2026-12-08-clarity-v12-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-08-clarity-v13-interno",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php",
+    "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
+  },
+  {
+    "id": "2026-12-08-clarity-v13-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-11-ejecutor-diagnostico-hackeo",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-diagnostico.php",
+    "nota": "Pedido por el dueño el 11-dic-2026: la web enseña a Google una tienda falsa en alemán (hackeo). Solo lectura, para encontrar el código malo."
+  },
+  {
+    "id": "2026-12-11-ejecutor-diagnostico-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-diagnostico.php",
+    "nota": "Diagnóstico v1.1 (solo lectura): ver archivos sospechosos del hackeo."
+  },
+  {
+    "id": "2026-12-11-ejecutor-diagnostico-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-diagnostico.php",
+    "nota": "Diagnóstico v1.2 (solo lectura): comparar archivos con las huellas oficiales de WordPress."
+  },
+  {
+    "id": "2026-12-11-ejecutor-limpieza-hackeo",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-limpieza.php",
+    "nota": "Pedido por el dueño el 11-dic-2026: quitar el hackeo (wp-settings.php alterado, archivo malo en wp-includes, puertas traseras en el plugin insta-gallery). Todo a cuarentena, nada borrado."
+  },
+  {
+    "id": "2026-12-11-ejecutor-limpieza-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-limpieza.php",
+    "nota": "v1.1: revisar (solo mirar) las otras webs de la misma cuenta del hosting."
+  },
+  {
+    "id": "2026-12-11-ejecutor-spam-410",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-spam-410.php",
+    "nota": "Pedido por el dueño el 11-dic-2026: las páginas falsas del hackeo responden 410 para que Google las quite antes."
+  },
+  {
+    "id": "2026-12-11-ejecutor-spam-410-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-11-ejecutor-diagnostico-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-diagnostico.php",
+    "nota": "Diagnóstico v1.3 (solo lectura): mirar el archivo raro de bodoria.com, pedido por el dueño."
+  },
+  {
+    "id": "2026-12-11-ejecutor-limpieza-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-limpieza.php",
+    "nota": "v1.2 (solo mirar): buscar qué archivo carga el virus de bodoria.com."
+  },
+  {
+    "id": "2026-12-11-ejecutor-limpieza-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-limpieza.php",
+    "nota": "v1.3: la copia de seguridad de octubre (con la contraseña de la base de datos) se podía descargar desde la web; a cuarentena fuera de la web."
+  },
+  {
+    "id": "2026-12-11-ejecutor-seguridad-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seguridad.php",
+    "nota": "Pedido por el dueño el 11-dic-2026: sistema de seguridad y vigilante nocturno."
+  },
+  {
+    "id": "2026-12-11-ejecutor-seguridad-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seguridad.php",
+    "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
+  },
+  {
+    "id": "2026-12-11-ejecutor-seguridad-v11b",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seguridad.php",
+    "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."
+  },
+  {
+    "id": "2026-12-14-ejecutor-pizca-plantillas-hf",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-plantillas-hf.php"
+  },
+  {
+    "id": "2026-12-14-ejecutor-pizca-carta-vinos",
+    "accion": "reemplazar",
+    "buscar": "https://lapizcadesal.es/wp-content/uploads/2026/09/CARTA-VINOS-PDF.pdf",
+    "poner": "https://lapizcadesal.es/wp-content/uploads/2026/10/Carta_Vinos_La_Pizca_de_Sal.pdf"
+  },
+  {
+    "id": "2026-12-14-ejecutor-pizca-purgar-propuestas",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-ejecutor-pizca-plantillas-hf-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-plantillas-hf.php"
+  },
+  {
+    "id": "2026-12-14-ejecutor-pizca-plantillas-hf-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-plantillas-hf.php"
+  },
+  {
+    "id": "2026-12-14-ejecutor-pizca-plantillas-hf-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-plantillas-hf.php"
+  },
+  {
+    "id": "2026-12-16-tuerca-pizca-clarity-siguiente-paso",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-siguiente-paso.php",
+    "nota": "Clarity 16-dic, orden del dueño en el panel de métricas (necesita_tu_ok): botones de reservar donde tocan sin efecto"
+  },
+  {
+    "id": "2026-12-16-tuerca-pizca-clarity-purgar",
+    "accion": "purgar"
+  }
 ]
