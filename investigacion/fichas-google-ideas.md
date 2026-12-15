@@ -131,3 +131,8 @@
 ## LevanteHUB · Romu 15-dic-2026 (01:17)
 - Servicios para la ficha propia de LevanteHUB (si existe; si no, es decisión del dueño): «Recuperar ficha de Google suspendida», «Quitar o denunciar reseñas falsas», «Alta y verificación en Google Maps». Búsquedas en España (Keyword Planner, 15-dic): denunciar reseña google 170/mes, borrar reseña google 140, reseñas falsas google 50, mi negocio no aparece en google maps 40 (170 en febrero).
 - Enero es buen mes para pedir reseñas tras la Navidad: en las fichas de clientes, cartel con el QR de reseñas (herramienta gratis https://levantehub.es/herramientas/qr-resenas-google).
+
+### Fachadas Levante · Romu 15-dic-2026 (05:17)
+- La ficha es la que gana «trabajos verticales valencia» (320 búsquedas al mes en Valencia, 480 en enero y 590 en febrero; Keyword Planner 15-dic): sale en el puesto 1,1 con 174 impresiones en 28 días pero solo 1 clic a la web (Search Console hasta el 11-dic). Las llamadas desde la ficha no salen en esa cifra, así que puede que la gente llame directamente: conviene mirar las llamadas y peticiones de ruta del perfil de diciembre.
+- Para enero-febrero: publicaciones semanales con fotos reales de obras en altura (cuerdas, fachada antes/después, barrio) y botón https a /servicios-de-trabajos-verticales-en-valencia/. «trabajos en altura» se busca 140 veces al mes en Valencia y la ficha sale 4,0 para «trabajos en altura valencia».
+- El enlace de la web con dirección antigua (http://fachadaslevante.es/) sigue sumando 733 impresiones en 28 días en el puesto 2,9: si sale de la ficha o de otro perfil, cambiarlo a https.
