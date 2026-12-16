@@ -464,5 +464,9 @@
   {
     "id": "2026-12-16-tuerca-ancho-completo-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-cachimba-purgar-2",
+    "accion": "purgar"
   }
 ]

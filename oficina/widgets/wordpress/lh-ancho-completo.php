@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ancho completo página a página
  * Description: Orden del dueño (16-dic-2026): las páginas creadas o mejoradas por la oficina ocupan todo el ancho también en pantallas grandes (2560 px), con margen a los lados y bien en el móvil. Solo CSS y solo en las páginas de la lista (por su número de página). No toca la plantilla, la cabecera, el pie, los menús ni los ajustes de Astra/Elementor. Para deshacer una página, quitar su línea; para deshacerlo todo, borrar este archivo de mu-plugins.
- * Version: 1.0 (16-dic-2026)
+ * Version: 1.1 (16-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -38,6 +38,9 @@ add_action('wp_head', function () {
 		'erevanprint.com' => [
 			// Pegatinas y etiquetas (653): contenedor de Astra de 1240 px, solo en esa página
 			"body.page-id-653 #content .ast-container{max-width:none!important;width:$W;margin-left:auto;margin-right:auto}",
+			// 1.1: títulos, botones e imagen del grupo ep-landing salían a 1200 px por el diseño «constrained» de los bloques (medido 68 % a 2560 px)
+			"body.page-id-653 .entry-content .is-layout-constrained>:where(:not(.alignleft):not(.alignright)){max-width:none!important}",
+			"body.page-id-653 .entry-content .ep-landing>p{max-width:90ch!important;margin-left:0!important}",
 		],
 	];
 	if (empty($css[$host])) return;

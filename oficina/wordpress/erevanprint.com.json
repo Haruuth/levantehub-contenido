@@ -373,5 +373,15 @@
   {
     "id": "2026-12-16-tuerca-ancho-completo-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Medición del Chrome de casa: pegatinas al 68 % por el diseño constrained de los bloques; ahora a todo el ancho"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v11-purgar",
+    "accion": "purgar"
   }
 ]
