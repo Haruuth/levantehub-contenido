@@ -442,5 +442,17 @@
   {
     "id": "2026-12-16-tuerca-romu-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-verticales-h1-clase",
+    "accion": "reemplazar",
+    "post_id": 1664,
+    "buscar": "<h1 class=\"wp-block-heading\">Empresa de trabajos verticales en Valencia</h1>",
+    "poner": "<h1 class=\"wp-block-heading fl-h1\">Empresa de trabajos verticales en Valencia</h1>",
+    "nota": "El complemento de SEO metía «Trabajos verticales en Valencia» delante del H1 nuevo y quedaba repetido"
+  },
+  {
+    "id": "2026-12-16-tuerca-verticales-h1-purgar",
+    "accion": "purgar"
   }
 ]
