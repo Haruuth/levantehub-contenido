@@ -479,5 +479,68 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-analytics-sin-retraso.php",
   "nota": "Propuesta de Romu (orden del dueño): Analytics cuenta la visita al abrir la página; LiteSpeed ya no retrasa gtag.js de Site Kit"
+ },
+ {
+  "id": "2026-12-16-tuerca-xerox-hy",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "Xerox Երևանում՝ պատճենահանում և փաստաթղթերի տպում",
+  "slug": "xerox-yerevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-yerevan.html",
+  "seo_titulo": "Xerox Երևանում՝ պատճենահանում և տպում | Erevan Print",
+  "seo_desc": "Xerox Երևանում՝ փաստաթղթերի պատճենահանում և տպում Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Ուղարկեք ֆայլը WhatsApp-ով, կասենք գինը։"
+ },
+ {
+  "id": "2026-12-16-tuerca-xerox-ru",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "Ксерокс в Ереване: копии и печать документов",
+  "slug": "kseroks-erevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/kseroks-erevan.html",
+  "seo_titulo": "Ксерокс в Ереване: копии и печать документов | Erevan Print",
+  "seo_desc": "Ксерокс и печать документов в Ереване: ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Отправьте файл в WhatsApp — скажем цену и срок.",
+  "padre": 105
+ },
+ {
+  "id": "2026-12-16-tuerca-xerox-en",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "Xerox and copy shop near you in Yerevan",
+  "slug": "xerox-copy-shop-yerevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-copy-shop-yerevan.html",
+  "seo_titulo": "Xerox & Copy Shop Near You in Yerevan | Erevan Print",
+  "seo_desc": "Xerox near you in Yerevan: copies and document printing at 45/2 Tigran Petrosyan St, open 07:00–00:00. Send your file on WhatsApp.",
+  "padre": 108
+ },
+ {
+  "id": "2026-12-16-tuerca-xerox-enlace-ru",
+  "accion": "reemplazar",
+  "post_id": 105,
+  "buscar": "баннеры и документы",
+  "poner": "баннеры и <a href=\"https://erevanprint.com/ru/kseroks-erevan/\">документы (ксерокс)</a>"
+ },
+ {
+  "id": "2026-12-16-tuerca-xerox-enlace-en",
+  "accion": "reemplazar",
+  "post_id": 108,
+  "buscar": "banners and office documents",
+  "poner": "banners and <a href=\"https://erevanprint.com/en/xerox-copy-shop-yerevan/\">office documents (xerox)</a>"
+ },
+ {
+  "id": "2026-12-16-tuerca-xerox-enlace-hy",
+  "accion": "reemplazar",
+  "post_id": 8,
+  "buscar": "պաստառներ և փաստաթղթեր",
+  "poner": "պաստառներ և <a href=\"https://erevanprint.com/xerox-yerevan/\">փաստաթղթեր (xerox)</a>"
+ },
+ {
+  "id": "2026-12-16-tuerca-xerox-purgar",
+  "accion": "purgar"
  }
 ]

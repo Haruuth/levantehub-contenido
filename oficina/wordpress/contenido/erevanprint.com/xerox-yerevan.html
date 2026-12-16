@@ -1,0 +1,64 @@
+<!-- wp:html -->
+<style>
+html,body{overflow-x:clip}
+.bc{--a:#0085FF;--a2:#e1151b;--ink:#f3f6fb;--mut:#c9d3e6;position:relative;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);color:var(--ink);background:radial-gradient(110% 70% at 80% 0%,#1d3a78 0%,#0e1734 42%,#070b1a 100%);font-family:inherit;isolation:isolate}
+.bc *{box-sizing:border-box}
+.bc-in{width:100%;max-width:none;margin:0;padding:clamp(40px,6vw,88px) 5vw clamp(48px,6vw,96px)}
+.bc-langs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.bc-langs a{color:var(--ink)!important;text-decoration:none!important;font-size:.88rem;padding:.35em .9em;border-radius:99px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
+.bc-langs a[aria-current]{background:var(--a);border-color:var(--a);font-weight:700}
+.bc-kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:.4em .9em;border-radius:99px}
+.bc h1{margin:.45em 0 .35em;font-size:clamp(2rem,4.6vw,4.2rem);line-height:1.06;font-weight:800;letter-spacing:-.01em;color:#fff}
+.bc h1 .acc{color:#7cc0ff}
+.bc h2{margin:0 0 .6em;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.2;color:#fff}
+.bc h3{margin:0 0 .45em;font-size:1.18rem;line-height:1.3;color:#fff}
+.bc p,.bc li{line-height:1.62;color:var(--mut)}
+.bc p{max-width:75ch;margin:.5em 0}
+.bc a{color:#8fcaff}
+.bc-lead{font-size:clamp(1.02rem,1.4vw,1.22rem)!important;color:var(--ink)!important}
+.bc-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:end}
+.bc-chips{display:grid;gap:12px}
+.bc-chip{display:flex;align-items:center;gap:12px;padding:16px 20px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff;font-weight:600}
+.bc-chip b{font-size:1.4rem}
+.bc-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.bc-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none!important;color:#fff!important;background:#25a244;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:transform .15s}
+.bc-btn.alt{background:transparent;border:1px solid rgba(255,255,255,.4);box-shadow:none}
+.bc-btn:hover{transform:translateY(-2px)}
+.bc-sec{margin-top:clamp(44px,5vw,80px);padding-top:clamp(28px,3vw,44px);border-top:1px solid rgba(255,255,255,.1)}
+.bc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+.bc-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:22px 24px;transition:transform .2s,box-shadow .2s}
+.bc-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.bc-card p{margin:.2em 0}
+.bc-ico{font-size:1.6rem;display:block;margin-bottom:8px}
+.bc-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(18px,3vw,48px)}
+.bc-steps{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;counter-reset:s}
+.bc-steps li{counter-increment:s;position:relative;padding:22px 24px 22px 74px;border-radius:18px;background:rgba(0,133,255,.12);border:1px solid rgba(0,133,255,.35);color:var(--ink)}
+.bc-steps li::before{content:counter(s);position:absolute;left:22px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--a);color:#fff;font-weight:800;display:grid;place-items:center}
+.bc-faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px;margin-top:22px}
+.bc-faq details{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px 20px}
+.bc-faq summary{cursor:pointer;font-weight:700;color:#fff;line-height:1.4}
+.bc-faq details p{margin:.7em 0 .2em}
+.bc-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.bc-links a{text-decoration:none!important;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff!important}
+.bc-final{margin-top:clamp(44px,5vw,80px);padding:clamp(26px,4vw,56px) 5vw;border-radius:24px;background:linear-gradient(135deg,#0061c2,#1b2a55 60%,#7a1020);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.bc-final h2{margin:0}
+@media (max-width:900px){.bc-hero{grid-template-columns:1fr}}
+@media (max-width:640px){.bc-in{padding-left:18px;padding-right:18px}.bc-faq,.bc-two{grid-template-columns:1fr}.bc-steps li{padding-left:66px}.bc-btn{width:100%;justify-content:center}.bc-final{padding:24px 18px}}
+</style>
+<section class="bc" lang="hy"><div class="bc-in">
+<nav class="bc-langs" aria-label="Լեզու"><a href="https://erevanprint.com/xerox-yerevan/" lang="hy" hreflang="hy" aria-current="page">Հայերեն</a><a href="https://erevanprint.com/ru/kseroks-erevan/" lang="ru" hreflang="ru">Русский</a><a href="https://erevanprint.com/en/xerox-copy-shop-yerevan/" lang="en" hreflang="en">English</a></nav>
+<div class="bc-hero"><div>
+<span class="bc-kicker">Xerox · Երևան</span>
+<h1>Xerox Երևանում՝ <span class="acc">պատճենահանում</span> և փաստաթղթերի տպում</h1>
+<p class="bc-lead">Պետք է պատճենել կամ տպել փաստաթղթեր Երևանում։ Erevan Print-ը գտնվում է Տիգրան Պետրոսյան 45/2 հասցեում և աշխատում է 07:00–00:00։ Բերեք փաստաթուղթը կամ ուղարկեք ֆայլը WhatsApp-ով (+374 41 620002) կամ էլ. փոստով, նշեք քանակը, և մենք կասենք գինն ու երբ պատրաստ կլինի։</p>
+<div class="bc-btns"><a class="bc-btn" href="https://wa.me/37441620002?text=%D4%B2%D5%A1%D6%80%D6%87%D6%89%20%D5%88%D6%82%D5%A6%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BF%D5%BA%D5%A5%D5%AC/%D5%BA%D5%A1%D5%BF%D5%B3%D5%A5%D5%B6%D5%A5%D5%AC%20%D6%83%D5%A1%D5%BD%D5%BF%D5%A1%D5%A9%D5%B2%D5%A9%D5%A5%D6%80%D5%9D%20%D6%84%D5%A1%D5%B6%D5%A1%D5%AF%D5%A8%20__%D6%89" target="_blank" rel="noopener">💬 Գրել WhatsApp-ով</a><a class="bc-btn alt" href="tel:+37441620002">📞 Զանգել +374 41 620002</a></div>
+</div><div class="bc-chips"><div class="bc-chip"><b aria-hidden="true">📄</b>Փաստաթղթերի պատճենահանում (xerox)</div><div class="bc-chip"><b aria-hidden="true">🖨️</b>Տպում ֆայլից՝ հեռախոսից կամ համակարգչից</div><div class="bc-chip"><b aria-hidden="true">📍</b>Տիգրան Պետրոսյան 45/2 · 07:00–00:00</div></div></div>
+<div class="bc-sec"><h2>Ինչ կարող ենք պատճենել և տպել</h2><p>Գրասենյակային և անձնական փաստաթղթեր՝ մեկ էջից մինչև մեծ քանակներ ընկերությունների համար։</p><div class="bc-grid"><div class="bc-card"><span class="bc-ico" aria-hidden="true">📄</span><h3>Պատճենահանում</h3><p>Բերեք բնօրինակը, և կպատճենենք այն այնքան օրինակով, որքան պետք է։</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🖨️</span><h3>Տպում ֆայլից</h3><p>Ուղարկեք ֆայլը WhatsApp-ով կամ էլ. փոստով և նշեք, թե քանի օրինակ է պետք։</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🏢</span><h3>Մեծ քանակներ ընկերությունների համար</h3><p>Գրասենյակային փաստաթղթեր և մեծ տպաքանակներ ընկերությունների համար։</p></div></div></div>
+<div class="bc-sec"><h2>Ինչպես ուղարկել ֆայլը</h2><ol class="bc-steps"><li>Ուղարկեք ֆայլը WhatsApp-ով (+374 41 620002) կամ <a href="mailto:erevanprint2026@gmail.com">erevanprint2026@gmail.com</a> հասցեով։</li><li>Գրեք, թե քանի օրինակ է պետք։</li><li>Մենք կասենք գինը և երբ պատրաստ կլինի, հետո կտպենք։</li></ol></div>
+<div class="bc-sec bc-two"><div><h2>Որտեղ ենք և աշխատանքային ժամեր</h2><p>Erevan Print, Տիգրան Պետրոսյան 45/2, Երևան 0054, Հայաստան։ Աշխատում ենք 07:00–00:00։</p><div class="bc-btns"><a class="bc-btn" href="https://wa.me/37441620002?text=%D4%B2%D5%A1%D6%80%D6%87%D6%89%20%D5%88%D6%82%D5%A6%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BF%D5%BA%D5%A5%D5%AC/%D5%BA%D5%A1%D5%BF%D5%B3%D5%A5%D5%B6%D5%A5%D5%AC%20%D6%83%D5%A1%D5%BD%D5%BF%D5%A1%D5%A9%D5%B2%D5%A9%D5%A5%D6%80%D5%9D%20%D6%84%D5%A1%D5%B6%D5%A1%D5%AF%D5%A8%20__%D6%89" target="_blank" rel="noopener">💬 Գրել WhatsApp-ով</a></div></div><div><h2>Ձեր բիզնեսի համար</h2><p>Փաստաթղթերի հետ հաճախ պատվիրում են նաև՝</p><div class="bc-links"><a href="https://erevanprint.com/aycekarteri-tpagrutyun-erevan/">Այցեքարտեր</a><a href="https://erevanprint.com/">Բոլոր ծառայությունները</a></div></div></div>
+<div class="bc-sec"><h2>Հաճախ տրվող հարցեր</h2><div class="bc-faq"><details><summary>Կարո՞ղ եմ տպել հեռախոսից։</summary><p>Այո։ Ուղարկեք ֆայլը WhatsApp-ով (+374 41 620002) կամ էլ. փոստով, գրեք քանակը, և մենք կտպենք։</p></details><details><summary>Որքա՞ն արժե պատճենահանումը։</summary><p>Գինը կախված է քանակից և աշխատանքից։ Գրեք մեզ WhatsApp-ով, և մենք կասենք գինը նախքան տպելը։</p></details><details><summary>Կտպե՞ք այսօր։</summary><p>Աշխատում ենք 07:00–00:00։ Ուղարկեք ֆայլը և քանակը, և կասենք, թե երբ պատրաստ կլինի։</p></details><details><summary>Մինչև ժամը քանի՞սն եք աշխատում։</summary><p>Աշխատում ենք 07:00-ից մինչև 00:00։</p></details><details><summary>Մեծ քանակներ տպու՞մ եք ընկերությունների համար։</summary><p>Այո, տպում ենք գրասենյակային փաստաթղթեր և մեծ տպաքանակներ ընկերությունների համար։</p></details></div></div>
+<div class="bc-final"><h2>Պետք է պատճենել կամ տպել փաստաթղթեր։ Ուղարկեք ֆայլը։</h2><a class="bc-btn" href="https://wa.me/37441620002?text=%D4%B2%D5%A1%D6%80%D6%87%D6%89%20%D5%88%D6%82%D5%A6%D5%B8%D6%82%D5%B4%20%D5%A5%D5%B4%20%D5%BF%D5%BA%D5%A5%D5%AC/%D5%BA%D5%A1%D5%BF%D5%B3%D5%A5%D5%B6%D5%A5%D5%AC%20%D6%83%D5%A1%D5%BD%D5%BF%D5%A1%D5%A9%D5%B2%D5%A9%D5%A5%D6%80%D5%9D%20%D6%84%D5%A1%D5%B6%D5%A1%D5%AF%D5%A8%20__%D6%89" target="_blank" rel="noopener">💬 Գրել WhatsApp-ով</a></div>
+</div></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "hy", "mainEntity": [{"@type": "Question", "name": "Կարո՞ղ եմ տպել հեռախոսից։", "acceptedAnswer": {"@type": "Answer", "text": "Այո։ Ուղարկեք ֆայլը WhatsApp-ով (+374 41 620002) կամ էլ. փոստով, գրեք քանակը, և մենք կտպենք։"}}, {"@type": "Question", "name": "Որքա՞ն արժե պատճենահանումը։", "acceptedAnswer": {"@type": "Answer", "text": "Գինը կախված է քանակից և աշխատանքից։ Գրեք մեզ WhatsApp-ով, և մենք կասենք գինը նախքան տպելը։"}}, {"@type": "Question", "name": "Կտպե՞ք այսօր։", "acceptedAnswer": {"@type": "Answer", "text": "Աշխատում ենք 07:00–00:00։ Ուղարկեք ֆայլը և քանակը, և կասենք, թե երբ պատրաստ կլինի։"}}, {"@type": "Question", "name": "Մինչև ժամը քանի՞սն եք աշխատում։", "acceptedAnswer": {"@type": "Answer", "text": "Աշխատում ենք 07:00-ից մինչև 00:00։"}}, {"@type": "Question", "name": "Մեծ քանակներ տպու՞մ եք ընկերությունների համար։", "acceptedAnswer": {"@type": "Answer", "text": "Այո, տպում ենք գրասենյակային փաստաթղթեր և մեծ տպաքանակներ ընկերությունների համար։"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Փաստաթղթերի պատճենահանում և տպում (xerox) Երևանում", "serviceType": "Document copying and printing", "url": "https://erevanprint.com/xerox-yerevan/", "inLanguage": "hy", "areaServed": {"@type": "City", "name": "Yerevan"}, "provider": {"@type": "LocalBusiness", "name": "Erevan Print", "url": "https://erevanprint.com/", "telephone": "+37441620002", "email": "erevanprint2026@gmail.com", "openingHours": "Mo-Su 07:00-24:00", "address": {"@type": "PostalAddress", "streetAddress": "45/2 Tigran Petrosyan St", "addressLocality": "Yerevan", "postalCode": "0054", "addressCountry": "AM"}}}</script>
+<!-- /wp:html -->
