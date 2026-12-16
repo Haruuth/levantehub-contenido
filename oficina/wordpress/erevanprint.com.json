@@ -399,5 +399,53 @@
     "accion": "actualizar_archivo",
     "archivo": "levantehub-oficina-cola.php",
     "nota": "Monika: guardar acepta padre (páginas /ru/ y /en/) y plantilla"
+  },
+  {
+    "id": "2026-12-16-monika-vizitki-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Այցեքարտերի տպագրություն Երևանում՝ գին և ժամկետներ",
+    "slug": "aycekarteri-tpagrutyun-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/aycekarteri-tpagrutyun-erevan.html",
+    "seo_titulo": "Այցեքարտեր Երևանում (vizitka)՝ տպագրության գին և ժամկետ | Erevan Print",
+    "seo_desc": "Ինչից է կախված այցեքարտերի գինը՝ քանակ, թուղթ, մեկ կամ երկու կողմ, ավարտում և ժամկետ։ Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Հաշվարկ WhatsApp-ով։"
+  },
+  {
+    "id": "2026-12-16-monika-vizitki-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "padre": 105,
+    "plantilla": "elementor_header_footer",
+    "titulo": "Печать визиток в Ереване: цена и сроки",
+    "slug": "pechat-vizitok-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/pechat-vizitok-erevan.html",
+    "seo_titulo": "Визитки в Ереване: цена печати и сроки | Erevan Print",
+    "seo_desc": "От чего зависит цена визиток: тираж, бумага, одна или две стороны, отделка и срок. Ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Расчёт в WhatsApp."
+  },
+  {
+    "id": "2026-12-16-monika-vizitki-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "padre": 108,
+    "plantilla": "elementor_header_footer",
+    "titulo": "Business card printing in Yerevan: prices and turnaround",
+    "slug": "business-card-printing-yerevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/business-card-printing-yerevan.html",
+    "seo_titulo": "Business Cards in Yerevan: Printing Prices & Turnaround | Erevan Print",
+    "seo_desc": "What business card prices depend on: quantity, paper, one or two sides, finish and deadline. 45/2 Tigran Petrosyan St, open 07:00–00:00. Quote on WhatsApp."
+  },
+  {
+    "id": "2026-12-16-monika-idiomas-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-idiomas.php",
+    "nota": "Monika: hreflang y banderas entre las 3 páginas de tarjetas de visita"
+  },
+  {
+    "id": "2026-12-16-monika-vizitki-purgar",
+    "accion": "purgar"
   }
 ]
