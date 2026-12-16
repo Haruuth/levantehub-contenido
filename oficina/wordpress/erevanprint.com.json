@@ -357,5 +357,21 @@
   {
     "id": "2026-12-16-claude-ancho-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Orden del dueño 16-dic: pegatinas y etiquetas a todo el ancho"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-movil-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-movil.php",
+    "nota": "Clarity 16-dic: un solo aviso de cookies, globo de novedades sin abrirse solo, WhatsApp/Llamar fijos abajo en el móvil de las 3 portadas y franjas de arriba sin salirse de la pantalla"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-purgar",
+    "accion": "purgar"
   }
 ]

@@ -378,5 +378,15 @@
   {
     "id": "2026-12-16-claude-ancho-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Orden del dueño 16-dic: ITE, presupuesto y trabajos verticales a todo el ancho (solo CSS en esas páginas)"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-purgar",
+    "accion": "purgar"
   }
 ]

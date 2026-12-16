@@ -479,5 +479,15 @@
   {
     "id": "2026-12-16-claude-ancho-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Orden del dueño 16-dic: canapés, catering para empresas y menú de Navidad a todo el ancho"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-purgar",
+    "accion": "purgar"
   }
 ]
