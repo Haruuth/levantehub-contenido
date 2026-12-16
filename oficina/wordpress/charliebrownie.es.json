@@ -194,5 +194,17 @@
   {
     "id": "2026-12-16-tuerca-cb-clarity-purgar-v11",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-cb-carta",
+    "accion": "reemplazar",
+    "post_id": 98,
+    "buscar": "width: min(1160px, calc(100% - 44px));",
+    "poner": "width: calc(100% - clamp(28px,6vw,160px));",
+    "nota": "OK del dueño 16-dic: solo ancho completo"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-cb-purgar",
+    "accion": "purgar"
   }
 ]

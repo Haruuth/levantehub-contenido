@@ -204,5 +204,52 @@
   {
     "id": "2026-12-16-tuerca-pizca-clarity-purgar-v11",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-lp-carta",
+    "accion": "reemplazar",
+    "post_id": 395,
+    "buscar": "--ct-max:1380px;",
+    "poner": "--ct-max:100%;",
+    "nota": "OK del dueño 16-dic"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-lp-carta-links",
+    "accion": "reemplazar",
+    "post_id": 395,
+    "buscar": "max-width:1050px;\n  margin:0 auto;\n  display:grid;",
+    "poner": "max-width:none;\n  margin:0 auto;\n  display:grid;"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-lp-arroces",
+    "accion": "reemplazar",
+    "post_id": 357,
+    "buscar": "--ar-max:1380px;",
+    "poner": "--ar-max:100%;"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-lp-empresa",
+    "accion": "reemplazar",
+    "post_id": 455,
+    "buscar": "--emp-max:1360px;",
+    "poner": "--emp-max:100%;"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-lp-empresa-2",
+    "accion": "reemplazar",
+    "post_id": 455,
+    "buscar": "width:min(\n    1360px,\n    calc(100% - 64px)\n  )",
+    "poner": "width:calc(100% - 64px)"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-lp-empresa-links",
+    "accion": "reemplazar",
+    "post_id": 455,
+    "buscar": "max-width:1050px;\n  margin:0 auto;\n  display:grid;",
+    "poner": "max-width:none;\n  margin:0 auto;\n  display:grid;"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-lp-purgar",
+    "accion": "purgar"
   }
 ]
