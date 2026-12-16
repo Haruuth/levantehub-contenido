@@ -1,0 +1,63 @@
+name: "Oficina: leer páginas web"
+run-name: "leer ${{ inputs.id }}"
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Direcciones separadas por espacios"
+        required: true
+      id:
+        description: "Identificador de la petición"
+        required: true
+permissions:
+  contents: read
+jobs:
+  leer:
+    continue-on-error: true
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Leer
+        env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          pip install --quiet requests beautifulsoup4
+          python3 - <<'PY'
+          import os, requests, re
+          from bs4 import BeautifulSoup
+          UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          for u in os.environ["URLS"].split()[:15]:
+              print("\n===== PAGINA", u)
+              try:
+                  r = requests.get(u, headers={"User-Agent": UA, "Accept-Language": "es-ES,es;q=0.9"}, timeout=25)
+              except Exception as e:
+                  print("ERROR", e); continue
+              print("ESTADO", r.status_code, "| FINAL", r.url)
+              if u.endswith("#raw"):
+                  print(r.text[:900000]); continue
+              if "html" not in r.headers.get("content-type", ""):
+                  print(r.text[:150000]); continue
+              s = BeautifulSoup(r.content, "html.parser")
+              def g(sel, a):
+                  e = s.select_one(sel)
+                  return e.get(a, "") if e else ""
+              import json as _j
+              for i, sc in enumerate(s.find_all("script", type="application/ld+json")):
+                  raw = sc.string or sc.get_text() or ""
+                  try:
+                      d = _j.loads(raw); tipos = [x.get("@type") for x in (d.get("@graph", [d]) if isinstance(d, dict) else d) if isinstance(x, dict)]
+                      print("JSONLD", i, "OK", tipos)
+                  except Exception as e:
+                      print("JSONLD", i, "ROTO", str(e)[:120]); ln = getattr(e, "lineno", 0)
+                      for k, l in enumerate(raw.splitlines()[max(0, ln - 3):ln + 2], max(1, ln - 2)): print("JSONLD-LINEA", k, l[:400])
+              print("TITULO", s.title.get_text(strip=True) if s.title else "")
+              print("DESCRIPCION", g('meta[name="description"]', "content"))
+              print("CANONICAL", g('link[rel="canonical"]', "href"))
+              print("ROBOTS", g('meta[name="robots"]', "content"))
+              for h in s.find_all(["h1", "h2", "h3"])[:40]:
+                  print(h.name.upper(), h.get_text(" ", strip=True)[:150])
+              links = [a.get("href") for a in s.find_all("a", href=True)]
+              print("ENLACES", len(links), " ".join(dict.fromkeys(links))[:2500])
+              for t in s(["script", "style", "noscript", "svg"]): t.decompose()
+              print("TEXTO", re.sub(r"\s+", " ", s.get_text(" ", strip=True))[:8000])
+          PY
