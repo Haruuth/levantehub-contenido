@@ -489,5 +489,15 @@
   {
     "id": "2026-12-16-tuerca-ancho-completo-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-siguiente-paso-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-siguiente-paso.php",
+    "nota": "Clarity coffee break: 34 de 40 clics en PC sin efecto en las tarjetas de opciones; cada tarjeta lleva a presupuesto por WhatsApp"
+  },
+  {
+    "id": "2026-12-16-tuerca-siguiente-paso-v12-purgar",
+    "accion": "purgar"
   }
 ]

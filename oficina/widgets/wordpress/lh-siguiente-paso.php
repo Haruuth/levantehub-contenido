@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Siguiente paso (Clarity)
  * Description: Botones de reservar o llamar donde Microsoft Clarity ve que la gente toca sin efecto o no llega al botón. Copia el botón que ya existe en la propia página (mismo diseño) y solo añade; si algo no está, no hace nada. No toca plantilla, cabecera, pie ni menús. Deshacer: borrar este archivo de mu-plugins.
- * Version: 1.1 (16-dic-2026: botones bien alineados en el móvil) · La Pizca de Sal (carta y menú del día) y Charlie Brownie (carta), con OK del dueño en el panel de métricas.
+ * Version: 1.2 (16-dic-2026: ALUA coffee break, cada tarjeta de opción lleva a pedir presupuesto por WhatsApp) · 1.1: botones bien alineados en el móvil · La Pizca de Sal (carta y menú del día) y Charlie Brownie (carta), con OK del dueño en el panel de métricas.
  */
 if (!defined('ABSPATH')) exit;
 
@@ -23,6 +23,14 @@ add_action('wp_footer', function () {
     if ($host === 'charliebrownie.es' && $path === '/carta/') {
         // 11 de cada 100 tocaban sin efecto en la carta y no había botón de reservar entre los platos.
         $js = 'var w=document.querySelector("#cb-principales .cb26-wrap");var g=document.querySelector("#cb-arroces .cb26-buttons")||document.querySelector(".cb26-buttons");if(w&&g&&!document.getElementById("lh-sp-res")){var n=g.cloneNode(true);n.id="lh-sp-res";n.style.marginTop="28px";n.style.justifyContent="center";var as=n.querySelectorAll("a");if(as.length){as[0].href="https://charliebrownie.es/#cute-reservar";as[0].removeAttribute("target");as[0].textContent="Reservar mesa";for(var i=1;i<as.length;i++)as[i].remove();var t=as[0].cloneNode(true);t.href="tel:+34961930329";t.textContent="Llamar 961 930 329";t.className=t.className.replace("cb26-btn--green","cb26-btn--outline");t.style.marginLeft="0";n.style.gap="12px";n.style.flexWrap="wrap";n.appendChild(t);w.appendChild(n);}}';
+    }
+    if ($host === 'aluacatering.es' && $path === '/coffee-break-valencia/') {
+        // Clarity (30 días, PC): 34 de 40 clics sin efecto, casi todos en las tarjetas de opciones y su lista; 3 en «Envíanos fecha, ubicación…».
+        $js = <<<'JS'
+var B=document.querySelector(".alua-cb-cta-content a.alua-btn[href*='wa.me']");var W=B?B.href.split("?")[0]:"https://wa.me/34653058456";
+document.querySelectorAll(".alua-cb-format").forEach(function(c){var h=c.querySelector("h3"),b=c.querySelector(".alua-cb-format-body");if(!h||!b||c.querySelector(".lh-sp-cb"))return;var n=h.textContent.trim();var d=document.createElement("div");d.className="alua-btns lh-sp-cb";d.style.marginTop="20px";var a=document.createElement("a");a.className="alua-btn";a.href=W+"?text="+encodeURIComponent("Hola ALUA Catering, quiero presupuesto para un coffee break «"+n+"». Fecha:  Asistentes:  Ubicación: ");a.textContent="Pedir presupuesto de este";d.appendChild(a);b.appendChild(d);c.style.cursor="pointer";c.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("a"))return;window.location.href=a.href;});});
+if(B){var p=document.querySelector(".alua-cb-cta-content .alua-lead");var t="Envíanos fecha, ubicación, horario y número aproximado de asistentes";if(p&&!p.querySelector("a")&&p.innerHTML.indexOf(t)>-1){p.innerHTML=p.innerHTML.replace(t,"<a href=\""+B.href.replace(/"/g,"&quot;")+"\" style=\"color:inherit;text-decoration:underline;font-weight:700\">"+t+"</a>");}var k=document.querySelector(".alua-cb-cta-content .alua-kicker");if(k){k.style.cursor="pointer";k.addEventListener("click",function(){window.location.href=B.href;});}}
+JS;
     }
     if ($js === '') return;
     echo '<script>(function(){function go(){try{' . $js . '}catch(x){}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();})();</script>' . "\n";
