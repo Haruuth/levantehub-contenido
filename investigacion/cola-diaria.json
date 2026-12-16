@@ -3306,11 +3306,14 @@
       "fuentes": "Google Ads Keyword Planner (API), 12-dic-2026; Search Console levantehub.es 28 días hasta 9-dic",
       "titulo_sugerido": "Página web y Google para restaurantes en Valencia | LevanteHUB",
       "descripcion_sugerida": "Más reservas desde Google para tu restaurante o bar en Valencia: web, carta, reservas y ficha de Google. Casos reales de restaurantes de Valencia.",
-      "estado": "propuesta destacada 16-dic",
+      "estado": "hecho",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
       "quien": "Claude (chat del dueño) — no Monika",
       "notas_romu": "Romu 13-dic: añadir H2 «Carta digital con QR» (carta digital restaurante 260/mes España, 40 Valencia) y «Reservas online desde Google» (reservas online restaurante 480/mes España, 880 en dic-2025). Enlazar la futura herramienta de carta digital de Mher. · Romu 14-dic: las frases de hostelería casi no se buscan con la palabra «web» o «Google» (pagina web para bares, google maps para restaurantes, seo restaurantes valencia: 0). Lo que sí se busca: «marketing gastronomico» 170/mes en España (590 en dic-2025, pico de Navidad), «agencia marketing restaurantes» 70 (hasta 8,98 € por clic), «carta online restaurante» 40. Usar «marketing gastronómico» en un H2 y en la descripción, no en el título (el título sigue siendo restaurantes + Valencia).",
-      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-restaurantes). No duplicar."
+      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-restaurantes). No duplicar.",
+      "hecho_en": "2026-12-16",
+      "hecho_por": "Tuerca (propuesta de Romu aplicada sola)",
+      "url_publicada": "https://levantehub.es/web-restaurantes-valencia"
     },
     {
       "web": "levantehub",
@@ -3323,11 +3326,14 @@
       "fuentes": "Google Ads Keyword Planner (API), 12-dic-2026; Search Console levantehub.es 28 días hasta 9-dic",
       "titulo_sugerido": "Cuánto cuesta una página web en 2026: precios reales",
       "descripcion_sugerida": "Precios reales de una web para un negocio pequeño en 2026: plantilla, autónomo, agencia y cuota mensual. Qué incluye cada opción y qué no.",
-      "estado": "propuesta destacada 16-dic",
+      "estado": "hecho",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
       "quien": "Claude (chat del dueño) — no Monika",
       "notas_romu": "Romu 13-dic: incluir la palabra «presupuesto» en un H2 («Presupuesto de una página web: qué pedir y qué comparar»): presupuesto pagina web 260/mes España, puja hasta 7,24 € por clic. Rivales: Cronoshare (precio medio 800 €) y Trustlocal, directorios que piden tus datos; nuestra ventaja es el precio publicado sin pedir nada.",
-      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-precio-web). No duplicar."
+      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-precio-web). No duplicar.",
+      "hecho_en": "2026-12-16",
+      "hecho_por": "Tuerca (propuesta de Romu aplicada sola)",
+      "url_publicada": "https://levantehub.es/precio-pagina-web-valencia"
     },
     {
       "web": "levantehub",
@@ -3394,7 +3400,7 @@
       "web": "levantehub",
       "tipo": "pagina-que-vende",
       "quien": "Claude (chat del dueño) — no Monika",
-      "estado": "propuesta destacada 16-dic",
+      "estado": "hecho",
       "intencion": "compra (servicio)",
       "origen": "romu-13dic",
       "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
@@ -3412,13 +3418,16 @@
         "/seo-valencia",
         "/contacto"
       ],
-      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-disenador-web), junto con quitar las guías de Hacienda de /servicios-web. No duplicar."
+      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-disenador-web), junto con quitar las guías de Hacienda de /servicios-web. No duplicar.",
+      "hecho_en": "2026-12-16",
+      "hecho_por": "Tuerca (propuesta de Romu aplicada sola)",
+      "url_publicada": "https://levantehub.es/servicios-web"
     },
     {
       "web": "levantehub",
       "tipo": "pagina-que-vende",
       "quien": "Claude (chat del dueño) — no Monika",
-      "estado": "propuesta destacada 16-dic",
+      "estado": "hecho",
       "intencion": "compra (servicio)",
       "origen": "romu-13dic",
       "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
@@ -3436,7 +3445,10 @@
         "/clientes",
         "/academia/guias/seo-local-valencia-negocio-pequeno (que enlace a /seo-valencia dentro del texto)"
       ],
-      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-consultor-seo). 16-dic: «consultor seo» sin ciudad también 260/mes en Valencia; «experto seo valencia» 50; «especialista seo valencia» 20. No duplicar."
+      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-consultor-seo). 16-dic: «consultor seo» sin ciudad también 260/mes en Valencia; «experto seo valencia» 50; «especialista seo valencia» 20. No duplicar.",
+      "hecho_en": "2026-12-16",
+      "hecho_por": "Tuerca (propuesta de Romu aplicada sola)",
+      "url_publicada": "https://levantehub.es/seo-valencia#consultor-seo"
     },
     {
       "web": "levantehub",
