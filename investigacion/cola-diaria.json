@@ -3306,10 +3306,11 @@
       "fuentes": "Google Ads Keyword Planner (API), 12-dic-2026; Search Console levantehub.es 28 días hasta 9-dic",
       "titulo_sugerido": "Página web y Google para restaurantes en Valencia | LevanteHUB",
       "descripcion_sugerida": "Más reservas desde Google para tu restaurante o bar en Valencia: web, carta, reservas y ficha de Google. Casos reales de restaurantes de Valencia.",
-      "estado": "pendiente",
+      "estado": "propuesta destacada 16-dic",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
       "quien": "Claude (chat del dueño) — no Monika",
-      "notas_romu": "Romu 13-dic: añadir H2 «Carta digital con QR» (carta digital restaurante 260/mes España, 40 Valencia) y «Reservas online desde Google» (reservas online restaurante 480/mes España, 880 en dic-2025). Enlazar la futura herramienta de carta digital de Mher. · Romu 14-dic: las frases de hostelería casi no se buscan con la palabra «web» o «Google» (pagina web para bares, google maps para restaurantes, seo restaurantes valencia: 0). Lo que sí se busca: «marketing gastronomico» 170/mes en España (590 en dic-2025, pico de Navidad), «agencia marketing restaurantes» 70 (hasta 8,98 € por clic), «carta online restaurante» 40. Usar «marketing gastronómico» en un H2 y en la descripción, no en el título (el título sigue siendo restaurantes + Valencia)."
+      "notas_romu": "Romu 13-dic: añadir H2 «Carta digital con QR» (carta digital restaurante 260/mes España, 40 Valencia) y «Reservas online desde Google» (reservas online restaurante 480/mes España, 880 en dic-2025). Enlazar la futura herramienta de carta digital de Mher. · Romu 14-dic: las frases de hostelería casi no se buscan con la palabra «web» o «Google» (pagina web para bares, google maps para restaurantes, seo restaurantes valencia: 0). Lo que sí se busca: «marketing gastronomico» 170/mes en España (590 en dic-2025, pico de Navidad), «agencia marketing restaurantes» 70 (hasta 8,98 € por clic), «carta online restaurante» 40. Usar «marketing gastronómico» en un H2 y en la descripción, no en el título (el título sigue siendo restaurantes + Valencia).",
+      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-restaurantes). No duplicar."
     },
     {
       "web": "levantehub",
@@ -3322,10 +3323,11 @@
       "fuentes": "Google Ads Keyword Planner (API), 12-dic-2026; Search Console levantehub.es 28 días hasta 9-dic",
       "titulo_sugerido": "Cuánto cuesta una página web en 2026: precios reales",
       "descripcion_sugerida": "Precios reales de una web para un negocio pequeño en 2026: plantilla, autónomo, agencia y cuota mensual. Qué incluye cada opción y qué no.",
-      "estado": "pendiente",
+      "estado": "propuesta destacada 16-dic",
       "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
       "quien": "Claude (chat del dueño) — no Monika",
-      "notas_romu": "Romu 13-dic: incluir la palabra «presupuesto» en un H2 («Presupuesto de una página web: qué pedir y qué comparar»): presupuesto pagina web 260/mes España, puja hasta 7,24 € por clic. Rivales: Cronoshare (precio medio 800 €) y Trustlocal, directorios que piden tus datos; nuestra ventaja es el precio publicado sin pedir nada."
+      "notas_romu": "Romu 13-dic: incluir la palabra «presupuesto» en un H2 («Presupuesto de una página web: qué pedir y qué comparar»): presupuesto pagina web 260/mes España, puja hasta 7,24 € por clic. Rivales: Cronoshare (precio medio 800 €) y Trustlocal, directorios que piden tus datos; nuestra ventaja es el precio publicado sin pedir nada.",
+      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-precio-web). No duplicar."
     },
     {
       "web": "levantehub",
@@ -3392,7 +3394,7 @@
       "web": "levantehub",
       "tipo": "pagina-que-vende",
       "quien": "Claude (chat del dueño) — no Monika",
-      "estado": "pendiente",
+      "estado": "propuesta destacada 16-dic",
       "intencion": "compra (servicio)",
       "origen": "romu-13dic",
       "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
@@ -3409,13 +3411,14 @@
         "/clientes",
         "/seo-valencia",
         "/contacto"
-      ]
+      ],
+      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-disenador-web), junto con quitar las guías de Hacienda de /servicios-web. No duplicar."
     },
     {
       "web": "levantehub",
       "tipo": "pagina-que-vende",
       "quien": "Claude (chat del dueño) — no Monika",
-      "estado": "pendiente",
+      "estado": "propuesta destacada 16-dic",
       "intencion": "compra (servicio)",
       "origen": "romu-13dic",
       "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
@@ -3432,7 +3435,8 @@
         "/equipo",
         "/clientes",
         "/academia/guias/seo-local-valencia-negocio-pequeno (que enlace a /seo-valencia dentro del texto)"
-      ]
+      ],
+      "nota_romu_16dic": "16-dic (Romu): PASA A PROPUESTA DESTACADA para Tuerca (tareas/2026-12-16_propuesta_levantehub-consultor-seo). 16-dic: «consultor seo» sin ciudad también 260/mes en Valencia; «experto seo valencia» 50; «especialista seo valencia» 20. No duplicar."
     },
     {
       "web": "levantehub",
@@ -3722,7 +3726,8 @@
       ],
       "nota": "No tocar el título ni el H1 de /google-business/guias/apelar-ficha-suspendida (puesto 8,4): solo añadir el bloque al final. No es una guía nueva.",
       "estado": "hecho",
-      "hecho": "2026-12-16: bloque «Te ayudamos» en /google-business (Tuerca, Aplicar del dueño); las 2 guías ya tenían el bloque de servicio arriba desde el 16-dic"
+      "hecho": "2026-12-16: bloque «Te ayudamos» en /google-business (Tuerca, Aplicar del dueño); las 2 guías ya tenían el bloque de servicio arriba desde el 16-dic",
+      "nota_romu_16dic": "16-dic (Romu): COMPROBADO con el lector: /google-business ya tiene el apartado «¿Ficha suspendida, no sales en Maps o reseñas falsas? Te ayudamos» y la guía de apelar ya lleva el bloque «¿Prefieres que lo hagamos nosotros?» con el Plan Ficha. Queda solo comprobar la guía «ficha suspendida: qué hacer»."
     },
     {
       "web": "levantehub",
@@ -3812,6 +3817,33 @@
       "quien": "Monika (lo supervisa su jefe)",
       "estado": "pendiente",
       "creado": "2026-12-15 Romu"
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2027-01-19",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "tema": "Kit Digital y web en Valencia: estado real del programa y tu web sin esperar (página de servicio /kit-digital-valencia)",
+      "busqueda": "kit digital / kit digital valencia / kit digital 2027 / kit digital pagina web / agente digitalizador valencia",
+      "volumen": "kit digital 2.900/mes Valencia (3.600 en dic) y 27.100 España; kit digital 2027 260 España; kit digital valencia 40",
+      "intencion": "conseguir la web pagada o barata (compra con condición)",
+      "competencia": "agencias que venden el bono (aeuroweb lo tiene en el menú y en la portada) y blogs «¿cuándo vuelve?» (bierzoseo, winecta, digitalvar); el programa oficial (Acelera pyme / Red.es) arriba",
+      "por_que": "Es la búsqueda más grande del nicho en Valencia (2.900/mes), pero hoy no hay convocatoria abierta (cerró el 31-oct-2025; la Orden TDF/39/2026 deja el programa vivo sin plazo). Va como reserva y NO como propuesta destacada porque necesita un dato del dueño: ⚠️ Dato del dueño: ¿LevanteHUB está adherido como agente digitalizador? Si sí, la página ofrece tramitarlo cuando abra; si no, la página explica el estado y ofrece el Plan Web sin esperar.",
+      "fuentes": [
+        "seguimiento/datos/keywords/ultimo.json (16-dic 00:20)",
+        "https://bierzoseo.com/kit-digital-2026-habra-nueva-convocatoria-todo-lo-que-debes-saber/",
+        "https://winecta.com/blog/kit-digital-2026-estado-convocatoria-importes/",
+        "https://digitalvar.es/digital-2/kit-digital-2026-cuando-vuelve/"
+      ],
+      "titulo_sugerido": "Kit Digital en Valencia: estado hoy y tu web sin esperar | LevanteHUB",
+      "descripcion_sugerida": "¿Se puede pedir el Kit Digital? Hoy no hay convocatoria abierta. Qué preparar para cuando abra y cómo tener tu web con SEO local ya: 600 € + 99 €/mes.",
+      "enlaces_internos": [
+        "/servicios-web",
+        "/seo-valencia",
+        "/google-business",
+        "/contacto"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {

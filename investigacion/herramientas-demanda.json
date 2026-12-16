@@ -458,7 +458,7 @@
   {
     "herramienta": "Analizador SEO de una página: título, descripción, encabezados y vista previa en Google",
     "busqueda": "seo checker / auditoria seo gratis / herramientas seo gratis / analizar web seo / meta description / titulo seo / simulador serp",
-    "volumen": "seo checker 880/mes (1.300 en mar); auditoria seo gratis 170 (260 en dic-2025); herramientas seo gratis 170 (390 en dic-2025); meta description 140; analizar web seo 50; titulo seo 50; simulador serp 10; generador meta tags 10",
+    "volumen": "seo checker 880/mes (1.300 en mar); auditoria seo gratis 170 (260 en dic-2025); herramientas seo gratis 170 (390 en dic-2025); meta description 140; analizar web seo 50; titulo seo 50; simulador serp 10; generador meta tags 10 · 16-dic: analisis seo gratis 110/mes España (170 en abr) y 20 Valencia; auditoria web gratis 70 España (140 en dic); auditoria seo gratis sigue 170. Total del grupo ≈ 1.500/mes",
     "fuente": "Google Ads Keyword Planner (API), España, consultado 12-dic-2026 a las 00:19 (seguimiento/datos/keywords/ultimo.json, levantehub-web); medias de 12 meses dic-2025 a nov-2026",
     "tendencia": "Estable con picos en dic-mar; competencia de anuncios MEDIA en «seo checker» y BAJA en el resto",
     "competencia": "SE Ranking (5 análisis al día y pide registro para más), Sitechecker, AIOSEO, WPBeginner, Semrush (de pago). Todos en lenguaje técnico y pensados para vender su plataforma.",
@@ -468,21 +468,22 @@
     "slug_sugerido": "analizador-seo",
     "enlaces_internos": [
       "/diagnostico (al final: «¿Quieres revisar todo tu negocio?»)",
+      "/seo-valencia (bloque final: «¿Prefieres que te lo arreglemos?»)",
       "/academia/guias/por-que-mi-web-no-aparece-en-google",
       "/academia/guias/que-busca-tu-cliente-palabras-clave-locales",
-      "/servicios-web",
-      "guía «Qué es el SEO» (12-feb)"
+      "/servicios-web"
     ],
     "faqs": [
       "¿Cuántas letras debe tener el título para Google?",
       "¿Por qué Google cambia mi descripción?",
       "¿Esto es lo mismo que el diagnóstico gratis?",
-      "¿Guardáis la página que analizo?"
+      "¿Guardáis la página que analizo?",
+      "¿Es una auditoría SEO completa?"
     ],
     "prioridad": 19,
     "dia_mher": "2027-01-27 (miércoles)",
-    "por_que_ahora": "1.300 búsquedas al mes entre todas, competencia que pide registro, y es justo lo que vende LevanteHUB (webs y SEO): cada uso es un posible cliente.",
-    "actualizado_romu": "2026-12-12 01:17"
+    "por_que_ahora": "≈1.500 búsquedas al mes entre todas (16-dic: «analisis seo gratis» 110 y «auditoria web gratis» 70 se suman), competencia que pide registro, y cada uso es un posible cliente de /seo-valencia. Romu propone adelantarla al primer miércoles libre de enero.",
+    "actualizado_romu": "2026-12-16 01:17"
   },
   {
     "herramienta": "Generador de enlaces UTM: saber de dónde vienen tus clientes (Instagram, ficha de Google, WhatsApp, cartel)",
