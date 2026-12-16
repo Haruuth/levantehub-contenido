@@ -2452,7 +2452,9 @@
         "¿Hay opciones sin gluten o para alergias?"
       ],
       "pendiente_dueño": "Confirmar que ALUA hace merienda infantil y qué bandejas o menús ofrece (sin precio inventado).",
-      "nota_romu_13dic": "Adelantada del 28-ene al 7-ene por el pico de enero. /catering-canapes-valencia/ hoy está enfocada también a cumpleaños y se pisaría: al rehacer la de cumpleaños, la de canapés debe volver a ser solo de canapés (o redirigir a /canapes-para-eventos-valencia/) — decisión de Tuerca/dueño."
+      "nota_romu_13dic": "Adelantada del 28-ene al 7-ene por el pico de enero. /catering-canapes-valencia/ hoy está enfocada también a cumpleaños y se pisaría: al rehacer la de cumpleaños, la de canapés debe volver a ser solo de canapés (o redirigir a /canapes-para-eventos-valencia/) — decisión de Tuerca/dueño.",
+      "estado": "propuesta-destacada",
+      "nota_romu_16dic": "Pasa a PROPUESTA DESTACADA de Romu (16-dic, tarjeta 2026-12-16_propuesta_aluacatering-pagina-cumpleanos): la hace Tuerca ya, porque el pico es en enero-febrero. Monika no la escribe. La URL vieja ya no da 404: redirige a /catering-canapes-valencia/ (comprobado 16-dic)."
     },
     {
       "web": "levantehub",
@@ -2671,8 +2673,8 @@
     {
       "web": "aluacatering",
       "department": "seo-romu",
-      "fecha": "2027-02-04",
-      "fecha_objetivo": "2027-02-04",
+      "fecha": "2027-02-25",
+      "fecha_objetivo": "2027-02-25",
       "tipo": "guia",
       "accion": "nuevo (no hay página de precios; enlazar desde portada y servicios)",
       "tema": "Cuánto cuesta un catering en Valencia: precio por persona para 20, 50 y 100 invitados",
@@ -2705,7 +2707,8 @@
         "Qué sube o baja el precio",
         "Cómo pedir presupuesto por WhatsApp",
         "Preguntas frecuentes"
-      ]
+      ],
+      "nota_romu_16dic": "Pasa al 25-feb (16-dic) para dejar el 4-feb a la mesa dulce de comunión, que tiene temporada. Precios no tiene temporada fuerte (pico en mayo, 210). Añadir: Trustlocal da 10-60 €/persona y Cronoshare tiene «Precios en 2026» por número de personas; nadie da el precio real de una cocina de Valencia."
     },
     {
       "web": "levantehub",
@@ -3174,8 +3177,8 @@
     {
       "web": "aluacatering",
       "department": "seo-romu",
-      "fecha": "2027-02-25",
-      "fecha_objetivo": "2027-02-25",
+      "fecha": "2027-02-04",
+      "fecha_objetivo": "2027-02-04",
       "tipo": "guia",
       "accion": "nuevo artículo (no es la página de comuniones: la enlaza)",
       "tema": "Mesa dulce para comunión: qué poner, cantidades por invitado y cómo encargarla en Valencia",
@@ -3204,7 +3207,8 @@
         "/catering-para-bautizos-en-valencia/",
         "/catering-a-domicilio-en-valencia/"
       ],
-      "nota": "No inventar precios ni productos: solo lo que confirme ALUA. No mencionar ni enlazar otras webs del grupo."
+      "nota": "No inventar precios ni productos: solo lo que confirme ALUA. No mencionar ni enlazar otras webs del grupo.",
+      "nota_romu_16dic": "Adelantada del 25-feb al 4-feb (16-dic): el pico es en abril (590 en Valencia) y una página nueva necesita 8-12 semanas."
     },
     {
       "web": "fachadaslevante",
