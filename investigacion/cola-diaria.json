@@ -3898,6 +3898,20 @@
     "/google-business",
     "/contacto"
    ]
+  },
+  {
+   "web": "aluacatering",
+   "department": "seo-romu",
+   "fecha": "2026-12-16",
+   "fecha_objetivo": "2026-12-16",
+   "tipo": "pagina-nueva",
+   "accion": "crear https://aluacatering.es/paella-a-domicilio-valencia/",
+   "tema": "Paella a domicilio y para llevar en Valencia (preparar Fallas)",
+   "keyword_principal": "paella a domicilio valencia",
+   "busqueda": "paella a domicilio valencia / paella para llevar valencia / paellas a domicilio / arroz a domicilio valencia",
+   "volumen": "«paella a domicilio valencia» 590/mes (1.000 en marzo), «paella para llevar valencia» 390, «paellas a domicilio» 320 (Keyword Planner, 16-dic)",
+   "estado": "hecho (propuesta de Romu, orden del dueño con sus precios; publicada por Tuerca, 16-dic)",
+   "hecho": "2026-12-16"
   }
  ],
  "plan_semana_2026-12-07": {
