@@ -542,5 +542,11 @@
  {
   "id": "2026-12-16-tuerca-xerox-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-idiomas-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-erevan-idiomas.php",
+  "nota": "hreflang y banderas entre las 3 páginas de xerox"
  }
 ]
