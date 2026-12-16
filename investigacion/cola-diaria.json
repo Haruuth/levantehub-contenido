@@ -1201,20 +1201,21 @@
    "fecha": "2026-12-24",
    "tipo": "mejora",
    "accion": "mejorar https://aluacatering.es/catering-para-empresas-en-valencia/",
-   "tema": "Mejorar catering para empresas: desayunos de empresa y menús para eventos de enero",
-   "keyword_principal": "desayunos de empresa valencia",
+   "tema": "Mejorar catering para empresas: comidas, reuniones y formaciones en Valencia (los desayunos van en coffee break)",
+   "keyword_principal": "catering empresas valencia",
    "intencion": "compra",
    "competencia": "Directorios (Trustlocal, Fixando) y cartas en PDF; ninguna página local clara de «desayunos de empresa» con ejemplos y precio.",
    "por_que": "La página de empresas sale en el puesto 42 (293 impresiones, 1 clic). «desayunos de empresa valencia» trae 63 impresiones en 28 días en el puesto 42. Se apunta a «empresas de catering valencia» y desayunos. · 8-dic, Search Console 28 d: Google ya nos enseña para «desayunos de empresa valencia» (64 impr., pos. 43), «comida casera a domicilio para empresas» (55, pos. 28), «comida para oficinas valencia» (52, pos. 39), «desayunos empresariales en valencia» (35, pos. 48), «comida preparada para oficina» (29, pos. 58), «menú diario para empresas» (22, pos. 46): unas 300 impresiones al mes sin clics. Arriba salen directorios (QDQ, Páginas Amarillas, Trustlocal), Uber Eats para empresas y artículos de Valencia Plaza: casi ninguna cocina local con página propia. · 15-dic: Google ya elige esta página para desayunos (Search Console 28 d: «desayunos de empresa valencia» 31 impr. pos. 22,5; «desayunos empresariales en valencia» 29, pos. 28,4; «desayuno para empresas» pos. 3,7), pero la de coffee break también compite (30 impr. pos. 78,7 y 20 impr. pos. 73,5) porque su título dice «Coffee break y desayunos de empresa». Mantener aquí los desayunos y añadir enlaces a las páginas que hoy solo enlaza esta: /eventos-corporativos-valencia/ y /canapes-para-eventos-valencia/. «catering empresa valencia» 50/mes en Valencia (KP 15-dic).",
-   "titulo_sugerido": "Catering para empresas en Valencia | Desayunos, comidas y eventos",
-   "descripcion_sugerida": "Desayunos de empresa, coffee breaks y menús para reuniones y eventos en Valencia. Factura para empresas. Pide presupuesto por WhatsApp.",
+   "titulo_sugerido": "Catering para empresas en Valencia | Comidas, reuniones y eventos",
+   "descripcion_sugerida": "Comidas para oficinas, menús para reuniones y formaciones y coffee break en Valencia. Factura para empresas. Pide presupuesto por WhatsApp.",
    "enlaces_internos": [
     "/coffee-break-valencia/",
     "/comida-casera-para-llevar-en-valencia/",
     "/eventos-corporativos-valencia/"
    ],
    "busqueda": "empresas de catering valencia",
-   "nota_romu_10dic": "Inauguraciones, presentaciones, networking y cócteles van en /eventos-corporativos-valencia/ (ya existe): aquí solo desayunos, coffee break, reuniones y formaciones, con un enlace «eventos corporativos e inauguraciones» a esa página. No duplicar."
+   "nota_romu_10dic": "Inauguraciones, presentaciones, networking y cócteles van en /eventos-corporativos-valencia/ (ya existe): aquí solo desayunos, coffee break, reuniones y formaciones, con un enlace «eventos corporativos e inauguraciones» a esa página. No duplicar.",
+   "nota_lumen_16dic": "Corregido por Lumen: «desayunos de empresa» es la búsqueda de /coffee-break-valencia/ (decisión del dueño, 8-dic; esa página ya lo lleva en el título). Aquí no se usa «desayunos» en título, H1 ni descripción para que las dos páginas no se pisen: solo un enlace «desayunos de empresa y coffee break» a /coffee-break-valencia/. Búsquedas de esta página: «catering empresas valencia» 50/mes y «empresas de catering valencia» 90/mes (Keyword Planner), «comida para oficinas valencia» (Search Console 52 impr., pos. 39)."
   },
   {
    "web": "levantehub",
