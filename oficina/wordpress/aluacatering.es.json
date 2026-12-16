@@ -451,5 +451,33 @@
   {
     "id": "2026-12-16-tuerca-alua-platos-preparados-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-wrap",
+    "accion": "reemplazar",
+    "buscar": "width:min(1160px,calc(100% - 28px));",
+    "poner": "width:calc(100% - clamp(28px,6vw,160px));"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-container",
+    "accion": "reemplazar",
+    "buscar": "width:min(1180px,calc(100% - 40px));",
+    "poner": "width:calc(100% - clamp(40px,6vw,160px));"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-container-movil",
+    "accion": "reemplazar",
+    "buscar": "width:min(100% - 28px,1180px);",
+    "poner": "width:calc(100% - 28px);"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-xmas",
+    "accion": "reemplazar",
+    "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
+    "poner": ".xmas-in{max-width:none;margin:0 auto}"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-purgar",
+    "accion": "purgar"
   }
 ]

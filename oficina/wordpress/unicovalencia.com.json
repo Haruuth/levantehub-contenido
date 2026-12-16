@@ -420,5 +420,39 @@
   {
     "id": "2026-12-16-tuerca-unico-clarity-purgar-b",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-xmas",
+    "accion": "reemplazar",
+    "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
+    "poner": ".xmas-in{max-width:none;margin:0 auto}"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-uv-ed",
+    "accion": "reemplazar",
+    "buscar": "width:100%;max-width:1240px;margin:0 auto!important;padding:56px 28px",
+    "poner": "width:100%;max-width:none;margin:0 auto!important;padding:56px max(28px,5vw)"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-uv-ed-1360",
+    "accion": "reemplazar",
+    "buscar": ".uv-ed .uv-wrap{max-width:1360px}",
+    "poner": ".uv-ed .uv-wrap{max-width:none}"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-uv-sales",
+    "accion": "reemplazar",
+    "buscar": "width:100%;max-width:1240px;margin-inline:auto;padding:60px 20px",
+    "poner": "width:100%;max-width:none;margin-inline:auto;padding:60px max(20px,5vw)"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-ud-in",
+    "accion": "reemplazar",
+    "buscar": ".ud-in{max-width:1240px;",
+    "poner": ".ud-in{max-width:none;"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-purgar",
+    "accion": "purgar"
   }
 ]

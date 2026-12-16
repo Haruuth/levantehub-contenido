@@ -347,5 +347,15 @@
   {
     "id": "2026-12-16-tuerca-erevan-clarity-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-xmas",
+    "accion": "reemplazar",
+    "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
+    "poner": ".xmas-in{max-width:none;margin:0 auto}"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-purgar",
+    "accion": "purgar"
   }
 ]

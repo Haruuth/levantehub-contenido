@@ -350,5 +350,33 @@
   {
     "id": "2026-12-16-tuerca-fachadas-limpieza-purgar2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-fl-wrap",
+    "accion": "reemplazar",
+    "buscar": "width:min(1280px,calc(100% - 96px))",
+    "poner": "width:calc(100% - clamp(48px,6vw,180px))"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-fl-wrap-2",
+    "accion": "reemplazar",
+    "buscar": "width:min(1320px,calc(100% - 112px))",
+    "poner": "width:calc(100% - clamp(56px,7vw,200px))"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-fl27",
+    "accion": "reemplazar",
+    "buscar": ".fl27 .w{max-width:1280px;",
+    "poner": ".fl27 .w{max-width:none;"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-flsl",
+    "accion": "reemplazar",
+    "buscar": ".flsl-seo-in{max-width:1240px!important}",
+    "poner": ".flsl-seo-in{max-width:none!important}"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-purgar",
+    "accion": "purgar"
   }
 ]
