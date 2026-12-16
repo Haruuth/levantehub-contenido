@@ -716,5 +716,19 @@
   {
     "id": "2026-12-16-tuerca-paella-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-paella-pagina2",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 2996,
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/paella-a-domicilio-valencia.html",
+    "imagen_url": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/oficina/wordpress/contenido/aluacatering.es/paella-valenciana-ejemplo.jpg",
+    "imagen_alt": "Paella valenciana por encargo en Valencia (foto de ejemplo)",
+    "nota": "Tuerca: foto de ejemplo recortada (sin el cartel de otro restaurante), sin la imagen destacada repetida arriba y sin migas duplicadas"
+  },
+  {
+    "id": "2026-12-16-tuerca-paella-purgar2",
+    "accion": "purgar"
   }
 ]
