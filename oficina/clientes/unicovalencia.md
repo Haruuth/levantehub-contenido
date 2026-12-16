@@ -1,7 +1,7 @@
 # ÚNICO Valencia · unicovalencia.com
 
 - **Qué es:** bar de copas y cócteles en Juan Llorens (Valencia), con terraza, futbolín y dardos, música y DJ.
-- **Público:** gente joven que sale de copas; grupos que celebran cumpleaños, despedidas o eventos.
+- **Público:** gente joven que sale de copas; grupos que celebran cumpleaños o eventos. **No hace despedidas de soltero/a** (dueño, 16-dic-2026): nadie propone ni publica nada de despedidas.
 - **Idioma:** español.
 - **Contacto público:** WhatsApp 637 030 809 · Instagram @unicovalencia.
 - **Reservas:** solo para cumpleaños y grupos, siempre por WhatsApp. Terraza como máximo a las 19:15 e interior como máximo a las 23:15; después se llena.

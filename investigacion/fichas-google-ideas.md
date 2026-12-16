@@ -61,7 +61,7 @@
 ## ÚNICO + ICONIC · 8-dic-2026 (Romu, 09:17)
 - Navidad por la noche: «que hacer en navidad en valencia» 1.000 y «planes navidad valencia» 720 búsquedas en diciembre (Keyword Planner, Valencia). Publicación de ficha esta semana: «Plan de Navidad en Juan Llorens: tardeo en terraza y noche de cócteles» con enlace a https://unicovalencia.com/navidad-y-nochevieja-en-valencia/ y los horarios del 24, 25 y 31-dic cuando el dueño los confirme.
 - El enlace de reservar de la ficha (https://unicovalencia.com/reserva-unico/?utm_source=google&utm_medium=perfil&utm_campaign=reservar) sale 375 veces en Google en posición 2,9 y 0 clics en 28 días: la ficha funciona; el arreglo está en la web (esa página no tiene «canonical»), no en la ficha.
-- Despedidas: «despedidas valencia» 1.000 búsquedas en febrero. Si el dueño acepta despedidas, añadir «Despedidas de soltero/a» en los servicios o atributos de la ficha a mediados de enero.
+- ~~Despedidas: «despedidas valencia» 1.000 búsquedas en febrero. Si el dueño acepta despedidas, añadir «Despedidas de soltero/a» en los servicios o atributos de la ficha a mediados de enero.~~ DESCARTADO (dueño, 16-dic-2026): ÚNICO no hace despedidas.
 
 ## 8-dic-2026 · ALUA Catering (Romu)
 - «comida para llevar cerca de mi»: 12.100 búsquedas/mes en Valencia (Keyword Planner, 8-dic; 40.500 en España). Es una búsqueda de mapa: se gana con la ficha. Idea: que la ficha de ALUA muestre «comida para llevar / a domicilio» (categoría secundaria si Google la ofrece, servicios y productos con el menú casero) y una publicación semanal con el menú de la semana.
@@ -158,7 +158,7 @@
 ### ÚNICO + ICONIC · Romu 16-dic-2026 (09:17) · temporadas que vienen
 - «pubs cerca de mi» 1.600 búsquedas/mes en Valencia (2.400 en agosto) y «bares de copas cerca de mi» 880 (Keyword Planner 16-dic): se ganan con la ficha. Que la categoría principal sea «Pub» y las secundarias «Bar de copas» y «Bar de cócteles», y que la descripción diga «pub y bar de copas en Juan Llorens 55, Extramurs».
 - San Valentín (domingo 14 de febrero de 2027; el sábado 13 es la noche fuerte): «san valentin valencia» 880 en febrero, «cena san valentin valencia» 720, «plan/planes san valentin valencia» 590 cada una. Publicación de tipo «Evento» del 1 al 14 de febrero con lo que el dueño confirme y botón a https://unicovalencia.com/san-valentin-en-valencia/ cuando exista.
-- Despedidas: «despedidas valencia» 1.000 en febrero; «despedida de soltero/soltera valencia» 480 en marzo-abril. Publicación «Despedidas de soltero y soltera en ÚNICO: zona reservada, futbolín y cócteles» en enero y marzo, con botón a https://unicovalencia.com/despedidas-en-valencia/ cuando exista.
+- ~~Despedidas: «despedidas valencia» 1.000 en febrero; «despedida de soltero/soltera valencia» 480 en marzo-abril. Publicación «Despedidas de soltero y soltera en ÚNICO: zona reservada, futbolín y cócteles» en enero y marzo, con botón a https://unicovalencia.com/despedidas-en-valencia/ cuando exista.~~ DESCARTADO (dueño, 16-dic-2026): ÚNICO no hace despedidas.
 - Fallas 2027 (mascletà diaria desde el 1 de marzo, plantà 15 y 16, Ofrenda 17 y 18, cremà viernes 19; programa aprobado por la JCF el 9-dic, pendiente de ratificar): «fallas valencia» 40.500 búsquedas en marzo. El dueño confirma (16-dic) que en Fallas ÚNICO mantiene su horario de siempre (martes a domingo, 18:00-02:00; ICONIC jueves a sábado): no hace falta horario especial en la ficha. Publicación «Fallas en ÚNICO: tardes y noches junto al centro» desde el 20 de febrero.
 
 ## ALUA Catering · Romu 16-dic-2026 (13:17)
