@@ -1040,8 +1040,9 @@
       ],
       "accion": "mejorar https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
       "department": "seo-romu",
-      "estado": "pasado a propuesta (16-dic)",
-      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-rehabilitacion) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace."
+      "estado": "hecho (propuesta de Romu aplicada por Tuerca, 16-dic)",
+      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-rehabilitacion) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace.",
+      "hecho": "2026-12-16"
     },
     {
       "web": "unicovalencia",
@@ -3713,8 +3714,9 @@
       ],
       "nota": "Precios: usar solo los de la empresa (simulador). Los de Habitissimo/Cronoshare sirven para comparar, citándolos. No crear página nueva de «impermeabilizaciones»: va en esta.",
       "quien": "Monika",
-      "estado": "pasado a propuesta (16-dic)",
-      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-terrazas) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace."
+      "estado": "hecho (propuesta de Romu aplicada por Tuerca, 16-dic)",
+      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-terrazas) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace.",
+      "hecho": "2026-12-16"
     },
     {
       "web": "levantehub",
@@ -3842,9 +3844,10 @@
         "/presupuesto-fachadas-valencia/"
       ],
       "quien": "Monika (lo supervisa su jefe)",
-      "estado": "pasado a propuesta (16-dic)",
+      "estado": "hecho (propuesta de Romu aplicada por Tuerca, 16-dic)",
       "creado": "2026-12-15 Romu",
-      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-trabajos-verticales) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace."
+      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-trabajos-verticales) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace.",
+      "hecho": "2026-12-16"
     },
     {
       "web": "levantehub",
