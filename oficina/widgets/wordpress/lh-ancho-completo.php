@@ -1,0 +1,45 @@
+<?php
+/**
+ * Plugin Name: LevanteHUB · Ancho completo página a página
+ * Description: Orden del dueño (16-dic-2026): las páginas creadas o mejoradas por la oficina ocupan todo el ancho también en pantallas grandes (2560 px), con margen a los lados y bien en el móvil. Solo CSS y solo en las páginas de la lista (por su número de página). No toca la plantilla, la cabecera, el pie, los menús ni los ajustes de Astra/Elementor. Para deshacer una página, quitar su línea; para deshacerlo todo, borrar este archivo de mu-plugins.
+ * Version: 1.0 (16-dic-2026)
+ */
+if (!defined('ABSPATH')) exit;
+
+add_action('wp_head', function () {
+	if (is_admin()) return;
+	$host = preg_replace('/^www\./', '', (string) parse_url(home_url(), PHP_URL_HOST));
+	$W = 'calc(100% - clamp(28px,6vw,160px))';
+	$css = [
+		'fachadaslevante.es' => [
+			// ITE (2299) y trabajos verticales o andamios (1994): el límite de 1440 px de .fl-wrap
+			"body.postid-2299 .entry-content .fl-wrap:not(.fl-header-inner),body.postid-1994 .entry-content .fl-wrap:not(.fl-header-inner){max-width:none!important;width:$W!important}",
+			"body.postid-1994 .entry-content .fl-content{max-width:none!important}",
+			"body.postid-1994 .entry-content .fl-content>p,body.postid-1994 .entry-content .fl-content>ul,body.postid-1994 .entry-content .fl-content>ol{max-width:80ch}",
+			// Presupuesto de fachadas (2096): contenedores .w del contenido
+			"body.page-id-2096 .entry-content .w{max-width:none!important;width:$W!important;margin-left:auto!important;margin-right:auto!important}",
+		],
+		'aluacatering.es' => [
+			// Catering de canapés (2254): contenedores de Elementor de 1140 px, solo en el contenido de esa entrada
+			".elementor-2254 .e-con-inner{max-width:$W!important}",
+			// Catering para empresas (2566)
+			"body.postid-2566 .alua-container{max-width:none!important;width:$W!important;margin-left:auto!important;margin-right:auto!important}",
+			// Menú de Navidad (2893): el fondo de Navidad deja el contenido en 1180 px con su relleno lateral
+			"body.postid-2893 .alua-fiestas.xmas{padding-left:clamp(14px,3vw,80px)!important;padding-right:clamp(14px,3vw,80px)!important}",
+			"body.postid-2893 .alua-faq{max-width:none!important;width:$W!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}",
+		],
+		'unicovalencia.com' => [
+			// Actualidad de Valencia (19895): contenedores de Elementor de 1200 px
+			".elementor-19895 .e-con-inner{max-width:$W!important}",
+			// Juego del impostor (19536)
+			"body.postid-19536 .uimp .uimp-in{max-width:none!important;width:$W;margin-left:auto;margin-right:auto;box-sizing:border-box}",
+			"body.postid-19536 .ui-panel,body.postid-19536 .ui-hero{max-width:none!important}",
+		],
+		'erevanprint.com' => [
+			// Pegatinas y etiquetas (653): contenedor de Astra de 1240 px, solo en esa página
+			"body.page-id-653 #content .ast-container{max-width:none!important;width:$W;margin-left:auto;margin-right:auto}",
+		],
+	];
+	if (empty($css[$host])) return;
+	echo "<style id=\"lh-ancho-completo\">\n" . implode("\n", $css[$host]) . "\n</style>\n";
+}, 100);
