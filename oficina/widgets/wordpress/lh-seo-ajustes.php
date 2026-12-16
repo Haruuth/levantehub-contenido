@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 2.6 (16-dic-2026)
+ * Version: 2.7 (16-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -47,9 +47,10 @@ function lh_seo_ajuste() {
                 't' => 'Catering para empresas en Valencia: reuniones y eventos | ALUA',
             ],
             // 8-dic (Lumen, recomendaciones de Álex): canapés en puesto 12,1 sin clics y cumpleaños en puesto 6,2 con 1 clic (Search Console).
+            // 16-dic (Tuerca, propuesta de Romu): cumpleaños vuelve a tener su página (/catering-cumpleanos-valencia/); canapés deja de pisarla y queda para «bandejas de canapés a domicilio valencia» (puesto 13).
             '/catering-canapes-valencia/' => [
-                't' => 'Catering de canapés para cumpleaños en Valencia | ALUA',
-                'd' => 'Catering de canapés en Valencia para cumpleaños y celebraciones: menús personalizados y opciones variadas. Pide tu presupuesto sin compromiso por WhatsApp.',
+                't' => 'Bandejas de canapés a domicilio en Valencia | ALUA',
+                'd' => 'Bandejas de canapés a domicilio en Valencia: fríos, calientes, dulces y opciones vegetarianas o sin gluten. Pide tu presupuesto por WhatsApp.',
             ],
             '/catering-a-domicilio-en-valencia/' => [
                 't' => 'Catering a domicilio en Valencia: menús, montaje y camareros | ALUA',

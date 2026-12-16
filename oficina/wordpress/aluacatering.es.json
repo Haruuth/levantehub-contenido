@@ -572,5 +572,56 @@
   {
     "id": "2026-12-16-tuerca-h1-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-redir-fuera",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-redirecciones-fuera.php",
+    "nota": "Tuerca 16-dic: la redirección vieja de Redirection de /catering-cumpleanos-valencia/ deja de aplicarse (página nueva)"
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-seo-27",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 16-dic (Romu): canapés pasa a «Bandejas de canapés a domicilio en Valencia» para no pisar cumpleaños"
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-pagina",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Catering para cumpleaños en Valencia",
+    "slug": "catering-cumpleanos-valencia",
+    "plantilla": "elementor_header_footer",
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/catering-cumpleanos-valencia.html",
+    "extracto": "Catering para cumpleaños en Valencia: menú ALÚA Young, canapés y servicio completo con barra, a domicilio o en local.",
+    "seo_titulo": "Catering cumpleaños Valencia: infantil y adultos | ALUA",
+    "seo_desc": "Catering de cumpleaños en Valencia a domicilio o en local: merienda infantil, picoteo y canapés para adultos. Pide presupuesto por WhatsApp con fecha e invitados.",
+    "nota": "Propuesta de Romu 16-dic aplicada sola por Tuerca; sin raciones ni pedido mínimo (no publicados)"
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-canapes-h1",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Catering con canapés para cumpleaños en Valencia",
+    "poner": "Bandejas de canapés a domicilio en Valencia"
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-canapes-enlace",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Catering para cumpleaños en Valencia",
+    "poner": "<a href=\"https://aluacatering.es/catering-cumpleanos-valencia/\">Catering para cumpleaños en Valencia</a>"
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-domicilio-enlace",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "href=\"/pedir-presupuesto/\"",
+    "poner": "href=\"/catering-cumpleanos-valencia/\""
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-purgar",
+    "accion": "purgar"
   }
 ]

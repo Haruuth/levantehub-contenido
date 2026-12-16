@@ -1,0 +1,829 @@
+<!-- wp:html -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+:root{
+  --alua-bg:#FFF7EC;
+  --alua-soft:#F3DFC7;
+  --alua-card:#FFFFFF;
+  --alua-dark:#15110D;
+  --alua-text:#211812;
+  --alua-muted:#6C5A4C;
+  --alua-green:#566B49;
+  --alua-green-dark:#43543A;
+  --alua-orange:#C87445;
+  --alua-gold:#D6A15F;
+  --alua-line:rgba(33,24,18,.13);
+  --alua-shadow:0 24px 70px rgba(21,17,13,.12);
+}
+.alua,
+.alua *{
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif!important;
+}
+.alua{
+  color:var(--alua-text);
+}
+.alua-wrap{
+  width:calc(100% - clamp(28px,6vw,160px));
+  margin:auto;
+}
+.alua-section{
+  padding:72px 0;
+}
+.alua-kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  color:var(--alua-orange);
+  font-size:12px;
+  font-weight:700!important;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  margin-bottom:14px;
+}
+.alua-kicker:before{
+  content:"";
+  width:32px;
+  height:1px;
+  background:var(--alua-orange);
+}
+.alua-h1{
+  font-size:clamp(44px,9vw,94px);
+  line-height:.91;
+  letter-spacing:-4px;
+  margin:0 0 22px;
+  font-weight:800!important;
+  color:var(--alua-text);
+}
+.alua-h2{
+  font-size:clamp(34px,6vw,68px);
+  line-height:.97;
+  letter-spacing:-2.5px;
+  margin:0 0 20px;
+  font-weight:800!important;
+  color:var(--alua-text);
+}
+.alua-h3{
+  font-size:clamp(23px,3vw,34px);
+  line-height:1.1;
+  margin:0 0 12px;
+  font-weight:700!important;
+  color:var(--alua-text);
+}
+.alua-p{
+  font-size:16px;
+  line-height:1.75;
+  color:var(--alua-muted);
+  margin:0;
+}
+.alua-lead{
+  font-size:clamp(17px,2vw,20px);
+  line-height:1.7;
+  color:var(--alua-muted);
+  margin:0;
+}
+.alua-btns{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:26px;
+}
+.alua-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:54px;
+  padding:15px 24px;
+  border-radius:999px;
+  background:var(--alua-green);
+  color:#fff!important;
+  text-decoration:none!important;
+  border:1px solid var(--alua-green);
+  box-shadow:0 16px 36px rgba(86,107,73,.22);
+  transition:.25s ease;
+  font-weight:700!important;
+}
+.alua-btn:hover{
+  transform:translateY(-4px);
+  background:var(--alua-green-dark);
+  box-shadow:0 24px 54px rgba(86,107,73,.30);
+}
+.alua-btn.light{
+  background:#fff;
+  color:var(--alua-text)!important;
+  border-color:var(--alua-line);
+  box-shadow:none;
+}
+.alua-btn.dark{
+  background:var(--alua-dark);
+  border-color:var(--alua-dark);
+}
+.alua-tag{
+  display:inline-flex;
+  align-items:center;
+  padding:8px 13px;
+  border-radius:999px;
+  background:#F7E7D5;
+  color:var(--alua-orange);
+  font-size:12px;
+  font-weight:700;
+}
+/* HERO */
+.alua-cb-hero{
+  min-height:92vh;
+  background:linear-gradient(135deg,#FFF7EC 0%,#F3DFC7 100%);
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+}
+.alua-cb-hero-grid{
+  display:grid;
+  gap:30px;
+  align-items:center;
+}
+.alua-cb-hero-copy{
+  padding:70px 0 10px;
+}
+.alua-cb-hero-intro{
+  font-size:20px;
+  line-height:1.5;
+  font-weight:600;
+  max-width:660px;
+  margin-bottom:14px;
+}
+.alua-cb-hero-media{
+  position:relative;
+  min-height:500px;
+  border-radius:38px;
+  overflow:hidden;
+  box-shadow:var(--alua-shadow);
+  background:#111;
+}
+.alua-cb-hero-media img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.alua-cb-hero-media:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.63));
+}
+.alua-cb-hero-float{
+  position:absolute;
+  z-index:2;
+  left:20px;
+  right:20px;
+  bottom:20px;
+  padding:22px;
+  border-radius:28px;
+  background:rgba(255,247,236,.95);
+  backdrop-filter:blur(16px);
+}
+.alua-cb-hero-float strong{
+  display:block;
+  font-size:22px;
+  line-height:1.2;
+  margin-bottom:7px;
+}
+.alua-cb-mini-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  margin-top:16px;
+}
+.alua-cb-mini-grid div{
+  padding:13px 10px;
+  border-radius:17px;
+  background:#fff;
+  border:1px solid var(--alua-line);
+}
+.alua-cb-mini-grid b{
+  display:block;
+  color:var(--alua-orange);
+  font-size:15px;
+}
+.alua-cb-mini-grid span{
+  display:block;
+  color:var(--alua-muted);
+  font-size:11px;
+  margin-top:3px;
+}
+/* INTRO */
+.alua-cb-intro{
+  background:#fff;
+}
+.alua-cb-intro-grid{
+  display:grid;
+  gap:30px;
+  align-items:center;
+}
+.alua-cb-answer{
+  background:var(--alua-bg);
+  border:1px solid var(--alua-line);
+  border-radius:34px;
+  padding:28px;
+}
+.alua-cb-answer strong{
+  display:block;
+  font-size:22px;
+  margin-bottom:12px;
+}
+.alua-cb-points{
+  display:grid;
+  gap:10px;
+  margin-top:22px;
+}
+.alua-cb-point{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  padding:14px 0;
+  border-bottom:1px solid var(--alua-line);
+}
+.alua-cb-point:last-child{
+  border-bottom:0;
+}
+.alua-cb-point i{
+  flex:0 0 30px;
+  width:30px;
+  height:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:var(--alua-green);
+  color:#fff;
+  font-style:normal;
+  font-weight:700;
+}
+/* EVENTOS */
+.alua-cb-uses{
+  background:var(--alua-dark);
+}
+.alua-cb-uses .alua-h2{
+  color:#fff;
+}
+.alua-cb-uses .alua-lead{
+  color:#D8C8BA;
+}
+.alua-cb-uses .alua-kicker{
+  color:#F0BE87;
+}
+.alua-cb-uses .alua-kicker:before{
+  background:#F0BE87;
+}
+.alua-cb-use-grid{
+  display:grid;
+  gap:14px;
+  margin-top:38px;
+}
+.alua-cb-use{
+  min-height:260px;
+  padding:26px;
+  border-radius:30px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  position:relative;
+  overflow:hidden;
+  background:#261D17;
+  border:1px solid rgba(255,255,255,.08);
+  transition:.3s ease;
+}
+.alua-cb-use:hover{
+  transform:translateY(-6px);
+  background:#30241C;
+}
+.alua-cb-use-number{
+  position:absolute;
+  top:20px;
+  right:22px;
+  color:rgba(255,255,255,.14);
+  font-size:55px;
+  font-weight:800;
+}
+.alua-cb-use h3{
+  color:#F1CBA4;
+  font-size:26px;
+  margin:0 0 9px;
+}
+.alua-cb-use p{
+  color:#D9C9BA;
+  line-height:1.6;
+  margin:0;
+}
+/* FORMATOS / MENÚS */
+.alua-cb-formats{
+  background:var(--alua-bg);
+}
+.alua-cb-format-grid{
+  display:grid;
+  gap:18px;
+  margin-top:40px;
+}
+.alua-cb-format{
+  background:#fff;
+  border:1px solid var(--alua-line);
+  border-radius:34px;
+  overflow:hidden;
+  box-shadow:0 14px 45px rgba(21,17,13,.06);
+  transition:.3s ease;
+}
+.alua-cb-format:hover{
+  transform:translateY(-7px);
+  box-shadow:var(--alua-shadow);
+}
+.alua-cb-format-image{
+  height:230px;
+  overflow:hidden;
+}
+.alua-cb-format-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.5s ease;
+}
+.alua-cb-format:hover img{
+  transform:scale(1.05);
+}
+.alua-cb-format-body{
+  padding:25px;
+}
+.alua-cb-format-body h3{
+  font-size:28px;
+  margin:12px 0 11px;
+}
+.alua-cb-format-list{
+  display:grid;
+  gap:8px;
+  margin:20px 0 0;
+}
+.alua-cb-format-list span{
+  padding-top:8px;
+  border-top:1px solid var(--alua-line);
+  color:var(--alua-muted);
+  font-size:14px;
+}
+/* INCLUYE */
+.alua-cb-includes{
+  background:#fff;
+}
+.alua-cb-includes-grid{
+  display:grid;
+  gap:30px;
+  align-items:center;
+}
+.alua-cb-photo{
+  min-height:500px;
+  border-radius:40px;
+  overflow:hidden;
+  position:relative;
+  box-shadow:var(--alua-shadow);
+}
+.alua-cb-photo img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.alua-cb-checks{
+  display:grid;
+  gap:12px;
+  margin-top:26px;
+}
+.alua-cb-check{
+  padding:18px;
+  border-radius:22px;
+  background:var(--alua-bg);
+  border:1px solid var(--alua-line);
+}
+.alua-cb-check b{
+  display:block;
+  margin-bottom:5px;
+  color:var(--alua-text);
+}
+.alua-cb-check span{
+  color:var(--alua-muted);
+  font-size:14px;
+  line-height:1.55;
+}
+/* GUÍA */
+.alua-cb-guide{
+  background:var(--alua-soft);
+}
+.alua-cb-guide-box{
+  margin-top:36px;
+  display:grid;
+  overflow:hidden;
+  border-radius:36px;
+  background:#fff;
+  border:1px solid var(--alua-line);
+}
+.alua-cb-guide-row{
+  display:grid;
+  gap:7px;
+  padding:22px;
+  border-bottom:1px solid var(--alua-line);
+}
+.alua-cb-guide-row:last-child{
+  border-bottom:0;
+}
+.alua-cb-guide-row strong{
+  font-size:20px;
+}
+.alua-cb-guide-row span{
+  color:var(--alua-muted);
+  line-height:1.6;
+}
+/* PROCESO */
+.alua-cb-process{
+  background:var(--alua-bg);
+}
+.alua-cb-process-grid{
+  display:grid;
+  gap:15px;
+  margin-top:40px;
+}
+.alua-cb-step{
+  position:relative;
+  padding:27px;
+  border-radius:28px;
+  background:#fff;
+  border:1px solid var(--alua-line);
+}
+.alua-cb-step small{
+  color:var(--alua-orange);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.14em;
+}
+.alua-cb-step h3{
+  margin:15px 0 9px;
+  font-size:24px;
+}
+.alua-cb-step p{
+  margin:0;
+  color:var(--alua-muted);
+  line-height:1.65;
+}
+/* DIFERENCIAL */
+.alua-cb-why{
+  background:#fff;
+}
+.alua-cb-why-grid{
+  display:grid;
+  gap:15px;
+  margin-top:38px;
+}
+.alua-cb-why-card{
+  padding:28px;
+  border-radius:30px;
+  background:var(--alua-bg);
+  border:1px solid var(--alua-line);
+}
+.alua-cb-why-card b{
+  display:block;
+  color:var(--alua-orange);
+  margin-bottom:10px;
+}
+.alua-cb-why-card h3{
+  font-size:24px;
+}
+.alua-cb-why-card p{
+  color:var(--alua-muted);
+  line-height:1.65;
+}
+/* FAQ */
+.alua-cb-faq{
+  background:var(--alua-bg);
+}
+.alua-cb-faq-grid{
+  display:grid;
+  gap:10px;
+  margin-top:38px;
+}
+.alua-cb-faq details{
+  background:#fff;
+  border:1px solid var(--alua-line);
+  border-radius:22px;
+  padding:19px 20px;
+}
+.alua-cb-faq summary{
+  cursor:pointer;
+  list-style:none;
+  font-weight:700;
+  color:var(--alua-text);
+  padding-right:25px;
+  position:relative;
+}
+.alua-cb-faq summary::-webkit-details-marker{
+  display:none;
+}
+.alua-cb-faq summary:after{
+  content:"+";
+  position:absolute;
+  right:0;
+  top:-2px;
+  color:var(--alua-orange);
+  font-size:22px;
+}
+.alua-cb-faq details[open] summary:after{
+  content:"−";
+}
+.alua-cb-faq details p{
+  color:var(--alua-muted);
+  font-size:15px;
+  line-height:1.7;
+  margin:14px 0 0;
+}
+/* CTA */
+.alua-cb-cta{
+  background:var(--alua-bg);
+  padding:40px 0 90px;
+}
+.alua-cb-cta-card{
+  min-height:560px;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:flex-end;
+  border-radius:42px;
+  padding:38px;
+  background:#15110D;
+  box-shadow:var(--alua-shadow);
+}
+.alua-cb-cta-card:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(90deg,rgba(21,17,13,.92),rgba(21,17,13,.66),rgba(21,17,13,.20)),
+    url('https://aluacatering.es/wp-content/uploads/2026/04/image6.jpg') center/cover;
+}
+.alua-cb-cta-content{
+  position:relative;
+  z-index:2;
+  max-width:740px;
+}
+.alua-cb-cta .alua-kicker{
+  color:#F0BE87;
+}
+.alua-cb-cta .alua-kicker:before{
+  background:#F0BE87;
+}
+.alua-cb-cta h2{
+  color:#fff;
+}
+.alua-cb-cta p{
+  color:#EDDDCD;
+  max-width:620px;
+}
+/* RESPONSIVE */
+@media(min-width:900px){
+  .alua-section{
+    padding:100px 0;
+  }
+  .alua-cb-hero-grid{
+    grid-template-columns:.92fr 1.08fr;
+    gap:46px;
+  }
+  .alua-cb-hero-copy{
+    padding:90px 0;
+  }
+  .alua-cb-hero-media{
+    min-height:700px;
+    border-radius:56px;
+  }
+  .alua-cb-intro-grid,
+  .alua-cb-includes-grid{
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+  }
+  .alua-cb-use-grid{
+    grid-template-columns:repeat(4,1fr);
+  }
+  .alua-cb-format-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .alua-cb-guide-row{
+    grid-template-columns:220px 1fr;
+    align-items:center;
+    padding:24px 28px;
+  }
+  .alua-cb-process-grid{
+    grid-template-columns:repeat(4,1fr);
+  }
+  .alua-cb-why-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .alua-cb-faq-grid{
+    grid-template-columns:1fr 1fr;
+  }
+}
+@media(max-width:899px){
+  .alua-h1{
+    letter-spacing:-2.5px;
+  }
+  .alua-h2{
+    letter-spacing:-1.5px;
+  }
+  .alua-cb-mini-grid{
+    grid-template-columns:1fr;
+  }
+  .alua-cb-photo{
+    min-height:370px;
+  }
+  .alua-cb-cta-card{
+    min-height:650px;
+    padding:26px;
+    border-radius:30px;
+  }
+  .alua-cb-cta-card:before{
+    background:
+      linear-gradient(180deg,rgba(21,17,13,.40),rgba(21,17,13,.92)),
+      url('https://aluacatering.es/wp-content/uploads/2026/04/image6.jpg') center/cover;
+  }
+  .alua-btns{
+    display:grid;
+  }
+  .alua-btn{
+    width:100%;
+  }
+}
+html,body{overflow-x:clip}
+.alua-cb-point p{margin:4px 0 0}
+.alua-cb-format-body a,.alua-cb-includes a{color:var(--alua-green);font-weight:600}
+</style>
+<section class="alua alua-cb-hero">
+  <div class="alua-wrap alua-cb-hero-grid">
+    <div class="alua-cb-hero-copy">
+      <span class="alua-kicker">ALUA Catering · Cumpleaños · Valencia</span>
+      <h1 class="alua-h1">Catering para cumpleaños en Valencia</h1>
+      <div class="alua-cb-hero-intro">Comida para la fiesta, llevada a casa o al local, con montaje y servicio si lo necesitas.</div>
+      <p class="alua-p">En ALUA preparamos el <strong>catering para cumpleaños en Valencia</strong>: menú ALÚA Young para cumpleaños infantiles y juveniles, canapés y picoteo para cumpleaños de adultos, y servicio completo con barra y camareros. Menús desde 20 € por persona. Escríbenos por WhatsApp con la fecha y los invitados y te recomendamos el menú.</p>
+      <div class="alua-btns">
+        <a class="alua-btn" href="https://wa.me/34653058456?text=Hola%20ALUA%20Catering,%20quiero%20presupuesto%20para%20un%20catering%20de%20cumplea%C3%B1os%20en%20Valencia">Pedir presupuesto por WhatsApp</a>
+        <a class="alua-btn light" href="#menus-cumpleanos">Ver menús</a>
+      </div>
+    </div>
+    <div class="alua-cb-hero-media">
+      <img src="https://aluacatering.es/wp-content/uploads/2026/04/imagen5.jpg" alt="Catering de cumpleaños en Valencia ALUA: menú ALÚA Young">
+      <div class="alua-cb-hero-float">
+        <strong>Cuéntanos tu cumpleaños</strong>
+        <p class="alua-p">Fecha, número de invitados, dónde lo celebras y qué tipo de fiesta es. Te respondemos con el menú y el presupuesto.</p>
+        <div class="alua-cb-mini-grid">
+          <div><b>Desde 20 €</b><span>por persona</span></div>
+          <div><b>A domicilio</b><span>Valencia y alrededores</span></div>
+          <div><b>24 h</b><span>presupuesto</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-intro">
+  <div class="alua-wrap alua-cb-intro-grid">
+    <div>
+      <span class="alua-kicker">Cómo funciona</span>
+      <h2 class="alua-h2">Tú pones la fiesta, nosotros la comida</h2>
+      <p class="alua-lead">Un catering de cumpleaños es la comida y la bebida de la celebración preparadas por un equipo de cocina y llevadas al sitio donde lo celebras: tu casa, una terraza, la oficina o un local.</p>
+      <br>
+      <p class="alua-lead">En ALUA nos encargamos de todo el proceso: elegir el menú, prepararlo, llevarlo, montarlo y, si lo pides, servirlo con camareros y barra. Tú solo tienes que disfrutar del cumpleaños.</p>
+    </div>
+    <div class="alua-cb-answer">
+      <strong>Para que salga bien:</strong>
+      <div class="alua-cb-points">
+        <div class="alua-cb-point"><i>✓</i><div><b>Menú según la edad</b><p class="alua-p">Comida fácil y abundante para niños y jóvenes; canapés y picoteo para adultos.</p></div></div>
+        <div class="alua-cb-point"><i>✓</i><div><b>Cantidades según invitados</b><p class="alua-p">Con el número de invitados te recomendamos el menú y las cantidades.</p></div></div>
+        <div class="alua-cb-point"><i>✓</i><div><b>Entrega y montaje</b><p class="alua-p">Lo llevamos y lo dejamos montado en Valencia y alrededores.</p></div></div>
+        <div class="alua-cb-point"><i>✓</i><div><b>Opciones especiales</b><p class="alua-p">Canapés vegetarianos o sin gluten: avísanos de alergias e intolerancias al pedir.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-uses">
+  <div class="alua-wrap">
+    <span class="alua-kicker">Para cada cumpleaños</span>
+    <h2 class="alua-h2">Infantil, juvenil, de adultos o sorpresa</h2>
+    <p class="alua-lead">Adaptamos el catering al tipo de fiesta, al número de invitados y al sitio donde la celebras.</p>
+    <div class="alua-cb-use-grid">
+      <article class="alua-cb-use"><span class="alua-cb-use-number">01</span><h3>Cumpleaños infantiles</h3><p>Merienda y picoteo fácil de comer: el menú ALÚA Young con hamburguesas, hot dogs, nachos y postre.</p></article>
+      <article class="alua-cb-use"><span class="alua-cb-use-number">02</span><h3>Fiestas de jóvenes</h3><p>Comida divertida y abundante para cumpleaños de adolescentes y fiestas privadas.</p></article>
+      <article class="alua-cb-use"><span class="alua-cb-use-number">03</span><h3>Cumpleaños de adultos</h3><p>Para los 30, 40 o 50: canapés fríos y calientes, picoteo y opciones dulces, con barra si la quieres.</p></article>
+      <article class="alua-cb-use"><span class="alua-cb-use-number">04</span><h3>Fiestas sorpresa</h3><p>Lo dejamos todo listo en casa o en el local antes de que llegue el homenajeado.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-formats" id="menus-cumpleanos">
+  <div class="alua-wrap">
+    <span class="alua-kicker">Menús para cumpleaños</span>
+    <h2 class="alua-h2">Elige el menú de tu fiesta</h2>
+    <p class="alua-lead">Tres formas de hacerlo, del picoteo sencillo al servicio completo. Si dudas, dinos cuántos sois y te recomendamos uno.</p>
+    <div class="alua-cb-format-grid">
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/04/imagen5.jpg" alt="Menú ALÚA Young para cumpleaños infantiles y juveniles en Valencia"></div>
+        <div class="alua-cb-format-body">
+          <span class="alua-tag">Niños y jóvenes</span>
+          <h3>Menú ALÚA Young</h3>
+          <p class="alua-p">Comida fácil, divertida y abundante para cumpleaños y fiestas privadas.</p>
+          <div class="alua-cb-format-list"><span>Hamburguesas con bacon y cheddar</span><span>Hot dogs con salchicha alemana</span><span>Nachos con guacamole</span><span>Focaccia de pepperoni y burrata</span><span>Brownie, crepe o tarta</span></div>
+        </div>
+      </article>
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/04/image6.jpg" alt="Canapés para cumpleaños de adultos en Valencia"></div>
+        <div class="alua-cb-format-body">
+          <span class="alua-tag">Adultos</span>
+          <h3>Canapés y picoteo</h3>
+          <p class="alua-p">Formato cóctel para que los invitados coman de pie y charlen. Mira todas las <a href="https://aluacatering.es/canapes-para-eventos-valencia/">opciones de canapés</a>.</p>
+          <div class="alua-cb-format-list"><span>Canapés fríos</span><span>Canapés calientes</span><span>Opciones dulces</span><span>Vegetarianos o sin gluten</span></div>
+        </div>
+      </article>
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/06/unico.jpeg" alt="Catering de cumpleaños con barra y local colaborador en Valencia"></div>
+        <div class="alua-cb-format-body">
+          <span class="alua-tag">Servicio completo</span>
+          <h3>Catering + barra</h3>
+          <p class="alua-p">Para quien quiere comida, bebidas, camareros y local colaborador.</p>
+          <div class="alua-cb-format-list"><span>Catering personalizado</span><span>Servicio de barra</span><span>Bebidas y copas</span><span>Camareros</span><span>Grupo ÚNICO como local colaborador</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="alua-btns"><a class="alua-btn" href="https://wa.me/34653058456?text=Hola%20ALUA,%20quiero%20que%20me%20recomend%C3%A9is%20un%20men%C3%BA%20para%20un%20cumplea%C3%B1os">Recomiéndame un menú</a></div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-includes">
+  <div class="alua-wrap alua-cb-includes-grid">
+    <div class="alua-cb-photo"><img src="https://aluacatering.es/wp-content/uploads/2026/04/dulce.jpg" alt="Mesa dulce de un catering de cumpleaños en Valencia"></div>
+    <div>
+      <span class="alua-kicker">Qué incluye</span>
+      <h2 class="alua-h2">Del picoteo al servicio completo</h2>
+      <p class="alua-lead">Tú eliges hasta dónde llegamos. Estas son las piezas con las que montamos un cumpleaños:</p>
+      <div class="alua-cb-checks">
+        <div class="alua-cb-check"><b>Comida preparada</b><span>Menú ALÚA Young, canapés, picoteo y postres, según el menú elegido.</span></div>
+        <div class="alua-cb-check"><b>Entrega y montaje</b><span>Lo llevamos a tu casa o al local en Valencia y alrededores y lo dejamos montado.</span></div>
+        <div class="alua-cb-check"><b>Camareros y barra</b><span>Si lo pides, servicio de camareros, barra, bebidas y copas.</span></div>
+        <div class="alua-cb-check"><b>Local para celebrarlo</b><span>¿No tienes sitio? Grupo ÚNICO es nuestro local colaborador para cumpleaños y fiestas privadas.</span></div>
+      </div>
+      <p class="alua-p" style="margin-top:18px">¿Lo celebras en casa? Mira también el <a href="https://aluacatering.es/catering-a-domicilio-en-valencia/">catering a domicilio en Valencia</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-process">
+  <div class="alua-wrap">
+    <span class="alua-kicker">Cómo pedirlo</span>
+    <h2 class="alua-h2">Tu catering de cumpleaños en 4 pasos</h2>
+    <p class="alua-lead">Todo claro, rápido y sin sorpresas.</p>
+    <div class="alua-cb-process-grid">
+      <div class="alua-cb-step"><small>PASO 01</small><h3>Nos escribes</h3><p>Por WhatsApp con la fecha, los invitados, la ubicación y el tipo de cumpleaños.</p></div>
+      <div class="alua-cb-step"><small>PASO 02</small><h3>Elegimos el menú</h3><p>Te recomendamos el menú y las cantidades para tu fiesta.</p></div>
+      <div class="alua-cb-step"><small>PASO 03</small><h3>Presupuesto</h3><p>Te enviamos el presupuesto en 24 h.</p></div>
+      <div class="alua-cb-step"><small>PASO 04</small><h3>Montaje y fiesta</h3><p>Preparamos la comida, la llevamos, la montamos y a disfrutar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-faq">
+  <div class="alua-wrap">
+    <div style="max-width:850px;">
+      <span class="alua-kicker">Preguntas frecuentes</span>
+      <h2 class="alua-h2">Dudas sobre el catering para cumpleaños</h2>
+      <p class="alua-lead">Lo que más nos preguntan antes de pedir el catering de un cumpleaños en Valencia.</p>
+    </div>
+    <div class="alua-cb-faq-grid">
+      <details><summary>¿Cuánto cuesta un catering para cumpleaños en Valencia?</summary><p>Nuestros menús empiezan en 20 € por persona. El precio final depende del número de invitados, del menú y de si quieres montaje, camareros o barra. Escríbenos por WhatsApp y te enviamos el presupuesto en 24 h.</p></details>
+      <details><summary>¿Lleváis el catering a casa?</summary><p>Sí. Trabajamos en Valencia y alrededores con entrega, montaje y servicio.</p></details>
+      <details><summary>¿Qué lleva el menú ALÚA Young?</summary><p>Hamburguesas con bacon y cheddar, hot dogs con salchicha alemana, nachos con guacamole, focaccia de pepperoni y burrata, y de postre brownie, crepe o tarta.</p></details>
+      <details><summary>¿Hay opciones vegetarianas o sin gluten?</summary><p>Sí, tenemos canapés vegetarianos o sin gluten. Avísanos de las alergias e intolerancias de los invitados al pedir el presupuesto.</p></details>
+      <details><summary>¿Y si no tengo sitio para celebrarlo?</summary><p>Grupo ÚNICO es nuestro local colaborador para cumpleaños, eventos privados y celebraciones con barra.</p></details>
+      <details><summary>¿Qué datos necesitáis para el presupuesto?</summary><p>La fecha, el número aproximado de invitados, la ubicación y el tipo de cumpleaños. Con eso te recomendamos el menú ideal.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-cb-cta">
+  <div class="alua-wrap">
+    <div class="alua-cb-cta-card">
+      <div class="alua-cb-cta-content">
+        <span class="alua-kicker">Presupuesto en 24 h</span>
+        <h2 class="alua-h2">Pide el catering de tu cumpleaños</h2>
+        <p class="alua-lead">Dinos fecha, invitados y dónde lo celebras. Te respondemos con el menú y el precio.</p>
+        <div class="alua-btns">
+          <a class="alua-btn" href="https://wa.me/34653058456?text=Hola%20ALUA%20Catering,%20quiero%20presupuesto%20para%20un%20catering%20de%20cumplea%C3%B1os%20en%20Valencia">Pedir presupuesto por WhatsApp</a>
+          <a class="alua-btn light" href="tel:+34653058456">Llamar al 653 058 456</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta un catering para cumpleaños en Valencia?", "acceptedAnswer": {"@type": "Answer", "text": "Nuestros menús empiezan en 20 € por persona. El precio final depende del número de invitados, del menú y de si quieres montaje, camareros o barra. Escríbenos por WhatsApp y te enviamos el presupuesto en 24 h."}}, {"@type": "Question", "name": "¿Lleváis el catering a casa?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Trabajamos en Valencia y alrededores con entrega, montaje y servicio."}}, {"@type": "Question", "name": "¿Qué lleva el menú ALÚA Young?", "acceptedAnswer": {"@type": "Answer", "text": "Hamburguesas con bacon y cheddar, hot dogs con salchicha alemana, nachos con guacamole, focaccia de pepperoni y burrata, y de postre brownie, crepe o tarta."}}, {"@type": "Question", "name": "¿Hay opciones vegetarianas o sin gluten?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, tenemos canapés vegetarianos o sin gluten. Avísanos de las alergias e intolerancias de los invitados al pedir el presupuesto."}}, {"@type": "Question", "name": "¿Y si no tengo sitio para celebrarlo?", "acceptedAnswer": {"@type": "Answer", "text": "Grupo ÚNICO es nuestro local colaborador para cumpleaños, eventos privados y celebraciones con barra."}}, {"@type": "Question", "name": "¿Qué datos necesitáis para el presupuesto?", "acceptedAnswer": {"@type": "Answer", "text": "La fecha, el número aproximado de invitados, la ubicación y el tipo de cumpleaños. Con eso te recomendamos el menú ideal."}}]}, {"@type": "Service", "name": "Catering para cumpleaños en Valencia", "serviceType": "Catering para cumpleaños", "url": "https://aluacatering.es/catering-cumpleanos-valencia/", "areaServed": {"@type": "City", "name": "Valencia"}, "provider": {"@type": "LocalBusiness", "name": "ALUA Catering", "url": "https://aluacatering.es/", "telephone": "+34653058456", "address": {"@type": "PostalAddress", "streetAddress": "Carrer de Calixt III, 35", "postalCode": "46008", "addressLocality": "Valencia", "addressCountry": "ES"}}, "offers": {"@type": "Offer", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": 20, "priceCurrency": "EUR", "unitText": "por persona"}}}]}</script>
+<!-- /wp:html -->
