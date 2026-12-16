@@ -525,5 +525,16 @@
   {
     "id": "2026-12-16-tuerca-fachadas-tejados-purgar2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-tejados-ancho",
+    "accion": "reemplazar",
+    "post_id": 2361,
+    "buscar": ".fl26.fl-tj .fl-lead,.fl26.fl-tj .fl-split p{max-width:80ch}",
+    "poner": ".fl26.fl-tj .fl-lead{max-width:80ch}.fl26.fl-tj .fl-split p,.fl26.fl-tj .fl-split .fl-lead{max-width:none}.fl26.fl-tj .fl-cta h2,.fl26.fl-tj .fl-cta p{max-width:none}"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-tejados-ancho-purgar",
+    "accion": "purgar"
   }
 ]
