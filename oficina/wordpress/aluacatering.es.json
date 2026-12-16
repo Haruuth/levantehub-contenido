@@ -451,16 +451,5 @@
   {
     "id": "2026-12-16-tuerca-alua-platos-preparados-purgar",
     "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-platos-preparados",
-    "accion": "reemplazar",
-    "post_id": 2472,
-    "buscar": "con una solución estable para comer bien cada día.",
-    "poner": "con una solución estable para comer bien cada día.<br><br><strong>Platos preparados y comida por encargo a domicilio</strong><br>¿Buscas comidas para llevar o platos preparados a domicilio en Valencia? Encarga tu comida casera <a href=\"https://wa.me/34653058456?text=Hola%2C%20quiero%20encargar%20comida%20casera%20%28platos%20preparados%29\">por WhatsApp</a>: te la llevamos a casa o a la oficina, o la recoges tú, para un día suelto o con menú semanal."
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-platos-preparados-purgar",
-    "accion": "purgar"
   }
 ]
