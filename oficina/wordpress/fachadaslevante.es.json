@@ -454,5 +454,33 @@
   {
     "id": "2026-12-16-tuerca-verticales-h1-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-movil-tabla-rehab",
+    "accion": "reemplazar",
+    "post_id": 1649,
+    "buscar": ".fl26 .fl-section .fl-table{margin:10px 0 24px}",
+    "poner": ".fl26 .fl-split>*,.fl26 .fl-heading-row>*{min-width:0}.fl26 .fl-section .fl-table{margin:10px 0 24px;max-width:100%}",
+    "nota": "En el móvil la tabla de precios ensanchaba la columna y cortaba el texto"
+  },
+  {
+    "id": "2026-12-16-tuerca-movil-tabla-terrazas",
+    "accion": "reemplazar",
+    "post_id": 1651,
+    "buscar": ".fl26 .fl-section .fl-table{margin:10px 0 24px}",
+    "poner": ".fl26 .fl-split>*,.fl26 .fl-heading-row>*{min-width:0}.fl26 .fl-section .fl-table{margin:10px 0 24px;max-width:100%}",
+    "nota": "En el móvil la tabla de precios ensanchaba la columna y cortaba el texto"
+  },
+  {
+    "id": "2026-12-16-tuerca-movil-tabla-verticales",
+    "accion": "reemplazar",
+    "post_id": 1664,
+    "buscar": ".fl26 .fl-section .fl-table{margin:10px 0 24px}",
+    "poner": ".fl26 .fl-split>*,.fl26 .fl-heading-row>*{min-width:0}.fl26 .fl-section .fl-table{margin:10px 0 24px;max-width:100%}",
+    "nota": "En el móvil la tabla de precios ensanchaba la columna y cortaba el texto"
+  },
+  {
+    "id": "2026-12-16-tuerca-movil-tabla-purgar",
+    "accion": "purgar"
   }
 ]
