@@ -9,3 +9,4 @@
 - **Contenido de redes:** ambiente real, cócteles, futbolín, terraza al atardecer, planes de grupo, fines de semana y fechas especiales (Navidad, Nochevieja, Fallas).
 - **No hacer:** prometer precios o promociones que el dueño no haya dado.
 - **Instagram lo lleva Susanna (directora):** todo lo que se publique en el Instagram de esta web necesita su aprobación en el panel (texto en español + traducción RU/HY).
+- **Fallas (decisión del dueño, 16-dic-2026):** en Fallas ÚNICO e ICONIC mantienen su horario de siempre (ÚNICO martes a domingo de 18:00 a 02:00, lunes cerrado; ICONIC jueves 19:00-02:00, viernes y sábado 19:00-03:30). No abren a mediodía en Fallas: no preguntar más al dueño ni proponer horario especial de Fallas. Página fija: https://unicovalencia.com/fallas-en-valencia/ (publicada el 16-dic-2026; se actualiza cada año con el programa nuevo).
