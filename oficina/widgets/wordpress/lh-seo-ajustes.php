@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 2.7 (16-dic-2026)
+ * Version: 2.8 (17-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -22,6 +22,10 @@ function lh_seo_ajuste() {
             // 16-dic (Tuerca, recomendación 2 de Álex): «pintura de edificios valencia» 53 impresiones sin clics; la página de pintura en el puesto 36,7 (Search Console 16-nov a 13-dic).
             '/pintura-de-fachadas-valencia/' => [
                 'd' => 'Pintura de edificios en Valencia y fachadas de comunidades, sin andamio: grietas, siloxano o pintura elástica. Calcula el precio de tu fachada en 1 minuto.',
+            ],
+            // 17-dic (Tuerca, recomendación 2 de Álex): la página de grietas salió 793 veces en el puesto 28,4 sin clics; «reparacion de grietas en fachadas valencia» 54 veces en el 31,5 (Search Console 16-nov a 13-dic). Título y H1 ya lo decían; precio que ya publica la página.
+            '/reparacion-de-grietas-valencia/' => [
+                'd' => 'Reparación de grietas en fachadas en Valencia sin andamio: diagnóstico, sellado, malla y mortero, desde unos 40 €/m lineal. Calcula tu precio en 1 minuto.',
             ],
             '/servicios-de-trabajos-verticales-en-valencia/' => [
                 'd' => 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.',

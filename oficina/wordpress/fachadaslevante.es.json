@@ -563,5 +563,15 @@
  {
   "id": "2026-12-16-tuerca-clarity-v14-purgar-fach",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-seo-ajustes-v28-fach",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca 17-dic: descripción de grietas con «Reparación de grietas en fachadas en Valencia» (Álex)"
+ },
+ {
+  "id": "2026-12-17-tuerca-grietas-purgar",
+  "accion": "purgar"
  }
 ]

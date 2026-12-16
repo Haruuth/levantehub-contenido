@@ -740,5 +740,23 @@
  {
   "id": "2026-12-16-tuerca-clarity-v14-purgar-alua",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-seo-ajustes-v28-alua",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca 17-dic: misma versión en todas las webs"
+ },
+ {
+  "id": "2026-12-17-tuerca-bautizos-precio",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "<!-- wp:group {\"className\":\"ab-section\"} -->\n<!-- wp:heading -->\n<h2>Antes de pedir presupuesto</h2>",
+  "poner": "<!-- wp:group {\"className\":\"ab-section\"} -->\n<!-- wp:heading -->\n<h2>Precio del menú para bautizos en Valencia</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong>Los menús para bautizos de ALUA empiezan desde 25 € por persona.</strong> El precio final de tu bautizo depende de:</p>\n<!-- /wp:paragraph -->\n<!-- wp:list -->\n<ul><li>El menú que elijas: canapés y picoteo, buffet familiar o mesa dulce.</li><li>Cuántos adultos y niños vienen.</li><li>Dónde es la celebración: en Valencia o en otro municipio.</li><li>Si quieres solo la entrega o también montaje, bebida, menaje o camareros.</li></ul>\n<!-- /wp:list -->\n<!-- wp:paragraph -->\n<p>Escríbenos la fecha y cuántos invitados seréis y te decimos el precio de tu menú.</p>\n<!-- /wp:paragraph -->\n<!-- wp:buttons -->\n<!-- wp:button -->\n<a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20saber%20el%20precio%20del%20men%C3%BA%20para%20un%20bautizo%20en%20Valencia.%0AFecha%3A%0AInvitados%20%28adultos%20y%20ni%C3%B1os%29%3A%0AUbicaci%C3%B3n%3A%0AMen%C3%BA%20que%20nos%20interesa%20%28canap%C3%A9s%2C%20buffet%20o%20mesa%20dulce%29%3A\">Pedir el precio de mi bautizo por WhatsApp</a>\n<!-- /wp:button -->\n<!-- wp:button {\"className\":\"ab-secondary\"} -->\n<a href=\"#formatos-bautizo\">Ver opciones de menú</a>\n<!-- /wp:button -->\n<!-- /wp:buttons -->\n<!-- /wp:group -->\n<!-- wp:group {\"className\":\"ab-section\"} -->\n<!-- wp:heading -->\n<h2>Antes de pedir presupuesto</h2>",
+  "nota": "Tuerca 17-dic (recomendación 2 de Álex): apartado «Precio del menú para bautizos en Valencia» con el precio publicado (desde 25 €) y WhatsApp"
+ },
+ {
+  "id": "2026-12-17-tuerca-bautizos-purgar",
+  "accion": "purgar"
  }
 ]
