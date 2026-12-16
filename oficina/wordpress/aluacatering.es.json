@@ -647,5 +647,15 @@
   {
     "id": "2026-12-16-tuerca-cumple-purgar3",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-14",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Tuerca: cumpleaños (2991) sin el límite de 1200 px de Astra"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-14-purgar",
+    "accion": "purgar"
   }
 ]

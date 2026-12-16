@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ancho completo página a página
  * Description: Orden del dueño (16-dic-2026): las páginas creadas o mejoradas por la oficina ocupan todo el ancho también en pantallas grandes (2560 px), con margen a los lados y bien en el móvil. Solo CSS y solo en las páginas de la lista (por su número de página). No toca la plantilla, la cabecera, el pie, los menús ni los ajustes de Astra/Elementor. Para deshacer una página, quitar su línea; para deshacerlo todo, borrar este archivo de mu-plugins.
- * Version: 1.3 (16-dic-2026)
+ * Version: 1.4 (16-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -30,6 +30,9 @@ add_action('wp_head', function () {
 			"body.postid-2566 .alua-container{max-width:none!important;width:$W!important;margin-left:auto!important;margin-right:auto!important}",
 			// Menú de Navidad (2893): el fondo de Navidad deja el contenido en 1180 px con su relleno lateral
 			"body.postid-2893 .alua-fiestas.xmas{padding-left:clamp(14px,3vw,80px)!important;padding-right:clamp(14px,3vw,80px)!important}",
+			// 1.4: catering para cumpleaños (2991), página nueva del 16-dic: el contenedor de Astra de 1200 px, solo en esa página (sus secciones ya van de lado a lado)
+			"body.page-id-2991 #content .ast-container{max-width:none!important;padding-left:0!important;padding-right:0!important}",
+			"body.page-id-2991 .entry-content[data-ast-blocks-layout]>*{max-width:none!important}",
 			"body.postid-2893 .alua-faq{max-width:none!important;width:$W!important;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}",
 		],
 		'unicovalencia.com' => [
