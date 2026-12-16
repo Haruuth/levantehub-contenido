@@ -383,5 +383,15 @@
   {
     "id": "2026-12-16-tuerca-ancho-completo-v11-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Pegatinas: selector sin .entry-content (la página no lo tiene)"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v12-purgar",
+    "accion": "purgar"
   }
 ]
