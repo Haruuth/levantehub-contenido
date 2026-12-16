@@ -440,5 +440,16 @@
   {
     "id": "2026-12-16-tuerca-alua-negocio-local-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-alua-platos-preparados",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "Pide hoy y empieza a simplificar la comida en tu trabajo.",
+    "poner": "Pide hoy y empieza a simplificar la comida en tu trabajo.</p><h3 id=\"platos-preparados\" style=\"margin-top:2rem\">Platos preparados y comida por encargo a domicilio</h3><p>¿Buscas platos preparados a domicilio en Valencia o comida por encargo? En ALUA cocinamos comida casera y te la dejamos lista para comer: te la llevamos a domicilio o la recoges tú.</p><ul style=\"text-align:left;display:inline-block;margin:0 auto 1rem\"><li><strong>Para casa:</strong> menú con platos caseros listos para comer.</li><li><strong>Para oficinas:</strong> bandejas y menú diario o semanal para tu equipo.</li><li><strong>Para empresas, clínicas, hospitales y entidades públicas:</strong> menús para equipos de trabajo.</li><li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li></ul><p><strong>Cómo encargarla:</strong> escríbenos por WhatsApp al 653 058 456 con la fecha, el lugar y cuántos sois, o rellena el formulario de abajo, y te respondemos rápido.</p><p style=\"margin-top:1rem\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20encargar%20comida%20casera.%0AFecha%3A%0ALugar%20(casa%20u%20oficina)%3A%0APersonas%3A%0AA%20domicilio%20o%20para%20recoger%3A\" style=\"display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:.66rem 1.14rem;border-radius:5px;background:#c9a85c;color:#203027;font-weight:700;text-decoration:none\">Encargar comida por WhatsApp</a>"
+  },
+  {
+    "id": "2026-12-16-tuerca-alua-platos-preparados-purgar",
+    "accion": "purgar"
   }
 ]
