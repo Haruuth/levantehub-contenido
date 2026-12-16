@@ -499,5 +499,78 @@
   {
     "id": "2026-12-16-tuerca-siguiente-paso-v12-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-seo-ajustes-v26",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 16-dic: descripción de comida casera con «comida para empresas a domicilio» (Álex) y título de Elementor oculto de la portada a H2"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-empresas-css",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": ".alua-hero h1 em{",
+    "poner": ".alua-hero h1 em,.alua-hero #alua-hero-title em{"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-empresas-abre",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "<h1 id=\"alua-hero-title\">",
+    "poner": "<h2 id=\"alua-hero-title\">"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-empresas-cierra",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "</h1>",
+    "poner": "</h2>"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-domicilio-abre",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "<h1 class=\"alua-h1\">",
+    "poner": "<h2 class=\"alua-h1\">"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-domicilio-abre2",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "<h1>",
+    "poner": "<h2>"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-domicilio-cierra",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "</h1>",
+    "poner": "</h2>"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-coffee-abre",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "<h1 class=\"alua-h1\">",
+    "poner": "<h2 class=\"alua-h1\">"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-coffee-abre2",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "<h1>",
+    "poner": "<h2>"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-coffee-cierra",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "</h1>",
+    "poner": "</h2>"
+  },
+  {
+    "id": "2026-12-16-tuerca-h1-purgar",
+    "accion": "purgar"
   }
 ]

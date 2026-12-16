@@ -536,5 +536,22 @@
   {
     "id": "2026-12-16-tuerca-fachadas-tejados-ancho-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-seo-ajustes-v26",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 16-dic: descripción de pintura con «pintura de edificios en Valencia» (Álex)"
+  },
+  {
+    "id": "2026-12-16-tuerca-pintura-edificios",
+    "accion": "reemplazar",
+    "post_id": 2190,
+    "buscar": "Pintamos fachadas de edificios, comunidades y viviendas en Valencia y su área metropolitana.",
+    "poner": "Pintura de edificios en Valencia y su área metropolitana: pintamos fachadas de edificios, comunidades y viviendas."
+  },
+  {
+    "id": "2026-12-16-tuerca-pintura-purgar",
+    "accion": "purgar"
   }
 ]

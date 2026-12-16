@@ -447,5 +447,31 @@
   {
     "id": "2026-12-16-monika-vizitki-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-seo-ajustes-v26",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 16-dic: descripción rusa de /ru/ empieza por «Печать в Ереване» (Álex)"
+  },
+  {
+    "id": "2026-12-16-tuerca-vizitki-titulo-hy",
+    "accion": "guardar",
+    "post_id": 812,
+    "tipo": "page",
+    "estado": "publish",
+    "seo_titulo": "Այցեքարտեր Երևանում (vizitka)՝ գին և ժամկետ | Erevan Print"
+  },
+  {
+    "id": "2026-12-16-tuerca-vizitki-titulo-en",
+    "accion": "guardar",
+    "post_id": 814,
+    "tipo": "page",
+    "estado": "publish",
+    "seo_titulo": "Business Cards in Yerevan: Prices & Turnaround | Erevan Print"
+  },
+  {
+    "id": "2026-12-16-tuerca-vizitki-titulo-purgar",
+    "accion": "purgar"
   }
 ]

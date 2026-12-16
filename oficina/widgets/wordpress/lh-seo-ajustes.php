@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 2.5 (16-dic-2026)
+ * Version: 2.6 (16-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -19,6 +19,10 @@ function lh_seo_ajuste() {
             '/impermeabilizacion-de-terrazas-valencia/' => [
                 'd' => 'Impermeabilizamos terrazas, azoteas y cubiertas en Valencia: localizamos la filtración y la sellamos con lámina o membrana líquida. Visita gratis en 24-48 h.',
             ],
+            // 16-dic (Tuerca, recomendación 2 de Álex): «pintura de edificios valencia» 53 impresiones sin clics; la página de pintura en el puesto 36,7 (Search Console 16-nov a 13-dic).
+            '/pintura-de-fachadas-valencia/' => [
+                'd' => 'Pintura de edificios en Valencia y fachadas de comunidades, sin andamio: grietas, siloxano o pintura elástica. Calcula el precio de tu fachada en 1 minuto.',
+            ],
             '/servicios-de-trabajos-verticales-en-valencia/' => [
                 'd' => 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.',
             ],
@@ -26,7 +30,8 @@ function lh_seo_ajuste() {
         'aluacatering.es' => [
             '/comida-casera-para-llevar-en-valencia/' => [
                 't' => 'Comida casera a domicilio en Valencia y para llevar | ALUA',
-                'd' => 'Comida casera a domicilio en Valencia para empresas, oficinas y casa: menú del día listo para comer, sin depender del delivery. Pide hoy por WhatsApp con ALUA.',
+                // 16-dic (Tuerca, recomendación 2 de Álex): «comida para empresas a domicilio» 25 impresiones en el puesto 12,4 sin clics (Search Console 16-nov a 13-dic).
+                'd' => 'Comida casera y comida para empresas a domicilio en Valencia: menú del día listo para comer en la oficina o en casa. Pide por WhatsApp con ALUA.',
             ],
             '/menu-navidad-a-domicilio-valencia/' => [
                 't' => 'Menú de Navidad 2026 a domicilio en Valencia por 35 €/persona',
@@ -98,7 +103,8 @@ function lh_seo_ajuste() {
             ],
             '/ru/' => [
                 't' => 'Типография в Ереване: визитки, буклеты, наклейки | Erevan Print',
-                'd' => 'Типография и печать в Ереване: ул. Тиграна Петросяна 45/2, с 07:00 до 00:00: визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.',
+                // 16-dic (Tuerca, recomendación 2 de Álex): «печать ереван» 26 impresiones en el puesto 8,3 y «печать» 24 en el 7,3, sin clics (Search Console 16-nov a 13-dic). Título sin tocar.
+                'd' => 'Печать в Ереване: типография на ул. Тиграна Петросяна 45/2, 07:00–00:00. Визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.',
             ],
             '/en/' => [
                 't' => 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print',
@@ -147,3 +153,12 @@ add_action('wp_head', function () {
     if ($host !== 'aluacatering.es' || $path !== '/') return;
     echo "\n" . '<script type="application/ld+json">' . '{"@context": "https://schema.org", "@type": "FoodEstablishment", "@id": "https://aluacatering.es/#negocio-local", "name": "ALUA Catering", "description": "Catering para eventos en Valencia: empresas, celebraciones, coffee break, catering a domicilio y menú de Navidad a domicilio.", "url": "https://aluacatering.es/", "telephone": "+34 653 058 456", "image": "https://aluacatering.es/wp-content/uploads/2026/03/cropped-LOGO_ALUA_COMPLETO-removebg-preview-2.png", "logo": "https://aluacatering.es/wp-content/uploads/2026/03/cropped-LOGO_ALUA_COMPLETO-removebg-preview-2.png", "priceRange": "Desde 20 € por persona", "address": {"@type": "PostalAddress", "addressLocality": "Valencia", "addressRegion": "Valencia", "addressCountry": "ES"}, "areaServed": {"@type": "City", "name": "Valencia"}, "sameAs": ["https://www.instagram.com/aluacatering/"], "parentOrganization": {"@id": "https://aluacatering.es/#organization"}, "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Catering para empresas en Valencia", "url": "https://aluacatering.es/catering-para-empresas-en-valencia/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Coffee break en Valencia", "url": "https://aluacatering.es/coffee-break-valencia/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Catering para bautizos en Valencia", "url": "https://aluacatering.es/catering-para-bautizos-en-valencia/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Catering a domicilio en Valencia", "url": "https://aluacatering.es/catering-a-domicilio-en-valencia/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Menú de Navidad a domicilio en Valencia", "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Comida casera para llevar en Valencia", "url": "https://aluacatering.es/comida-casera-para-llevar-en-valencia/"}}]}' . '</script>' . "\n";
 }, 30);
+
+// 16-dic (Tuerca, propuesta aplicada sola): la portada de ALUA tenía dos H1 iguales «Catering para eventos en Valencia».
+// El que se ve (bloque propio .alua-h1) sigue siendo H1; el título de Elementor, que no se ve (alto 0), pasa a H2. A la vista no cambia nada. Para deshacer, borra este bloque.
+add_filter('elementor/widget/render_content', function ($html, $widget) {
+    $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
+    if ($host !== 'aluacatering.es' || !is_front_page() || $widget->get_name() !== 'heading') return $html;
+    if (strpos($html, '<h1 class="elementor-heading-title') === false || strpos($html, 'Catering para eventos en Valencia') === false) return $html;
+    return str_replace(['<h1 class="elementor-heading-title', '</h1>'], ['<h2 class="elementor-heading-title', '</h2>'], $html);
+}, 20, 2);
