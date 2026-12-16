@@ -1032,7 +1032,9 @@
         "/presupuesto-fachadas-valencia/"
       ],
       "accion": "mejorar https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "estado": "pasado a propuesta (16-dic)",
+      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-rehabilitacion) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace."
     },
     {
       "web": "unicovalencia",
@@ -1485,8 +1487,8 @@
     {
       "web": "fachadaslevante",
       "department": "seo-romu",
-      "fecha": "2027-01-04",
-      "fecha_objetivo": "2027-01-04",
+      "fecha": "2026-12-21",
+      "fecha_objetivo": "2026-12-21",
       "tipo": "guia",
       "accion": "nuevo",
       "tema": "Impermeabilización de fachadas en Valencia: cuándo hace falta, qué sistema elegir (siloxano, elástica, hidrofugante) y precio por m²",
@@ -1526,7 +1528,8 @@
         "¿Cada cuánto hay que impermeabilizar una fachada?",
         "¿La pintura impermeabilizante basta para quitar las humedades?",
         "¿Quién paga la impermeabilización de la fachada en una comunidad?"
-      ]
+      ],
+      "nota_romu": "16-dic: movida del 2027-01-04 al 2026-12-21 (Romu): los huecos de las mejoras que pasan a propuesta; temporada adelantada 8-12 semanas."
     },
     {
       "web": "levantehub",
@@ -2206,8 +2209,8 @@
     {
       "web": "fachadaslevante",
       "department": "seo-romu",
-      "fecha": "2027-01-25",
-      "fecha_objetivo": "2027-01-25",
+      "fecha": "2027-01-18",
+      "fecha_objetivo": "2027-01-18",
       "tipo": "guia",
       "accion": "nuevo (guía informativa; la página de servicio /reparacion-de-grietas-valencia/ se enlaza y no se duplica: responde «reparación», esta guía responde «¿es grave?»)",
       "tema": "Grietas en la fachada: cuándo son peligrosas, qué hacer y quién paga en una comunidad (Valencia)",
@@ -2232,7 +2235,8 @@
       ],
       "h2": [
         "Grietas y humedad en las medianeras (la pared lateral del edificio): qué hacer"
-      ]
+      ],
+      "nota_romu": "16-dic: movida del 2027-01-25 al 2027-01-18 (Romu): los huecos de las mejoras que pasan a propuesta; temporada adelantada 8-12 semanas."
     },
     {
       "web": "levantehub",
@@ -2518,8 +2522,8 @@
     {
       "web": "fachadaslevante",
       "department": "seo-romu",
-      "fecha": "2027-02-01",
-      "fecha_objetivo": "2027-02-01",
+      "fecha": "2027-01-04",
+      "fecha_objetivo": "2027-01-04",
       "tipo": "guia",
       "accion": "nueva guía (no hay página nuestra para monocapa: hoy esas búsquedas caen en la portada)",
       "tema": "Monocapa en fachadas: cuándo se repara, monocapa o revoco y precio por m² (sin andamio, Valencia)",
@@ -2552,7 +2556,8 @@
         "/pintura-de-fachadas-valencia/",
         "/presupuesto-fachadas-valencia/"
       ],
-      "notas": "Precios solo si los da el dueño o el simulador; si no, decir de qué depende. Fotos reales de trabajos de monocapa si las hay."
+      "notas": "Precios solo si los da el dueño o el simulador; si no, decir de qué depende. Fotos reales de trabajos de monocapa si las hay.",
+      "nota_romu": "16-dic: movida del 2027-02-01 al 2027-01-04 (Romu): los huecos de las mejoras que pasan a propuesta; temporada adelantada 8-12 semanas."
     },
     {
       "web": "unicovalencia",
@@ -3184,14 +3189,14 @@
     {
       "web": "fachadaslevante",
       "department": "seo-romu",
-      "fecha": "2027-03-01",
-      "fecha_objetivo": "2027-03-01",
+      "fecha": "2026-12-28",
+      "fecha_objetivo": "2026-12-28",
       "tipo": "guia",
       "accion": "nueva guía (ninguna página nuestra responde a humedades; rehabilitación solo tiene un H3 «Humedades persistentes»: se enlaza, no se duplica)",
       "tema": "Humedades en la fachada: capilaridad, lluvia o condensación. Cómo saber cuál es, quién paga en una comunidad y cómo se arregla (Valencia)",
       "keyword_principal": "humedad por capilaridad",
       "busqueda": "humedad por capilaridad / humedades en fachada / filtraciones por lluvia",
-      "volumen": "«humedad por capilaridad» 210/mes en zona Valencia (pico 320 en ene-2026) y 2.400/mes en España (3.600 de enero a marzo), competencia alta, CPC 0,40-6,18 € (Keyword Planner 12-dic); «humedades en fachada» 20 Valencia / 170 España y subiendo (40 en dic-2025 → 320 en nov-2026; Keyword Planner 8-dic); «filtraciones por lluvia» 10 / 10",
+      "volumen": "«humedad por capilaridad» 210/mes en zona Valencia (pico 320 en ene-2026) y 2.400/mes en España (3.600 de enero a marzo), competencia alta, CPC 0,40-6,18 € (Keyword Planner 12-dic); «humedades en fachada» 20 Valencia / 170 España y subiendo (40 en dic-2025 → 320 en nov-2026; Keyword Planner 8-dic); «filtraciones por lluvia» 10 / 10 · 16-dic: «humedades valencia» 1.000/mes en zona Valencia (pico 3.600 en jul-2026; 720 en ene), «empresa humedades valencia» 30 (CPC hasta 6,47 €). Fuente: Keyword Planner 16-dic. Mucha es humedad interior: la guía se centra en la exterior (fachada, patio, terraza) y lo dice al principio.",
       "intencion": "informativa → compra (vecino o administrador con manchas o humedad en la fachada o en los bajos)",
       "competencia": "Arriba salen Habitissimo (humedades por filtración: media 120 €/m², 90-350 €/m²; reparar grietas y humedad en muro exterior 4.500 € para 50 m²), OCU y fabricantes o empresas de tratamientos. Todo de España en general: nadie lo explica para edificios de Valencia ni dice qué paga la comunidad.",
       "por_que": "Es la búsqueda con más volumen de las 72 pedidas hoy (12-dic) que encaja con el negocio, su pico es de enero a marzo (época de lluvias) y no tenemos página. Lleva a rehabilitación, grietas, terrazas y al simulador. Si la empresa no hace tratamientos de capilaridad (inyecciones en muros), decirlo claro y centrarse en lo que sí hace.",
@@ -3217,7 +3222,8 @@
         "/reparacion-de-grietas-valencia/",
         "/impermeabilizacion-de-terrazas-valencia/",
         "/presupuesto-fachadas-valencia/"
-      ]
+      ],
+      "nota_romu": "16-dic: movida del 2027-03-01 al 2026-12-28 (Romu): los huecos de las mejoras que pasan a propuesta; temporada adelantada 8-12 semanas."
     },
     {
       "web": "fachadaslevante",
@@ -3699,7 +3705,9 @@
         "Desde la guía de impermeabilización de fachadas (4-ene) y desde la de humedades (1-mar) hacia esta página"
       ],
       "nota": "Precios: usar solo los de la empresa (simulador). Los de Habitissimo/Cronoshare sirven para comparar, citándolos. No crear página nueva de «impermeabilizaciones»: va en esta.",
-      "quien": "Monika"
+      "quien": "Monika",
+      "estado": "pasado a propuesta (16-dic)",
+      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-terrazas) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace."
     },
     {
       "web": "levantehub",
@@ -3827,8 +3835,9 @@
         "/presupuesto-fachadas-valencia/"
       ],
       "quien": "Monika (lo supervisa su jefe)",
-      "estado": "pendiente",
-      "creado": "2026-12-15 Romu"
+      "estado": "pasado a propuesta (16-dic)",
+      "creado": "2026-12-15 Romu",
+      "nota_romu": "16-dic: pasa a PROPUESTA DESTACADA de Romu (tareas/2026-12-16_propuesta_fachadaslevante-trabajos-verticales) para que Tuerca la aplique ya, antes del pico de enero-febrero. Monika NO la hace."
     },
     {
       "web": "levantehub",
