@@ -1,734 +1,744 @@
 [
-  {
-    "id": "2026-12-05-prueba-instalacion",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-05-lumen-titulo-catering-domicilio",
-    "accion": "guardar",
-    "tipo": "page",
-    "estado": "publish",
-    "post_id": 2774,
-    "seo_titulo": "Catering a domicilio en Valencia: menús, montaje y camareros | ALUA",
-    "seo_desc": "Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp."
-  },
-  {
-    "id": "2026-12-05-lumen-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-desc-contacto",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 662,
-    "seo_desc": "Contacta con ALUA Catering en Valencia: pide presupuesto de catering por WhatsApp al 653 058 456 o escribe a contacto@aluacatering.es."
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-navidad-empresas",
-    "accion": "reemplazar",
-    "post_id": 2566,
-    "buscar": "<section class=\\\"alua-section alua-final\\\">",
-    "poner": "<section class=\\\"alua-section alua-section--food\\\" id=\\\"navidad-empresas\\\"><div class=\\\"alua-container\\\" style=\\\"max-width:900px;text-align:center\\\"><span class=\\\"alua-kicker\\\">Navidad 2026</span><h2>Catering de Navidad para tu empresa</h2><p>\\u00bfComida de Navidad con el equipo sin salir de la oficina? Nuestro <strong>men\\u00fa de Navidad a domicilio</strong> cuesta <strong>35 \\u20ac por persona, con IVA y transporte incluidos</strong>, desde 4 personas: entrantes, un segundo a elegir por persona, guarniciones y postre.</p><div class=\\\"alua-actions\\\" style=\\\"justify-content:center\\\"><a class=\\\"alua-btn alua-btn--primary\\\" href=\\\"/menu-navidad-a-domicilio-valencia/\\\">Ver el men\\u00fa de Navidad</a><a class=\\\"alua-btn alua-btn--wa\\\" href=\\\"https://wa.me/34653058456?text=Hola%2C%20quiero%20el%20men%C3%BA%20de%20Navidad%20para%20mi%20empresa\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Pedir fecha por WhatsApp</a></div></div></section>\\n<section class=\\\"alua-section alua-final\\\">"
-  },
-  {
-    "id": "2026-12-06-v12-comprobar",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-alua-noindex-pedir-presupuesto",
-    "accion": "meta",
-    "post_id": 2744,
-    "meta": {
-      "_yoast_wpseo_meta-robots-noindex": "1"
-    }
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-bautizo-precio-faq",
-    "accion": "reemplazar",
-    "post_id": 2867,
-    "buscar": "<p>El presupuesto depende del menú, del número de invitados,",
-    "poner": "<p>Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del menú, del número de invitados,"
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-bautizo-precio-intro",
-    "accion": "reemplazar",
-    "post_id": 2867,
-    "buscar": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia.</p>",
-    "poner": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia. Menús desde 25 € por persona.</p>"
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-bautizo-precio-desc",
-    "accion": "guardar",
-    "tipo": "post",
-    "post_id": 2867,
-    "seo_desc": "Catering para bautizos en Valencia con menús desde 25 € por persona: canapés, buffet o mesa dulce, con entrega y opción de montaje y camareros."
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-bautizo-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-bautizo-precio-faq-el",
-    "accion": "reemplazar",
-    "post_id": 2867,
-    "buscar": "El presupuesto depende del men",
-    "poner": "Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del men"
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-bautizo-precio-intro-el",
-    "accion": "reemplazar",
-    "post_id": 2867,
-    "buscar": "local de Valencia.<\\/p>",
-    "poner": "local de Valencia. Menús desde 25 € por persona.<\\/p>"
-  },
-  {
-    "id": "2026-12-06-ejecutor-alua-bautizo-purgar-2",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-06-v13-elementor-seguro",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-v14-menus",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-menu-navidad",
-    "accion": "menu_anadir",
-    "menu_con": "/catering-para-empresas-en-valencia/",
-    "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
-    "titulo": "Navidad",
-    "despues_de": 1
-  },
-  {
-    "id": "2026-12-06-menu-navidad-quitar",
-    "accion": "menu_quitar",
-    "menu_con": "/catering-para-empresas-en-valencia/",
-    "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/"
-  },
-  {
-    "id": "2026-12-06-aviso-navidad",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-aviso-navidad.php"
-  },
-  {
-    "id": "2026-12-06-aviso-navidad-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-aviso-navidad.php"
-  },
-  {
-    "id": "2026-12-06-aviso-navidad-v12",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-aviso-navidad.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v1",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-ejecutor-casera-boton",
-    "accion": "reemplazar",
-    "post_id": 2472,
-    "buscar": "https://aluacatering.es/catering-canapes-valencia/",
-    "poner": "https://wa.me/34653058456?text=Hola%2C%20quiero%20pedir%20comida%20casera%20para%20llevar"
-  },
-  {
-    "id": "2026-12-07-ejecutor-casera-subtitulo",
-    "accion": "reemplazar",
-    "post_id": 2472,
-    "buscar": "FORMULARIO",
-    "poner": "Pide tu comida casera para llevar"
-  },
-  {
-    "id": "2026-12-07-ejecutor-casera-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v13",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-claude-clarity",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php"
-  },
-  {
-    "id": "2026-12-07-claude-clarity-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
-  },
-  {
-    "id": "2026-12-07-lumen-seo-ajustes-v13",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Lumen: recomendaciones de Álex (título Navidad ALUA con 35 €; descripción EN/RU de Erevan con dirección y horario)"
-  },
-  {
-    "id": "2026-12-07-lumen-seo-ajustes-v13-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-07-ejecutor-casera-h1",
-    "accion": "reemplazar",
-    "post_id": 2472,
-    "buscar": "Comida casera para llevar en Valencia - menu diario",
-    "poner": "Comida casera para llevar, a domicilio y para oficinas en Valencia"
-  },
-  {
-    "id": "2026-12-07-ejecutor-seo-ajustes-v14",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php"
-  },
-  {
-    "id": "2026-12-07-ejecutor-casera-h1-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-08-ejecutor-seo-ajustes-v16",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php"
-  },
-  {
-    "id": "2026-12-08-ejecutor-alua-enlace-desayunos",
-    "accion": "reemplazar",
-    "post_id": 2566,
-    "buscar": "Preparamos coffee breaks, desayunos de empresa, brunches",
-    "poner": "Preparamos coffee breaks, <a href=\"https://aluacatering.es/coffee-break-valencia/\">desayunos de empresa</a>, brunches"
-  },
-  {
-    "id": "2026-12-08-ejecutor-alua-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-08-clarity-v12-interno",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
-  },
-  {
-    "id": "2026-12-08-clarity-v12-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-08-clarity-v13-interno",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
-  },
-  {
-    "id": "2026-12-08-clarity-v13-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-08-lumen-seo-ajustes-v18",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Lumen: canapés/cumpleaños de ALUA, cumpleaños de ÚNICO, descripción rusa de Erevan con «печать в Ереване»"
-  },
-  {
-    "id": "2026-12-08-lumen-menu-cumpleanos",
-    "accion": "reemplazar",
-    "buscar": "https://aluacatering.es/catering-cumpleanos-valencia/",
-    "poner": "https://aluacatering.es/catering-canapes-valencia/",
-    "nota": "Lumen: «Menu de cumpleaños» del menú iba a una página que redirige a /menus/ (404); pasa a la página de canapés para cumpleaños"
-  },
-  {
-    "id": "2026-12-08-lumen-v18-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-11-ejecutor-seguridad-v10",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seguridad.php",
-    "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."
-  },
-  {
-    "id": "2026-12-11-ejecutor-seguridad-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seguridad.php",
-    "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
-  },
-  {
-    "id": "2026-12-11-ejecutor-seguridad-v11b",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seguridad.php",
-    "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."
-  },
-  {
-    "id": "2026-12-11-lumen-seo-ajustes-v19",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Lumen (recomendación 3 de Álex): descripción de comida casera con «para empresas»"
-  },
-  {
-    "id": "2026-12-11-lumen-v19-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-12-claude-alua-faq-jsonld",
-    "accion": "reemplazar",
-    "post_id": 2566,
-    "buscar": "\"text\":\"Preparamos coffee breaks, <a href=\"https://aluacatering.es/coffee-break-valencia/\">desayunos de empresa</a>",
-    "poner": "\"text\":\"Preparamos coffee breaks, desayunos de empresa",
-    "nota": "Arreglo 12-dic (OK del dueño): el enlace del 8-dic rompió el dato estructurado FAQ (aviso de Search Console). Se quita el enlace SOLO dentro del JSON-LD; el texto visible lo mantiene."
-  },
-  {
-    "id": "2026-12-12-claude-alua-faq-jsonld-json",
-    "accion": "reemplazar",
-    "post_id": 2566,
-    "buscar": "\\\"text\\\":\\\"Preparamos coffee breaks, <a href=\\\"https://aluacatering.es/coffee-break-valencia/\\\">desayunos de empresa<\\/a>",
-    "poner": "\\\"text\\\":\\\"Preparamos coffee breaks, desayunos de empresa",
-    "nota": "Arreglo 12-dic (OK del dueño): el enlace del 8-dic rompió el dato estructurado FAQ (aviso de Search Console). Se quita el enlace SOLO dentro del JSON-LD; el texto visible lo mantiene."
-  },
-  {
-    "id": "2026-12-12-claude-alua-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-12-claude-alua-navidad-plazo",
-    "accion": "reemplazar",
-    "post_id": 2893,
-    "buscar": "Desde 4 personas, a 35 € por persona. Para fechas de entrega y plazo de pedido, consúltanos por WhatsApp.",
-    "poner": "Desde 4 personas, a 35 € por persona. Disponible hasta el 28 de diciembre de 2026: consúltanos la fecha por WhatsApp.",
-    "nota": "Orden del dueño 12-dic: menú de Navidad disponible hasta el 28-dic; preguntas frecuentes con datos ya publicados en la página (35 €, mínimo 4, IVA y transporte, empresas, WhatsApp)."
-  },
-  {
-    "id": "2026-12-12-claude-alua-navidad-faq",
-    "accion": "reemplazar",
-    "post_id": 2893,
-    "buscar": "<!-- wp:paragraph {\"className\":\"nav-related\"} -->",
-    "poner": "<!-- wp:html -->\n<section class=\"alua-faq\" aria-labelledby=\"alua-faq-t\"><style>.alua-faq{max-width:1240px;margin:48px auto 0;padding:0 20px}.alua-faq h2{margin:0 0 18px}.alua-faq-i{border-bottom:1px solid rgba(127,127,127,.3);padding:14px 0}.alua-faq-i summary{cursor:pointer;font-weight:700;font-size:1.05rem}.alua-faq-i p{margin:.6em 0 0;line-height:1.6}</style><h2 id=\"alua-faq-t\">Preguntas frecuentes del menú de Navidad a domicilio</h2><details class=\"alua-faq-i\"><summary>¿Cuánto cuesta el menú de Navidad a domicilio?</summary><p>35 € por persona, con IVA y transporte incluidos. Incluye entrantes, guarniciones, un segundo a elegir por persona y postre de Navidad.</p></details><details class=\"alua-faq-i\"><summary>¿Hasta cuándo se puede pedir?</summary><p>El menú de Navidad está disponible hasta el 28 de diciembre de 2026. Escríbenos por WhatsApp con la fecha que quieras y te confirmamos la disponibilidad.</p></details><details class=\"alua-faq-i\"><summary>¿Cuál es el mínimo de personas?</summary><p>El mínimo es de 4 personas. No hay máximo: también lo llevamos a empresas y oficinas.</p></details><details class=\"alua-faq-i\"><summary>¿Lo lleváis a empresas y oficinas de Valencia?</summary><p>Sí. Llevamos el mismo menú a tu empresa en Valencia, al mismo precio. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos.</p></details><details class=\"alua-faq-i\"><summary>¿Cómo se hace el pedido?</summary><p>Por WhatsApp: dinos la fecha, la dirección de entrega, el número de personas y los segundos elegidos, y te confirmamos el pedido.</p></details><details class=\"alua-faq-i\"><summary>¿Puedo pedir si alguien tiene alergias o intolerancias?</summary><p>Sí, avísanos al hacer el pedido de las alergias o intolerancias de cada persona y te decimos qué platos del menú puede tomar.</p></details><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuánto cuesta el menú de Navidad a domicilio?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"35 € por persona, con IVA y transporte incluidos. Incluye entrantes, guarniciones, un segundo a elegir por persona y postre de Navidad.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hasta cuándo se puede pedir?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El menú de Navidad está disponible hasta el 28 de diciembre de 2026. Escríbenos por WhatsApp con la fecha que quieras y te confirmamos la disponibilidad.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuál es el mínimo de personas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El mínimo es de 4 personas. No hay máximo: también lo llevamos a empresas y oficinas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo lleváis a empresas y oficinas de Valencia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí. Llevamos el mismo menú a tu empresa en Valencia, al mismo precio. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cómo se hace el pedido?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Por WhatsApp: dinos la fecha, la dirección de entrega, el número de personas y los segundos elegidos, y te confirmamos el pedido.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo pedir si alguien tiene alergias o intolerancias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, avísanos al hacer el pedido de las alergias o intolerancias de cada persona y te decimos qué platos del menú puede tomar.\"}}]}</script></section>\n<!-- /wp:html -->\n\n<!-- wp:paragraph {\"className\":\"nav-related\"} -->",
-    "nota": "Orden del dueño 12-dic: menú de Navidad disponible hasta el 28-dic; preguntas frecuentes con datos ya publicados en la página (35 €, mínimo 4, IVA y transporte, empresas, WhatsApp)."
-  },
-  {
-    "id": "2026-12-12-claude-alua-purgar-2",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-12-lumen-alua-navidad-enlace-empresas",
-    "accion": "reemplazar",
-    "post_id": 2893,
-    "buscar": "Llevamos el mismo menú de Navidad a tu empresa en Valencia, con IVA y transporte incluidos. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos.</p>",
-    "poner": "Llevamos el mismo menú de Navidad a tu empresa en Valencia, con IVA y transporte incluidos. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos. Y para reuniones y eventos del resto del año, mira nuestro <a href=\"https://aluacatering.es/catering-para-empresas-en-valencia/\">catering para empresas en Valencia</a>.</p>",
-    "nota": "Lumen 12-dic (recomendación 3 de Álex): enlazar catering para empresas (360 impresiones, puesto 43,7) desde el menú de Navidad, la página más visitada. Solo en el párrafo visible, no en datos estructurados."
-  },
-  {
-    "id": "2026-12-12-lumen-alua-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-14-ejecutor-alua-plantillas-hf",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-plantillas-hf.php"
-  },
-  {
-    "id": "2026-12-14-ejecutor-alua-redir-menus",
-    "accion": "redireccion",
-    "de": "/menus/",
-    "a": "/catering-canapes-valencia/"
-  },
-  {
-    "id": "2026-12-14-ejecutor-alua-purgar-propuestas",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-14-ejecutor-alua-plantillas-hf-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-plantillas-hf.php"
-  },
-  {
-    "id": "2026-12-14-ejecutor-alua-plantillas-hf-v12",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-plantillas-hf.php"
-  },
-  {
-    "id": "2026-12-14-ejecutor-alua-plantillas-hf-v13",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-plantillas-hf.php"
-  },
-  {
-    "id": "2026-12-15-claude-alua-enlace-casera-463",
-    "accion": "reemplazar",
-    "post_id": 463,
-    "buscar": "ofrecemos entrega a domicilio o recogida.",
-    "poner": "ofrecemos entrega a domicilio o recogida. Para el día a día, tienes nuestra <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera para llevar en Valencia</a>."
-  },
-  {
-    "id": "2026-12-15-claude-alua-enlace-casera-2566",
-    "accion": "reemplazar",
-    "post_id": 2566,
-    "buscar": "Confírmanos la dirección y te indicaremos disponibilidad y condiciones del servicio.",
-    "poner": "Confírmanos la dirección y te indicaremos disponibilidad y condiciones del servicio. ¿Buscas la comida diaria para tu equipo? Mira nuestra <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera para llevar en Valencia</a>."
-  },
-  {
-    "id": "2026-12-15-claude-alua-enlace-casera-2768",
-    "accion": "reemplazar",
-    "post_id": 2768,
-    "buscar": "jornadas profesionales y otros eventos corporativos en Valencia.",
-    "poner": "jornadas profesionales y otros eventos corporativos en Valencia. Si lo que necesitáis es la comida del día, tenemos <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera para llevar en Valencia</a>."
-  },
-  {
-    "id": "2026-12-15-claude-alua-enlace-casera-2774",
-    "accion": "reemplazar",
-    "post_id": 2774,
-    "buscar": "olvidarte de cocinar, preparar bandejas y organizar toda la comida.",
-    "poner": "olvidarte de cocinar, preparar bandejas y organizar toda la comida. Y si solo quieres resolver la comida del día, prueba nuestra <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera para llevar en Valencia</a>."
-  },
-  {
-    "id": "2026-12-15-claude-alua-purgar-casera",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-15-lumen-alua-seo-ajustes-v22",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Lumen (recomendación 1 de Álex): descripción del menú de Navidad empieza por «Pide hasta el 28 de diciembre»"
-  },
-  {
-    "id": "2026-12-15-lumen-alua-purgar-v22",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-navidad-plazo-precio",
-    "accion": "reemplazar",
-    "post_id": 2893,
-    "buscar": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos</p>",
-    "poner": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos<br>Pide hasta el 28 de diciembre</p>"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-clarity-precio",
-    "accion": "reemplazar",
-    "post_id": 2893,
-    "buscar": "<p class=\"nav-amount\">35&nbsp;€</p>",
-    "poner": "<p class=\"nav-amount\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20consultar%20disponibilidad%20para%20el%20men%C3%BA%20de%20Navidad%202026.%0AFecha%3A%0ADirecci%C3%B3n%20de%20entrega%3A%0AN%C3%BAmero%20de%20personas%3A%0ASegundos%20elegidos%20(si%20ya%20los%20sabemos)%3A\" style=\"color:inherit;text-decoration:none\" aria-label=\"Pedir el menú de Navidad por WhatsApp\">35&nbsp;€</a></p>"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-clarity-precio-boton",
-    "accion": "reemplazar",
-    "post_id": 2893,
-    "buscar": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos<br>Pide hasta el 28 de diciembre</p>",
-    "poner": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos<br>Pide hasta el 28 de diciembre</p><p style=\"margin-top:1rem\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20consultar%20disponibilidad%20para%20el%20men%C3%BA%20de%20Navidad%202026.%0AFecha%3A%0ADirecci%C3%B3n%20de%20entrega%3A%0AN%C3%BAmero%20de%20personas%3A%0ASegundos%20elegidos%20(si%20ya%20los%20sabemos)%3A\" style=\"display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:.66rem 1.14rem;border-radius:5px;background:var(--nav-gold,#c9a85c);color:#203027;font-weight:700;text-decoration:none\">Pedir por WhatsApp</a></p>"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-clarity-final",
-    "accion": "reemplazar",
-    "post_id": 2893,
-    "buscar": "<p class=\"nav-related\">Para otras celebraciones, consulta el <a href=\"/catering-a-domicilio-en-valencia/\">servicio de catering a domicilio en Valencia</a>.</p>",
-    "poner": "<div class=\"nav-final\" style=\"margin:2rem auto 0;padding:clamp(20px,4vw,40px);text-align:center;border:1px solid rgba(255,211,110,.55);border-radius:18px;background:rgba(255,255,255,.08)\"><p style=\"margin:0 0 .4rem;font-size:1.25rem;font-weight:700;color:#ffd36e\">¿Lo pedimos ya? 35 € por persona, hasta el 28 de diciembre</p><p style=\"margin:0 0 1rem\">Dinos la fecha, la dirección y cuántos sois, y te confirmamos por WhatsApp.</p><p style=\"margin:0\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20consultar%20disponibilidad%20para%20el%20men%C3%BA%20de%20Navidad%202026.%0AFecha%3A%0ADirecci%C3%B3n%20de%20entrega%3A%0AN%C3%BAmero%20de%20personas%3A%0ASegundos%20elegidos%20(si%20ya%20los%20sabemos)%3A\" style=\"display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:.66rem 1.4rem;border-radius:5px;background:#c8102e;color:#fff;font-weight:700;text-decoration:none\">Pedir el menú por WhatsApp</a></p></div><p class=\"nav-related\">Para otras celebraciones, consulta el <a href=\"/catering-a-domicilio-en-valencia/\">servicio de catering a domicilio en Valencia</a>.</p>"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-clarity-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-negocio-local-seo-v24",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Tuerca (propuesta de Romu): datos de negocio local (FoodEstablishment) en la portada"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-negocio-local-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-platos-preparados",
-    "accion": "reemplazar",
-    "post_id": 2472,
-    "buscar": "Pide hoy y empieza a simplificar la comida en tu trabajo.",
-    "poner": "Pide hoy y empieza a simplificar la comida en tu trabajo.</p><h3 id=\"platos-preparados\" style=\"margin-top:2rem\">Platos preparados y comida por encargo a domicilio</h3><p>¿Buscas platos preparados a domicilio en Valencia o comida por encargo? En ALUA cocinamos comida casera y te la dejamos lista para comer: te la llevamos a domicilio o la recoges tú.</p><ul style=\"text-align:left;display:inline-block;margin:0 auto 1rem\"><li><strong>Para casa:</strong> menú con platos caseros listos para comer.</li><li><strong>Para oficinas:</strong> bandejas y menú diario o semanal para tu equipo.</li><li><strong>Para empresas, clínicas, hospitales y entidades públicas:</strong> menús para equipos de trabajo.</li><li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li></ul><p><strong>Cómo encargarla:</strong> escríbenos por WhatsApp al 653 058 456 con la fecha, el lugar y cuántos sois, o rellena el formulario de abajo, y te respondemos rápido.</p><p style=\"margin-top:1rem\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20encargar%20comida%20casera.%0AFecha%3A%0ALugar%20(casa%20u%20oficina)%3A%0APersonas%3A%0AA%20domicilio%20o%20para%20recoger%3A\" style=\"display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:.66rem 1.14rem;border-radius:5px;background:#c9a85c;color:#203027;font-weight:700;text-decoration:none\">Encargar comida por WhatsApp</a>"
-  },
-  {
-    "id": "2026-12-16-tuerca-alua-platos-preparados-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-wrap",
-    "accion": "reemplazar",
-    "buscar": "width:min(1160px,calc(100% - 28px));",
-    "poner": "width:calc(100% - clamp(28px,6vw,160px));"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-container",
-    "accion": "reemplazar",
-    "buscar": "width:min(1180px,calc(100% - 40px));",
-    "poner": "width:calc(100% - clamp(40px,6vw,160px));"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-container-movil",
-    "accion": "reemplazar",
-    "buscar": "width:min(100% - 28px,1180px);",
-    "poner": "width:calc(100% - 28px);"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-xmas",
-    "accion": "reemplazar",
-    "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
-    "poner": ".xmas-in{max-width:none;margin:0 auto}"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-ancho-completo-v10",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-ancho-completo.php",
-    "nota": "Orden del dueño 16-dic: canapés, catering para empresas y menú de Navidad a todo el ancho"
-  },
-  {
-    "id": "2026-12-16-tuerca-ancho-completo-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-siguiente-paso-v12",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-siguiente-paso.php",
-    "nota": "Clarity coffee break: 34 de 40 clics en PC sin efecto en las tarjetas de opciones; cada tarjeta lleva a presupuesto por WhatsApp"
-  },
-  {
-    "id": "2026-12-16-tuerca-siguiente-paso-v12-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-seo-ajustes-v26",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Tuerca 16-dic: descripción de comida casera con «comida para empresas a domicilio» (Álex) y título de Elementor oculto de la portada a H2"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-empresas-css",
-    "accion": "reemplazar",
-    "post_id": 2566,
-    "buscar": ".alua-hero h1 em{",
-    "poner": ".alua-hero h1 em,.alua-hero #alua-hero-title em{"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-empresas-abre",
-    "accion": "reemplazar",
-    "post_id": 2566,
-    "buscar": "<h1 id=\"alua-hero-title\">",
-    "poner": "<h2 id=\"alua-hero-title\">"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-empresas-cierra",
-    "accion": "reemplazar",
-    "post_id": 2566,
-    "buscar": "</h1>",
-    "poner": "</h2>"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-domicilio-abre",
-    "accion": "reemplazar",
-    "post_id": 2774,
-    "buscar": "<h1 class=\"alua-h1\">",
-    "poner": "<h2 class=\"alua-h1\">"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-domicilio-abre2",
-    "accion": "reemplazar",
-    "post_id": 2774,
-    "buscar": "<h1>",
-    "poner": "<h2>"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-domicilio-cierra",
-    "accion": "reemplazar",
-    "post_id": 2774,
-    "buscar": "</h1>",
-    "poner": "</h2>"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-coffee-abre",
-    "accion": "reemplazar",
-    "post_id": 2768,
-    "buscar": "<h1 class=\"alua-h1\">",
-    "poner": "<h2 class=\"alua-h1\">"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-coffee-abre2",
-    "accion": "reemplazar",
-    "post_id": 2768,
-    "buscar": "<h1>",
-    "poner": "<h2>"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-coffee-cierra",
-    "accion": "reemplazar",
-    "post_id": 2768,
-    "buscar": "</h1>",
-    "poner": "</h2>"
-  },
-  {
-    "id": "2026-12-16-tuerca-h1-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-redir-fuera",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-redirecciones-fuera.php",
-    "nota": "Tuerca 16-dic: la redirección vieja de Redirection de /catering-cumpleanos-valencia/ deja de aplicarse (página nueva)"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-seo-27",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Tuerca 16-dic (Romu): canapés pasa a «Bandejas de canapés a domicilio en Valencia» para no pisar cumpleaños"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-pagina",
-    "accion": "guardar",
-    "tipo": "page",
-    "estado": "publish",
-    "titulo": "Catering para cumpleaños en Valencia",
-    "slug": "catering-cumpleanos-valencia",
-    "plantilla": "elementor_header_footer",
-    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/catering-cumpleanos-valencia.html",
-    "extracto": "Catering para cumpleaños en Valencia: menú ALÚA Young, canapés y servicio completo con barra, a domicilio o en local.",
-    "seo_titulo": "Catering cumpleaños Valencia: infantil y adultos | ALUA",
-    "seo_desc": "Catering de cumpleaños en Valencia a domicilio o en local: merienda infantil, picoteo y canapés para adultos. Pide presupuesto por WhatsApp con fecha e invitados.",
-    "nota": "Propuesta de Romu 16-dic aplicada sola por Tuerca; sin raciones ni pedido mínimo (no publicados)"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-canapes-h1",
-    "accion": "reemplazar",
-    "post_id": 2254,
-    "buscar": "Catering con canapés para cumpleaños en Valencia",
-    "poner": "Bandejas de canapés a domicilio en Valencia"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-canapes-enlace",
-    "accion": "reemplazar",
-    "post_id": 2254,
-    "buscar": "Catering para cumpleaños en Valencia",
-    "poner": "<a href=\"https://aluacatering.es/catering-cumpleanos-valencia/\">Catering para cumpleaños en Valencia</a>"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-domicilio-enlace",
-    "accion": "reemplazar",
-    "post_id": 2774,
-    "buscar": "href=\"/pedir-presupuesto/\"",
-    "poner": "href=\"/catering-cumpleanos-valencia/\""
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-sin-titulo",
-    "accion": "meta",
-    "post_id": 2991,
-    "meta": {
-      "site-post-title": "disabled"
-    }
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-purgar2",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-ancho",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 2991,
-    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/catering-cumpleanos-valencia.html",
-    "nota": "Tuerca: a todo el ancho (la plantilla lo dejaba en 1200 px)"
-  },
-  {
-    "id": "2026-12-16-tuerca-cumple-purgar3",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-ancho-14",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-ancho-completo.php",
-    "nota": "Tuerca: cumpleaños (2991) sin el límite de 1200 px de Astra"
-  },
-  {
-    "id": "2026-12-16-tuerca-ancho-14-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-siguiente-paso-v13",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-siguiente-paso.php",
-    "nota": "Clarity contacto: correos de la frase como enlaces (4 de 6 clics sin efecto), caja Contacto directo con enlaces como botones y dirección a Google Maps (2 de 6), botón WhatsApp"
-  },
-  {
-    "id": "2026-12-16-tuerca-siguiente-paso-v13-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-paella-foto1",
-    "accion": "guardar",
-    "tipo": "page",
-    "estado": "draft",
-    "titulo": "Paella a domicilio en Valencia",
-    "slug": "paella-a-domicilio-valencia",
-    "plantilla": "elementor_header_footer",
-    "contenido": "<p>Borrador</p>",
-    "imagen_url": "https://images.pexels.com/photos/19524049/pexels-photo-19524049.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "imagen_alt": "Foto de ejemplo de arroz con marisco en paella",
-    "nota": "Tuerca: borrador para subir la foto de ejemplo de arroz con marisco (Pexels, Marcelo Verfe, licencia libre); orden del dueño"
-  },
-  {
-    "id": "2026-12-16-tuerca-paella-pagina",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 2996,
-    "estado": "publish",
-    "titulo": "Paella a domicilio en Valencia",
-    "slug": "paella-a-domicilio-valencia",
-    "plantilla": "elementor_header_footer",
-    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/paella-a-domicilio-valencia.html",
-    "extracto": "Paella valenciana (15 € la ración) y arroz del señoret (17 €) por encargo en Valencia, mínimo 2 raciones: para recoger en el local o a domicilio por 8 € más, con 2 días de antelación.",
-    "seo_titulo": "Paella a domicilio y para llevar en Valencia | ALUA Catering",
-    "seo_desc": "Paella valenciana a 15 € y arroz del señoret a 17 € la ración (mínimo 2). Recógela en Extramurs o a domicilio por +8 €. Encarga por WhatsApp con 2 días.",
-    "imagen_url": "https://images.pexels.com/photos/24906297/pexels-photo-24906297.jpeg?auto=compress&cs=tinysrgb&w=1600",
-    "imagen_alt": "Paella valenciana por encargo en Valencia (foto de ejemplo)",
-    "nota": "Tuerca 16-dic: página nueva de paellas por encargo con los datos del dueño (orden del dueño, propuesta de Romu). Fotos de ejemplo de Pexels (licencia libre)"
-  },
-  {
-    "id": "2026-12-16-tuerca-paella-sin-titulo",
-    "accion": "meta",
-    "post_id": 2996,
-    "meta": {
-      "site-post-title": "disabled"
-    }
-  },
-  {
-    "id": "2026-12-16-tuerca-paella-enlace-comida",
-    "accion": "reemplazar",
-    "post_id": 2472,
-    "buscar": "<li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li></ul>",
-    "poner": "<li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li><li><strong>Paellas por encargo:</strong> <a href=\"https://aluacatering.es/paella-a-domicilio-valencia/\">paella a domicilio en Valencia</a> y para llevar, desde 15 € la ración.</li></ul>"
-  },
-  {
-    "id": "2026-12-16-tuerca-paella-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-paella-pagina2",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 2996,
-    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/paella-a-domicilio-valencia.html",
-    "imagen_url": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/oficina/wordpress/contenido/aluacatering.es/paella-valenciana-ejemplo.jpg",
-    "imagen_alt": "Paella valenciana por encargo en Valencia (foto de ejemplo)",
-    "nota": "Tuerca: foto de ejemplo recortada (sin el cartel de otro restaurante), sin la imagen destacada repetida arriba y sin migas duplicadas"
-  },
-  {
-    "id": "2026-12-16-tuerca-paella-purgar2",
-    "accion": "purgar"
+ {
+  "id": "2026-12-05-prueba-instalacion",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-05-lumen-titulo-catering-domicilio",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "post_id": 2774,
+  "seo_titulo": "Catering a domicilio en Valencia: menús, montaje y camareros | ALUA",
+  "seo_desc": "Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp."
+ },
+ {
+  "id": "2026-12-05-lumen-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-desc-contacto",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 662,
+  "seo_desc": "Contacta con ALUA Catering en Valencia: pide presupuesto de catering por WhatsApp al 653 058 456 o escribe a contacto@aluacatering.es."
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-navidad-empresas",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "<section class=\\\"alua-section alua-final\\\">",
+  "poner": "<section class=\\\"alua-section alua-section--food\\\" id=\\\"navidad-empresas\\\"><div class=\\\"alua-container\\\" style=\\\"max-width:900px;text-align:center\\\"><span class=\\\"alua-kicker\\\">Navidad 2026</span><h2>Catering de Navidad para tu empresa</h2><p>\\u00bfComida de Navidad con el equipo sin salir de la oficina? Nuestro <strong>men\\u00fa de Navidad a domicilio</strong> cuesta <strong>35 \\u20ac por persona, con IVA y transporte incluidos</strong>, desde 4 personas: entrantes, un segundo a elegir por persona, guarniciones y postre.</p><div class=\\\"alua-actions\\\" style=\\\"justify-content:center\\\"><a class=\\\"alua-btn alua-btn--primary\\\" href=\\\"/menu-navidad-a-domicilio-valencia/\\\">Ver el men\\u00fa de Navidad</a><a class=\\\"alua-btn alua-btn--wa\\\" href=\\\"https://wa.me/34653058456?text=Hola%2C%20quiero%20el%20men%C3%BA%20de%20Navidad%20para%20mi%20empresa\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Pedir fecha por WhatsApp</a></div></div></section>\\n<section class=\\\"alua-section alua-final\\\">"
+ },
+ {
+  "id": "2026-12-06-v12-comprobar",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-alua-noindex-pedir-presupuesto",
+  "accion": "meta",
+  "post_id": 2744,
+  "meta": {
+   "_yoast_wpseo_meta-robots-noindex": "1"
   }
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-faq",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "<p>El presupuesto depende del menú, del número de invitados,",
+  "poner": "<p>Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del menú, del número de invitados,"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-intro",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia.</p>",
+  "poner": "para celebrar el bautizo en casa, en una terraza o en un local de Valencia. Menús desde 25 € por persona.</p>"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-desc",
+  "accion": "guardar",
+  "tipo": "post",
+  "post_id": 2867,
+  "seo_desc": "Catering para bautizos en Valencia con menús desde 25 € por persona: canapés, buffet o mesa dulce, con entrega y opción de montaje y camareros."
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-faq-el",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "El presupuesto depende del men",
+  "poner": "Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del men"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-precio-intro-el",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "local de Valencia.<\\/p>",
+  "poner": "local de Valencia. Menús desde 25 € por persona.<\\/p>"
+ },
+ {
+  "id": "2026-12-06-ejecutor-alua-bautizo-purgar-2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-v13-elementor-seguro",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-v14-menus",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-menu-navidad",
+  "accion": "menu_anadir",
+  "menu_con": "/catering-para-empresas-en-valencia/",
+  "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/",
+  "titulo": "Navidad",
+  "despues_de": 1
+ },
+ {
+  "id": "2026-12-06-menu-navidad-quitar",
+  "accion": "menu_quitar",
+  "menu_con": "/catering-para-empresas-en-valencia/",
+  "url": "https://aluacatering.es/menu-navidad-a-domicilio-valencia/"
+ },
+ {
+  "id": "2026-12-06-aviso-navidad",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-aviso-navidad.php"
+ },
+ {
+  "id": "2026-12-06-aviso-navidad-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-aviso-navidad.php"
+ },
+ {
+  "id": "2026-12-06-aviso-navidad-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-aviso-navidad.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v1",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-boton",
+  "accion": "reemplazar",
+  "post_id": 2472,
+  "buscar": "https://aluacatering.es/catering-canapes-valencia/",
+  "poner": "https://wa.me/34653058456?text=Hola%2C%20quiero%20pedir%20comida%20casera%20para%20llevar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-subtitulo",
+  "accion": "reemplazar",
+  "post_id": 2472,
+  "buscar": "FORMULARIO",
+  "poner": "Pide tu comida casera para llevar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+ },
+ {
+  "id": "2026-12-07-lumen-seo-ajustes-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen: recomendaciones de Álex (título Navidad ALUA con 35 €; descripción EN/RU de Erevan con dirección y horario)"
+ },
+ {
+  "id": "2026-12-07-lumen-seo-ajustes-v13-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-h1",
+  "accion": "reemplazar",
+  "post_id": 2472,
+  "buscar": "Comida casera para llevar en Valencia - menu diario",
+  "poner": "Comida casera para llevar, a domicilio y para oficinas en Valencia"
+ },
+ {
+  "id": "2026-12-07-ejecutor-seo-ajustes-v14",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php"
+ },
+ {
+  "id": "2026-12-07-ejecutor-casera-h1-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-ejecutor-seo-ajustes-v16",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php"
+ },
+ {
+  "id": "2026-12-08-ejecutor-alua-enlace-desayunos",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "Preparamos coffee breaks, desayunos de empresa, brunches",
+  "poner": "Preparamos coffee breaks, <a href=\"https://aluacatering.es/coffee-break-valencia/\">desayunos de empresa</a>, brunches"
+ },
+ {
+  "id": "2026-12-08-ejecutor-alua-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v13-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
+ },
+ {
+  "id": "2026-12-08-clarity-v13-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-lumen-seo-ajustes-v18",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen: canapés/cumpleaños de ALUA, cumpleaños de ÚNICO, descripción rusa de Erevan con «печать в Ереване»"
+ },
+ {
+  "id": "2026-12-08-lumen-menu-cumpleanos",
+  "accion": "reemplazar",
+  "buscar": "https://aluacatering.es/catering-cumpleanos-valencia/",
+  "poner": "https://aluacatering.es/catering-canapes-valencia/",
+  "nota": "Lumen: «Menu de cumpleaños» del menú iba a una página que redirige a /menus/ (404); pasa a la página de canapés para cumpleaños"
+ },
+ {
+  "id": "2026-12-08-lumen-v18-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v10",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v11b",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "Reintento v1.1 (GitHub aún servía la 1.0)."
+ },
+ {
+  "id": "2026-12-11-lumen-seo-ajustes-v19",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen (recomendación 3 de Álex): descripción de comida casera con «para empresas»"
+ },
+ {
+  "id": "2026-12-11-lumen-v19-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-12-claude-alua-faq-jsonld",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "\"text\":\"Preparamos coffee breaks, <a href=\"https://aluacatering.es/coffee-break-valencia/\">desayunos de empresa</a>",
+  "poner": "\"text\":\"Preparamos coffee breaks, desayunos de empresa",
+  "nota": "Arreglo 12-dic (OK del dueño): el enlace del 8-dic rompió el dato estructurado FAQ (aviso de Search Console). Se quita el enlace SOLO dentro del JSON-LD; el texto visible lo mantiene."
+ },
+ {
+  "id": "2026-12-12-claude-alua-faq-jsonld-json",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "\\\"text\\\":\\\"Preparamos coffee breaks, <a href=\\\"https://aluacatering.es/coffee-break-valencia/\\\">desayunos de empresa<\\/a>",
+  "poner": "\\\"text\\\":\\\"Preparamos coffee breaks, desayunos de empresa",
+  "nota": "Arreglo 12-dic (OK del dueño): el enlace del 8-dic rompió el dato estructurado FAQ (aviso de Search Console). Se quita el enlace SOLO dentro del JSON-LD; el texto visible lo mantiene."
+ },
+ {
+  "id": "2026-12-12-claude-alua-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-12-claude-alua-navidad-plazo",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "Desde 4 personas, a 35 € por persona. Para fechas de entrega y plazo de pedido, consúltanos por WhatsApp.",
+  "poner": "Desde 4 personas, a 35 € por persona. Disponible hasta el 28 de diciembre de 2026: consúltanos la fecha por WhatsApp.",
+  "nota": "Orden del dueño 12-dic: menú de Navidad disponible hasta el 28-dic; preguntas frecuentes con datos ya publicados en la página (35 €, mínimo 4, IVA y transporte, empresas, WhatsApp)."
+ },
+ {
+  "id": "2026-12-12-claude-alua-navidad-faq",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "<!-- wp:paragraph {\"className\":\"nav-related\"} -->",
+  "poner": "<!-- wp:html -->\n<section class=\"alua-faq\" aria-labelledby=\"alua-faq-t\"><style>.alua-faq{max-width:1240px;margin:48px auto 0;padding:0 20px}.alua-faq h2{margin:0 0 18px}.alua-faq-i{border-bottom:1px solid rgba(127,127,127,.3);padding:14px 0}.alua-faq-i summary{cursor:pointer;font-weight:700;font-size:1.05rem}.alua-faq-i p{margin:.6em 0 0;line-height:1.6}</style><h2 id=\"alua-faq-t\">Preguntas frecuentes del menú de Navidad a domicilio</h2><details class=\"alua-faq-i\"><summary>¿Cuánto cuesta el menú de Navidad a domicilio?</summary><p>35 € por persona, con IVA y transporte incluidos. Incluye entrantes, guarniciones, un segundo a elegir por persona y postre de Navidad.</p></details><details class=\"alua-faq-i\"><summary>¿Hasta cuándo se puede pedir?</summary><p>El menú de Navidad está disponible hasta el 28 de diciembre de 2026. Escríbenos por WhatsApp con la fecha que quieras y te confirmamos la disponibilidad.</p></details><details class=\"alua-faq-i\"><summary>¿Cuál es el mínimo de personas?</summary><p>El mínimo es de 4 personas. No hay máximo: también lo llevamos a empresas y oficinas.</p></details><details class=\"alua-faq-i\"><summary>¿Lo lleváis a empresas y oficinas de Valencia?</summary><p>Sí. Llevamos el mismo menú a tu empresa en Valencia, al mismo precio. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos.</p></details><details class=\"alua-faq-i\"><summary>¿Cómo se hace el pedido?</summary><p>Por WhatsApp: dinos la fecha, la dirección de entrega, el número de personas y los segundos elegidos, y te confirmamos el pedido.</p></details><details class=\"alua-faq-i\"><summary>¿Puedo pedir si alguien tiene alergias o intolerancias?</summary><p>Sí, avísanos al hacer el pedido de las alergias o intolerancias de cada persona y te decimos qué platos del menú puede tomar.</p></details><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Cuánto cuesta el menú de Navidad a domicilio?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"35 € por persona, con IVA y transporte incluidos. Incluye entrantes, guarniciones, un segundo a elegir por persona y postre de Navidad.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hasta cuándo se puede pedir?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El menú de Navidad está disponible hasta el 28 de diciembre de 2026. Escríbenos por WhatsApp con la fecha que quieras y te confirmamos la disponibilidad.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuál es el mínimo de personas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"El mínimo es de 4 personas. No hay máximo: también lo llevamos a empresas y oficinas.\"}}, {\"@type\": \"Question\", \"name\": \"¿Lo lleváis a empresas y oficinas de Valencia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí. Llevamos el mismo menú a tu empresa en Valencia, al mismo precio. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cómo se hace el pedido?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Por WhatsApp: dinos la fecha, la dirección de entrega, el número de personas y los segundos elegidos, y te confirmamos el pedido.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puedo pedir si alguien tiene alergias o intolerancias?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, avísanos al hacer el pedido de las alergias o intolerancias de cada persona y te decimos qué platos del menú puede tomar.\"}}]}</script></section>\n<!-- /wp:html -->\n\n<!-- wp:paragraph {\"className\":\"nav-related\"} -->",
+  "nota": "Orden del dueño 12-dic: menú de Navidad disponible hasta el 28-dic; preguntas frecuentes con datos ya publicados en la página (35 €, mínimo 4, IVA y transporte, empresas, WhatsApp)."
+ },
+ {
+  "id": "2026-12-12-claude-alua-purgar-2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-12-lumen-alua-navidad-enlace-empresas",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "Llevamos el mismo menú de Navidad a tu empresa en Valencia, con IVA y transporte incluidos. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos.</p>",
+  "poner": "Llevamos el mismo menú de Navidad a tu empresa en Valencia, con IVA y transporte incluidos. Tú eliges el día, cada persona elige su segundo y nosotros lo entregamos y lo montamos. Y para reuniones y eventos del resto del año, mira nuestro <a href=\"https://aluacatering.es/catering-para-empresas-en-valencia/\">catering para empresas en Valencia</a>.</p>",
+  "nota": "Lumen 12-dic (recomendación 3 de Álex): enlazar catering para empresas (360 impresiones, puesto 43,7) desde el menú de Navidad, la página más visitada. Solo en el párrafo visible, no en datos estructurados."
+ },
+ {
+  "id": "2026-12-12-lumen-alua-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-14-ejecutor-alua-plantillas-hf",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-14-ejecutor-alua-redir-menus",
+  "accion": "redireccion",
+  "de": "/menus/",
+  "a": "/catering-canapes-valencia/"
+ },
+ {
+  "id": "2026-12-14-ejecutor-alua-purgar-propuestas",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-14-ejecutor-alua-plantillas-hf-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-14-ejecutor-alua-plantillas-hf-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-14-ejecutor-alua-plantillas-hf-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-15-claude-alua-enlace-casera-463",
+  "accion": "reemplazar",
+  "post_id": 463,
+  "buscar": "ofrecemos entrega a domicilio o recogida.",
+  "poner": "ofrecemos entrega a domicilio o recogida. Para el día a día, tienes nuestra <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera para llevar en Valencia</a>."
+ },
+ {
+  "id": "2026-12-15-claude-alua-enlace-casera-2566",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "Confírmanos la dirección y te indicaremos disponibilidad y condiciones del servicio.",
+  "poner": "Confírmanos la dirección y te indicaremos disponibilidad y condiciones del servicio. ¿Buscas la comida diaria para tu equipo? Mira nuestra <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera para llevar en Valencia</a>."
+ },
+ {
+  "id": "2026-12-15-claude-alua-enlace-casera-2768",
+  "accion": "reemplazar",
+  "post_id": 2768,
+  "buscar": "jornadas profesionales y otros eventos corporativos en Valencia.",
+  "poner": "jornadas profesionales y otros eventos corporativos en Valencia. Si lo que necesitáis es la comida del día, tenemos <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera para llevar en Valencia</a>."
+ },
+ {
+  "id": "2026-12-15-claude-alua-enlace-casera-2774",
+  "accion": "reemplazar",
+  "post_id": 2774,
+  "buscar": "olvidarte de cocinar, preparar bandejas y organizar toda la comida.",
+  "poner": "olvidarte de cocinar, preparar bandejas y organizar toda la comida. Y si solo quieres resolver la comida del día, prueba nuestra <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera para llevar en Valencia</a>."
+ },
+ {
+  "id": "2026-12-15-claude-alua-purgar-casera",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-15-lumen-alua-seo-ajustes-v22",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen (recomendación 1 de Álex): descripción del menú de Navidad empieza por «Pide hasta el 28 de diciembre»"
+ },
+ {
+  "id": "2026-12-15-lumen-alua-purgar-v22",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-navidad-plazo-precio",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos</p>",
+  "poner": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos<br>Pide hasta el 28 de diciembre</p>"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-clarity-precio",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "<p class=\"nav-amount\">35&nbsp;€</p>",
+  "poner": "<p class=\"nav-amount\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20consultar%20disponibilidad%20para%20el%20men%C3%BA%20de%20Navidad%202026.%0AFecha%3A%0ADirecci%C3%B3n%20de%20entrega%3A%0AN%C3%BAmero%20de%20personas%3A%0ASegundos%20elegidos%20(si%20ya%20los%20sabemos)%3A\" style=\"color:inherit;text-decoration:none\" aria-label=\"Pedir el menú de Navidad por WhatsApp\">35&nbsp;€</a></p>"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-clarity-precio-boton",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos<br>Pide hasta el 28 de diciembre</p>",
+  "poner": "<p class=\"nav-minimum\">Mínimo 4 personas<br>IVA y transporte incluidos<br>Pide hasta el 28 de diciembre</p><p style=\"margin-top:1rem\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20consultar%20disponibilidad%20para%20el%20men%C3%BA%20de%20Navidad%202026.%0AFecha%3A%0ADirecci%C3%B3n%20de%20entrega%3A%0AN%C3%BAmero%20de%20personas%3A%0ASegundos%20elegidos%20(si%20ya%20los%20sabemos)%3A\" style=\"display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:.66rem 1.14rem;border-radius:5px;background:var(--nav-gold,#c9a85c);color:#203027;font-weight:700;text-decoration:none\">Pedir por WhatsApp</a></p>"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-clarity-final",
+  "accion": "reemplazar",
+  "post_id": 2893,
+  "buscar": "<p class=\"nav-related\">Para otras celebraciones, consulta el <a href=\"/catering-a-domicilio-en-valencia/\">servicio de catering a domicilio en Valencia</a>.</p>",
+  "poner": "<div class=\"nav-final\" style=\"margin:2rem auto 0;padding:clamp(20px,4vw,40px);text-align:center;border:1px solid rgba(255,211,110,.55);border-radius:18px;background:rgba(255,255,255,.08)\"><p style=\"margin:0 0 .4rem;font-size:1.25rem;font-weight:700;color:#ffd36e\">¿Lo pedimos ya? 35 € por persona, hasta el 28 de diciembre</p><p style=\"margin:0 0 1rem\">Dinos la fecha, la dirección y cuántos sois, y te confirmamos por WhatsApp.</p><p style=\"margin:0\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20consultar%20disponibilidad%20para%20el%20men%C3%BA%20de%20Navidad%202026.%0AFecha%3A%0ADirecci%C3%B3n%20de%20entrega%3A%0AN%C3%BAmero%20de%20personas%3A%0ASegundos%20elegidos%20(si%20ya%20los%20sabemos)%3A\" style=\"display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:.66rem 1.4rem;border-radius:5px;background:#c8102e;color:#fff;font-weight:700;text-decoration:none\">Pedir el menú por WhatsApp</a></p></div><p class=\"nav-related\">Para otras celebraciones, consulta el <a href=\"/catering-a-domicilio-en-valencia/\">servicio de catering a domicilio en Valencia</a>.</p>"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-clarity-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-negocio-local-seo-v24",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca (propuesta de Romu): datos de negocio local (FoodEstablishment) en la portada"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-negocio-local-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-platos-preparados",
+  "accion": "reemplazar",
+  "post_id": 2472,
+  "buscar": "Pide hoy y empieza a simplificar la comida en tu trabajo.",
+  "poner": "Pide hoy y empieza a simplificar la comida en tu trabajo.</p><h3 id=\"platos-preparados\" style=\"margin-top:2rem\">Platos preparados y comida por encargo a domicilio</h3><p>¿Buscas platos preparados a domicilio en Valencia o comida por encargo? En ALUA cocinamos comida casera y te la dejamos lista para comer: te la llevamos a domicilio o la recoges tú.</p><ul style=\"text-align:left;display:inline-block;margin:0 auto 1rem\"><li><strong>Para casa:</strong> menú con platos caseros listos para comer.</li><li><strong>Para oficinas:</strong> bandejas y menú diario o semanal para tu equipo.</li><li><strong>Para empresas, clínicas, hospitales y entidades públicas:</strong> menús para equipos de trabajo.</li><li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li></ul><p><strong>Cómo encargarla:</strong> escríbenos por WhatsApp al 653 058 456 con la fecha, el lugar y cuántos sois, o rellena el formulario de abajo, y te respondemos rápido.</p><p style=\"margin-top:1rem\"><a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20encargar%20comida%20casera.%0AFecha%3A%0ALugar%20(casa%20u%20oficina)%3A%0APersonas%3A%0AA%20domicilio%20o%20para%20recoger%3A\" style=\"display:inline-flex;min-height:46px;align-items:center;justify-content:center;padding:.66rem 1.14rem;border-radius:5px;background:#c9a85c;color:#203027;font-weight:700;text-decoration:none\">Encargar comida por WhatsApp</a>"
+ },
+ {
+  "id": "2026-12-16-tuerca-alua-platos-preparados-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-wrap",
+  "accion": "reemplazar",
+  "buscar": "width:min(1160px,calc(100% - 28px));",
+  "poner": "width:calc(100% - clamp(28px,6vw,160px));"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-container",
+  "accion": "reemplazar",
+  "buscar": "width:min(1180px,calc(100% - 40px));",
+  "poner": "width:calc(100% - clamp(40px,6vw,160px));"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-container-movil",
+  "accion": "reemplazar",
+  "buscar": "width:min(100% - 28px,1180px);",
+  "poner": "width:calc(100% - 28px);"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-xmas",
+  "accion": "reemplazar",
+  "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
+  "poner": ".xmas-in{max-width:none;margin:0 auto}"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-ancho-completo-v10",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-ancho-completo.php",
+  "nota": "Orden del dueño 16-dic: canapés, catering para empresas y menú de Navidad a todo el ancho"
+ },
+ {
+  "id": "2026-12-16-tuerca-ancho-completo-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-siguiente-paso-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-siguiente-paso.php",
+  "nota": "Clarity coffee break: 34 de 40 clics en PC sin efecto en las tarjetas de opciones; cada tarjeta lleva a presupuesto por WhatsApp"
+ },
+ {
+  "id": "2026-12-16-tuerca-siguiente-paso-v12-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-seo-ajustes-v26",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca 16-dic: descripción de comida casera con «comida para empresas a domicilio» (Álex) y título de Elementor oculto de la portada a H2"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-empresas-css",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": ".alua-hero h1 em{",
+  "poner": ".alua-hero h1 em,.alua-hero #alua-hero-title em{"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-empresas-abre",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "<h1 id=\"alua-hero-title\">",
+  "poner": "<h2 id=\"alua-hero-title\">"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-empresas-cierra",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "</h1>",
+  "poner": "</h2>"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-domicilio-abre",
+  "accion": "reemplazar",
+  "post_id": 2774,
+  "buscar": "<h1 class=\"alua-h1\">",
+  "poner": "<h2 class=\"alua-h1\">"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-domicilio-abre2",
+  "accion": "reemplazar",
+  "post_id": 2774,
+  "buscar": "<h1>",
+  "poner": "<h2>"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-domicilio-cierra",
+  "accion": "reemplazar",
+  "post_id": 2774,
+  "buscar": "</h1>",
+  "poner": "</h2>"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-coffee-abre",
+  "accion": "reemplazar",
+  "post_id": 2768,
+  "buscar": "<h1 class=\"alua-h1\">",
+  "poner": "<h2 class=\"alua-h1\">"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-coffee-abre2",
+  "accion": "reemplazar",
+  "post_id": 2768,
+  "buscar": "<h1>",
+  "poner": "<h2>"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-coffee-cierra",
+  "accion": "reemplazar",
+  "post_id": 2768,
+  "buscar": "</h1>",
+  "poner": "</h2>"
+ },
+ {
+  "id": "2026-12-16-tuerca-h1-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-redir-fuera",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-redirecciones-fuera.php",
+  "nota": "Tuerca 16-dic: la redirección vieja de Redirection de /catering-cumpleanos-valencia/ deja de aplicarse (página nueva)"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-seo-27",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca 16-dic (Romu): canapés pasa a «Bandejas de canapés a domicilio en Valencia» para no pisar cumpleaños"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-pagina",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "titulo": "Catering para cumpleaños en Valencia",
+  "slug": "catering-cumpleanos-valencia",
+  "plantilla": "elementor_header_footer",
+  "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/catering-cumpleanos-valencia.html",
+  "extracto": "Catering para cumpleaños en Valencia: menú ALÚA Young, canapés y servicio completo con barra, a domicilio o en local.",
+  "seo_titulo": "Catering cumpleaños Valencia: infantil y adultos | ALUA",
+  "seo_desc": "Catering de cumpleaños en Valencia a domicilio o en local: merienda infantil, picoteo y canapés para adultos. Pide presupuesto por WhatsApp con fecha e invitados.",
+  "nota": "Propuesta de Romu 16-dic aplicada sola por Tuerca; sin raciones ni pedido mínimo (no publicados)"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-canapes-h1",
+  "accion": "reemplazar",
+  "post_id": 2254,
+  "buscar": "Catering con canapés para cumpleaños en Valencia",
+  "poner": "Bandejas de canapés a domicilio en Valencia"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-canapes-enlace",
+  "accion": "reemplazar",
+  "post_id": 2254,
+  "buscar": "Catering para cumpleaños en Valencia",
+  "poner": "<a href=\"https://aluacatering.es/catering-cumpleanos-valencia/\">Catering para cumpleaños en Valencia</a>"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-domicilio-enlace",
+  "accion": "reemplazar",
+  "post_id": 2774,
+  "buscar": "href=\"/pedir-presupuesto/\"",
+  "poner": "href=\"/catering-cumpleanos-valencia/\""
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-sin-titulo",
+  "accion": "meta",
+  "post_id": 2991,
+  "meta": {
+   "site-post-title": "disabled"
+  }
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-purgar2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-ancho",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 2991,
+  "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/catering-cumpleanos-valencia.html",
+  "nota": "Tuerca: a todo el ancho (la plantilla lo dejaba en 1200 px)"
+ },
+ {
+  "id": "2026-12-16-tuerca-cumple-purgar3",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-ancho-14",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-ancho-completo.php",
+  "nota": "Tuerca: cumpleaños (2991) sin el límite de 1200 px de Astra"
+ },
+ {
+  "id": "2026-12-16-tuerca-ancho-14-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-siguiente-paso-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-siguiente-paso.php",
+  "nota": "Clarity contacto: correos de la frase como enlaces (4 de 6 clics sin efecto), caja Contacto directo con enlaces como botones y dirección a Google Maps (2 de 6), botón WhatsApp"
+ },
+ {
+  "id": "2026-12-16-tuerca-siguiente-paso-v13-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-paella-foto1",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "draft",
+  "titulo": "Paella a domicilio en Valencia",
+  "slug": "paella-a-domicilio-valencia",
+  "plantilla": "elementor_header_footer",
+  "contenido": "<p>Borrador</p>",
+  "imagen_url": "https://images.pexels.com/photos/19524049/pexels-photo-19524049.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "imagen_alt": "Foto de ejemplo de arroz con marisco en paella",
+  "nota": "Tuerca: borrador para subir la foto de ejemplo de arroz con marisco (Pexels, Marcelo Verfe, licencia libre); orden del dueño"
+ },
+ {
+  "id": "2026-12-16-tuerca-paella-pagina",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 2996,
+  "estado": "publish",
+  "titulo": "Paella a domicilio en Valencia",
+  "slug": "paella-a-domicilio-valencia",
+  "plantilla": "elementor_header_footer",
+  "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/paella-a-domicilio-valencia.html",
+  "extracto": "Paella valenciana (15 € la ración) y arroz del señoret (17 €) por encargo en Valencia, mínimo 2 raciones: para recoger en el local o a domicilio por 8 € más, con 2 días de antelación.",
+  "seo_titulo": "Paella a domicilio y para llevar en Valencia | ALUA Catering",
+  "seo_desc": "Paella valenciana a 15 € y arroz del señoret a 17 € la ración (mínimo 2). Recógela en Extramurs o a domicilio por +8 €. Encarga por WhatsApp con 2 días.",
+  "imagen_url": "https://images.pexels.com/photos/24906297/pexels-photo-24906297.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  "imagen_alt": "Paella valenciana por encargo en Valencia (foto de ejemplo)",
+  "nota": "Tuerca 16-dic: página nueva de paellas por encargo con los datos del dueño (orden del dueño, propuesta de Romu). Fotos de ejemplo de Pexels (licencia libre)"
+ },
+ {
+  "id": "2026-12-16-tuerca-paella-sin-titulo",
+  "accion": "meta",
+  "post_id": 2996,
+  "meta": {
+   "site-post-title": "disabled"
+  }
+ },
+ {
+  "id": "2026-12-16-tuerca-paella-enlace-comida",
+  "accion": "reemplazar",
+  "post_id": 2472,
+  "buscar": "<li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li></ul>",
+  "poner": "<li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li><li><strong>Paellas por encargo:</strong> <a href=\"https://aluacatering.es/paella-a-domicilio-valencia/\">paella a domicilio en Valencia</a> y para llevar, desde 15 € la ración.</li></ul>"
+ },
+ {
+  "id": "2026-12-16-tuerca-paella-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-paella-pagina2",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 2996,
+  "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/paella-a-domicilio-valencia.html",
+  "imagen_url": "https://raw.githubusercontent.com/Haruuth/levantehub-contenido/main/oficina/wordpress/contenido/aluacatering.es/paella-valenciana-ejemplo.jpg",
+  "imagen_alt": "Paella valenciana por encargo en Valencia (foto de ejemplo)",
+  "nota": "Tuerca: foto de ejemplo recortada (sin el cartel de otro restaurante), sin la imagen destacada repetida arriba y sin migas duplicadas"
+ },
+ {
+  "id": "2026-12-16-tuerca-paella-purgar2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-siguiente-paso-v14-alua",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-siguiente-paso.php",
+  "nota": "Tuerca: Clarity, hallazgos del mapa de calor (v1.4)"
+ },
+ {
+  "id": "2026-12-16-tuerca-clarity-v14-purgar-alua",
+  "accion": "purgar"
+ }
 ]

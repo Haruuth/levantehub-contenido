@@ -1,498 +1,514 @@
 [
-  {
-    "id": "2026-12-05-prueba-instalacion",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-desc-actualidad",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 19895,
-    "seo_desc": "Horarios de bares y pubs en Valencia 2026, terrazas, licencias, alérgenos y derecho de admisión: la actualidad de la hostelería en Valencia."
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-desc-reserva-unico",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 20024,
-    "seo_desc": "Reserva en ÚNICO Valencia por WhatsApp al 637 030 809: cócteles, cachimbas y futbolín en C/ Joan Llorenç 55."
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-desc-reserva-iconic",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 20025,
-    "seo_desc": "Reserva en ICONIC Club Valencia por WhatsApp al 637 030 809: pub de música de los 80 y 90."
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-desc-trabaja",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 507,
-    "seo_desc": "Trabaja con nosotros en ÚNICO Valencia: recibimos candidaturas para barra, sala y apoyo de servicio. Completa tu candidatura o envía tu CV por email."
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-h1-actualidad-abre",
-    "accion": "reemplazar",
-    "post_id": 19895,
-    "buscar": "<h1>Valencia: hosteler",
-    "poner": "<h2 class=uv-h1 style=font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px>Valencia: hosteler"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-h1-actualidad-cierra",
-    "accion": "reemplazar",
-    "post_id": 19895,
-    "buscar": "normativa.</h1>",
-    "poner": "normativa.</h2>"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-h1-actualidad-cierra-json",
-    "accion": "reemplazar",
-    "post_id": 19895,
-    "buscar": "normativa.<\\/h1>",
-    "poner": "normativa.<\\/h2>"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-h1-bar-abre",
-    "accion": "reemplazar",
-    "post_id": 19898,
-    "buscar": "<h1>Abrir un bar en Valencia",
-    "poner": "<h2 class=uv-h1 style=font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px>Abrir un bar en Valencia"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-h1-bar-cierra",
-    "accion": "reemplazar",
-    "post_id": 19898,
-    "buscar": "y pasos</h1>",
-    "poner": "y pasos</h2>"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-h1-bar-cierra-json",
-    "accion": "reemplazar",
-    "post_id": 19898,
-    "buscar": "y pasos<\\/h1>",
-    "poner": "y pasos<\\/h2>"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-redir-eventos",
-    "accion": "redireccion",
-    "de": "/eventos/",
-    "a": "/reservas-para-grupos-valencia/"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-redir-galeria",
-    "accion": "redireccion",
-    "de": "/galeria/",
-    "a": "/"
-  },
-  {
-    "id": "2026-12-06-ejecutor-unico-dardos-borrador",
-    "accion": "guardar",
-    "tipo": "page",
-    "estado": "draft",
-    "titulo": "Dardos en Valencia",
-    "slug": "dardos-en-valencia",
-    "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/dardos-en-valencia.html",
-    "seo_titulo": "Bar con dardos en Valencia: dardos y futbolines | ÚNICO",
-    "seo_desc": "Pub con dardos y dos futbolines en Juan Llorens 55 (Extramurs), cerca del centro de Valencia. De martes a domingo, 18:00-02:00. Reserva por WhatsApp."
-  },
-  {
-    "id": "2026-12-06-v12-comprobar",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-lumen-unico-dardos-sin-titulo",
-    "accion": "meta",
-    "post_id": 20096,
-    "meta": {
-      "site-post-title": "disabled"
-    }
-  },
-  {
-    "id": "2026-12-06-lumen-unico-dardos-publicar",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 20096,
-    "estado": "publish",
-    "titulo": "Dardos en Valencia",
-    "slug": "dardos-en-valencia",
-    "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/dardos-en-valencia.html",
-    "seo_titulo": "Bar con dardos en Valencia: dardos y futbolines | ÚNICO",
-    "seo_desc": "Pub con dardos y dos futbolines en Juan Llorens 55 (Extramurs), cerca del centro de Valencia. De martes a domingo, 18:00-02:00. Reserva por WhatsApp."
-  },
-  {
-    "id": "2026-12-06-lumen-unico-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-06-ejecutor2-unico-redir-eventos",
-    "accion": "redireccion",
-    "de": "/eventos/",
-    "a": "/reservas-para-grupos-valencia/"
-  },
-  {
-    "id": "2026-12-06-ejecutor2-unico-redir-galeria",
-    "accion": "redireccion",
-    "de": "/galeria/",
-    "a": "/"
-  },
-  {
-    "id": "2026-12-06-v13-elementor-seguro",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-06-v14-menus",
-    "accion": "actualizar_archivo",
-    "archivo": "levantehub-oficina-cola.php"
-  },
-  {
-    "id": "2026-12-07-estilo-paginas-v1",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-estilo-paginas.php"
-  },
-  {
-    "id": "2026-12-07-claude-clarity",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php"
-  },
-  {
-    "id": "2026-12-07-claude-clarity-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-07-claude-clarity-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
-  },
-  {
-    "id": "2026-12-08-ejecutor-unico-nochevieja-mejora",
-    "accion": "reemplazar",
-    "post_id": 20070,
-    "buscar": "<p class=\"xmas-note\">Horario especial solo para estas fechas. El resto de diciembre, ÚNICO abre de martes a domingo de 18:00 a 02:00.</p>",
-    "poner": "<p class=\"xmas-note\">Horario especial solo para estas fechas. El resto de diciembre, ÚNICO abre de martes a domingo de 18:00 a 02:00.</p>\n<style>\n.xmas-more{max-width:900px;margin:56px auto 0;text-align:left}\n.xmas-more h2{font-size:clamp(24px,3.2vw,34px);line-height:1.15;margin:40px 0 12px;color:var(--ink)}\n.xmas-more h2 .acc{color:var(--a)}\n.xmas-more p,.xmas-more li{font-size:17px;line-height:1.6;color:var(--ink);opacity:.92}\n.xmas-more a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}\n.xmas-more ul{padding-left:20px;margin:0 0 8px}\n.xmas-more details{border-top:1px solid rgba(246,242,236,.2);padding:14px 0}\n.xmas-more details:last-of-type{border-bottom:1px solid rgba(246,242,236,.2)}\n.xmas-more summary{cursor:pointer;font-weight:700;font-size:17px}\n.xmas-more details p{margin:10px 0 0}\n</style>\n<div class=\"xmas-more\">\n<h2>Nochevieja en Valencia: <span class=\"acc\">31 de diciembre</span>, después de las uvas</h2>\n<p>La noche del 31 de diciembre ÚNICO abre a las 00:15, justo después de las uvas, y está abierto hasta las 03:30. Si queréis seguir, ICONIC, enfrente, en el número 56, cierra a las 05:00. Los dos están en la Calle Joan Llorenç (Juan Llorens), en Extramurs, Valencia: ÚNICO en el 55 e ICONIC en el 56.</p>\n<p>La entrada es libre hasta completar aforo. Si queréis asegurar mesa para recibir el año, se reserva con pago previo:</p>\n<ul><li><strong>Mesa hasta 5 personas: 50 €</strong>, con 1 cachimba, cava y chupitos de regalo.</li><li><strong>Grupos de más de 5:</strong> 15 € por persona.</li></ul>\n<h2>Nochebuena en <span class=\"acc\">ÚNICO</span> e <span class=\"acc\">ICONIC</span></h2>\n<p>El 24 de diciembre, después de la cena, ÚNICO abre de 23:30 a 03:00 e ICONIC de 23:30 a 04:30. El 25 de diciembre (Navidad) y el 1 de enero (Año Nuevo) los dos locales están cerrados.</p>\n<h2>Fin de año en grupo, con cachimba y cócteles</h2>\n<p>Si venís muchos, mirad cómo funcionan las <a href=\"https://unicovalencia.com/reservas-para-grupos-valencia/\">reservas para grupos en Valencia</a>. En ÚNICO tenéis más de 70 <a href=\"https://unicovalencia.com/sabores-de-cachimba-en-valencia/\">sabores de cachimba</a>, <a href=\"https://unicovalencia.com/cocteles/\">32 cócteles</a>, futbolín, dardos y DJ; y en <a href=\"https://unicovalencia.com/pub-en-valencia-centro/\">ICONIC Club</a>, los clásicos de los 80 y 90 y el pop-rock para cantar. El resto de diciembre también podéis venir de <a href=\"https://unicovalencia.com/tardeo-en-valencia/\">tardeo en Valencia</a>, de martes a domingo desde las 18:00.</p>\n<h2>Preguntas frecuentes de Nochevieja</h2>\n<details><summary>¿A qué hora abre ÚNICO en Nochevieja?</summary><p>El 31 de diciembre ÚNICO abre a las 00:15 y cierra a las 03:30. ICONIC abre también a las 00:15 y cierra a las 05:00.</p></details>\n<details><summary>¿Hay que reservar para Nochevieja?</summary><p>No es obligatorio: la entrada es libre hasta completar aforo. Para asegurar mesa se reserva con pago previo (mesa hasta 5 personas por 50 €, con 1 cachimba, cava y chupitos; grupos de más de 5, 15 € por persona). Escríbenos por WhatsApp con el día y cuántos sois.</p></details>\n<details><summary>¿Dónde está ÚNICO?</summary><p>En la Calle Joan Llorenç (Juan Llorens) 55, en Extramurs, Valencia. ICONIC está enfrente, en el número 56.</p></details>\n<details><summary>¿Abrís el 25 de diciembre y el 1 de enero?</summary><p>No. El día de Navidad (25 de diciembre) y el de Año Nuevo (1 de enero) ÚNICO e ICONIC están cerrados.</p></details>\n</div>",
-    "nota": "Orden del dueño (corregir, tarjeta de Monika 8-dic): H2, 31 de diciembre, dirección completa, preguntas frecuentes y enlaces internos; solo datos ya publicados en la página"
-  },
-  {
-    "id": "2026-12-08-ejecutor-seo-ajustes-v16",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php"
-  },
-  {
-    "id": "2026-12-08-ejecutor-unico-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-08-clarity-v12-interno",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
-  },
-  {
-    "id": "2026-12-08-clarity-v12-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-08-clarity-v13-interno",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-clarity.php",
-    "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
-  },
-  {
-    "id": "2026-12-08-clarity-v13-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-08-lumen-seo-ajustes-v18",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php"
-  },
-  {
-    "id": "2026-12-08-lumen-v18-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-11-ejecutor-seguridad-v10",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seguridad.php",
-    "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."
-  },
-  {
-    "id": "2026-12-11-ejecutor-seguridad-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seguridad.php",
-    "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
-  },
-  {
-    "id": "2026-12-13-lumen-seo-ajustes-v20",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Lumen (recomendación 2 de Álex): título y descripción de reservas para grupos con Navidad"
-  },
-  {
-    "id": "2026-12-13-lumen-v20-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-plantillas-hf",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-plantillas-hf.php"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-h1-actualidad",
-    "accion": "reemplazar",
-    "post_id": 19895,
-    "buscar": "<!-- wp:heading {\"level\":1} --><h2 class=uv-h1",
-    "poner": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-h1-abrir-bar",
-    "accion": "reemplazar",
-    "post_id": 19898,
-    "buscar": "<!-- wp:heading {\"level\":1} --><h2 class=uv-h1",
-    "poner": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-purgar-propuestas",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-h2-html-actualidad",
-    "accion": "reemplazar",
-    "post_id": 19895,
-    "buscar": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1",
-    "poner": "<!-- wp:html --><h2 class=uv-h1"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-h2-cierre-actualidad",
-    "accion": "reemplazar",
-    "post_id": 19895,
-    "buscar": "hostelería, ocio y normativa.</h2><!-- /wp:heading -->",
-    "poner": "hostelería, ocio y normativa.</h2><!-- /wp:html -->"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-h2-html-abrir-bar",
-    "accion": "reemplazar",
-    "post_id": 19898,
-    "buscar": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1",
-    "poner": "<!-- wp:html --><h2 class=uv-h1"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-h2-cierre-abrir-bar",
-    "accion": "reemplazar",
-    "post_id": 19898,
-    "buscar": "declaración responsable y pasos</h2><!-- /wp:heading -->",
-    "poner": "declaración responsable y pasos</h2><!-- /wp:html -->"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-purgar-h2",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-plantillas-hf-v11",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-plantillas-hf.php"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-h2-elementor-actualidad",
-    "accion": "reemplazar",
-    "post_id": 19895,
-    "buscar": "<h1 class=\"wp-block-heading\">Valencia: hosteler",
-    "poner": "<h2 class=\"wp-block-heading uv-h1\" style=\"font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px\">Valencia: hosteler"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-h2-elementor-abrir-bar",
-    "accion": "reemplazar",
-    "post_id": 19898,
-    "buscar": "<h1 class=\"wp-block-heading\">Abrir un bar en Valencia",
-    "poner": "<h2 class=\"wp-block-heading uv-h1\" style=\"font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px\">Abrir un bar en Valencia"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-purgar-h2-elementor",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-plantillas-hf-v12",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-plantillas-hf.php"
-  },
-  {
-    "id": "2026-12-14-ejecutor-unico-plantillas-hf-v13",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-plantillas-hf.php"
-  },
-  {
-    "id": "2026-12-15-monika-impostor-mejora",
-    "accion": "reemplazar",
-    "post_id": 19536,
-    "buscar": "\r\n\r\n<script>\r\n",
-    "poner": "\r\n\r\n<!-- MEJORA 15-dic-2026 (Monika): reglas, palabras por temas, Navidad y preguntas frecuentes, debajo del juego -->\n<style>\n.uimp{--bg:#0d0b0b;--bg2:#161212;--bg3:#211a1a;--ink:#f5efe6;--mute:#b9aea3;--line:#3a302d;--red:#e1151b;--amber:#ffb547;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:var(--bg);color:var(--ink);font-family:inherit;text-align:left}\nhtml,body{overflow-x:clip}\n.uimp *{box-sizing:border-box}\n.uimp .uimp-in{max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(18px,4vw,48px)}\n.uimp .uimp-kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid var(--line);padding:.4em .9em;border-radius:99px;margin-bottom:14px}\n.uimp h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;font-weight:800;margin:0 0 .6em;color:var(--ink)}\n.uimp h3{font-size:1.15rem;line-height:1.3;font-weight:800;margin:0 0 .4em;color:var(--ink)}\n.uimp p,.uimp li{color:var(--mute);font-size:1.05rem;line-height:1.7}\n.uimp strong{color:var(--ink)}\n.uimp a{color:var(--amber)}\n.uimp .uimp-lead{max-width:860px}\n.uimp .uimp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 0;padding:0;list-style:none;counter-reset:paso}\n.uimp .uimp-steps li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:paso}\n.uimp .uimp-steps li::before{content:counter(paso);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;margin-bottom:10px}\n.uimp .uimp-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}\n.uimp .uimp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}\n.uimp .uimp-card{background:var(--bg3);border:1px solid var(--line);border-radius:18px;padding:22px}\n.uimp .uimp-card p{margin:0}\n.uimp .uimp-xmas{background:radial-gradient(90% 80% at 0% 0%,rgba(225,21,27,.18),transparent 60%),var(--bg)}\n.uimp .uimp-tips{margin:14px 0 0;padding-left:1.2em}\n.uimp details{background:var(--bg3);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 12px}\n.uimp summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:1.05rem}\n.uimp details p{margin:.7em 0 0}\n.uimp .uimp-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px)}\n.uimp .uimp-btns{display:flex;flex-wrap:wrap;gap:12px}\n.uimp .uimp-btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.4em;border-radius:99px;font-weight:700;text-decoration:none!important}\n.uimp .uimp-btn--red{background:var(--red);color:#fff!important}\n.uimp .uimp-btn--wa{background:#25d366;color:#08130c!important}\n.uimp .uimp-btn--line{border:1px solid var(--line);color:var(--ink)!important}\n@media (max-width:980px){.uimp .uimp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media (max-width:860px){.uimp .uimp-cards,.uimp .uimp-cta{grid-template-columns:1fr}}\n@media (max-width:560px){.uimp .uimp-steps{grid-template-columns:1fr}}\nbody.unico-game-fullscreen .uimp{display:none!important}\n</style>\n<div class=\"uimp\">\n\n<section class=\"uimp-in\">\n<span class=\"uimp-kicker\">Reglas · 3 a 16 jugadores</span>\n<h2>Cómo se juega al Impostor</h2>\n<p class=\"uimp-lead\">El <strong>juego del Impostor</strong> es un juego de palabras y faroles para grupos: todos reciben la misma palabra secreta menos uno (o varios), el impostor, que no la sabe y tiene que disimular. Con este juego online solo necesitáis <strong>un móvil que os vais pasando</strong>, sin descargar nada.</p>\n<ol class=\"uimp-steps\">\n<li><h3>Reparte las palabras</h3><p>Añadid vuestros nombres arriba. Cada jugador mantiene pulsada su tarjeta, mira su palabra a escondidas y pasa el móvil.</p></li>\n<li><h3>Una pista por cabeza</h3><p>Por turnos, cada uno dice una palabra o frase corta relacionada con la secreta, sin decirla. Ni muy obvia ni muy rara.</p></li>\n<li><h3>El impostor improvisa</h3><p>No sabe la palabra: escucha a los demás e intenta decir algo que encaje para que no le pillen.</p></li>\n<li><h3>Votad al sospechoso</h3><p>Tras una o dos rondas de pistas, votad. Si pilláis al impostor, gana el grupo; si se libra, gana él.</p></li>\n</ol>\n<ul class=\"uimp-tips\">\n<li><strong>¿Cuántos impostores?</strong> Con 3 a 6 jugadores, uno. A partir de 7 u 8 jugadores, dos o tres se lo ponen más difícil al grupo.</li>\n<li><strong>Pista para el impostor:</strong> si sois nuevos o hay niños, activadla; si sois expertos, quitadla.</li>\n<li><strong>Regla de oro:</strong> nadie puede repetir una pista que ya se ha dicho.</li>\n</ul>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Palabras para el Impostor por temas</h2>\n<p class=\"uimp-lead\">Si jugáis sin móvil (con papelitos) o queréis ideas para vuestras propias rondas, aquí tenéis listas listas para usar. Elegid un tema y que alguien que no juegue escriba las palabras.</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🍕 Comida</h3><p>Paella, croqueta, pizza, sushi, churros, tortilla de patatas, gazpacho, hamburguesa, horchata, palomitas, kebab, fartons.</p></div>\n<div class=\"uimp-card\"><h3>🎬 Películas y series</h3><p>Titanic, Shrek, El Rey León, Harry Potter, Star Wars, Toy Story, Frozen, Jurassic Park, Mamma Mia, Spiderman, Batman, Los Simpson.</p></div>\n<div class=\"uimp-card\"><h3>⭐ Famosos y personajes</h3><p>Futbolista, cantante de reguetón, youtuber, presidente, astronauta, superhéroe, pirata, mago, vampiro, Papá Noel, cocinero de la tele, influencer.</p></div>\n<div class=\"uimp-card\"><h3>📍 Lugares</h3><p>Playa, aeropuerto, hospital, gimnasio, biblioteca, discoteca, supermercado, estadio, museo, zoo, cine, mercado.</p></div>\n<div class=\"uimp-card\"><h3>🐾 Animales</h3><p>Pingüino, jirafa, delfín, murciélago, canguro, pulpo, camello, búho, tiburón, koala, flamenco, caracol.</p></div>\n<div class=\"uimp-card\"><h3>🎉 Valencia</h3><p>Fallas, mascletà, Turia, Ciudad de las Artes, horchata, Mestalla, La Malvarrosa, El Carmen, ninot, buñuelos, Mercado Central, Albufera.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in uimp-xmas\">\n<h2>Palabras de Navidad para el Impostor</h2>\n<p class=\"uimp-lead\">Las fiestas son el mejor momento para jugar: muchos en la mesa y sobremesas largas. Estas palabras funcionan con familia, amigos o la cena de empresa:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🎄 Fiestas</h3><p>Nochebuena, Nochevieja, Reyes Magos, Papá Noel, árbol de Navidad, belén, campanadas, cabalgata, villancico, amigo invisible, lotería, calendario de Adviento.</p></div>\n<div class=\"uimp-card\"><h3>🍬 Mesa de Navidad</h3><p>Turrón, polvorón, mazapán, roscón de Reyes, uvas, marisco, cordero, cava, mantecado, bombones, peladillas, cena de empresa.</p></div>\n<div class=\"uimp-card\"><h3>❄️ Invierno</h3><p>Muñeco de nieve, bufanda, chimenea, trineo, reno, estrella, regalo, papel de regalo, guirnalda, jersey feo, chocolate caliente, pista de hielo.</p></div>\n</div>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Juegos para Navidad con amigos y en familia</h2>\n<p class=\"uimp-lead\">El Impostor es de los <strong>juegos para jugar con amigos</strong> que mejor funcionan en grupo grande porque no necesita tablero ni preparación. Algunas ideas para que la noche no decaiga:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🕵️ Impostor por equipos</h3><p>Jugad varias rondas y apuntad quién ha pillado más impostores. El que menos acierte, elige el tema de la siguiente.</p></div>\n<div class=\"uimp-card\"><h3>🎁 Edición amigo invisible</h3><p>Usad como palabras los regalos que os habéis hecho. Las pistas dan muchas risas.</p></div>\n<div class=\"uimp-card\"><h3>🎯 Del móvil al pub</h3><p>Si salís en grupo, completad la noche con <a href=\"https://unicovalencia.com/dardos-en-valencia/\">dardos</a> o una partida de <a href=\"https://unicovalencia.com/torneo-futbolin-valencia/\">futbolín</a> en ÚNICO.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in\">\n<h2>Preguntas frecuentes sobre el juego del Impostor</h2>\n<details><summary>¿El juego del Impostor online es gratis?</summary><p>Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.</p></details>\n<details><summary>¿Cuántas personas hacen falta para jugar al Impostor?</summary><p>Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.</p></details>\n<details><summary>¿Cuántos impostores pongo?</summary><p>Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.</p></details>\n<details><summary>¿Qué palabras son buenas para jugar al Impostor?</summary><p>Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.</p></details>\n<details><summary>¿Cómo gana el impostor?</summary><p>Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.</p></details>\n<details><summary>¿Se puede jugar con niños o en familia?</summary><p>Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.</p></details>\n</section>\n\n<section class=\"uimp-in\" style=\"padding-top:0\">\n<div class=\"uimp-cta\">\n<div>\n<h2>¿Jugáis en persona? Reserva para tu grupo en ÚNICO</h2>\n<p>Si queréis quedar con vuestro grupo, en <strong>ÚNICO</strong> (Calle Joan Llorenç / Juan Llorens 55, Extramurs) tenéis cócteles, cachimbas, dardos y futbolines. Para grupos y cumpleaños, reserva tu mesa y te confirmamos la disponibilidad. Más información en <a href=\"https://unicovalencia.com/reservas-para-grupos-valencia/\">reservas para grupos en Valencia</a>.</p>\n</div>\n<div class=\"uimp-btns\">\n<a class=\"uimp-btn uimp-btn--red\" href=\"https://unicovalencia.com/reserva-unico/?modo=mesa\">📅 Reservar mesa</a>\n<a class=\"uimp-btn uimp-btn--wa\" href=\"https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20mi%20grupo\" target=\"_blank\" rel=\"noopener\">💬 WhatsApp 637 030 809</a>\n</div>\n</div>\n</section>\n\n</div>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿El juego del Impostor online es gratis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántas personas hacen falta para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántos impostores pongo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué palabras son buenas para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo gana el impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.\"}},{\"@type\":\"Question\",\"name\":\"¿Se puede jugar con niños o en familia?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.\"}}]}</script>\r\n\r\n<script>\r\n"
-  },
-  {
-    "id": "2026-12-15-monika-impostor-seo",
-    "accion": "guardar",
-    "post_id": 19536,
-    "tipo": "post",
-    "estado": "publish",
-    "seo_titulo": "Juego del Impostor online gratis: palabras y reglas | ÚNICO",
-    "seo_desc": "Juega al Impostor gratis desde un solo móvil y sin descargas. Reglas fáciles, palabras por temas y de Navidad para jugar con amigos o en familia."
-  },
-  {
-    "id": "2026-12-15-monika-impostor-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-15-monika-impostor-quitar-duplicado",
-    "accion": "reemplazar",
-    "post_id": 19536,
-    "buscar": "\r\n\r\n<!-- MEJORA 15-dic-2026 (Monika): reglas, palabras por temas, Navidad y preguntas frecuentes, debajo del juego -->\n<style>\n.uimp{--bg:#0d0b0b;--bg2:#161212;--bg3:#211a1a;--ink:#f5efe6;--mute:#b9aea3;--line:#3a302d;--red:#e1151b;--amber:#ffb547;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:var(--bg);color:var(--ink);font-family:inherit;text-align:left}\nhtml,body{overflow-x:clip}\n.uimp *{box-sizing:border-box}\n.uimp .uimp-in{max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(18px,4vw,48px)}\n.uimp .uimp-kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid var(--line);padding:.4em .9em;border-radius:99px;margin-bottom:14px}\n.uimp h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;font-weight:800;margin:0 0 .6em;color:var(--ink)}\n.uimp h3{font-size:1.15rem;line-height:1.3;font-weight:800;margin:0 0 .4em;color:var(--ink)}\n.uimp p,.uimp li{color:var(--mute);font-size:1.05rem;line-height:1.7}\n.uimp strong{color:var(--ink)}\n.uimp a{color:var(--amber)}\n.uimp .uimp-lead{max-width:860px}\n.uimp .uimp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 0;padding:0;list-style:none;counter-reset:paso}\n.uimp .uimp-steps li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:paso}\n.uimp .uimp-steps li::before{content:counter(paso);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;margin-bottom:10px}\n.uimp .uimp-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}\n.uimp .uimp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}\n.uimp .uimp-card{background:var(--bg3);border:1px solid var(--line);border-radius:18px;padding:22px}\n.uimp .uimp-card p{margin:0}\n.uimp .uimp-xmas{background:radial-gradient(90% 80% at 0% 0%,rgba(225,21,27,.18),transparent 60%),var(--bg)}\n.uimp .uimp-tips{margin:14px 0 0;padding-left:1.2em}\n.uimp details{background:var(--bg3);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 12px}\n.uimp summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:1.05rem}\n.uimp details p{margin:.7em 0 0}\n.uimp .uimp-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px)}\n.uimp .uimp-btns{display:flex;flex-wrap:wrap;gap:12px}\n.uimp .uimp-btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.4em;border-radius:99px;font-weight:700;text-decoration:none!important}\n.uimp .uimp-btn--red{background:var(--red);color:#fff!important}\n.uimp .uimp-btn--wa{background:#25d366;color:#08130c!important}\n.uimp .uimp-btn--line{border:1px solid var(--line);color:var(--ink)!important}\n@media (max-width:980px){.uimp .uimp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media (max-width:860px){.uimp .uimp-cards,.uimp .uimp-cta{grid-template-columns:1fr}}\n@media (max-width:560px){.uimp .uimp-steps{grid-template-columns:1fr}}\nbody.unico-game-fullscreen .uimp{display:none!important}\n</style>\n<div class=\"uimp\">\n\n<section class=\"uimp-in\">\n<span class=\"uimp-kicker\">Reglas · 3 a 16 jugadores</span>\n<h2>Cómo se juega al Impostor</h2>\n<p class=\"uimp-lead\">El <strong>juego del Impostor</strong> es un juego de palabras y faroles para grupos: todos reciben la misma palabra secreta menos uno (o varios), el impostor, que no la sabe y tiene que disimular. Con este juego online solo necesitáis <strong>un móvil que os vais pasando</strong>, sin descargar nada.</p>\n<ol class=\"uimp-steps\">\n<li><h3>Reparte las palabras</h3><p>Añadid vuestros nombres arriba. Cada jugador mantiene pulsada su tarjeta, mira su palabra a escondidas y pasa el móvil.</p></li>\n<li><h3>Una pista por cabeza</h3><p>Por turnos, cada uno dice una palabra o frase corta relacionada con la secreta, sin decirla. Ni muy obvia ni muy rara.</p></li>\n<li><h3>El impostor improvisa</h3><p>No sabe la palabra: escucha a los demás e intenta decir algo que encaje para que no le pillen.</p></li>\n<li><h3>Votad al sospechoso</h3><p>Tras una o dos rondas de pistas, votad. Si pilláis al impostor, gana el grupo; si se libra, gana él.</p></li>\n</ol>\n<ul class=\"uimp-tips\">\n<li><strong>¿Cuántos impostores?</strong> Con 3 a 6 jugadores, uno. A partir de 7 u 8 jugadores, dos o tres se lo ponen más difícil al grupo.</li>\n<li><strong>Pista para el impostor:</strong> si sois nuevos o hay niños, activadla; si sois expertos, quitadla.</li>\n<li><strong>Regla de oro:</strong> nadie puede repetir una pista que ya se ha dicho.</li>\n</ul>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Palabras para el Impostor por temas</h2>\n<p class=\"uimp-lead\">Si jugáis sin móvil (con papelitos) o queréis ideas para vuestras propias rondas, aquí tenéis listas listas para usar. Elegid un tema y que alguien que no juegue escriba las palabras.</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🍕 Comida</h3><p>Paella, croqueta, pizza, sushi, churros, tortilla de patatas, gazpacho, hamburguesa, horchata, palomitas, kebab, fartons.</p></div>\n<div class=\"uimp-card\"><h3>🎬 Películas y series</h3><p>Titanic, Shrek, El Rey León, Harry Potter, Star Wars, Toy Story, Frozen, Jurassic Park, Mamma Mia, Spiderman, Batman, Los Simpson.</p></div>\n<div class=\"uimp-card\"><h3>⭐ Famosos y personajes</h3><p>Futbolista, cantante de reguetón, youtuber, presidente, astronauta, superhéroe, pirata, mago, vampiro, Papá Noel, cocinero de la tele, influencer.</p></div>\n<div class=\"uimp-card\"><h3>📍 Lugares</h3><p>Playa, aeropuerto, hospital, gimnasio, biblioteca, discoteca, supermercado, estadio, museo, zoo, cine, mercado.</p></div>\n<div class=\"uimp-card\"><h3>🐾 Animales</h3><p>Pingüino, jirafa, delfín, murciélago, canguro, pulpo, camello, búho, tiburón, koala, flamenco, caracol.</p></div>\n<div class=\"uimp-card\"><h3>🎉 Valencia</h3><p>Fallas, mascletà, Turia, Ciudad de las Artes, horchata, Mestalla, La Malvarrosa, El Carmen, ninot, buñuelos, Mercado Central, Albufera.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in uimp-xmas\">\n<h2>Palabras de Navidad para el Impostor</h2>\n<p class=\"uimp-lead\">Las fiestas son el mejor momento para jugar: muchos en la mesa y sobremesas largas. Estas palabras funcionan con familia, amigos o la cena de empresa:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🎄 Fiestas</h3><p>Nochebuena, Nochevieja, Reyes Magos, Papá Noel, árbol de Navidad, belén, campanadas, cabalgata, villancico, amigo invisible, lotería, calendario de Adviento.</p></div>\n<div class=\"uimp-card\"><h3>🍬 Mesa de Navidad</h3><p>Turrón, polvorón, mazapán, roscón de Reyes, uvas, marisco, cordero, cava, mantecado, bombones, peladillas, cena de empresa.</p></div>\n<div class=\"uimp-card\"><h3>❄️ Invierno</h3><p>Muñeco de nieve, bufanda, chimenea, trineo, reno, estrella, regalo, papel de regalo, guirnalda, jersey feo, chocolate caliente, pista de hielo.</p></div>\n</div>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Juegos para Navidad con amigos y en familia</h2>\n<p class=\"uimp-lead\">El Impostor es de los <strong>juegos para jugar con amigos</strong> que mejor funcionan en grupo grande porque no necesita tablero ni preparación. Algunas ideas para que la noche no decaiga:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🕵️ Impostor por equipos</h3><p>Jugad varias rondas y apuntad quién ha pillado más impostores. El que menos acierte, elige el tema de la siguiente.</p></div>\n<div class=\"uimp-card\"><h3>🎁 Edición amigo invisible</h3><p>Usad como palabras los regalos que os habéis hecho. Las pistas dan muchas risas.</p></div>\n<div class=\"uimp-card\"><h3>🎯 Del móvil al pub</h3><p>Si salís en grupo, completad la noche con <a href=\"https://unicovalencia.com/dardos-en-valencia/\">dardos</a> o una partida de <a href=\"https://unicovalencia.com/torneo-futbolin-valencia/\">futbolín</a> en ÚNICO.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in\">\n<h2>Preguntas frecuentes sobre el juego del Impostor</h2>\n<details><summary>¿El juego del Impostor online es gratis?</summary><p>Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.</p></details>\n<details><summary>¿Cuántas personas hacen falta para jugar al Impostor?</summary><p>Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.</p></details>\n<details><summary>¿Cuántos impostores pongo?</summary><p>Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.</p></details>\n<details><summary>¿Qué palabras son buenas para jugar al Impostor?</summary><p>Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.</p></details>\n<details><summary>¿Cómo gana el impostor?</summary><p>Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.</p></details>\n<details><summary>¿Se puede jugar con niños o en familia?</summary><p>Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.</p></details>\n</section>\n\n<section class=\"uimp-in\" style=\"padding-top:0\">\n<div class=\"uimp-cta\">\n<div>\n<h2>¿Jugáis en persona? Reserva para tu grupo en ÚNICO</h2>\n<p>Si queréis quedar con vuestro grupo, en <strong>ÚNICO</strong> (Calle Joan Llorenç / Juan Llorens 55, Extramurs) tenéis cócteles, cachimbas, dardos y futbolines. Para grupos y cumpleaños, reserva tu mesa y te confirmamos la disponibilidad. Más información en <a href=\"https://unicovalencia.com/reservas-para-grupos-valencia/\">reservas para grupos en Valencia</a>.</p>\n</div>\n<div class=\"uimp-btns\">\n<a class=\"uimp-btn uimp-btn--red\" href=\"https://unicovalencia.com/reserva-unico/?modo=mesa\">📅 Reservar mesa</a>\n<a class=\"uimp-btn uimp-btn--wa\" href=\"https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20mi%20grupo\" target=\"_blank\" rel=\"noopener\">💬 WhatsApp 637 030 809</a>\n</div>\n</div>\n</section>\n\n</div>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿El juego del Impostor online es gratis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántas personas hacen falta para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántos impostores pongo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué palabras son buenas para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo gana el impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.\"}},{\"@type\":\"Question\",\"name\":\"¿Se puede jugar con niños o en familia?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.\"}}]}</script>\r\n\r\n<script>\r\n",
-    "poner": "\r\n\r\n<script>\r\n"
-  },
-  {
-    "id": "2026-12-15-monika-impostor-mejora-v2",
-    "accion": "reemplazar",
-    "post_id": 19536,
-    "buscar": "\r\n   BLOQUE 9 ",
-    "poner": "\r\n*/</script>\r\n\r\n<!-- MEJORA 15-dic-2026 (Monika): reglas, palabras por temas, Navidad y preguntas frecuentes, debajo del juego -->\n<style>\n.uimp{--bg:#0d0b0b;--bg2:#161212;--bg3:#211a1a;--ink:#f5efe6;--mute:#b9aea3;--line:#3a302d;--red:#e1151b;--amber:#ffb547;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:var(--bg);color:var(--ink);font-family:inherit;text-align:left}\nhtml,body{overflow-x:clip}\n.uimp *{box-sizing:border-box}\n.uimp .uimp-in{max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(18px,4vw,48px)}\n.uimp .uimp-kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid var(--line);padding:.4em .9em;border-radius:99px;margin-bottom:14px}\n.uimp h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;font-weight:800;margin:0 0 .6em;color:var(--ink)}\n.uimp h3{font-size:1.15rem;line-height:1.3;font-weight:800;margin:0 0 .4em;color:var(--ink)}\n.uimp p,.uimp li{color:var(--mute);font-size:1.05rem;line-height:1.7}\n.uimp strong{color:var(--ink)}\n.uimp a{color:var(--amber)}\n.uimp .uimp-lead{max-width:860px}\n.uimp .uimp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 0;padding:0;list-style:none;counter-reset:paso}\n.uimp .uimp-steps li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:paso}\n.uimp .uimp-steps li::before{content:counter(paso);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;margin-bottom:10px}\n.uimp .uimp-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}\n.uimp .uimp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}\n.uimp .uimp-card{background:var(--bg3);border:1px solid var(--line);border-radius:18px;padding:22px}\n.uimp .uimp-card p{margin:0}\n.uimp .uimp-xmas{background:radial-gradient(90% 80% at 0% 0%,rgba(225,21,27,.18),transparent 60%),var(--bg)}\n.uimp .uimp-tips{margin:14px 0 0;padding-left:1.2em}\n.uimp details{background:var(--bg3);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 12px}\n.uimp summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:1.05rem}\n.uimp details p{margin:.7em 0 0}\n.uimp .uimp-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px)}\n.uimp .uimp-btns{display:flex;flex-wrap:wrap;gap:12px}\n.uimp .uimp-btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.4em;border-radius:99px;font-weight:700;text-decoration:none!important}\n.uimp .uimp-btn--red{background:var(--red);color:#fff!important}\n.uimp .uimp-btn--wa{background:#25d366;color:#08130c!important}\n.uimp .uimp-btn--line{border:1px solid var(--line);color:var(--ink)!important}\n@media (max-width:980px){.uimp .uimp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media (max-width:860px){.uimp .uimp-cards,.uimp .uimp-cta{grid-template-columns:1fr}}\n@media (max-width:560px){.uimp .uimp-steps{grid-template-columns:1fr}}\nbody.unico-game-fullscreen .uimp{display:none!important}\n</style>\n<div class=\"uimp\">\n\n<section class=\"uimp-in\">\n<span class=\"uimp-kicker\">Reglas · 3 a 16 jugadores</span>\n<h2>Cómo se juega al Impostor</h2>\n<p class=\"uimp-lead\">El <strong>juego del Impostor</strong> es un juego de palabras y faroles para grupos: todos reciben la misma palabra secreta menos uno (o varios), el impostor, que no la sabe y tiene que disimular. Con este juego online solo necesitáis <strong>un móvil que os vais pasando</strong>, sin descargar nada.</p>\n<ol class=\"uimp-steps\">\n<li><h3>Reparte las palabras</h3><p>Añadid vuestros nombres arriba. Cada jugador mantiene pulsada su tarjeta, mira su palabra a escondidas y pasa el móvil.</p></li>\n<li><h3>Una pista por cabeza</h3><p>Por turnos, cada uno dice una palabra o frase corta relacionada con la secreta, sin decirla. Ni muy obvia ni muy rara.</p></li>\n<li><h3>El impostor improvisa</h3><p>No sabe la palabra: escucha a los demás e intenta decir algo que encaje para que no le pillen.</p></li>\n<li><h3>Votad al sospechoso</h3><p>Tras una o dos rondas de pistas, votad. Si pilláis al impostor, gana el grupo; si se libra, gana él.</p></li>\n</ol>\n<ul class=\"uimp-tips\">\n<li><strong>¿Cuántos impostores?</strong> Con 3 a 6 jugadores, uno. A partir de 7 u 8 jugadores, dos o tres se lo ponen más difícil al grupo.</li>\n<li><strong>Pista para el impostor:</strong> si sois nuevos o hay niños, activadla; si sois expertos, quitadla.</li>\n<li><strong>Regla de oro:</strong> nadie puede repetir una pista que ya se ha dicho.</li>\n</ul>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Palabras para el Impostor por temas</h2>\n<p class=\"uimp-lead\">Si jugáis sin móvil (con papelitos) o queréis ideas para vuestras propias rondas, aquí tenéis listas listas para usar. Elegid un tema y que alguien que no juegue escriba las palabras.</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🍕 Comida</h3><p>Paella, croqueta, pizza, sushi, churros, tortilla de patatas, gazpacho, hamburguesa, horchata, palomitas, kebab, fartons.</p></div>\n<div class=\"uimp-card\"><h3>🎬 Películas y series</h3><p>Titanic, Shrek, El Rey León, Harry Potter, Star Wars, Toy Story, Frozen, Jurassic Park, Mamma Mia, Spiderman, Batman, Los Simpson.</p></div>\n<div class=\"uimp-card\"><h3>⭐ Famosos y personajes</h3><p>Futbolista, cantante de reguetón, youtuber, presidente, astronauta, superhéroe, pirata, mago, vampiro, Papá Noel, cocinero de la tele, influencer.</p></div>\n<div class=\"uimp-card\"><h3>📍 Lugares</h3><p>Playa, aeropuerto, hospital, gimnasio, biblioteca, discoteca, supermercado, estadio, museo, zoo, cine, mercado.</p></div>\n<div class=\"uimp-card\"><h3>🐾 Animales</h3><p>Pingüino, jirafa, delfín, murciélago, canguro, pulpo, camello, búho, tiburón, koala, flamenco, caracol.</p></div>\n<div class=\"uimp-card\"><h3>🎉 Valencia</h3><p>Fallas, mascletà, Turia, Ciudad de las Artes, horchata, Mestalla, La Malvarrosa, El Carmen, ninot, buñuelos, Mercado Central, Albufera.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in uimp-xmas\">\n<h2>Palabras de Navidad para el Impostor</h2>\n<p class=\"uimp-lead\">Las fiestas son el mejor momento para jugar: muchos en la mesa y sobremesas largas. Estas palabras funcionan con familia, amigos o la cena de empresa:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🎄 Fiestas</h3><p>Nochebuena, Nochevieja, Reyes Magos, Papá Noel, árbol de Navidad, belén, campanadas, cabalgata, villancico, amigo invisible, lotería, calendario de Adviento.</p></div>\n<div class=\"uimp-card\"><h3>🍬 Mesa de Navidad</h3><p>Turrón, polvorón, mazapán, roscón de Reyes, uvas, marisco, cordero, cava, mantecado, bombones, peladillas, cena de empresa.</p></div>\n<div class=\"uimp-card\"><h3>❄️ Invierno</h3><p>Muñeco de nieve, bufanda, chimenea, trineo, reno, estrella, regalo, papel de regalo, guirnalda, jersey feo, chocolate caliente, pista de hielo.</p></div>\n</div>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Juegos para Navidad con amigos y en familia</h2>\n<p class=\"uimp-lead\">El Impostor es de los <strong>juegos para jugar con amigos</strong> que mejor funcionan en grupo grande porque no necesita tablero ni preparación. Algunas ideas para que la noche no decaiga:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🕵️ Impostor por equipos</h3><p>Jugad varias rondas y apuntad quién ha pillado más impostores. El que menos acierte, elige el tema de la siguiente.</p></div>\n<div class=\"uimp-card\"><h3>🎁 Edición amigo invisible</h3><p>Usad como palabras los regalos que os habéis hecho. Las pistas dan muchas risas.</p></div>\n<div class=\"uimp-card\"><h3>🎯 Del móvil al pub</h3><p>Si salís en grupo, completad la noche con <a href=\"https://unicovalencia.com/dardos-en-valencia/\">dardos</a> o una partida de <a href=\"https://unicovalencia.com/torneo-futbolin-valencia/\">futbolín</a> en ÚNICO.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in\">\n<h2>Preguntas frecuentes sobre el juego del Impostor</h2>\n<details><summary>¿El juego del Impostor online es gratis?</summary><p>Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.</p></details>\n<details><summary>¿Cuántas personas hacen falta para jugar al Impostor?</summary><p>Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.</p></details>\n<details><summary>¿Cuántos impostores pongo?</summary><p>Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.</p></details>\n<details><summary>¿Qué palabras son buenas para jugar al Impostor?</summary><p>Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.</p></details>\n<details><summary>¿Cómo gana el impostor?</summary><p>Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.</p></details>\n<details><summary>¿Se puede jugar con niños o en familia?</summary><p>Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.</p></details>\n</section>\n\n<section class=\"uimp-in\" style=\"padding-top:0\">\n<div class=\"uimp-cta\">\n<div>\n<h2>¿Jugáis en persona? Reserva para tu grupo en ÚNICO</h2>\n<p>Si queréis quedar con vuestro grupo, en <strong>ÚNICO</strong> (Calle Joan Llorenç / Juan Llorens 55, Extramurs) tenéis cócteles, cachimbas, dardos y futbolines. Para grupos y cumpleaños, reserva tu mesa y te confirmamos la disponibilidad. Más información en <a href=\"https://unicovalencia.com/reservas-para-grupos-valencia/\">reservas para grupos en Valencia</a>.</p>\n</div>\n<div class=\"uimp-btns\">\n<a class=\"uimp-btn uimp-btn--red\" href=\"https://unicovalencia.com/reserva-unico/?modo=mesa\">📅 Reservar mesa</a>\n<a class=\"uimp-btn uimp-btn--wa\" href=\"https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20mi%20grupo\" target=\"_blank\" rel=\"noopener\">💬 WhatsApp 637 030 809</a>\n</div>\n</div>\n</section>\n\n</div>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿El juego del Impostor online es gratis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántas personas hacen falta para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántos impostores pongo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué palabras son buenas para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo gana el impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.\"}},{\"@type\":\"Question\",\"name\":\"¿Se puede jugar con niños o en familia?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.\"}}]}</script>\r\n\r\n<script>\r\n/* =========================================================\r\n   BLOQUE 9 "
-  },
-  {
-    "id": "2026-12-15-monika-impostor-purgar-v2",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-15-monika-impostor-fondo-navidad",
-    "accion": "reemplazar",
-    "post_id": 19536,
-    "buscar": "<section class=\"uimp-in uimp-xmas\">",
-    "poner": "<section class=\"uimp-in\">"
-  },
-  {
-    "id": "2026-12-15-monika-impostor-purgar-v3",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-15-lumen-unico-seo-ajustes-v22",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-seo-ajustes.php",
-    "nota": "Lumen (recomendación 3 de Álex): título de cumpleaños «Dónde celebrar tu cumpleaños en Valencia | ÚNICO»"
-  },
-  {
-    "id": "2026-12-15-lumen-unico-purgar-v22",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-horarios-enlace-navidad",
-    "accion": "reemplazar",
-    "post_id": 19896,
-    "buscar": "Esta comprobación es especialmente útil al preparar las campañas de Navidad.",
-    "poner": "Esta comprobación es especialmente útil al preparar las campañas de Navidad. Si buscas plan para esas fechas, mira <a href=\"https://unicovalencia.com/navidad-y-nochevieja-en-valencia/\">Navidad y Nochevieja en ÚNICO</a>."
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-clarity-reserva-aviso",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-reserva-aviso.php",
-    "nota": "Clarity 16-dic: aviso «Falta: …» visible en /reserva-unico/"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-clarity-barra-final",
-    "accion": "reemplazar",
-    "post_id": 18671,
-    "buscar": "<p class=\"uv-related\">Si buscáis un pub para reuniros",
-    "poner": "<div class=\"uv-final\" style=\"margin:2rem 0 1rem;padding:1.5rem;border-radius:14px;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)\"><p style=\"margin:0 0 .4rem;font-size:1.2rem;font-weight:700\">¿Hablamos de tu fiesta?</p><p style=\"margin:0 0 1rem\">Cuéntanos fecha, municipio, invitados y qué servicio quieres, y te pasamos presupuesto.</p><div style=\"display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center\"><a class=\"uv-btn\" href=\"https://wa.me/34637030809?text=Hola%2C%20%C3%9ANICO%20Valencia.%20Quiero%20pedir%20presupuesto%20para%20un%20evento%20privado%20en%20mi%20espacio.%20Fecha%2C%20municipio%2C%20invitados%20y%20servicio%3A%20\">Pedir presupuesto por WhatsApp</a><a class=\"uv-btn\" href=\"#presupuesto-barra\">Ir al formulario</a></div></div><p class=\"uv-related\">Si buscáis un pub para reuniros"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-clarity-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-clarity-barra-final-b",
-    "accion": "reemplazar",
-    "post_id": 19986,
-    "buscar": "<p class=\"uv-related\">Si buscáis un pub para reuniros",
-    "poner": "<div class=\"uv-final\" style=\"margin:2rem 0 1rem;padding:1.5rem;border-radius:14px;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)\"><p style=\"margin:0 0 .4rem;font-size:1.2rem;font-weight:700\">¿Hablamos de tu fiesta?</p><p style=\"margin:0 0 1rem\">Cuéntanos fecha, municipio, invitados y qué servicio quieres, y te pasamos presupuesto.</p><div style=\"display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center\"><a class=\"uv-btn\" href=\"https://wa.me/34637030809?text=Hola%2C%20%C3%9ANICO%20Valencia.%20Quiero%20pedir%20presupuesto%20para%20un%20evento%20privado%20en%20mi%20espacio.%20Fecha%2C%20municipio%2C%20invitados%20y%20servicio%3A%20\">Pedir presupuesto por WhatsApp</a><a class=\"uv-btn\" href=\"#presupuesto-barra\">Ir al formulario</a></div></div><p class=\"uv-related\">Si buscáis un pub para reuniros"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-clarity-purgar-b",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-xmas",
-    "accion": "reemplazar",
-    "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
-    "poner": ".xmas-in{max-width:none;margin:0 auto}"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-uv-ed",
-    "accion": "reemplazar",
-    "buscar": "width:100%;max-width:1240px;margin:0 auto!important;padding:56px 28px",
-    "poner": "width:100%;max-width:none;margin:0 auto!important;padding:56px max(28px,5vw)"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-uv-ed-1360",
-    "accion": "reemplazar",
-    "buscar": ".uv-ed .uv-wrap{max-width:1360px}",
-    "poner": ".uv-ed .uv-wrap{max-width:none}"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-uv-sales",
-    "accion": "reemplazar",
-    "buscar": "width:100%;max-width:1240px;margin-inline:auto;padding:60px 20px",
-    "poner": "width:100%;max-width:none;margin-inline:auto;padding:60px max(20px,5vw)"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-ud-in",
-    "accion": "reemplazar",
-    "buscar": ".ud-in{max-width:1240px;",
-    "poner": ".ud-in{max-width:none;"
-  },
-  {
-    "id": "2026-12-16-claude-ancho-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-ancho-completo-v10",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-ancho-completo.php",
-    "nota": "Orden del dueño 16-dic: actualidad y juego del impostor a todo el ancho"
-  },
-  {
-    "id": "2026-12-16-tuerca-ancho-completo-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-cachimba-purgar-2",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-dardos-separar",
-    "accion": "guardar",
-    "tipo": "page",
-    "post_id": 20096,
-    "estado": "publish",
-    "titulo": "Dardos en Valencia",
-    "slug": "dardos-en-valencia",
-    "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/dardos-en-valencia.html",
-    "seo_titulo": "Bar con dardos en Valencia, en Joan Llorenç 55 | ÚNICO",
-    "seo_desc": "Bar con dardos en Valencia, en Joan Llorenç 55 (Extramurs), cerca del centro. Diana, cócteles y cachimbas de martes a domingo, 18:00-02:00. Reserva por WhatsApp."
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-dardos-purgar",
-    "accion": "purgar"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-sin-despedidas",
-    "accion": "actualizar_archivo",
-    "archivo": "lh-reserva-aviso.php",
-    "nota": "1.1: sin la opción «Despedida» en el formulario de eventos (el dueño: ÚNICO no hace despedidas)"
-  },
-  {
-    "id": "2026-12-16-tuerca-unico-sin-despedidas-purgar",
-    "accion": "purgar"
+ {
+  "id": "2026-12-05-prueba-instalacion",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-desc-actualidad",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 19895,
+  "seo_desc": "Horarios de bares y pubs en Valencia 2026, terrazas, licencias, alérgenos y derecho de admisión: la actualidad de la hostelería en Valencia."
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-desc-reserva-unico",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 20024,
+  "seo_desc": "Reserva en ÚNICO Valencia por WhatsApp al 637 030 809: cócteles, cachimbas y futbolín en C/ Joan Llorenç 55."
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-desc-reserva-iconic",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 20025,
+  "seo_desc": "Reserva en ICONIC Club Valencia por WhatsApp al 637 030 809: pub de música de los 80 y 90."
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-desc-trabaja",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 507,
+  "seo_desc": "Trabaja con nosotros en ÚNICO Valencia: recibimos candidaturas para barra, sala y apoyo de servicio. Completa tu candidatura o envía tu CV por email."
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-h1-actualidad-abre",
+  "accion": "reemplazar",
+  "post_id": 19895,
+  "buscar": "<h1>Valencia: hosteler",
+  "poner": "<h2 class=uv-h1 style=font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px>Valencia: hosteler"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-h1-actualidad-cierra",
+  "accion": "reemplazar",
+  "post_id": 19895,
+  "buscar": "normativa.</h1>",
+  "poner": "normativa.</h2>"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-h1-actualidad-cierra-json",
+  "accion": "reemplazar",
+  "post_id": 19895,
+  "buscar": "normativa.<\\/h1>",
+  "poner": "normativa.<\\/h2>"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-h1-bar-abre",
+  "accion": "reemplazar",
+  "post_id": 19898,
+  "buscar": "<h1>Abrir un bar en Valencia",
+  "poner": "<h2 class=uv-h1 style=font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px>Abrir un bar en Valencia"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-h1-bar-cierra",
+  "accion": "reemplazar",
+  "post_id": 19898,
+  "buscar": "y pasos</h1>",
+  "poner": "y pasos</h2>"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-h1-bar-cierra-json",
+  "accion": "reemplazar",
+  "post_id": 19898,
+  "buscar": "y pasos<\\/h1>",
+  "poner": "y pasos<\\/h2>"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-redir-eventos",
+  "accion": "redireccion",
+  "de": "/eventos/",
+  "a": "/reservas-para-grupos-valencia/"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-redir-galeria",
+  "accion": "redireccion",
+  "de": "/galeria/",
+  "a": "/"
+ },
+ {
+  "id": "2026-12-06-ejecutor-unico-dardos-borrador",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "draft",
+  "titulo": "Dardos en Valencia",
+  "slug": "dardos-en-valencia",
+  "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/dardos-en-valencia.html",
+  "seo_titulo": "Bar con dardos en Valencia: dardos y futbolines | ÚNICO",
+  "seo_desc": "Pub con dardos y dos futbolines en Juan Llorens 55 (Extramurs), cerca del centro de Valencia. De martes a domingo, 18:00-02:00. Reserva por WhatsApp."
+ },
+ {
+  "id": "2026-12-06-v12-comprobar",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-lumen-unico-dardos-sin-titulo",
+  "accion": "meta",
+  "post_id": 20096,
+  "meta": {
+   "site-post-title": "disabled"
   }
+ },
+ {
+  "id": "2026-12-06-lumen-unico-dardos-publicar",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 20096,
+  "estado": "publish",
+  "titulo": "Dardos en Valencia",
+  "slug": "dardos-en-valencia",
+  "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/dardos-en-valencia.html",
+  "seo_titulo": "Bar con dardos en Valencia: dardos y futbolines | ÚNICO",
+  "seo_desc": "Pub con dardos y dos futbolines en Juan Llorens 55 (Extramurs), cerca del centro de Valencia. De martes a domingo, 18:00-02:00. Reserva por WhatsApp."
+ },
+ {
+  "id": "2026-12-06-lumen-unico-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-06-ejecutor2-unico-redir-eventos",
+  "accion": "redireccion",
+  "de": "/eventos/",
+  "a": "/reservas-para-grupos-valencia/"
+ },
+ {
+  "id": "2026-12-06-ejecutor2-unico-redir-galeria",
+  "accion": "redireccion",
+  "de": "/galeria/",
+  "a": "/"
+ },
+ {
+  "id": "2026-12-06-v13-elementor-seguro",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-06-v14-menus",
+  "accion": "actualizar_archivo",
+  "archivo": "levantehub-oficina-cola.php"
+ },
+ {
+  "id": "2026-12-07-estilo-paginas-v1",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-estilo-paginas.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php"
+ },
+ {
+  "id": "2026-12-07-claude-clarity-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-07-claude-clarity-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+ },
+ {
+  "id": "2026-12-08-ejecutor-unico-nochevieja-mejora",
+  "accion": "reemplazar",
+  "post_id": 20070,
+  "buscar": "<p class=\"xmas-note\">Horario especial solo para estas fechas. El resto de diciembre, ÚNICO abre de martes a domingo de 18:00 a 02:00.</p>",
+  "poner": "<p class=\"xmas-note\">Horario especial solo para estas fechas. El resto de diciembre, ÚNICO abre de martes a domingo de 18:00 a 02:00.</p>\n<style>\n.xmas-more{max-width:900px;margin:56px auto 0;text-align:left}\n.xmas-more h2{font-size:clamp(24px,3.2vw,34px);line-height:1.15;margin:40px 0 12px;color:var(--ink)}\n.xmas-more h2 .acc{color:var(--a)}\n.xmas-more p,.xmas-more li{font-size:17px;line-height:1.6;color:var(--ink);opacity:.92}\n.xmas-more a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}\n.xmas-more ul{padding-left:20px;margin:0 0 8px}\n.xmas-more details{border-top:1px solid rgba(246,242,236,.2);padding:14px 0}\n.xmas-more details:last-of-type{border-bottom:1px solid rgba(246,242,236,.2)}\n.xmas-more summary{cursor:pointer;font-weight:700;font-size:17px}\n.xmas-more details p{margin:10px 0 0}\n</style>\n<div class=\"xmas-more\">\n<h2>Nochevieja en Valencia: <span class=\"acc\">31 de diciembre</span>, después de las uvas</h2>\n<p>La noche del 31 de diciembre ÚNICO abre a las 00:15, justo después de las uvas, y está abierto hasta las 03:30. Si queréis seguir, ICONIC, enfrente, en el número 56, cierra a las 05:00. Los dos están en la Calle Joan Llorenç (Juan Llorens), en Extramurs, Valencia: ÚNICO en el 55 e ICONIC en el 56.</p>\n<p>La entrada es libre hasta completar aforo. Si queréis asegurar mesa para recibir el año, se reserva con pago previo:</p>\n<ul><li><strong>Mesa hasta 5 personas: 50 €</strong>, con 1 cachimba, cava y chupitos de regalo.</li><li><strong>Grupos de más de 5:</strong> 15 € por persona.</li></ul>\n<h2>Nochebuena en <span class=\"acc\">ÚNICO</span> e <span class=\"acc\">ICONIC</span></h2>\n<p>El 24 de diciembre, después de la cena, ÚNICO abre de 23:30 a 03:00 e ICONIC de 23:30 a 04:30. El 25 de diciembre (Navidad) y el 1 de enero (Año Nuevo) los dos locales están cerrados.</p>\n<h2>Fin de año en grupo, con cachimba y cócteles</h2>\n<p>Si venís muchos, mirad cómo funcionan las <a href=\"https://unicovalencia.com/reservas-para-grupos-valencia/\">reservas para grupos en Valencia</a>. En ÚNICO tenéis más de 70 <a href=\"https://unicovalencia.com/sabores-de-cachimba-en-valencia/\">sabores de cachimba</a>, <a href=\"https://unicovalencia.com/cocteles/\">32 cócteles</a>, futbolín, dardos y DJ; y en <a href=\"https://unicovalencia.com/pub-en-valencia-centro/\">ICONIC Club</a>, los clásicos de los 80 y 90 y el pop-rock para cantar. El resto de diciembre también podéis venir de <a href=\"https://unicovalencia.com/tardeo-en-valencia/\">tardeo en Valencia</a>, de martes a domingo desde las 18:00.</p>\n<h2>Preguntas frecuentes de Nochevieja</h2>\n<details><summary>¿A qué hora abre ÚNICO en Nochevieja?</summary><p>El 31 de diciembre ÚNICO abre a las 00:15 y cierra a las 03:30. ICONIC abre también a las 00:15 y cierra a las 05:00.</p></details>\n<details><summary>¿Hay que reservar para Nochevieja?</summary><p>No es obligatorio: la entrada es libre hasta completar aforo. Para asegurar mesa se reserva con pago previo (mesa hasta 5 personas por 50 €, con 1 cachimba, cava y chupitos; grupos de más de 5, 15 € por persona). Escríbenos por WhatsApp con el día y cuántos sois.</p></details>\n<details><summary>¿Dónde está ÚNICO?</summary><p>En la Calle Joan Llorenç (Juan Llorens) 55, en Extramurs, Valencia. ICONIC está enfrente, en el número 56.</p></details>\n<details><summary>¿Abrís el 25 de diciembre y el 1 de enero?</summary><p>No. El día de Navidad (25 de diciembre) y el de Año Nuevo (1 de enero) ÚNICO e ICONIC están cerrados.</p></details>\n</div>",
+  "nota": "Orden del dueño (corregir, tarjeta de Monika 8-dic): H2, 31 de diciembre, dirección completa, preguntas frecuentes y enlaces internos; solo datos ya publicados en la página"
+ },
+ {
+  "id": "2026-12-08-ejecutor-seo-ajustes-v16",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php"
+ },
+ {
+  "id": "2026-12-08-ejecutor-unico-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
+ },
+ {
+  "id": "2026-12-08-clarity-v12-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-clarity-v13-interno",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-clarity.php",
+  "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
+ },
+ {
+  "id": "2026-12-08-clarity-v13-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-08-lumen-seo-ajustes-v18",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php"
+ },
+ {
+  "id": "2026-12-08-lumen-v18-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v10",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."
+ },
+ {
+  "id": "2026-12-11-ejecutor-seguridad-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seguridad.php",
+  "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
+ },
+ {
+  "id": "2026-12-13-lumen-seo-ajustes-v20",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen (recomendación 2 de Álex): título y descripción de reservas para grupos con Navidad"
+ },
+ {
+  "id": "2026-12-13-lumen-v20-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-plantillas-hf",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-h1-actualidad",
+  "accion": "reemplazar",
+  "post_id": 19895,
+  "buscar": "<!-- wp:heading {\"level\":1} --><h2 class=uv-h1",
+  "poner": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-h1-abrir-bar",
+  "accion": "reemplazar",
+  "post_id": 19898,
+  "buscar": "<!-- wp:heading {\"level\":1} --><h2 class=uv-h1",
+  "poner": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-purgar-propuestas",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-h2-html-actualidad",
+  "accion": "reemplazar",
+  "post_id": 19895,
+  "buscar": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1",
+  "poner": "<!-- wp:html --><h2 class=uv-h1"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-h2-cierre-actualidad",
+  "accion": "reemplazar",
+  "post_id": 19895,
+  "buscar": "hostelería, ocio y normativa.</h2><!-- /wp:heading -->",
+  "poner": "hostelería, ocio y normativa.</h2><!-- /wp:html -->"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-h2-html-abrir-bar",
+  "accion": "reemplazar",
+  "post_id": 19898,
+  "buscar": "<!-- wp:heading {\"className\":\"uv-h1\"} --><h2 class=uv-h1",
+  "poner": "<!-- wp:html --><h2 class=uv-h1"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-h2-cierre-abrir-bar",
+  "accion": "reemplazar",
+  "post_id": 19898,
+  "buscar": "declaración responsable y pasos</h2><!-- /wp:heading -->",
+  "poner": "declaración responsable y pasos</h2><!-- /wp:html -->"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-purgar-h2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-plantillas-hf-v11",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-h2-elementor-actualidad",
+  "accion": "reemplazar",
+  "post_id": 19895,
+  "buscar": "<h1 class=\"wp-block-heading\">Valencia: hosteler",
+  "poner": "<h2 class=\"wp-block-heading uv-h1\" style=\"font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px\">Valencia: hosteler"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-h2-elementor-abrir-bar",
+  "accion": "reemplazar",
+  "post_id": 19898,
+  "buscar": "<h1 class=\"wp-block-heading\">Abrir un bar en Valencia",
+  "poner": "<h2 class=\"wp-block-heading uv-h1\" style=\"font-size:clamp(36px,4.7vw,62px)!important;line-height:1.07!important;max-width:760px\">Abrir un bar en Valencia"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-purgar-h2-elementor",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-plantillas-hf-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-14-ejecutor-unico-plantillas-hf-v13",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-plantillas-hf.php"
+ },
+ {
+  "id": "2026-12-15-monika-impostor-mejora",
+  "accion": "reemplazar",
+  "post_id": 19536,
+  "buscar": "\r\n\r\n<script>\r\n",
+  "poner": "\r\n\r\n<!-- MEJORA 15-dic-2026 (Monika): reglas, palabras por temas, Navidad y preguntas frecuentes, debajo del juego -->\n<style>\n.uimp{--bg:#0d0b0b;--bg2:#161212;--bg3:#211a1a;--ink:#f5efe6;--mute:#b9aea3;--line:#3a302d;--red:#e1151b;--amber:#ffb547;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:var(--bg);color:var(--ink);font-family:inherit;text-align:left}\nhtml,body{overflow-x:clip}\n.uimp *{box-sizing:border-box}\n.uimp .uimp-in{max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(18px,4vw,48px)}\n.uimp .uimp-kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid var(--line);padding:.4em .9em;border-radius:99px;margin-bottom:14px}\n.uimp h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;font-weight:800;margin:0 0 .6em;color:var(--ink)}\n.uimp h3{font-size:1.15rem;line-height:1.3;font-weight:800;margin:0 0 .4em;color:var(--ink)}\n.uimp p,.uimp li{color:var(--mute);font-size:1.05rem;line-height:1.7}\n.uimp strong{color:var(--ink)}\n.uimp a{color:var(--amber)}\n.uimp .uimp-lead{max-width:860px}\n.uimp .uimp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 0;padding:0;list-style:none;counter-reset:paso}\n.uimp .uimp-steps li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:paso}\n.uimp .uimp-steps li::before{content:counter(paso);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;margin-bottom:10px}\n.uimp .uimp-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}\n.uimp .uimp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}\n.uimp .uimp-card{background:var(--bg3);border:1px solid var(--line);border-radius:18px;padding:22px}\n.uimp .uimp-card p{margin:0}\n.uimp .uimp-xmas{background:radial-gradient(90% 80% at 0% 0%,rgba(225,21,27,.18),transparent 60%),var(--bg)}\n.uimp .uimp-tips{margin:14px 0 0;padding-left:1.2em}\n.uimp details{background:var(--bg3);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 12px}\n.uimp summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:1.05rem}\n.uimp details p{margin:.7em 0 0}\n.uimp .uimp-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px)}\n.uimp .uimp-btns{display:flex;flex-wrap:wrap;gap:12px}\n.uimp .uimp-btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.4em;border-radius:99px;font-weight:700;text-decoration:none!important}\n.uimp .uimp-btn--red{background:var(--red);color:#fff!important}\n.uimp .uimp-btn--wa{background:#25d366;color:#08130c!important}\n.uimp .uimp-btn--line{border:1px solid var(--line);color:var(--ink)!important}\n@media (max-width:980px){.uimp .uimp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media (max-width:860px){.uimp .uimp-cards,.uimp .uimp-cta{grid-template-columns:1fr}}\n@media (max-width:560px){.uimp .uimp-steps{grid-template-columns:1fr}}\nbody.unico-game-fullscreen .uimp{display:none!important}\n</style>\n<div class=\"uimp\">\n\n<section class=\"uimp-in\">\n<span class=\"uimp-kicker\">Reglas · 3 a 16 jugadores</span>\n<h2>Cómo se juega al Impostor</h2>\n<p class=\"uimp-lead\">El <strong>juego del Impostor</strong> es un juego de palabras y faroles para grupos: todos reciben la misma palabra secreta menos uno (o varios), el impostor, que no la sabe y tiene que disimular. Con este juego online solo necesitáis <strong>un móvil que os vais pasando</strong>, sin descargar nada.</p>\n<ol class=\"uimp-steps\">\n<li><h3>Reparte las palabras</h3><p>Añadid vuestros nombres arriba. Cada jugador mantiene pulsada su tarjeta, mira su palabra a escondidas y pasa el móvil.</p></li>\n<li><h3>Una pista por cabeza</h3><p>Por turnos, cada uno dice una palabra o frase corta relacionada con la secreta, sin decirla. Ni muy obvia ni muy rara.</p></li>\n<li><h3>El impostor improvisa</h3><p>No sabe la palabra: escucha a los demás e intenta decir algo que encaje para que no le pillen.</p></li>\n<li><h3>Votad al sospechoso</h3><p>Tras una o dos rondas de pistas, votad. Si pilláis al impostor, gana el grupo; si se libra, gana él.</p></li>\n</ol>\n<ul class=\"uimp-tips\">\n<li><strong>¿Cuántos impostores?</strong> Con 3 a 6 jugadores, uno. A partir de 7 u 8 jugadores, dos o tres se lo ponen más difícil al grupo.</li>\n<li><strong>Pista para el impostor:</strong> si sois nuevos o hay niños, activadla; si sois expertos, quitadla.</li>\n<li><strong>Regla de oro:</strong> nadie puede repetir una pista que ya se ha dicho.</li>\n</ul>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Palabras para el Impostor por temas</h2>\n<p class=\"uimp-lead\">Si jugáis sin móvil (con papelitos) o queréis ideas para vuestras propias rondas, aquí tenéis listas listas para usar. Elegid un tema y que alguien que no juegue escriba las palabras.</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🍕 Comida</h3><p>Paella, croqueta, pizza, sushi, churros, tortilla de patatas, gazpacho, hamburguesa, horchata, palomitas, kebab, fartons.</p></div>\n<div class=\"uimp-card\"><h3>🎬 Películas y series</h3><p>Titanic, Shrek, El Rey León, Harry Potter, Star Wars, Toy Story, Frozen, Jurassic Park, Mamma Mia, Spiderman, Batman, Los Simpson.</p></div>\n<div class=\"uimp-card\"><h3>⭐ Famosos y personajes</h3><p>Futbolista, cantante de reguetón, youtuber, presidente, astronauta, superhéroe, pirata, mago, vampiro, Papá Noel, cocinero de la tele, influencer.</p></div>\n<div class=\"uimp-card\"><h3>📍 Lugares</h3><p>Playa, aeropuerto, hospital, gimnasio, biblioteca, discoteca, supermercado, estadio, museo, zoo, cine, mercado.</p></div>\n<div class=\"uimp-card\"><h3>🐾 Animales</h3><p>Pingüino, jirafa, delfín, murciélago, canguro, pulpo, camello, búho, tiburón, koala, flamenco, caracol.</p></div>\n<div class=\"uimp-card\"><h3>🎉 Valencia</h3><p>Fallas, mascletà, Turia, Ciudad de las Artes, horchata, Mestalla, La Malvarrosa, El Carmen, ninot, buñuelos, Mercado Central, Albufera.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in uimp-xmas\">\n<h2>Palabras de Navidad para el Impostor</h2>\n<p class=\"uimp-lead\">Las fiestas son el mejor momento para jugar: muchos en la mesa y sobremesas largas. Estas palabras funcionan con familia, amigos o la cena de empresa:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🎄 Fiestas</h3><p>Nochebuena, Nochevieja, Reyes Magos, Papá Noel, árbol de Navidad, belén, campanadas, cabalgata, villancico, amigo invisible, lotería, calendario de Adviento.</p></div>\n<div class=\"uimp-card\"><h3>🍬 Mesa de Navidad</h3><p>Turrón, polvorón, mazapán, roscón de Reyes, uvas, marisco, cordero, cava, mantecado, bombones, peladillas, cena de empresa.</p></div>\n<div class=\"uimp-card\"><h3>❄️ Invierno</h3><p>Muñeco de nieve, bufanda, chimenea, trineo, reno, estrella, regalo, papel de regalo, guirnalda, jersey feo, chocolate caliente, pista de hielo.</p></div>\n</div>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Juegos para Navidad con amigos y en familia</h2>\n<p class=\"uimp-lead\">El Impostor es de los <strong>juegos para jugar con amigos</strong> que mejor funcionan en grupo grande porque no necesita tablero ni preparación. Algunas ideas para que la noche no decaiga:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🕵️ Impostor por equipos</h3><p>Jugad varias rondas y apuntad quién ha pillado más impostores. El que menos acierte, elige el tema de la siguiente.</p></div>\n<div class=\"uimp-card\"><h3>🎁 Edición amigo invisible</h3><p>Usad como palabras los regalos que os habéis hecho. Las pistas dan muchas risas.</p></div>\n<div class=\"uimp-card\"><h3>🎯 Del móvil al pub</h3><p>Si salís en grupo, completad la noche con <a href=\"https://unicovalencia.com/dardos-en-valencia/\">dardos</a> o una partida de <a href=\"https://unicovalencia.com/torneo-futbolin-valencia/\">futbolín</a> en ÚNICO.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in\">\n<h2>Preguntas frecuentes sobre el juego del Impostor</h2>\n<details><summary>¿El juego del Impostor online es gratis?</summary><p>Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.</p></details>\n<details><summary>¿Cuántas personas hacen falta para jugar al Impostor?</summary><p>Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.</p></details>\n<details><summary>¿Cuántos impostores pongo?</summary><p>Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.</p></details>\n<details><summary>¿Qué palabras son buenas para jugar al Impostor?</summary><p>Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.</p></details>\n<details><summary>¿Cómo gana el impostor?</summary><p>Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.</p></details>\n<details><summary>¿Se puede jugar con niños o en familia?</summary><p>Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.</p></details>\n</section>\n\n<section class=\"uimp-in\" style=\"padding-top:0\">\n<div class=\"uimp-cta\">\n<div>\n<h2>¿Jugáis en persona? Reserva para tu grupo en ÚNICO</h2>\n<p>Si queréis quedar con vuestro grupo, en <strong>ÚNICO</strong> (Calle Joan Llorenç / Juan Llorens 55, Extramurs) tenéis cócteles, cachimbas, dardos y futbolines. Para grupos y cumpleaños, reserva tu mesa y te confirmamos la disponibilidad. Más información en <a href=\"https://unicovalencia.com/reservas-para-grupos-valencia/\">reservas para grupos en Valencia</a>.</p>\n</div>\n<div class=\"uimp-btns\">\n<a class=\"uimp-btn uimp-btn--red\" href=\"https://unicovalencia.com/reserva-unico/?modo=mesa\">📅 Reservar mesa</a>\n<a class=\"uimp-btn uimp-btn--wa\" href=\"https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20mi%20grupo\" target=\"_blank\" rel=\"noopener\">💬 WhatsApp 637 030 809</a>\n</div>\n</div>\n</section>\n\n</div>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿El juego del Impostor online es gratis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántas personas hacen falta para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántos impostores pongo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué palabras son buenas para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo gana el impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.\"}},{\"@type\":\"Question\",\"name\":\"¿Se puede jugar con niños o en familia?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.\"}}]}</script>\r\n\r\n<script>\r\n"
+ },
+ {
+  "id": "2026-12-15-monika-impostor-seo",
+  "accion": "guardar",
+  "post_id": 19536,
+  "tipo": "post",
+  "estado": "publish",
+  "seo_titulo": "Juego del Impostor online gratis: palabras y reglas | ÚNICO",
+  "seo_desc": "Juega al Impostor gratis desde un solo móvil y sin descargas. Reglas fáciles, palabras por temas y de Navidad para jugar con amigos o en familia."
+ },
+ {
+  "id": "2026-12-15-monika-impostor-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-15-monika-impostor-quitar-duplicado",
+  "accion": "reemplazar",
+  "post_id": 19536,
+  "buscar": "\r\n\r\n<!-- MEJORA 15-dic-2026 (Monika): reglas, palabras por temas, Navidad y preguntas frecuentes, debajo del juego -->\n<style>\n.uimp{--bg:#0d0b0b;--bg2:#161212;--bg3:#211a1a;--ink:#f5efe6;--mute:#b9aea3;--line:#3a302d;--red:#e1151b;--amber:#ffb547;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:var(--bg);color:var(--ink);font-family:inherit;text-align:left}\nhtml,body{overflow-x:clip}\n.uimp *{box-sizing:border-box}\n.uimp .uimp-in{max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(18px,4vw,48px)}\n.uimp .uimp-kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid var(--line);padding:.4em .9em;border-radius:99px;margin-bottom:14px}\n.uimp h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;font-weight:800;margin:0 0 .6em;color:var(--ink)}\n.uimp h3{font-size:1.15rem;line-height:1.3;font-weight:800;margin:0 0 .4em;color:var(--ink)}\n.uimp p,.uimp li{color:var(--mute);font-size:1.05rem;line-height:1.7}\n.uimp strong{color:var(--ink)}\n.uimp a{color:var(--amber)}\n.uimp .uimp-lead{max-width:860px}\n.uimp .uimp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 0;padding:0;list-style:none;counter-reset:paso}\n.uimp .uimp-steps li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:paso}\n.uimp .uimp-steps li::before{content:counter(paso);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;margin-bottom:10px}\n.uimp .uimp-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}\n.uimp .uimp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}\n.uimp .uimp-card{background:var(--bg3);border:1px solid var(--line);border-radius:18px;padding:22px}\n.uimp .uimp-card p{margin:0}\n.uimp .uimp-xmas{background:radial-gradient(90% 80% at 0% 0%,rgba(225,21,27,.18),transparent 60%),var(--bg)}\n.uimp .uimp-tips{margin:14px 0 0;padding-left:1.2em}\n.uimp details{background:var(--bg3);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 12px}\n.uimp summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:1.05rem}\n.uimp details p{margin:.7em 0 0}\n.uimp .uimp-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px)}\n.uimp .uimp-btns{display:flex;flex-wrap:wrap;gap:12px}\n.uimp .uimp-btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.4em;border-radius:99px;font-weight:700;text-decoration:none!important}\n.uimp .uimp-btn--red{background:var(--red);color:#fff!important}\n.uimp .uimp-btn--wa{background:#25d366;color:#08130c!important}\n.uimp .uimp-btn--line{border:1px solid var(--line);color:var(--ink)!important}\n@media (max-width:980px){.uimp .uimp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media (max-width:860px){.uimp .uimp-cards,.uimp .uimp-cta{grid-template-columns:1fr}}\n@media (max-width:560px){.uimp .uimp-steps{grid-template-columns:1fr}}\nbody.unico-game-fullscreen .uimp{display:none!important}\n</style>\n<div class=\"uimp\">\n\n<section class=\"uimp-in\">\n<span class=\"uimp-kicker\">Reglas · 3 a 16 jugadores</span>\n<h2>Cómo se juega al Impostor</h2>\n<p class=\"uimp-lead\">El <strong>juego del Impostor</strong> es un juego de palabras y faroles para grupos: todos reciben la misma palabra secreta menos uno (o varios), el impostor, que no la sabe y tiene que disimular. Con este juego online solo necesitáis <strong>un móvil que os vais pasando</strong>, sin descargar nada.</p>\n<ol class=\"uimp-steps\">\n<li><h3>Reparte las palabras</h3><p>Añadid vuestros nombres arriba. Cada jugador mantiene pulsada su tarjeta, mira su palabra a escondidas y pasa el móvil.</p></li>\n<li><h3>Una pista por cabeza</h3><p>Por turnos, cada uno dice una palabra o frase corta relacionada con la secreta, sin decirla. Ni muy obvia ni muy rara.</p></li>\n<li><h3>El impostor improvisa</h3><p>No sabe la palabra: escucha a los demás e intenta decir algo que encaje para que no le pillen.</p></li>\n<li><h3>Votad al sospechoso</h3><p>Tras una o dos rondas de pistas, votad. Si pilláis al impostor, gana el grupo; si se libra, gana él.</p></li>\n</ol>\n<ul class=\"uimp-tips\">\n<li><strong>¿Cuántos impostores?</strong> Con 3 a 6 jugadores, uno. A partir de 7 u 8 jugadores, dos o tres se lo ponen más difícil al grupo.</li>\n<li><strong>Pista para el impostor:</strong> si sois nuevos o hay niños, activadla; si sois expertos, quitadla.</li>\n<li><strong>Regla de oro:</strong> nadie puede repetir una pista que ya se ha dicho.</li>\n</ul>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Palabras para el Impostor por temas</h2>\n<p class=\"uimp-lead\">Si jugáis sin móvil (con papelitos) o queréis ideas para vuestras propias rondas, aquí tenéis listas listas para usar. Elegid un tema y que alguien que no juegue escriba las palabras.</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🍕 Comida</h3><p>Paella, croqueta, pizza, sushi, churros, tortilla de patatas, gazpacho, hamburguesa, horchata, palomitas, kebab, fartons.</p></div>\n<div class=\"uimp-card\"><h3>🎬 Películas y series</h3><p>Titanic, Shrek, El Rey León, Harry Potter, Star Wars, Toy Story, Frozen, Jurassic Park, Mamma Mia, Spiderman, Batman, Los Simpson.</p></div>\n<div class=\"uimp-card\"><h3>⭐ Famosos y personajes</h3><p>Futbolista, cantante de reguetón, youtuber, presidente, astronauta, superhéroe, pirata, mago, vampiro, Papá Noel, cocinero de la tele, influencer.</p></div>\n<div class=\"uimp-card\"><h3>📍 Lugares</h3><p>Playa, aeropuerto, hospital, gimnasio, biblioteca, discoteca, supermercado, estadio, museo, zoo, cine, mercado.</p></div>\n<div class=\"uimp-card\"><h3>🐾 Animales</h3><p>Pingüino, jirafa, delfín, murciélago, canguro, pulpo, camello, búho, tiburón, koala, flamenco, caracol.</p></div>\n<div class=\"uimp-card\"><h3>🎉 Valencia</h3><p>Fallas, mascletà, Turia, Ciudad de las Artes, horchata, Mestalla, La Malvarrosa, El Carmen, ninot, buñuelos, Mercado Central, Albufera.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in uimp-xmas\">\n<h2>Palabras de Navidad para el Impostor</h2>\n<p class=\"uimp-lead\">Las fiestas son el mejor momento para jugar: muchos en la mesa y sobremesas largas. Estas palabras funcionan con familia, amigos o la cena de empresa:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🎄 Fiestas</h3><p>Nochebuena, Nochevieja, Reyes Magos, Papá Noel, árbol de Navidad, belén, campanadas, cabalgata, villancico, amigo invisible, lotería, calendario de Adviento.</p></div>\n<div class=\"uimp-card\"><h3>🍬 Mesa de Navidad</h3><p>Turrón, polvorón, mazapán, roscón de Reyes, uvas, marisco, cordero, cava, mantecado, bombones, peladillas, cena de empresa.</p></div>\n<div class=\"uimp-card\"><h3>❄️ Invierno</h3><p>Muñeco de nieve, bufanda, chimenea, trineo, reno, estrella, regalo, papel de regalo, guirnalda, jersey feo, chocolate caliente, pista de hielo.</p></div>\n</div>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Juegos para Navidad con amigos y en familia</h2>\n<p class=\"uimp-lead\">El Impostor es de los <strong>juegos para jugar con amigos</strong> que mejor funcionan en grupo grande porque no necesita tablero ni preparación. Algunas ideas para que la noche no decaiga:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🕵️ Impostor por equipos</h3><p>Jugad varias rondas y apuntad quién ha pillado más impostores. El que menos acierte, elige el tema de la siguiente.</p></div>\n<div class=\"uimp-card\"><h3>🎁 Edición amigo invisible</h3><p>Usad como palabras los regalos que os habéis hecho. Las pistas dan muchas risas.</p></div>\n<div class=\"uimp-card\"><h3>🎯 Del móvil al pub</h3><p>Si salís en grupo, completad la noche con <a href=\"https://unicovalencia.com/dardos-en-valencia/\">dardos</a> o una partida de <a href=\"https://unicovalencia.com/torneo-futbolin-valencia/\">futbolín</a> en ÚNICO.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in\">\n<h2>Preguntas frecuentes sobre el juego del Impostor</h2>\n<details><summary>¿El juego del Impostor online es gratis?</summary><p>Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.</p></details>\n<details><summary>¿Cuántas personas hacen falta para jugar al Impostor?</summary><p>Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.</p></details>\n<details><summary>¿Cuántos impostores pongo?</summary><p>Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.</p></details>\n<details><summary>¿Qué palabras son buenas para jugar al Impostor?</summary><p>Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.</p></details>\n<details><summary>¿Cómo gana el impostor?</summary><p>Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.</p></details>\n<details><summary>¿Se puede jugar con niños o en familia?</summary><p>Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.</p></details>\n</section>\n\n<section class=\"uimp-in\" style=\"padding-top:0\">\n<div class=\"uimp-cta\">\n<div>\n<h2>¿Jugáis en persona? Reserva para tu grupo en ÚNICO</h2>\n<p>Si queréis quedar con vuestro grupo, en <strong>ÚNICO</strong> (Calle Joan Llorenç / Juan Llorens 55, Extramurs) tenéis cócteles, cachimbas, dardos y futbolines. Para grupos y cumpleaños, reserva tu mesa y te confirmamos la disponibilidad. Más información en <a href=\"https://unicovalencia.com/reservas-para-grupos-valencia/\">reservas para grupos en Valencia</a>.</p>\n</div>\n<div class=\"uimp-btns\">\n<a class=\"uimp-btn uimp-btn--red\" href=\"https://unicovalencia.com/reserva-unico/?modo=mesa\">📅 Reservar mesa</a>\n<a class=\"uimp-btn uimp-btn--wa\" href=\"https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20mi%20grupo\" target=\"_blank\" rel=\"noopener\">💬 WhatsApp 637 030 809</a>\n</div>\n</div>\n</section>\n\n</div>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿El juego del Impostor online es gratis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántas personas hacen falta para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántos impostores pongo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué palabras son buenas para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo gana el impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.\"}},{\"@type\":\"Question\",\"name\":\"¿Se puede jugar con niños o en familia?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.\"}}]}</script>\r\n\r\n<script>\r\n",
+  "poner": "\r\n\r\n<script>\r\n"
+ },
+ {
+  "id": "2026-12-15-monika-impostor-mejora-v2",
+  "accion": "reemplazar",
+  "post_id": 19536,
+  "buscar": "\r\n   BLOQUE 9 ",
+  "poner": "\r\n*/</script>\r\n\r\n<!-- MEJORA 15-dic-2026 (Monika): reglas, palabras por temas, Navidad y preguntas frecuentes, debajo del juego -->\n<style>\n.uimp{--bg:#0d0b0b;--bg2:#161212;--bg3:#211a1a;--ink:#f5efe6;--mute:#b9aea3;--line:#3a302d;--red:#e1151b;--amber:#ffb547;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:var(--bg);color:var(--ink);font-family:inherit;text-align:left}\nhtml,body{overflow-x:clip}\n.uimp *{box-sizing:border-box}\n.uimp .uimp-in{max-width:1240px;margin:0 auto;padding:clamp(40px,6vw,72px) clamp(18px,4vw,48px)}\n.uimp .uimp-kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);border:1px solid var(--line);padding:.4em .9em;border-radius:99px;margin-bottom:14px}\n.uimp h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.15;font-weight:800;margin:0 0 .6em;color:var(--ink)}\n.uimp h3{font-size:1.15rem;line-height:1.3;font-weight:800;margin:0 0 .4em;color:var(--ink)}\n.uimp p,.uimp li{color:var(--mute);font-size:1.05rem;line-height:1.7}\n.uimp strong{color:var(--ink)}\n.uimp a{color:var(--amber)}\n.uimp .uimp-lead{max-width:860px}\n.uimp .uimp-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0 0;padding:0;list-style:none;counter-reset:paso}\n.uimp .uimp-steps li{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:22px;counter-increment:paso}\n.uimp .uimp-steps li::before{content:counter(paso);display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;margin-bottom:10px}\n.uimp .uimp-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}\n.uimp .uimp-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}\n.uimp .uimp-card{background:var(--bg3);border:1px solid var(--line);border-radius:18px;padding:22px}\n.uimp .uimp-card p{margin:0}\n.uimp .uimp-xmas{background:radial-gradient(90% 80% at 0% 0%,rgba(225,21,27,.18),transparent 60%),var(--bg)}\n.uimp .uimp-tips{margin:14px 0 0;padding-left:1.2em}\n.uimp details{background:var(--bg3);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 12px}\n.uimp summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:1.05rem}\n.uimp details p{margin:.7em 0 0}\n.uimp .uimp-cta{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:24px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,40px)}\n.uimp .uimp-btns{display:flex;flex-wrap:wrap;gap:12px}\n.uimp .uimp-btn{display:inline-flex;align-items:center;gap:.5em;padding:.9em 1.4em;border-radius:99px;font-weight:700;text-decoration:none!important}\n.uimp .uimp-btn--red{background:var(--red);color:#fff!important}\n.uimp .uimp-btn--wa{background:#25d366;color:#08130c!important}\n.uimp .uimp-btn--line{border:1px solid var(--line);color:var(--ink)!important}\n@media (max-width:980px){.uimp .uimp-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}\n@media (max-width:860px){.uimp .uimp-cards,.uimp .uimp-cta{grid-template-columns:1fr}}\n@media (max-width:560px){.uimp .uimp-steps{grid-template-columns:1fr}}\nbody.unico-game-fullscreen .uimp{display:none!important}\n</style>\n<div class=\"uimp\">\n\n<section class=\"uimp-in\">\n<span class=\"uimp-kicker\">Reglas · 3 a 16 jugadores</span>\n<h2>Cómo se juega al Impostor</h2>\n<p class=\"uimp-lead\">El <strong>juego del Impostor</strong> es un juego de palabras y faroles para grupos: todos reciben la misma palabra secreta menos uno (o varios), el impostor, que no la sabe y tiene que disimular. Con este juego online solo necesitáis <strong>un móvil que os vais pasando</strong>, sin descargar nada.</p>\n<ol class=\"uimp-steps\">\n<li><h3>Reparte las palabras</h3><p>Añadid vuestros nombres arriba. Cada jugador mantiene pulsada su tarjeta, mira su palabra a escondidas y pasa el móvil.</p></li>\n<li><h3>Una pista por cabeza</h3><p>Por turnos, cada uno dice una palabra o frase corta relacionada con la secreta, sin decirla. Ni muy obvia ni muy rara.</p></li>\n<li><h3>El impostor improvisa</h3><p>No sabe la palabra: escucha a los demás e intenta decir algo que encaje para que no le pillen.</p></li>\n<li><h3>Votad al sospechoso</h3><p>Tras una o dos rondas de pistas, votad. Si pilláis al impostor, gana el grupo; si se libra, gana él.</p></li>\n</ol>\n<ul class=\"uimp-tips\">\n<li><strong>¿Cuántos impostores?</strong> Con 3 a 6 jugadores, uno. A partir de 7 u 8 jugadores, dos o tres se lo ponen más difícil al grupo.</li>\n<li><strong>Pista para el impostor:</strong> si sois nuevos o hay niños, activadla; si sois expertos, quitadla.</li>\n<li><strong>Regla de oro:</strong> nadie puede repetir una pista que ya se ha dicho.</li>\n</ul>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Palabras para el Impostor por temas</h2>\n<p class=\"uimp-lead\">Si jugáis sin móvil (con papelitos) o queréis ideas para vuestras propias rondas, aquí tenéis listas listas para usar. Elegid un tema y que alguien que no juegue escriba las palabras.</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🍕 Comida</h3><p>Paella, croqueta, pizza, sushi, churros, tortilla de patatas, gazpacho, hamburguesa, horchata, palomitas, kebab, fartons.</p></div>\n<div class=\"uimp-card\"><h3>🎬 Películas y series</h3><p>Titanic, Shrek, El Rey León, Harry Potter, Star Wars, Toy Story, Frozen, Jurassic Park, Mamma Mia, Spiderman, Batman, Los Simpson.</p></div>\n<div class=\"uimp-card\"><h3>⭐ Famosos y personajes</h3><p>Futbolista, cantante de reguetón, youtuber, presidente, astronauta, superhéroe, pirata, mago, vampiro, Papá Noel, cocinero de la tele, influencer.</p></div>\n<div class=\"uimp-card\"><h3>📍 Lugares</h3><p>Playa, aeropuerto, hospital, gimnasio, biblioteca, discoteca, supermercado, estadio, museo, zoo, cine, mercado.</p></div>\n<div class=\"uimp-card\"><h3>🐾 Animales</h3><p>Pingüino, jirafa, delfín, murciélago, canguro, pulpo, camello, búho, tiburón, koala, flamenco, caracol.</p></div>\n<div class=\"uimp-card\"><h3>🎉 Valencia</h3><p>Fallas, mascletà, Turia, Ciudad de las Artes, horchata, Mestalla, La Malvarrosa, El Carmen, ninot, buñuelos, Mercado Central, Albufera.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in uimp-xmas\">\n<h2>Palabras de Navidad para el Impostor</h2>\n<p class=\"uimp-lead\">Las fiestas son el mejor momento para jugar: muchos en la mesa y sobremesas largas. Estas palabras funcionan con familia, amigos o la cena de empresa:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🎄 Fiestas</h3><p>Nochebuena, Nochevieja, Reyes Magos, Papá Noel, árbol de Navidad, belén, campanadas, cabalgata, villancico, amigo invisible, lotería, calendario de Adviento.</p></div>\n<div class=\"uimp-card\"><h3>🍬 Mesa de Navidad</h3><p>Turrón, polvorón, mazapán, roscón de Reyes, uvas, marisco, cordero, cava, mantecado, bombones, peladillas, cena de empresa.</p></div>\n<div class=\"uimp-card\"><h3>❄️ Invierno</h3><p>Muñeco de nieve, bufanda, chimenea, trineo, reno, estrella, regalo, papel de regalo, guirnalda, jersey feo, chocolate caliente, pista de hielo.</p></div>\n</div>\n</section>\n\n<section class=\"uimp-band\"><div class=\"uimp-in\">\n<h2>Juegos para Navidad con amigos y en familia</h2>\n<p class=\"uimp-lead\">El Impostor es de los <strong>juegos para jugar con amigos</strong> que mejor funcionan en grupo grande porque no necesita tablero ni preparación. Algunas ideas para que la noche no decaiga:</p>\n<div class=\"uimp-cards\">\n<div class=\"uimp-card\"><h3>🕵️ Impostor por equipos</h3><p>Jugad varias rondas y apuntad quién ha pillado más impostores. El que menos acierte, elige el tema de la siguiente.</p></div>\n<div class=\"uimp-card\"><h3>🎁 Edición amigo invisible</h3><p>Usad como palabras los regalos que os habéis hecho. Las pistas dan muchas risas.</p></div>\n<div class=\"uimp-card\"><h3>🎯 Del móvil al pub</h3><p>Si salís en grupo, completad la noche con <a href=\"https://unicovalencia.com/dardos-en-valencia/\">dardos</a> o una partida de <a href=\"https://unicovalencia.com/torneo-futbolin-valencia/\">futbolín</a> en ÚNICO.</p></div>\n</div>\n</div></section>\n\n<section class=\"uimp-in\">\n<h2>Preguntas frecuentes sobre el juego del Impostor</h2>\n<details><summary>¿El juego del Impostor online es gratis?</summary><p>Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.</p></details>\n<details><summary>¿Cuántas personas hacen falta para jugar al Impostor?</summary><p>Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.</p></details>\n<details><summary>¿Cuántos impostores pongo?</summary><p>Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.</p></details>\n<details><summary>¿Qué palabras son buenas para jugar al Impostor?</summary><p>Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.</p></details>\n<details><summary>¿Cómo gana el impostor?</summary><p>Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.</p></details>\n<details><summary>¿Se puede jugar con niños o en familia?</summary><p>Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.</p></details>\n</section>\n\n<section class=\"uimp-in\" style=\"padding-top:0\">\n<div class=\"uimp-cta\">\n<div>\n<h2>¿Jugáis en persona? Reserva para tu grupo en ÚNICO</h2>\n<p>Si queréis quedar con vuestro grupo, en <strong>ÚNICO</strong> (Calle Joan Llorenç / Juan Llorens 55, Extramurs) tenéis cócteles, cachimbas, dardos y futbolines. Para grupos y cumpleaños, reserva tu mesa y te confirmamos la disponibilidad. Más información en <a href=\"https://unicovalencia.com/reservas-para-grupos-valencia/\">reservas para grupos en Valencia</a>.</p>\n</div>\n<div class=\"uimp-btns\">\n<a class=\"uimp-btn uimp-btn--red\" href=\"https://unicovalencia.com/reserva-unico/?modo=mesa\">📅 Reservar mesa</a>\n<a class=\"uimp-btn uimp-btn--wa\" href=\"https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20mi%20grupo\" target=\"_blank\" rel=\"noopener\">💬 WhatsApp 637 030 809</a>\n</div>\n</div>\n</section>\n\n</div>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿El juego del Impostor online es gratis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Se juega gratis desde el navegador, sin descargar ninguna aplicación y sin registrarse.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántas personas hacen falta para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mínimo 3 jugadores y hasta 16 en esta versión. Con un solo móvil basta: os lo vais pasando para ver cada palabra.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuántos impostores pongo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Puedes elegir de 1 a 3. Para grupos pequeños, uno; para grupos grandes, dos o tres.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué palabras son buenas para jugar al Impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las que todo el grupo conoce: comida, películas, animales, lugares o, en estas fechas, palabras de Navidad como turrón, belén o campanadas. Tienes listas por temas en esta misma página.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo gana el impostor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gana si el grupo no le descubre en la votación. Para lograrlo tiene que dar pistas que suenen creíbles sin saber la palabra secreta.\"}},{\"@type\":\"Question\",\"name\":\"¿Se puede jugar con niños o en familia?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Activad la pista para el impostor y elegid temas sencillos como animales o comida.\"}}]}</script>\r\n\r\n<script>\r\n/* =========================================================\r\n   BLOQUE 9 "
+ },
+ {
+  "id": "2026-12-15-monika-impostor-purgar-v2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-15-monika-impostor-fondo-navidad",
+  "accion": "reemplazar",
+  "post_id": 19536,
+  "buscar": "<section class=\"uimp-in uimp-xmas\">",
+  "poner": "<section class=\"uimp-in\">"
+ },
+ {
+  "id": "2026-12-15-monika-impostor-purgar-v3",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-15-lumen-unico-seo-ajustes-v22",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Lumen (recomendación 3 de Álex): título de cumpleaños «Dónde celebrar tu cumpleaños en Valencia | ÚNICO»"
+ },
+ {
+  "id": "2026-12-15-lumen-unico-purgar-v22",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-horarios-enlace-navidad",
+  "accion": "reemplazar",
+  "post_id": 19896,
+  "buscar": "Esta comprobación es especialmente útil al preparar las campañas de Navidad.",
+  "poner": "Esta comprobación es especialmente útil al preparar las campañas de Navidad. Si buscas plan para esas fechas, mira <a href=\"https://unicovalencia.com/navidad-y-nochevieja-en-valencia/\">Navidad y Nochevieja en ÚNICO</a>."
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-clarity-reserva-aviso",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-reserva-aviso.php",
+  "nota": "Clarity 16-dic: aviso «Falta: …» visible en /reserva-unico/"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-clarity-barra-final",
+  "accion": "reemplazar",
+  "post_id": 18671,
+  "buscar": "<p class=\"uv-related\">Si buscáis un pub para reuniros",
+  "poner": "<div class=\"uv-final\" style=\"margin:2rem 0 1rem;padding:1.5rem;border-radius:14px;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)\"><p style=\"margin:0 0 .4rem;font-size:1.2rem;font-weight:700\">¿Hablamos de tu fiesta?</p><p style=\"margin:0 0 1rem\">Cuéntanos fecha, municipio, invitados y qué servicio quieres, y te pasamos presupuesto.</p><div style=\"display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center\"><a class=\"uv-btn\" href=\"https://wa.me/34637030809?text=Hola%2C%20%C3%9ANICO%20Valencia.%20Quiero%20pedir%20presupuesto%20para%20un%20evento%20privado%20en%20mi%20espacio.%20Fecha%2C%20municipio%2C%20invitados%20y%20servicio%3A%20\">Pedir presupuesto por WhatsApp</a><a class=\"uv-btn\" href=\"#presupuesto-barra\">Ir al formulario</a></div></div><p class=\"uv-related\">Si buscáis un pub para reuniros"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-clarity-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-clarity-barra-final-b",
+  "accion": "reemplazar",
+  "post_id": 19986,
+  "buscar": "<p class=\"uv-related\">Si buscáis un pub para reuniros",
+  "poner": "<div class=\"uv-final\" style=\"margin:2rem 0 1rem;padding:1.5rem;border-radius:14px;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)\"><p style=\"margin:0 0 .4rem;font-size:1.2rem;font-weight:700\">¿Hablamos de tu fiesta?</p><p style=\"margin:0 0 1rem\">Cuéntanos fecha, municipio, invitados y qué servicio quieres, y te pasamos presupuesto.</p><div style=\"display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center\"><a class=\"uv-btn\" href=\"https://wa.me/34637030809?text=Hola%2C%20%C3%9ANICO%20Valencia.%20Quiero%20pedir%20presupuesto%20para%20un%20evento%20privado%20en%20mi%20espacio.%20Fecha%2C%20municipio%2C%20invitados%20y%20servicio%3A%20\">Pedir presupuesto por WhatsApp</a><a class=\"uv-btn\" href=\"#presupuesto-barra\">Ir al formulario</a></div></div><p class=\"uv-related\">Si buscáis un pub para reuniros"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-clarity-purgar-b",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-xmas",
+  "accion": "reemplazar",
+  "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
+  "poner": ".xmas-in{max-width:none;margin:0 auto}"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-uv-ed",
+  "accion": "reemplazar",
+  "buscar": "width:100%;max-width:1240px;margin:0 auto!important;padding:56px 28px",
+  "poner": "width:100%;max-width:none;margin:0 auto!important;padding:56px max(28px,5vw)"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-uv-ed-1360",
+  "accion": "reemplazar",
+  "buscar": ".uv-ed .uv-wrap{max-width:1360px}",
+  "poner": ".uv-ed .uv-wrap{max-width:none}"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-uv-sales",
+  "accion": "reemplazar",
+  "buscar": "width:100%;max-width:1240px;margin-inline:auto;padding:60px 20px",
+  "poner": "width:100%;max-width:none;margin-inline:auto;padding:60px max(20px,5vw)"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-ud-in",
+  "accion": "reemplazar",
+  "buscar": ".ud-in{max-width:1240px;",
+  "poner": ".ud-in{max-width:none;"
+ },
+ {
+  "id": "2026-12-16-claude-ancho-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-ancho-completo-v10",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-ancho-completo.php",
+  "nota": "Orden del dueño 16-dic: actualidad y juego del impostor a todo el ancho"
+ },
+ {
+  "id": "2026-12-16-tuerca-ancho-completo-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-cachimba-purgar-2",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-dardos-separar",
+  "accion": "guardar",
+  "tipo": "page",
+  "post_id": 20096,
+  "estado": "publish",
+  "titulo": "Dardos en Valencia",
+  "slug": "dardos-en-valencia",
+  "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/dardos-en-valencia.html",
+  "seo_titulo": "Bar con dardos en Valencia, en Joan Llorenç 55 | ÚNICO",
+  "seo_desc": "Bar con dardos en Valencia, en Joan Llorenç 55 (Extramurs), cerca del centro. Diana, cócteles y cachimbas de martes a domingo, 18:00-02:00. Reserva por WhatsApp."
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-dardos-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-sin-despedidas",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-reserva-aviso.php",
+  "nota": "1.1: sin la opción «Despedida» en el formulario de eventos (el dueño: ÚNICO no hace despedidas)"
+ },
+ {
+  "id": "2026-12-16-tuerca-unico-sin-despedidas-purgar",
+  "accion": "purgar"
+ },
+ {
+  "id": "2026-12-16-tuerca-siguiente-paso-v14-unico",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-siguiente-paso.php",
+  "nota": "Tuerca: Clarity, hallazgos del mapa de calor (v1.4)"
+ },
+ {
+  "id": "2026-12-16-tuerca-globo-tranquilo-v10-unico",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-globo-tranquilo.php",
+  "nota": "Tuerca: Clarity, globo de novedades que no tape"
+ },
+ {
+  "id": "2026-12-16-tuerca-clarity-v14-purgar-unico",
+  "accion": "purgar"
+ }
 ]
