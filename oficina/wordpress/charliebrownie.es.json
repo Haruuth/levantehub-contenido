@@ -206,5 +206,16 @@
   {
     "id": "2026-12-16-claude-ancho-cb-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-reservas-pie-directo",
+    "accion": "reemplazar",
+    "post_id": 130,
+    "buscar": "https://charliebrownie.es/restaurante-en-extramurs-valencia/#cute-reservar",
+    "poner": "https://charliebrownie.es/#cute-reservar"
+  },
+  {
+    "id": "2026-12-16-tuerca-reservas-pie-purgar",
+    "accion": "purgar"
   }
 ]
