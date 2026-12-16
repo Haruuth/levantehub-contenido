@@ -18,7 +18,7 @@ Preparado por Tuerca el 16-dic-2026 (propuesta de Romu). Todo sale de lo que ALU
 - Zona: Valencia y área metropolitana
 - Horario de atención: domingo a jueves 9:00–18:00; viernes y sábado 9:00–22:00
 - Precio: desde 20 € por persona
-- Servicios: catering para empresas, coffee break, canapés, catering a domicilio, bautizos y celebraciones, comida casera, menú de Navidad
+- Servicios: catering para empresas, coffee break, canapés, catering a domicilio, bautizos y celebraciones, comida casera, menú de Navidad, paellas por encargo (paella valenciana 15 € y arroz del señoret 17 € la ración, mínimo 2, para recoger o a domicilio +8 €: https://aluacatering.es/paella-a-domicilio-valencia/)
 
 ## Descripción corta (copiar y pegar, menos de 500 caracteres)
 
