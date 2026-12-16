@@ -251,5 +251,16 @@
   {
     "id": "2026-12-16-claude-ancho-lp-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-portada-arroces-directo",
+    "accion": "reemplazar",
+    "post_id": 331,
+    "buscar": "href=\"/arroces-paella-valencia/\"",
+    "poner": "href=\"/arroces-valencia-centro/\""
+  },
+  {
+    "id": "2026-12-16-tuerca-portada-arroces-purgar",
+    "accion": "purgar"
   }
 ]
