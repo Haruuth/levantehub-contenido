@@ -484,5 +484,15 @@
   {
     "id": "2026-12-16-tuerca-unico-dardos-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-unico-sin-despedidas",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-reserva-aviso.php",
+    "nota": "1.1: sin la opción «Despedida» en el formulario de eventos (el dueño: ÚNICO no hace despedidas)"
+  },
+  {
+    "id": "2026-12-16-tuerca-unico-sin-despedidas-purgar",
+    "accion": "purgar"
   }
 ]
