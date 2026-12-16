@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Siguiente paso (Clarity)
  * Description: Botones de reservar o llamar donde Microsoft Clarity ve que la gente toca sin efecto o no llega al botón. Copia el botón que ya existe en la propia página (mismo diseño) y solo añade; si algo no está, no hace nada. No toca plantilla, cabecera, pie ni menús. Deshacer: borrar este archivo de mu-plugins.
- * Version: 1.2 (16-dic-2026: ALUA coffee break, cada tarjeta de opción lleva a pedir presupuesto por WhatsApp) · 1.1: botones bien alineados en el móvil · La Pizca de Sal (carta y menú del día) y Charlie Brownie (carta), con OK del dueño en el panel de métricas.
+ * Version: 1.3 (16-dic-2026: ALUA contacto, correos de la frase como enlaces, botón de WhatsApp junto a Llamar y Enviar correo, enlaces de «Contacto directo» como botones y dirección a Google Maps) · 1.2: ALUA coffee break, cada tarjeta de opción lleva a pedir presupuesto por WhatsApp) · 1.1: botones bien alineados en el móvil · La Pizca de Sal (carta y menú del día) y Charlie Brownie (carta), con OK del dueño en el panel de métricas.
  */
 if (!defined('ABSPATH')) exit;
 
@@ -30,6 +30,17 @@ add_action('wp_footer', function () {
 var B=document.querySelector(".alua-cb-cta-content a.alua-btn[href*='wa.me']");var W=B?B.href.split("?")[0]:"https://wa.me/34653058456";
 document.querySelectorAll(".alua-cb-format").forEach(function(c){var h=c.querySelector("h3"),b=c.querySelector(".alua-cb-format-body");if(!h||!b||c.querySelector(".lh-sp-cb"))return;var n=h.textContent.trim();var d=document.createElement("div");d.className="alua-btns lh-sp-cb";d.style.marginTop="20px";var a=document.createElement("a");a.className="alua-btn";a.href=W+"?text="+encodeURIComponent("Hola ALUA Catering, quiero presupuesto para un coffee break «"+n+"». Fecha:  Asistentes:  Ubicación: ");a.textContent="Pedir presupuesto de este";d.appendChild(a);b.appendChild(d);c.style.cursor="pointer";c.addEventListener("click",function(e){if(e.target.closest&&e.target.closest("a"))return;window.location.href=a.href;});});
 if(B){var p=document.querySelector(".alua-cb-cta-content .alua-lead");var t="Envíanos fecha, ubicación, horario y número aproximado de asistentes";if(p&&!p.querySelector("a")&&p.innerHTML.indexOf(t)>-1){p.innerHTML=p.innerHTML.replace(t,"<a href=\""+B.href.replace(/"/g,"&quot;")+"\" style=\"color:inherit;text-decoration:underline;font-weight:700\">"+t+"</a>");}var k=document.querySelector(".alua-cb-cta-content .alua-kicker");if(k){k.style.cursor="pointer";k.addEventListener("click",function(){window.location.href=B.href;});}}
+JS;
+    }
+    if ($host === 'aluacatering.es' && $path === '/contacto/') {
+        // Clarity (30 días, PC): 4 de 6 clics sin efecto en los correos escritos como texto en «Escríbenos a …» y 2 de 6 en la caja «Contacto directo».
+        echo '<style>.alua-contact-links{align-items:stretch!important;width:100%}.alua-contact-links a{display:block;padding:14px 16px;border:1px solid rgba(223,63,18,.35)!important;text-align:center}.alua-contact-links a:hover{background:#fff6f2}.lh-sp-dir{color:inherit;text-decoration:none;display:block}.lh-sp-dir:hover{color:#df3f12}.lh-sp-dir small{display:block;margin-top:4px;color:#df3f12;font-weight:700;font-size:.85rem}.alua-contacto-cta-copy a{color:#df3f12;font-weight:700;text-decoration:underline}</style>' . "\n";
+        $js = <<<'JS'
+var W="https://wa.me/34653058456";var q=document.querySelector(".alua-contacto-cta-copy");
+function lk(el){if(!el||el.querySelector("a"))return;var h=el.innerHTML;["aluacatering2026@gmail.com","contacto@aluacatering.es"].forEach(function(m){h=h.split(m).join("<a href=\"mailto:"+m+"\">"+m+"</a>");});h=h.split("653 058 456").join("<a href=\"tel:+34653058456\">653 058 456</a>");el.innerHTML=h;}
+lk(q);
+var ac=document.querySelector(".alua-contacto-actions");if(ac&&!document.getElementById("lh-sp-wa")){var s=ac.querySelector(".alua-contacto-btn");if(s){var n=s.cloneNode(true);n.id="lh-sp-wa";n.className="alua-contacto-btn";n.href=W+"?text="+encodeURIComponent("Hola ALUA Catering, quiero presupuesto para un evento. Fecha:  Invitados:  Ubicación: ");n.target="_blank";n.rel="noopener";n.textContent="WhatsApp";ac.insertBefore(n,ac.firstChild);}}
+document.querySelectorAll(".alua-horario-box").forEach(function(b){var h=b.querySelector("h2");if(!h||h.textContent.indexOf("Contacto directo")<0)return;var p=b.querySelector("p");if(p&&!p.querySelector("a")&&p.textContent.indexOf("Calixt")>-1){var a=document.createElement("a");a.className="lh-sp-dir";a.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent("ALUA Catering, Carrer de Calixt III 35, 46008 Valencia");a.target="_blank";a.rel="noopener";a.innerHTML=p.innerHTML+"<small>Ver en Google Maps ›</small>";p.innerHTML="";p.appendChild(a);}var l=b.querySelector(".alua-contact-links");if(l&&!l.querySelector(".lh-sp-wa2")){var w=document.createElement("a");w.className="lh-sp-wa2";w.href=W;w.target="_blank";w.rel="noopener";w.textContent="💬 WhatsApp 653 058 456";l.insertBefore(w,l.children[1]||null);}});
 JS;
     }
     if ($js === '') return;

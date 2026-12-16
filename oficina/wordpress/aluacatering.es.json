@@ -657,5 +657,15 @@
   {
     "id": "2026-12-16-tuerca-ancho-14-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-siguiente-paso-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-siguiente-paso.php",
+    "nota": "Clarity contacto: correos de la frase como enlaces (4 de 6 clics sin efecto), caja Contacto directo con enlaces como botones y dirección a Google Maps (2 de 6), botón WhatsApp"
+  },
+  {
+    "id": "2026-12-16-tuerca-siguiente-paso-v13-purgar",
+    "accion": "purgar"
   }
 ]
