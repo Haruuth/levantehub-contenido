@@ -680,5 +680,41 @@
     "imagen_url": "https://images.pexels.com/photos/19524049/pexels-photo-19524049.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "imagen_alt": "Foto de ejemplo de arroz con marisco en paella",
     "nota": "Tuerca: borrador para subir la foto de ejemplo de arroz con marisco (Pexels, Marcelo Verfe, licencia libre); orden del dueño"
+  },
+  {
+    "id": "2026-12-16-tuerca-paella-pagina",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 2996,
+    "estado": "publish",
+    "titulo": "Paella a domicilio en Valencia",
+    "slug": "paella-a-domicilio-valencia",
+    "plantilla": "elementor_header_footer",
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/paella-a-domicilio-valencia.html",
+    "extracto": "Paella valenciana (15 € la ración) y arroz del señoret (17 €) por encargo en Valencia, mínimo 2 raciones: para recoger en el local o a domicilio por 8 € más, con 2 días de antelación.",
+    "seo_titulo": "Paella a domicilio y para llevar en Valencia | ALUA Catering",
+    "seo_desc": "Paella valenciana a 15 € y arroz del señoret a 17 € la ración (mínimo 2). Recógela en Extramurs o a domicilio por +8 €. Encarga por WhatsApp con 2 días.",
+    "imagen_url": "https://images.pexels.com/photos/24906297/pexels-photo-24906297.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "imagen_alt": "Paella valenciana por encargo en Valencia (foto de ejemplo)",
+    "nota": "Tuerca 16-dic: página nueva de paellas por encargo con los datos del dueño (orden del dueño, propuesta de Romu). Fotos de ejemplo de Pexels (licencia libre)"
+  },
+  {
+    "id": "2026-12-16-tuerca-paella-sin-titulo",
+    "accion": "meta",
+    "post_id": 2996,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-16-tuerca-paella-enlace-comida",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "<li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li></ul>",
+    "poner": "<li><strong>A domicilio o para recoger</strong>, como te vaya mejor.</li><li><strong>Paellas por encargo:</strong> <a href=\"https://aluacatering.es/paella-a-domicilio-valencia/\">paella a domicilio en Valencia</a> y para llevar, desde 15 € la ración.</li></ul>"
+  },
+  {
+    "id": "2026-12-16-tuerca-paella-purgar",
+    "accion": "purgar"
   }
 ]
