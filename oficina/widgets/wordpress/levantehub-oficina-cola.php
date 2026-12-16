@@ -1,7 +1,8 @@
 <?php
 /**
  * Plugin Name: LevanteHUB · Cola de órdenes de la oficina
- * Version: 1.4 (6-dic-2026): añade «menu_anadir» (un enlace nuevo en los menús, sin tocar el resto) y «menu_quitar».
+ * Version: 1.5 (16-dic-2026): «guardar» acepta «padre» (página madre, p. ej. /ru/ o /en/ en Erevan Print) y «plantilla» (solo default, elementor_header_footer o elementor_canvas).
+ * Version 1.4 (6-dic-2026): añade «menu_anadir» (un enlace nuevo en los menús, sin tocar el resto) y «menu_quitar».
  * Version 1.3: «reemplazar» ya no rompe Elementor: dentro de _elementor_data busca y pone el texto en formato JSON, y si el resultado no es JSON válido no lo guarda.
  * Version 1.2: añade «actualizar_archivo»: la oficina puede actualizar sola este archivo y los demás complementos de LevanteHUB (levantehub-*.php, lh-*.php) desde oficina/widgets/wordpress/, sin cPanel.
  * Version 1.1: «meta» (ocultar de Google / ocultar el título de la plantilla) y «redireccion».
@@ -39,6 +40,8 @@ function lh_cola_ejecutar($o) {
 		if ($c !== null) $d['post_content'] = $c;
 		if (isset($o['slug'])) $d['post_name'] = $o['slug'];
 		if (isset($o['extracto'])) $d['post_excerpt'] = $o['extracto'];
+		if (isset($o['padre'])) $d['post_parent'] = (int) $o['padre'];
+		if (isset($o['plantilla']) && in_array($o['plantilla'], ['default', 'elementor_header_footer', 'elementor_canvas'], true)) $d['page_template'] = $o['plantilla'];
 		if (!empty($o['categorias'])) $d['post_category'] = array_map('intval', (array) $o['categorias']);
 		$id = !empty($o['post_id']) ? wp_update_post(wp_slash($d), true) : wp_insert_post(wp_slash($d), true);
 		if (is_wp_error($id)) return ['ok' => false, 'error' => $id->get_error_message()];

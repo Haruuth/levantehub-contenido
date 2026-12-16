@@ -393,5 +393,11 @@
   {
     "id": "2026-12-16-tuerca-ancho-completo-v12-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-monika-cola-v15",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php",
+    "nota": "Monika: guardar acepta padre (páginas /ru/ y /en/) y plantilla"
   }
 ]
