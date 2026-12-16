@@ -635,5 +635,17 @@
   {
     "id": "2026-12-16-tuerca-cumple-purgar2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-ancho",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 2991,
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/catering-cumpleanos-valencia.html",
+    "nota": "Tuerca: a todo el ancho (la plantilla lo dejaba en 1200 px)"
+  },
+  {
+    "id": "2026-12-16-tuerca-cumple-purgar3",
+    "accion": "purgar"
   }
 ]
