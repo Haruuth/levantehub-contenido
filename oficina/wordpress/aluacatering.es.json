@@ -758,5 +758,17 @@
  {
   "id": "2026-12-17-tuerca-bautizos-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-bautizos-precio-elementor",
+  "accion": "reemplazar",
+  "post_id": 2867,
+  "buscar": "<h2 class=\"wp-block-heading\">Antes de pedir presupuesto</h2>",
+  "poner": "<h2 class=\"wp-block-heading\" id=\"precio-bautizo\">Precio del menú para bautizos en Valencia</h2>\n\n<p class=\"wp-block-paragraph\"><strong>Los menús para bautizos de ALUA empiezan desde 25 € por persona.</strong> El precio final de tu bautizo depende de:</p>\n\n<ul class=\"wp-block-list\"><li>El menú que elijas: canapés y picoteo, buffet familiar o mesa dulce.</li><li>Cuántos adultos y niños vienen.</li><li>Dónde es la celebración: en Valencia o en otro municipio.</li><li>Si quieres solo la entrega o también montaje, bebida, menaje o camareros.</li></ul>\n\n<p class=\"wp-block-paragraph\">Escríbenos la fecha y cuántos invitados seréis y te decimos el precio de tu menú.</p>\n\n<div class=\"wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex\">\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20saber%20el%20precio%20del%20men%C3%BA%20para%20un%20bautizo%20en%20Valencia.%0AFecha%3A%0AInvitados%20%28adultos%20y%20ni%C3%B1os%29%3A%0AUbicaci%C3%B3n%3A%0AMen%C3%BA%20que%20nos%20interesa%20%28canap%C3%A9s%2C%20buffet%20o%20mesa%20dulce%29%3A\">Pedir el precio de mi bautizo por WhatsApp</a></div>\n<div class=\"wp-block-button ab-secondary\"><a class=\"wp-block-button__link wp-element-button\" href=\"#formatos-bautizo\">Ver opciones de menú</a></div>\n</div>\n\n<div aria-hidden=\"true\" style=\"height:clamp(30px,5.8vw,72px)\"></div>\n\n<h2 class=\"wp-block-heading\">Antes de pedir presupuesto</h2>",
+  "nota": "Tuerca 17-dic: el mismo apartado de precio dentro del diseño de Elementor (la página se pinta desde Elementor)"
+ },
+ {
+  "id": "2026-12-17-tuerca-bautizos-purgar2",
+  "accion": "purgar"
  }
 ]
