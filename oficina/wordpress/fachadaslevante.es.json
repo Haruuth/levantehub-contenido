@@ -308,5 +308,35 @@
   {
     "id": "2026-12-14-lumen-fachadas-v21-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-limpieza-pagina",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Limpieza de fachadas en Valencia",
+    "slug": "limpieza-de-fachadas-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/limpieza-de-fachadas-valencia.html",
+    "extracto": "Limpieza y lavado a presión de fachadas de edificios y comunidades en Valencia, sin andamio.",
+    "seo_titulo": "Limpieza de fachadas en Valencia sin andamio | Fachadas Levante",
+    "seo_desc": "Limpieza y lavado a presión de fachadas de edificios y comunidades en Valencia, sin andamio: manchas negras, verdín y suciedad. Precio orientativo y presupuesto gratis."
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-limpieza-enlace-pintura",
+    "accion": "reemplazar",
+    "post_id": 2190,
+    "buscar": "<li>Limpieza de la fachada con agua a presión o productos específicos.</li>",
+    "poner": "<li><a href=\"https://fachadaslevante.es/limpieza-de-fachadas-valencia/\">Limpieza de la fachada</a> con agua a presión o productos específicos.</li>"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-limpieza-enlace-portada",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "Si ves grietas, desconchados o manchas, conviene revisarla antes.</p>",
+    "poner": "Si ves grietas, desconchados o manchas, conviene revisarla antes. Si solo está sucia, hacemos <a href=\"/limpieza-de-fachadas-valencia/\">limpieza de fachadas</a> a presión.</p>"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-limpieza-purgar",
+    "accion": "purgar"
   }
 ]
