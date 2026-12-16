@@ -1575,7 +1575,7 @@
       "fecha_objetivo": "2027-01-05",
       "fecha": "2027-01-05",
       "tipo": "mejorar https://unicovalencia.com/dardos-en-valencia/",
-      "tema": "Mejorar la página de dardos (publicada el 6-dic) y añadirle el futbolín: «bar con dardos y futbolín en Valencia», torneo de futbolín por parejas y enlace a /torneo-futbolin-valencia/.",
+      "tema": "Mejorar la página del torneo de futbolín (/torneo-futbolin-valencia/) para que sea LA página del futbolín: «bar con futbolín en Valencia», torneo por parejas, cómo apuntarse por WhatsApp y preguntas. NO añadir futbolín a la página de dardos (hoy las dos se pisan; ver propuesta 2026-12-16_propuesta_unicovalencia-futbolin-dardos).",
       "keyword_principal": "futbolin valencia",
       "volumen": "«futbolin valencia» 70/mes, «dardos valencia» 50/mes; «bares de copas cerca de mi» 880 y «pubs cerca de mi» 1.600 (estas dos se ganan sobre todo con la ficha de Google) (Keyword Planner)",
       "intencion": "búsqueda local",
@@ -1597,7 +1597,8 @@
       "department": "seo-romu",
       "busqueda": "futbolin valencia",
       "nota_romu_9dic": "Search Console (28 d): «bar con dardos cerca de mi» 37 impr. y «bares con dardos cerca de mi» 34 impr., posición 22-25, y Google enseña la PORTADA, no /dardos-en-valencia/ (que solo tiene 1 impresión). Poner «bar con dardos» en el título y H1 de la página de dardos y enlazarla desde la portada con ese texto. «bar futbolin valencia» 0 búsquedas (KP 9-dic).",
-      "nota_romu_12dic": "Dato nuevo (Keyword Planner Valencia, 12-dic): «dardos cerca de mi» 320/mes con pico en enero (480) y «futbolin cerca de mi» 210/mes: buen momento para publicar el 5-ene. Hoy Google enseña la portada (puesto 25) para «bar con dardos cerca de mi» (28 veces en 28 días) y la página de dardos casi nunca: título y H1 con «Bar con dardos y futbolín en Valencia» y enlace desde la portada con ese texto. «bar con dardos» y «bar con futbolin» solo 10/mes: lo que pesa son las búsquedas «cerca de mi» (las gana sobre todo la ficha de Google)."
+      "nota_romu_12dic": "Dato nuevo (Keyword Planner Valencia, 12-dic): «dardos cerca de mi» 320/mes con pico en enero (480) y «futbolin cerca de mi» 210/mes: buen momento para publicar el 5-ene. Hoy Google enseña la portada (puesto 25) para «bar con dardos cerca de mi» (28 veces en 28 días) y la página de dardos casi nunca: título y H1 con «Bar con dardos y futbolín en Valencia» y enlace desde la portada con ese texto. «bar con dardos» y «bar con futbolin» solo 10/mes: lo que pesa son las búsquedas «cerca de mi» (las gana sobre todo la ficha de Google).",
+      "nota_romu_16dic": "Cambiado: el futbolín sale repartido en 3 páginas (Search Console 28 d: «futbolin cerca de mi» en dardos, puesto 11,2; «bar con futbolín cerca de mi» en Juan Llorens, 6,2; «bar futbolín» en torneo, 16,7). Si Tuerca ya aplicó la propuesta de títulos, Monika solo amplía el texto."
     },
     {
       "web": "erevanprint",
@@ -1820,7 +1821,9 @@
         "/dardos-en-valencia/"
       ],
       "department": "seo-romu",
-      "nota_romu_8dic": "ADELANTADO del 9-feb al 12-ene: el pico real de «despedidas valencia» es febrero (1.000 búsquedas). Solo si el dueño confirma que se aceptan despedidas. Arriba sale Venuu (listados de locales y restaurantes) y Gastroranking; ningún pub de copas con juegos explica cómo reservar."
+      "nota_romu_8dic": "ADELANTADO del 9-feb al 12-ene: el pico real de «despedidas valencia» es febrero (1.000 búsquedas). Solo si el dueño confirma que se aceptan despedidas. Arriba sale Venuu (listados de locales y restaurantes) y Gastroranking; ningún pub de copas con juegos explica cómo reservar.",
+      "estado": "pasado a propuesta destacada",
+      "nota_romu_16dic": "Romu 16-dic: el pico llega antes de esta fecha (8-12 semanas), así que pasa a propuesta destacada para Tuerca: tareas/2026-12-16_propuesta_unicovalencia-despedidas. Monika NO lo escribe."
     },
     {
       "web": "erevanprint",
@@ -2049,7 +2052,9 @@
         "/sabores-de-cachimba-en-valencia/",
         "/reservas-para-grupos-valencia/"
       ],
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "estado": "pasado a propuesta destacada",
+      "nota_romu_16dic": "Romu 16-dic: el pico llega antes de esta fecha (8-12 semanas), así que pasa a propuesta destacada para Tuerca: tareas/2026-12-16_propuesta_unicovalencia-san-valentin. Monika NO lo escribe."
     },
     {
       "web": "erevanprint",
@@ -2292,7 +2297,7 @@
     },
     {
       "web": "unicovalencia",
-      "fecha": "2027-01-26",
+      "fecha": "2027-01-19",
       "fecha_objetivo": "2027-01-26",
       "tipo": "mejorar https://unicovalencia.com/pub-en-valencia-centro/",
       "tema": "Mejorar la página de ICONIC Club (pub de música de los 80 y 90), sin crear otra: H2 «Pub de música de los 80 y 90 en Valencia», qué canciones suenan (con la lista de Spotify de la casa), noches remember SOLO si ICONIC las hace de verdad (confirmar con el dueño), ambiente, horarios y reserva; que la portada y la carta enlacen con el texto «ICONIC Club». No usar «pub en Valencia» como frase principal: esa es de la portada de ÚNICO.",
@@ -2320,7 +2325,8 @@
         "ICONIC y ÚNICO: dos ambientes en Joan Llorenç"
       ],
       "nota_romu_11dic": "Adelantado del 9-feb al 26-ene por el pico de «remember valencia» en febrero. Fallas pasa al 9-feb.",
-      "nota_romu_13dic": "Keyword Planner 13-dic (Valencia): «pub rock valencia» 50/mes (marzo 90) y «bar rock valencia» 50: se puede nombrar el pop-rock español en un H2, sin cambiar la búsqueda principal. Sin volumen: «bares para bailar valencia», «bar musica española valencia», «bar pop español valencia», «fiesta 2000 valencia» (0); «donde bailar en valencia» 20. Competencia directa en Google para pop español de los 80-90 en Valencia: The Blue Iguana (blueiguana.es, tardeo y noche), Betty Pop y las fiestas itinerantes Popes80. En los resultados de Google la página aún sale con el título viejo «Pub en Valencia centro - ICONIC Club»: Google tardará en mostrar el nuevo."
+      "nota_romu_13dic": "Keyword Planner 13-dic (Valencia): «pub rock valencia» 50/mes (marzo 90) y «bar rock valencia» 50: se puede nombrar el pop-rock español en un H2, sin cambiar la búsqueda principal. Sin volumen: «bares para bailar valencia», «bar musica española valencia», «bar pop español valencia», «fiesta 2000 valencia» (0); «donde bailar en valencia» 20. Competencia directa en Google para pop español de los 80-90 en Valencia: The Blue Iguana (blueiguana.es, tardeo y noche), Betty Pop y las fiestas itinerantes Popes80. En los resultados de Google la página aún sale con el título viejo «Pub en Valencia centro - ICONIC Club»: Google tardará en mostrar el nuevo.",
+      "nota_romu_16dic": "Adelantado una semana: «remember valencia» 590/mes con pico de 1.000 en febrero (Keyword Planner)."
     },
     {
       "web": "erevanprint",
@@ -2803,7 +2809,9 @@
         "/reservas-para-grupos-valencia/"
       ],
       "department": "seo-romu",
-      "nota_romu_11dic": "Pasa del 26-ene al 9-feb (sigue 3 semanas antes de las mascletàs del 1-mar); su hueco lo ocupa ICONIC por el pico de «remember» en febrero. Keyword Planner: «fallas 2027 valencia» 70/mes, «que hacer en fallas valencia» 10."
+      "nota_romu_11dic": "Pasa del 26-ene al 9-feb (sigue 3 semanas antes de las mascletàs del 1-mar); su hueco lo ocupa ICONIC por el pico de «remember» en febrero. Keyword Planner: «fallas 2027 valencia» 70/mes, «que hacer en fallas valencia» 10.",
+      "estado": "pasado a propuesta destacada",
+      "nota_romu_16dic": "Romu 16-dic: el pico llega antes de esta fecha (8-12 semanas), así que pasa a propuesta destacada para Tuerca: tareas/2026-12-16_propuesta_unicovalencia-fallas. Monika NO lo escribe."
     },
     {
       "web": "erevanprint",
@@ -2988,7 +2996,7 @@
     {
       "web": "unicovalencia",
       "fecha_objetivo": "2027-02-16",
-      "fecha": "2027-02-16",
+      "fecha": "2027-01-12",
       "tipo": "mejorar https://unicovalencia.com/cocteles/",
       "tema": "Mejorar la página de cócteles: es la 5ª con más impresiones pero casi sin clics. Título y primer párrafo con «bar de cócteles Valencia» / «coctelería Valencia», carta clara y enlace a reservar.",
       "keyword_principal": "cocteleria valencia",
@@ -3009,7 +3017,8 @@
       "department": "seo-romu",
       "busqueda": "cocteleria valencia",
       "nota_romu_10dic": "Pasa al 16-feb (hueco que deja el Impostor). El título ya se cambió el 8-dic y sigue en el puesto 40-50 para «coctelería»: Google enseña listas de medios (Valencia Secreta, Visit Valencia, Valencia Plaza). Lo que falta es contenido propio: apartado «Cócteles sin alcohol» (tenemos 6 en carta) y «Cócteles con ron», y que la portada y Nochevieja enlacen con el texto «coctelería en Valencia».",
-      "nota_romu_15dic": "«dry january» (enero sin alcohol) se dispara en enero: 3.600 búsquedas en España y 390 en Valencia ese mes (50 el resto del año); «cocteles sin alcohol» 1.900/mes en España (dic 2.900) y «mocktails» 2.400 (Keyword Planner 15-dic). En Valencia nadie lo busca con ciudad (0). El apartado «Cócteles sin alcohol» (los 6 de la carta a 8 €) conviene adelantarlo como cambio pequeño antes del 5-ene (Lumen o Tuerca), y en esta mejora del 16-feb solo revisarlo."
+      "nota_romu_15dic": "«dry january» (enero sin alcohol) se dispara en enero: 3.600 búsquedas en España y 390 en Valencia ese mes (50 el resto del año); «cocteles sin alcohol» 1.900/mes en España (dic 2.900) y «mocktails» 2.400 (Keyword Planner 15-dic). En Valencia nadie lo busca con ciudad (0). El apartado «Cócteles sin alcohol» (los 6 de la carta a 8 €) conviene adelantarlo como cambio pequeño antes del 5-ene (Lumen o Tuerca), y en esta mejora del 16-feb solo revisarlo.",
+      "nota_romu_16dic": "Adelantado del 16-feb al 12-ene: «coctelería valencia» 390/mes con pico en febrero (590) (Keyword Planner, 16-dic); hay que actualizar 6-8 semanas antes. /cocteles/ está en el puesto 28,9 con 1.058 impresiones y 2 clics (SC 28 d)."
     },
     {
       "web": "levantehub",
