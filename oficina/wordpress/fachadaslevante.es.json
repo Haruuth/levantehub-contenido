@@ -338,5 +338,17 @@
   {
     "id": "2026-12-16-tuerca-fachadas-limpieza-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-limpieza-sin-titulo",
+    "accion": "meta",
+    "post_id": 2302,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-limpieza-purgar2",
+    "accion": "purgar"
   }
 ]
