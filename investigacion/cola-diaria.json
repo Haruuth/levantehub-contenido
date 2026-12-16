@@ -3720,7 +3720,9 @@
         "las 2 guías → /google-business (Plan Ficha 74,95 €/mes) y /contacto",
         "/google-business/guias/responder-resenas-negativas-google-y-denunciar-falsas → /google-business"
       ],
-      "nota": "No tocar el título ni el H1 de /google-business/guias/apelar-ficha-suspendida (puesto 8,4): solo añadir el bloque al final. No es una guía nueva."
+      "nota": "No tocar el título ni el H1 de /google-business/guias/apelar-ficha-suspendida (puesto 8,4): solo añadir el bloque al final. No es una guía nueva.",
+      "estado": "hecho",
+      "hecho": "2026-12-16: bloque «Te ayudamos» en /google-business (Tuerca, Aplicar del dueño); las 2 guías ya tenían el bloque de servicio arriba desde el 16-dic"
     },
     {
       "web": "levantehub",
