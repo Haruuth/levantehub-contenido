@@ -482,5 +482,36 @@
   {
     "id": "2026-12-16-tuerca-movil-tabla-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-tejados-pagina",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Reparación de tejados en Valencia",
+    "slug": "reparacion-de-tejados-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/reparacion-de-tejados-valencia.html",
+    "extracto": "Reparación de tejados de teja en Valencia: goteras, tejas rotas o movidas e impermeabilización, en viviendas y comunidades.",
+    "seo_titulo": "Reparación de tejados en Valencia | Goteras y tejas",
+    "seo_desc": "Reparamos tejados de teja en Valencia: goteras, tejas rotas o movidas e impermeabilización, sin andamio cuando se puede. Visita gratis en 24-48 h.",
+    "nota": "Propuesta de Romu 16-dic aplicada sola por Tuerca; sin precios (regla del dueño)"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-tejados-enlace-terrazas",
+    "accion": "reemplazar",
+    "post_id": 1651,
+    "buscar": "cubiertas planas en toda el área metropolitana, con presupuesto por partidas para presentar en la junta.</p>",
+    "poner": "cubiertas planas en toda el área metropolitana, con presupuesto por partidas para presentar en la junta.</p><p>¿Tu tejado es de teja? Mira la <a href=\"https://fachadaslevante.es/reparacion-de-tejados-valencia/\">reparación de tejados en Valencia</a>.</p>"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-tejados-enlace-portada",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "<a href=\"/impermeabilizacion-de-terrazas-valencia/\">Terrazas y cubiertas</a><a href=\"/reformas-y-restauracion-valencia/\">Restauración</a>",
+    "poner": "<a href=\"/impermeabilizacion-de-terrazas-valencia/\">Terrazas y cubiertas</a><a href=\"/reparacion-de-tejados-valencia/\">Reparación de tejados</a><a href=\"/reformas-y-restauracion-valencia/\">Restauración</a>"
+  },
+  {
+    "id": "2026-12-16-tuerca-fachadas-tejados-purgar",
+    "accion": "purgar"
   }
 ]
