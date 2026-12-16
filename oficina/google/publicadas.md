@@ -40,3 +40,7 @@ fecha | ficha | tema | enlace del botón
 2026-12-15 | LevanteHUB | Herramienta gratis: QR para pedir reseñas de Google (logo, PNG/SVG y cartel A4 para el mostrador) | https://levantehub.es/herramientas/qr-resenas-google
 2026-12-15 | Pub UNICO Valencia | Las 3 cachimbas de la semana 14-20 dic (Bonnie Clyde, Blaze Luv, Dozaj Huracan) + más de 70 sabores y 5 mezclas | https://unicovalencia.com/reserva-unico/?modo=mesa
 2026-12-15 | Pub ICONIC Club | Ambiente: pub de los 80 y 90, pop-rock español, afterwork, dardos; ÚNICO enfrente | https://unicovalencia.com/reserva-iconic/?modo=mesa
+2026-12-16 | LevanteHUB | Herramienta gratis: calculadora de porcentajes y descuentos mejorada (rebajas, subir un precio, precio antes del descuento) | https://levantehub.es/herramientas/calculadora-porcentajes
+2026-12-16 | Charlie Brownie | Cocina fusión: entrantes para compartir (arepas, nachos, bravas con kimchi) + menú del día entre semana | https://charliebrownie.es/reservar/
+2026-12-16 | La Pizca de Sal | Menú La Pizca: 3 entrantes para compartir + segundo a elegir + postre o café, 30 € (bebidas aparte) | https://lapizcadesal.es/reserva-directa/
+2026-12-16 | ALUA Catering | Cumpleaños y fiestas privadas: Menú ALÚA Young + opción de barra, camareros y local de Grupo ÚNICO | https://aluacatering.es/presupuesto-whatsapp/
