@@ -667,5 +667,18 @@
   {
     "id": "2026-12-16-tuerca-siguiente-paso-v13-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-paella-foto1",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "draft",
+    "titulo": "Paella a domicilio en Valencia",
+    "slug": "paella-a-domicilio-valencia",
+    "plantilla": "elementor_header_footer",
+    "contenido": "<p>Borrador</p>",
+    "imagen_url": "https://images.pexels.com/photos/19524049/pexels-photo-19524049.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "imagen_alt": "Foto de ejemplo de arroz con marisco en paella",
+    "nota": "Tuerca: borrador para subir la foto de ejemplo de arroz con marisco (Pexels, Marcelo Verfe, licencia libre); orden del dueño"
   }
 ]
