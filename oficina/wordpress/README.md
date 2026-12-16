@@ -30,6 +30,7 @@ Nunca repitas un `id`: cada id se ejecuta una sola vez. No borres órdenes antig
 - La API normal de WordPress (`/wp-json/wp/v2/posts`, `/pages`, `/categories`, `/media`) para listar.
 
 ## Reglas
+- **ANCHO COMPLETO DE VERDAD (orden del dueño, 16-dic-2026, repetida muchas veces): toda página o artículo nuevo, mejorado o actualizado ocupa todo el ancho también en pantallas grandes (su monitor es de 2560 px).** Ningún contenedor con ancho fijo en píxeles (prohibido `max-width:1160px`, `1240px`, `1280px`, `width:min(1180px,…)`…): usa `width:calc(100% - clamp(28px,6vw,160px))` o `max-width:none` con `padding` de 5vw. Secciones, fondos, rejillas, tarjetas y tablas de lado a lado; solo los párrafos largos pueden tener ancho de lectura (máx. 75ch). Antes de darla por hecha: revisa el código y pide a «Tuerca · Manos en el PC de casa» (colección `chrome_pendiente` de la oficina, tipo `otro`) que mida a 2560 px qué % del ancho usa el contenido (85 % o más) y que mire el móvil.
 - Diseño: los artículos nuevos copian la estructura y los estilos del último artículo bien diseñado de esa web (léelo con `leer`); nunca texto plano. Comentarios siempre cerrados (lo fuerza un plugin).
 - Nunca cambies plantilla, cabecera, pie, menús completos ni ajustes de Astra/Elementor: `reemplazar` es solo para enlaces o textos rotos concretos.
 - charliebrownie.es y lapizcadesal.es: solo lo que el dueño haya aprobado (botón Aplicar).
