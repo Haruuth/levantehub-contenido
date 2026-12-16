@@ -388,5 +388,59 @@
   {
     "id": "2026-12-16-tuerca-ancho-completo-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-rehab-romu",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 1649,
+    "titulo": "Rehabilitación de fachadas y edificios en Valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/rehabilitacion-de-edificios-valencia.html",
+    "nota": "Tuerca 16-dic (propuesta de Romu aplicada sola). Copia anterior en contenido/fachadaslevante.es/antes/"
+  },
+  {
+    "id": "2026-12-16-tuerca-terrazas-romu",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 1651,
+    "titulo": "Impermeabilización de terrazas y cubiertas en Valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/impermeabilizacion-de-terrazas-valencia.html",
+    "nota": "Tuerca 16-dic (propuesta de Romu aplicada sola). Copia anterior en contenido/fachadaslevante.es/antes/"
+  },
+  {
+    "id": "2026-12-16-tuerca-verticales-romu",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 1664,
+    "titulo": "Servicios de trabajos verticales en Valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia.html",
+    "nota": "Tuerca 16-dic (propuesta de Romu aplicada sola). Copia anterior en contenido/fachadaslevante.es/antes/"
+  },
+  {
+    "id": "2026-12-16-tuerca-portada-enlace-verticales",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "<p class=\"lead rv d2\">Trabajos verticales en Valencia:",
+    "poner": "<p class=\"lead rv d2\"><a href=\"/servicios-de-trabajos-verticales-en-valencia/\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px\">Trabajos verticales en Valencia</a>:",
+    "nota": "Propuesta de Romu: enlace desde la portada con el texto que ya existe; título y H1 sin cambios"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Rehabilitación, terrazas y servicios de trabajos verticales a todo el ancho"
+  },
+  {
+    "id": "2026-12-16-tuerca-seo-ajustes-v25",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Descripción de Google de impermeabilización de terrazas"
+  },
+  {
+    "id": "2026-12-16-tuerca-romu-purgar",
+    "accion": "purgar"
   }
 ]

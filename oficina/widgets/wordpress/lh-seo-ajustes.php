@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 2.4 (16-dic-2026)
+ * Version: 2.5 (16-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -15,6 +15,10 @@ function lh_seo_ajuste() {
         'fachadaslevante.es' => [
             '/' => ['t' => 'Fachadas en Valencia: rehabilitación, pintura y trabajos verticales'],
             // 14-dic (Lumen, recomendación 3 de Álex): «precio de restauración de fachadas sin andamios en valencia» 60 impresiones sin clics (Search Console 14-nov a 11-dic); precios que ya publica la página.
+            // 16-dic (Tuerca, propuesta de Romu aplicada sola): «impermeabilizaciones valencia» 110/mes y subiendo; la página salía en el puesto 44,8 con 249 impresiones y 0 clics (Search Console 28 d hasta el 12-dic). Título sin tocar.
+            '/impermeabilizacion-de-terrazas-valencia/' => [
+                'd' => 'Impermeabilizamos terrazas, azoteas y cubiertas en Valencia: localizamos la filtración y la sellamos con lámina o membrana líquida. Visita gratis en 24-48 h.',
+            ],
             '/servicios-de-trabajos-verticales-en-valencia/' => [
                 'd' => 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.',
             ],

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ancho completo página a página
  * Description: Orden del dueño (16-dic-2026): las páginas creadas o mejoradas por la oficina ocupan todo el ancho también en pantallas grandes (2560 px), con margen a los lados y bien en el móvil. Solo CSS y solo en las páginas de la lista (por su número de página). No toca la plantilla, la cabecera, el pie, los menús ni los ajustes de Astra/Elementor. Para deshacer una página, quitar su línea; para deshacerlo todo, borrar este archivo de mu-plugins.
- * Version: 1.2 (16-dic-2026)
+ * Version: 1.3 (16-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -18,6 +18,10 @@ add_action('wp_head', function () {
 			"body.postid-1994 .entry-content .fl-content>p,body.postid-1994 .entry-content .fl-content>ul,body.postid-1994 .entry-content .fl-content>ol{max-width:80ch}",
 			// Presupuesto de fachadas (2096): contenedores .w del contenido
 			"body.page-id-2096 .entry-content .w{max-width:none!important;width:$W!important;margin-left:auto!important;margin-right:auto!important}",
+			// 1.3: rehabilitación (1649), impermeabilización de terrazas (1651) y servicios de trabajos verticales (1664), páginas mejoradas el 16-dic (propuestas de Romu): el límite de 1440 px de .fl-wrap
+			"body.page-id-1649 .fl26 .fl-wrap:not(.fl-header-inner),body.page-id-1651 .fl26 .fl-wrap:not(.fl-header-inner),body.page-id-1664 .fl26 .fl-wrap:not(.fl-header-inner){max-width:none!important;width:$W!important}",
+			"body.page-id-1649 .flsl-seo-in,body.page-id-1651 .flsl-seo-in,body.page-id-1664 .flsl-seo-in{max-width:none!important;width:$W!important;margin-left:auto!important;margin-right:auto!important}",
+			"body.page-id-1649 .fl26 .fl-lead,body.page-id-1651 .fl26 .fl-lead,body.page-id-1664 .fl26 .fl-lead,body.page-id-1649 .fl26 .fl-split p,body.page-id-1651 .fl26 .fl-split p{max-width:80ch}",
 		],
 		'aluacatering.es' => [
 			// Catering de canapés (2254): contenedores de Elementor de 1140 px, solo en el contenido de esa entrada
