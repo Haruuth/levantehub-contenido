@@ -1,0 +1,140 @@
+# Fachadas Levante · Lista acumulada de contactos de captación
+
+Para no repetir nunca un contacto. Solo datos públicos de empresa. Nadie ha sido contactado salvo que el dueño lo diga.
+Formato: nombre · tipo · zona · contacto de empresa · fuente · fecha en que entró en la lista.
+Descartados habituales (no volver a meter): Castañeyra, Arrieta, Ecofincas/Fincaminium, Gescom, Elite Convivia, Yak, Juris Propiedad, St Fincas, La Base Abellán, Admon. J. Roig (C/ Alboraya; QDQ da 963 698 089), García Vidal (=AGV), M-G Administración de Fincas (¿=MG?), Almi Fincas, Estilvivenda, Batecs, Tormo & Canet (cerrada), Administraciones Urendes (=Urendes Llorens).
+Reserva: Geseco (L'Eliana, 961 352 235), Administraciones Rodríguez (Xirivella), Administraciones Gabaldón (C/ Ramón Asensio 2, 46020; sin teléfono, su web agabaldon.com no carga), Monzón (Ciutat Vella, 618 964 523), Salvador Alegre (Paiporta, sin teléfono), CPG Administraciones (Extramurs, sin teléfono).
+
+- Pérez Administradores · administrador de fincas · Valencia · Patraix · ver tarjeta 26-nov · panel · 2026-11-26
+- Fincas Andrés Cubel · administrador de fincas · Mislata · ver tarjeta 26-nov · panel · 2026-11-26
+- bt2 asociados · arquitectos (IEEV) · Valencia · ver tarjeta 26-nov · panel · 2026-11-26
+- Fincas Egeda · administrador de fincas · Valencia (Alfahuir, Av. Valladolid 2; Plaza España) + Burjassot (C/ Pintor Pinazo 1) + Manises · 96 004 99 37 (Alfahuir y Burjassot) · https://www.fincasegeda.com/ · 2026-12-03
+- Grupo Mabesu · administrador de fincas · Valencia (C/ Benicarló 29), Torrent (C/ Garbí 5), Paterna, Manises, L'Eliana · 96 165 52 72 (Valencia) / 96 182 63 53 (Torrent y Paterna) · https://www.grupomabesu.es/contacto/ · 2026-12-03
+- Paco Carbonell Arquitectos · arquitecto y arquitecto técnico · Valencia (Av. Aragón 36) · 670 602 761 · https://www.pacocarbonellarquitectos.com/otros-servicios/ · 2026-12-03
+- Grupo MARCAL · administrador de fincas · Valencia (Pº de la Pechina 37), zona Campanar y Extramurs · 960 433 804 · https://www.administradordefincasenvalencia.es/contactar-con-administrador-de-fincas-en-valencia-zaona-campanar-extramuros-valencia-capital · 2026-12-03
+- Iberofincas · administrador de fincas · Valencia (C/ Explorador Andrés 45, Ayora-Camins al Grau) · 96 356 02 83 · https://www.iberofincas.com/contacto/ · 2026-12-03
+- Administraciones Delgado · administrador de fincas · Valencia (Av. Aragón 25) · 963 391 397 · https://administradoresdefincasvalencia.net/ · 2026-12-03
+- AFI Administradores de Fincas e Inmuebles · administrador de fincas · Alboraya (C/ Botánico Cabanilles 16) y Valencia centro · 961 853 809 · https://www.despachoafi.es/contacto/ · 2026-12-03
+- AGV Fincas · administrador de fincas · Valencia centro (C/ En Sanz 3) y Aldaia · 96 352 17 69 / 96 151 44 33 · https://www.agvfincas.es/ · 2026-12-03
+- NovaTorrent · administrador de fincas e inmobiliaria · Torrent (C/ José Iturbi 5) · 961 09 99 97 · https://www.novatorrent.es/contact/ · 2026-12-03
+- Cases Administraciones · administrador de fincas (abogados) · Valencia (Pl. Legión Española 4) y Torrent · 963 39 25 25 · https://casesadministraciones.com/campanar/ · 2026-12-03
+- Serveis Patrimonials (SPS) · administrador de fincas · Burjassot (C/ Virgen Desamparados 8) según QDQ; su web dice Picanya · 963 635 439 (QDQ) / 96 363 98 06 (web) · https://www.qdq.com/sps-366193 · 2026-12-03
+- Arkespai Arquitectura Legal · arquitectos (informes IEE/ITE) · Valencia y provincia · 684 118 573 · https://www.arkespai.com/iee-ite-valencia/ · 2026-12-03
+- domia · administrador de fincas · Valencia (C/ Noguera 20, Camins al Grau) · 960 731 235 · https://domiaservicios.com/ · 2026-12-04
+- Administración de Fincas Montecarlo · administrador de fincas · Torrent (Av. al Vedat 21, Edificio Montecarlo) · 615 469 500 / 960 070 903 · https://www.montecarlofincas.com/index.html · 2026-12-04
+- GD Fincas · administrador de fincas · sede Valencia (C/ Sagunto 203, zona Marxalenes-Sant Antoni) y página propia para Burjassot (El Empalme, Lauri Volpi, Cantereria…) · 963 115 294 · https://www.gdfincas.com/administrador-de-fincas-burjassot/ · 2026-12-04
+- Administraciones Ferrer · administrador de fincas · Alaquàs (C/ Mayor 54) · 961 51 50 02 / 961 51 03 04 · https://administracionesferrer.com/ · 2026-12-04
+- Administración de Fincas Flores Porta · administrador de fincas · Burjassot (C/ Jorge Juan 83) y Foios · 963 27 21 77 · https://miadministraciondefincas.es/ · 2026-12-04
+- Administrador de Fincas Ruiz Mauri, S.L. · administrador de fincas · Valencia (C/ Fontanares 39, Patraix) · 963 777 570 · https://www.qdq.com/administador-de-fincas-ruiz-mauri-sl-837715 · 2026-12-04
+- Las Torres Administración · administrador de fincas · Valencia (C/ Ramón de Perellós 41, Patraix) · 963 852 121 · https://www.lastorresadministracion.com/blank-2 · 2026-12-04
+- Aleph Arquitectos · arquitectos · Valencia (Av. Oeste 21) · 963 51 09 11 · https://www.e-aleph.es/rehabilitacion-edificios/ · 2026-12-04
+- Martínez Antón Arquitectos · arquitectos · Valencia · 961 412 696 · https://www.martinezanton.es/estudio-arquitectura-valencia/ · 2026-12-04
+- INEDVAL Ingeniería y Edificación · arquitectos técnicos · Valencia (C/ Creu Roja 1, Ciudad Gran Turia) · 675 668 434 · https://www.inedval.com/ · 2026-12-04
+- Lancares · arquitectos · Valencia · 675 758 030 · https://lancares.com/ · 2026-12-04
+- Alejandro Barranco Arquitectura · arquitecto · Valencia · 610 092 162 · https://alejandrobarrancoarquitectura.com/rehabilitacion-de-edificios-en-valencia/ · 2026-12-04
+- Garzón Arquitectura · arquitectos · Valencia (C/ Pintor Gisbert 14) · 658 587 323 · https://garzonarquitectura.es/ehabilitacion-de-fachadas-y-edificios/ · 2026-12-04
+- Urendes Llorens Administraciones · administrador de fincas · Valencia (C/ Duque de Mandas 41, Rascanya, al lado de Torrefiel y Orriols) · 96 123 70 13 · https://urendesllorens.com · 2026-12-07
+- Dauden Administración de Fincas · administrador de fincas · Mislata (C/ Mayor 16) · 963 702 045 · http://www.daudenadministraciondefincas.com · 2026-12-07
+- Administrador de Fincas CEU Burjassot · administrador de fincas · Burjassot (C/ Joaquín Costa 6) y Valencia · 617 122 942 · https://www.cronoshare.com/croner-4098726-administrador-de-fincas-ceu-burjassot · 2026-12-07
+- GEFINCO Gestión de Inmuebles · administrador de fincas · Valencia (C/ Fontanares 55 bis, Patraix) · 963 302 596 / 963 318 276 · https://www.gefincosl.com · 2026-12-07
+- Social Fincas · administrador de fincas · Valencia (Av. Primado Reig 48, Benimaclet) · 649 609 007 · https://socialfincas.com · 2026-12-07
+- MG Administraciones · administrador de fincas · Valencia (C/ Poeta Carles Salvador 11, Benimaclet) · 963 606 600 · https://isabelmorenogreses.es · 2026-12-07
+- AM Mediterrània · administrador de fincas · Valencia (Av. Dr. Vicente Zaragozá 78, Benimaclet) · 963 899 449 · https://www.paginasamarillas.es/a/administrador-de-fincas/valencia/valencia/barrio-benimaclet/ · 2026-12-07
+- E.S.I., S.L. · administrador de fincas · Xirivella (C/ San Vicente Ferrer 11) · 963 833 549 · https://www.qdq.com/esi-sl-735379 · 2026-12-07
+- Comunidades Redondo · administrador de fincas · Paiporta (C/ San Juan de Ribera 13) · 693 693 009 · https://www.paginasamarillas.es/a/administrador-de-fincas/valencia/paiporta/ · 2026-12-07
+- Boreas Consultoría Técnica · arquitectos técnicos e ingenieros · Valencia (C/ Convento Jerusalén 15) · 963 279 550 / 674 67 77 16 · https://boreas-consultoria.com/informe-evaluacion-edificios-valencia-ieev-cv/ · 2026-12-07
+- Otilia Florit · experta en conservación de edificios · Valencia (C/ Pintor Maella 30) · 617 908 977 · https://otiliaflorit.com/ · 2026-12-07
+- Mónica Calas · arquitecta técnica · Torrent (Av. Juan Carlos I 3) · 679 426 093 · https://monicacalas.com/iee-cv-informes-tecnicos-de-edificios/ · 2026-12-07
+- Hidalgo Mora Arquitectura · arquitectura · L'Eliana (C/ Francisco Alcayde 8-14) · 96 112 38 55 · https://www.hidalgomora.com/inspeccion-tecnica/ · 2026-12-07
+- Entramat Estudi · estudio de arquitectura · Albuixech (C/ Sant Jaume 12) · 660 521 648 · https://bioarquitecturavalencia.com/ieev/ · 2026-12-07
+- HJR Gestión Global de Edificios · administrador de fincas · Torrent (C/ Ramón y Cajal 18, bajo izq.) · 675 344 116 / 652 365 534 · http://www.hjrgestionglobal.com · 2026-12-08
+- ÁGORA Administración de fincas · administrador de fincas · Catarroja (Av. Ramón y Cajal 51) · 961 049 688 · https://www.qdq.com/agora-736384 · 2026-12-08
+- REAL Administración de fincas · administrador de fincas · Valencia (C/ Alboraya 10, La Saïdia, entre Marxalenes y Benimaclet) · 963 626 309 · https://www.qdq.com/real-748371 · 2026-12-08
+- Moratal Peyró, E. · administración de fincas · Mislata (C/ Cardenal Benlloch 50, bajo) · 963 501 066 · https://www.qdq.com/moratal-peyro-e-713837 · 2026-12-08
+- ADURB · administración de fincas · Valencia (C/ Dr. Vicente Pallarés 24, Algirós) · 963 693 633 · https://www.qdq.com/adurb-868372 · 2026-12-08
+- Administrandoo · administrador de fincas (colegiado) · Valencia (Gran Vía Marqués del Turia 49) · 961 040 702 · https://proveedores.com/proveedores/administrandoo/ · 2026-12-08
+- ALONE Arquitectura · estudio de arquitectura · Valencia (C/ Carlos Cervera 14, domicilio social) · 681 934 201 / 965 727 736 · https://informeevaluacionedificios.es/valencia/ · 2026-12-08
+- Certificados Energéticos Valencia · empresa de certificación (informes IEE) · Valencia · 625 544 827 · https://certificadoenergeticos.es/inspeccion-tecnica-de-edificios-valencia/ · 2026-12-08
+- CERTASVAL (consultoría de arquitectura técnica) · arquitecto técnico colegiado · Marines y Valencia · 601 093 372 · https://www.arquitectotecnicovalencia.es/informe-evaluacion-edificio-iee-val · 2026-12-08
+- ITEVALENCIA · empresa de inspección técnica de edificios · Valencia (C/ Escultor García Mas 7) · 963 467 418 · https://www.itevalencia.es/servicios/informe-de-evaluacion-del-edificio/ · 2026-12-08
+- Finca & Estudio · administrador de fincas + arquitecto técnico · Valencia (C/ Sierra Martés 25 bajo, 46015, zona Campanar) · 960 888 013 / 666 182 720 · https://www.fincaestudio.es/?pagina=servicios&seccion=admon · 2026-12-09
+- Fincas Mar (Tu Administración de Fincas) · administrador de fincas · Valencia (Gran Vía Ramón y Cajal 49) · 96 382 35 38 (de 9 a 14 h) · https://tuadministracion.com/ · 2026-12-09
+- Gestión 4 Administración de Fincas · administrador de fincas · Burjassot (Pl. Emilio Castelar 7) · 96 364 24 43 · https://gest-4.com/ · 2026-12-09
+- Administraciones Parrilla · administrador de fincas · Valencia centro (C/ Pie de la Cruz 1-3) · 963 910 127 · https://www.administracionesparrilla.es/tag/rehabilitacion-de-edificios/ · 2026-12-09
+- FincasGo · administrador de fincas · Valencia (C/ Berenguer Mallol 11, Camins al Grau) · 604 94 63 91 · https://www.fincasgo.com/ · 2026-12-09
+- Qualitat Habitatge Horta Sud · administrador de fincas (colegiado nº 2579) · Torrent (C/ Constitución 53 bajo) · 961 295 588 (sale en Citiservi, verificar) · https://www.citiservi.es/administrador-de-fincas-en-torrent · 2026-12-09
+- Egima Administración de Fincas · administrador de fincas · Torrent (C/ Pascual Romero 4) · 961 176 620 (Citiservi, verificar) · https://www.citiservi.es/administrador-de-fincas-en-torrent · 2026-12-09
+- Administración de Fincas Herráiz Sanz · administrador de fincas · Torrent (Av. al Vedat 68) · 961 561 181 (Citiservi, verificar) · https://www.citiservi.es/administrador-de-fincas-en-torrent · 2026-12-09
+- Finques Gremir S.L. · administrador de fincas · Torrent (C/ Profesor Idilio Gimeno 6) · 961 103 725 (Citiservi, verificar; no he encontrado web propia) · https://www.citiservi.es/administrador-de-fincas-en-torrent · 2026-12-09
+- P&D Ingenieros · arquitectos técnicos · Valencia (red de colaboradores, trabajan con administradores de fincas) · 630 485 953 · https://ingenierospyd.es/comunidades-de-propietarios-y-administradores/ · 2026-12-09
+- Vicent Ramon Llop, Arquitecto Técnico · arquitecto técnico · Valencia (C/ Crist del Refugi 21, Pobles del Sud) y Alfafar, Sedaví, Massanassa, Benetússer, Catarroja · 663 21 13 51 · https://joseyvicentellop.com/informe-evaluacion-edificio-valencia/ · 2026-12-09
+- ACERTIAS (Arquitectura, Certificados y Licencias) · arquitectos · Valencia y toda la Comunitat · 646 225 670 · https://acertias.com/iee/ · 2026-12-09
+- Administración de Fincas Alejo y Rosa · administrador de fincas · Valencia (dirección no publicada en la ficha) · 963 445 026 · https://www.paginasamarillas.es/a/administracion-de-comunidades/valencia/ · 2026-12-10
+- Alicia Castillo Administración de Fincas · administrador de fincas · Valencia (C/ Cirilo Amorós 90, Eixample) · 963 950 557 · http://www.aliciacastillo.es · 2026-12-10
+- Gabinete de Administración de Fincas (Gabifincas) · administrador de fincas · Valencia (C/ Escolano 20) · 963 941 279 · http://www.gabifincas.com · 2026-12-10
+- Administraciones Rivelles · administrador de fincas · Valencia (C/ Luis Santángel 15 bajo, 46005) · 963 738 077 · http://www.administracionesrivelles.com · 2026-12-10
+- Gestión Comunidades de Propietarios Valencia S.L. · administrador de fincas · Valencia (C/ Albocàsser 38 bajo, 46020, Benimaclet) · 963 616 697 · https://www.einforma.com/informacion-empresa/gestion-comunidades-propietarios-valencia · 2026-12-10
+- Costa Administración y Gestión de Fincas · administrador de fincas · Valencia (C/ Cavanilles 9, 46020, entre Benimaclet y La Saïdia) · 963 605 306 · https://www.qdq.com/real-748371 · 2026-12-10
+- Administración y Servicios Campanar S.L. · administración de fincas · Valencia (C/ Gaudencia Torres 7, 46015, Campanar) · 963 408 630 · https://empresite.eleconomista.es/ADMINISTRACION-SERVICIOS-CAMPANAR.html · 2026-12-10
+- Romar Administración de Fincas · administrador de fincas · Alfafar (C/ Sol 37, 1º dcha.) · 963 763 560 · https://www.qdq.com/agora-736384 · 2026-12-10
+- GESADFINCAS 2013 · administrador de fincas · Catarroja (Av. Ramón y Cajal 66) · 961 47 73 64 · https://es.gowork.com/gesadfincas2013-catarroja · 2026-12-10
+- Grupo Datos Gabinete S.L. · administrador de fincas · Valencia (Av. del Port 3, 46021) · 963 379 350 · https://www.paginasamarillas.es/f/valencia/grupo-datos-gabinete-s-l-_234999225_000000001.html · 2026-12-10
+- Iranzo Arquitectura S.L. · arquitectura técnica · Torrent (trabaja en toda la provincia) · 615 98 22 30 (número de contacto que da su ficha de Certicalia) · https://www.certicalia.com/especialistas/empresa/eva-moreno/4186526354 · 2026-12-10
+- CertiApp · arquitectos (IEE.CV) · Valencia (C/ Almirante Cadarso 26, 46005) · teléfono solo en su ficha de Habitissimo, correo no publicado · https://www.habitissimo.es/pro/certiapp · 2026-12-10
+- San Vicente 422 Abogados · abogados y administradores de fincas · Valencia (C/ Sant Vicent Màrtir 422, 46017, junto a Patraix y Sant Marcel·lí) · 963 258 600 · https://www.qdq.com/esi-sl-735379 · 2026-12-11
+- Iurisgest Fincas S.L. · administrador de fincas · Valencia (C/ Professor Beltrán Báguena 5, despacho 11, 46009, Marxalenes-Campanar) · 963 252 691 / 695 955 767 · https://www.informa.es/directorio-empresas/Empresa_IURISGEST-ABOGADOS-PROFESIONAL.html · 2026-12-11
+- Administraciones Melendro · administrador de fincas · Valencia (C/ Doctor Vila Barberá 4, 46007, Jesús-Arrancapins) · 963 411 425 · https://empresite.eleconomista.es/ADMINISTRACIONES-MELENDRO.html · 2026-12-11
+- Administración de Fincas Gómez Bort · administrador de fincas · Valencia (C/ Ruiz de Lihory 7, 46003, Ciutat Vella) · 963 527 490 · https://paginasamarillas.es/f/valencia/administracion-de-fincas-gomez-bort_196635585_000000001.html · 2026-12-11
+- Administraciones Iranzo S.L. · administrador de fincas · Valencia (C/ Martínez Cubells) · 963 527 893 · https://empresite.eleconomista.es/ADMINISTRACIONES-IRANZO-VALENCIA.html · 2026-12-11
+- Mundofinca Administración de Fincas · administrador de fincas · Valencia (dirección no publicada en la ficha) · 963 427 547 · https://www.paginasamarillas.es/f/valencia/m-g-administracion-de-fincas_011158110_000000002.html · 2026-12-11
+- Gonzalvo y Asociados S.C. · administrador de fincas · Valencia · 609 535 304 · https://paginasamarillas.es/f/valencia/administracion-de-fincas-gomez-bort_196635585_000000001.html · 2026-12-11
+- Consulting Inmobiliario Machancoses · administrador de fincas · Valencia · 963 851 485 · https://www.paginasamarillas.es/f/valencia/confismatic_203668033_000000002.html · 2026-12-11
+- Confismatic · administrador de fincas · Valencia · 963 850 600 (horario 8:30-14 y 16:30-19) · https://www.paginasamarillas.es/f/valencia/confismatic_203668033_000000002.html · 2026-12-11
+- Noguera Arquitectura (Noguera & Marcilla) · arquitectos · Valencia (trabajan también Alicante, Castellón y Murcia) · teléfono solo a través de su ficha de Habitissimo o Certicalia · https://www.certicalia.com/especialistas/empresa/francisco-noguera/11485630574 · 2026-12-11
+- INSTAL Estudio de Arquitectura · arquitectos · Alboraya (C/ Maestro Serrano 19) · teléfono sin dato (no sale en las fichas) · https://trustlocal.es/valencia/alboraia-alboraya/arquitecto/instal-estudio-de-arquitectura/ · 2026-12-11
+- Viu Pascual S.L. · asesoría y administración de comunidades · Benimàmet (Valencia) · 963 463 222 · https://www.paginasamarillas.es/f/valencia/m-g-administracion-de-fincas_011158110_000000002.html · 2026-12-14
+- Administración de Fincas Sebastián Leiva Canales S.L. · administrador de fincas · Alboraya (C/ Joan Lluís Vives 1) · 961 861 576 · https://www.informa.es/directorio-empresas/Empresa_ADMINISTRACION-FINCAS-SEBASTIAN-LEIVA-CANALES.html · 2026-12-14
+- Finkas NG (Alboraya Homes S.L.) · inmobiliaria y fincas · Alboraya (Av. Ausiàs March 11 bajo) · 963 269 716 · https://www.informa.es/directorio-empresas/Empresa_FINKAS-NG-ALBORAYA.html · 2026-12-14
+- Lindo Bondia Abogados · abogados que administran comunidades · Torrent (C/ Marquesat 6) · teléfono sin dato (solo por Cronoshare o Trustlocal) · https://trustlocal.es/valencia/torrent/abogado/rafael-lindo-bondia/ · 2026-12-14
+- ABAC Administració de Finques C.B. · administrador de fincas · Torrent (C/ Rafael González Baldoví 5 bajo) · teléfono incompleto en el directorio (empieza por 961 564) · https://www.einforma.com/informacion-empresa/abac-administracio-finques · 2026-12-14
+- Despacho Patricia Navarro Pla · abogados con departamento de administración de fincas · Quart de Poblet (C/ Paret de Piles 9 bajo) · teléfono sin dato · https://asesor.legal/?p=34932 · 2026-12-14
+- Administraciones Landel S.L. · administración de fincas · Valencia (C/ Vicent Sancho Tello 26 bajo, 46021, Algirós) · teléfono incompleto (empieza por 615) · https://empresite.eleconomista.es/ADMINISTRACIONES-LANDEL.html · 2026-12-14
+- López Solanas y Roji S.L. · administración de fincas · Valencia (C/ Doctor Manuel Candela 6, 46021, Algirós) · teléfono sin dato · https://www.informa.es/directorio-empresas/Empresa_LOPEZ-SOLANAS-ROJI-SLP.html · 2026-12-14
+- Horizontal y Jurídico S.C. · asesoría de propiedad horizontal · Valencia centro (C/ Garrigues 17) · teléfono incompleto (empieza por 963 749) · https://www.einforma.com/informacion-empresa/horizontal-juridico · 2026-12-14
+- Certivali · arquitecto colegiado (COACV) · Valencia y Alicante · 618 872 856 (móvil y WhatsApp que publica para encargos) · https://certivali.es/ieev-cv-informe-evaluacion-edificios-iee/ · 2026-12-14
+- Materia Estates · arquitectura, construcción e inmobiliaria · Valencia · 960 73 11 23 · https://materiaestates.com/arquitectura/informe-evaluacion-edificio/ · 2026-12-14
+- Adfinjos · administrador de fincas · Valencia (Gran Vía Ramón y Cajal 17, 46007, Arrancapins-Extramurs) · 963 522 519 (horario de mañana, 10:00-13:30) · https://www.paginasamarillas.es/f/valencia/adfinjos_155968126_000000001.html · 2026-12-15
+- Raymond Management 22 S.L. · administración de comunidades y gestión de inmuebles · Valencia (C/ Metge Pediatre Jorge Comín 6, 46015, Campanar) · 962 060 998 · https://empresite.eleconomista.es/RAYMOND-MANAGEMENT-22.html · 2026-12-15
+- Azahar Administración de Fincas · administrador de fincas · dirección no publicada en la ficha · 961 566 355 · https://www.paginasamarillas.es/f/algemesi/fincas-girbes_014975338_000000001.html · 2026-12-15
+- F*g! arquitecta Valencia · arquitecta · Valencia · teléfono sin dato (no sale en el buscador; mirar su web) · http://www.arquitectavalencia.com/p/nuestro-despacho.html · 2026-12-15
+- Payá Arquitectos · oficina técnica · Valencia · teléfono sin dato (mirar su web) · https://payaarquitectos.com/informes-evaluacion-edificios-valencia/ · 2026-12-15
+- Arqyal Despacho de Arquitectura Técnica e Ingeniería · arquitectura técnica · Mislata · 638 608 279 · https://www.paginasamarillas.es/f/mislata/arqyal-despacho-de-arquitectura-tecnica-e-ingenieria_231251901_000000001.html · 2026-12-15
+- Azul Arquitectura S.L. · arquitectura · Paiporta (C/ La Pascualeta s/n) · 96 397 01 28 / 961 475 567 · https://empresite.eleconomista.es/AZUL-ARQUITECTURA.html · 2026-12-15
+- Buit i Pel · arquitectos · Paiporta (C/ Iglesia 2) · 963 971 465 · https://www.paginasamarillas.es/f/paiporta/buit-i-pel_197737851_000000001.html · 2026-12-15
+- ASCOZ Arquitectura · arquitectos · Valencia (C/ Pedrenyals 3, 46021, Algirós) · 963 600 214 · https://proveedores.com/proveedores/ascoz-arquitectura/ · 2026-12-15
+- Jesús Mora Arquitecto · arquitecto · zona no publicada · 687 148 859 · https://www.paginasamarillas.es/f/paiporta/buit-i-pel_197737851_000000001.html · 2026-12-15
+- Administraciones Vimar S.L. · administrador de fincas · Valencia (Av. de l'Institut Obrer de València 21) · teléfono incompleto en el directorio (empieza por 96 351) · https://www.informa.es/directorio-empresas/Empresa_ADMINISTRACIONES-VIMAR.html · 2026-12-16
+- Administraciones Aparisi S.L. · administración de fincas · Valencia · teléfono incompleto (empieza por 96 335) · https://ranking-empresas.eleconomista.es/ADMINISTRACIONES-APARISI.html · 2026-12-16
+- Administrador de Fincas Montes Durán · administrador de fincas colegiado nº 2404 · Valencia (Russafa-Montolivet) · teléfono sin dato (solo por Cronoshare) · https://www.cronoshare.com/croner-2256749-administrador-de-fincas-montes-duran · 2026-12-16
+- Administracions Bonavista · administración de fincas · Picassent (C/ Buenavista 36, bajo) · teléfono sin dato · https://www.qdq.com/ac-389404 · 2026-12-16
+- A.C. Administración de fincas · administración de fincas · Picassent (C/ Padre Guaita 10) · teléfono sin dato · https://www.qdq.com/ac-389404 · 2026-12-16
+- Administración de Fincas Elvira Rosaleñ Raga · administrador de fincas · Albal (C/ Blasco Ibáñez 68) · teléfono sin dato · https://www.qdq.com/agora-736384 · 2026-12-16
+- RR Assesorament · aparece en el listado de administración de fincas de QDQ · Torrent (C/ Mare de Déu del Puig 9, bajo) · teléfono sin dato · https://www.qdq.com/ac-389404 · 2026-12-16
+- Fincas Garcés · administrador de fincas · Valencia (Arrancapins-Jesús, CP 46007) · teléfono sin dato (solo por Cronoshare) · https://www.cronoshare.com/servicios/administrador-de-fincas/valencia/sedavi · 2026-12-16
+- Administraciones Murga S.L. · administración de fincas e intermediación · Valencia · teléfono sin dato · https://www.informa.es/directorio-empresas/Empresa_ADMINISTRACION-FINCAS-VAZQUEZ-LEVA.html · 2026-12-16
+- Administraciones Sanmartín S.L. · administración de fincas · Valencia · teléfono sin dato · panel · 2026-12-16
+- Administraciones Lahuerta · administrador de fincas · Valencia · Benimaclet-Camí de Vera (C/ Emilio Baró 82) · 963 696 195 · https://www.qdq.com/administraciones-lahuerta-872473 · 2026-12-17
+- Reig de la Rocha, J. · administrador de fincas · Valencia · Benimaclet (C/ Cuenca Tramoyeres 13, 1º 2ª) · 963 697 956 · https://www.qdq.com/reig-de-la-rocha-j-731595 · 2026-12-17
+- Inmolex · administración de fincas · Valencia · Benimaclet (C/ Dolores Marqués 13, bajo) · 963 390 193 · https://www.qdq.com/inmolex-721505 · 2026-12-17
+- Roig Latorre, J. · administrador de fincas · Valencia · Benimaclet (C/ Almazora 62) · 963 931 300 (su web joseroig.com ya no funciona) · https://www.qdq.com/roig-latorre-j-1024341 · 2026-12-17
+- Ortolá Portolés, J. · administrador de fincas · Valencia · Pla del Real-Jaume Roig (C/ Alemania 9) · 963 607 905 · https://www.qdq.com/ortola-portoles-j-664064 · 2026-12-17
+- RA Datqages · administración de fincas · Picassent (C/ Mestre Ramírez 2, B dcha.) · 687 436 980 (móvil de empresa en QDQ) · https://www.qdq.com/ra-datqages-359486 · 2026-12-17
+- Habitare · administración de fincas · Valencia · Extramurs-El Botànic (C/ Rojas Clemente 4) · 963 152 019 · https://www.qdq.com/habitare-847401 · 2026-12-17
+- Clemente Administración de Fincas S.L. · administrador de fincas · Valencia · Ciutat Vella-El Pilar (C/ Carniceros 13, 1º 2ª) · 963 918 047 · https://www.qdq.com/clemente-administracion-de-fincas-sl-847399 · 2026-12-17
+- Administraciones Selanova · administración de fincas · Valencia · Ciutat Vella-El Pilar (C/ Carniceros 13) · 963 922 017 · https://www.qdq.com/administraciones-selanova-477418 · 2026-12-17
+- Tutelafincas S.L. · administración de fincas · Valencia · Ciutat Vella-Sant Francesc (C/ Vilaragut 7) · 963 519 651 · https://www.qdq.com/tutelafincas-sl-867313 · 2026-12-17
+- Administraciones Aguilar Pantoja S.L. · administración de fincas · Valencia · Ciutat Vella-Sant Francesc (C/ Cotanda 2, 5º 9) · 963 911 825 · https://www.qdq.com/administraciones-aguilar-pantoja-sl-1003658 · 2026-12-17
+- Guinart, E.M. · administrador de fincas · Valencia · Ciutat Vella-La Xerea (C/ Avellanas 14) · 963 917 386 · https://www.qdq.com/guinart-em-477514 · 2026-12-17
+- Francisco Cutillas · administrador de fincas · Valencia · Ciutat Vella-La Seu (C/ Caballeros 35) · 963 919 921 · https://www.qdq.com/francisco-cutillas-789285 · 2026-12-17
+- Puig Roberto, A. · administrador de fincas · Valencia · Ciutat Vella-La Xerea (C/ Embajador Vich 13) · 963 517 296 · https://www.qdq.com/puig-roberto-a-477417 · 2026-12-17
+- David Mongay, C. · administrador de fincas · Valencia · Ciutat Vella-Sant Francesc (C/ Santa Irene 3) · 963 515 112 · https://www.qdq.com/david-mongay-c-477534 · 2026-12-17
