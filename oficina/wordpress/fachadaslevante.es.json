@@ -629,5 +629,31 @@
  {
   "id": "2026-12-17-tuerca-romu-fach-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-rehab-enlace-patios",
+  "accion": "reemplazar",
+  "post_id": 1649,
+  "buscar": "Las fachadas interiores y sus conducciones, con el mismo cuidado que la fachada principal.</p>",
+  "poner": "Las fachadas interiores y sus conducciones, con el mismo cuidado que la fachada principal. ¿Es un patio interior? Mira la <a href=\"https://fachadaslevante.es/rehabilitacion-patios-de-luces-valencia/\">rehabilitación de patios de luces</a>.</p>",
+  "nota": "Propuesta de Romu: enlace con el texto exacto «rehabilitación de patios de luces»"
+ },
+ {
+  "id": "2026-12-17-tuerca-tarjeta-restauracion-h3",
+  "accion": "reemplazar",
+  "buscar": "Reformas y restauración</a></h3>",
+  "poner": "Restauración de fachadas</a></h3>",
+  "nota": "Tarjetas de servicios relacionados de las páginas (solo h3, no menús ni pie)"
+ },
+ {
+  "id": "2026-12-17-tuerca-tarjeta-restauracion-texto",
+  "accion": "reemplazar",
+  "buscar": "Reformas interiores y recuperación de espacios con un alcance definido desde el principio.",
+  "poner": "Molduras, cornisas, balcones y revocos de edificios antiguos.",
+  "nota": "La página ya no es de reformas interiores"
+ },
+ {
+  "id": "2026-12-17-tuerca-romu-fach-purgar2",
+  "accion": "purgar"
  }
 ]
