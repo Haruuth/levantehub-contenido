@@ -1,0 +1,133 @@
+<style>
+#alua-cc,#alua-cc *{box-sizing:border-box;font-family:'Poppins',sans-serif}
+#alua-cc{--cc-bg:#FFF7EC;--cc-soft:#F3DFC7;--cc-dark:#15110D;--cc-text:#211812;--cc-muted:#6C5A4C;--cc-green:#566B49;--cc-green-dark:#43543A;--cc-orange:#C87445;--cc-line:rgba(33,24,18,.13);position:relative;width:100%;max-width:none;text-align:left;color:var(--cc-text);background:var(--cc-bg);overflow:hidden}
+#alua-cc .cc-wrap{width:calc(100% - clamp(28px,6vw,160px));max-width:none;margin:0 auto}
+#alua-cc .cc-sec{padding:56px 0}
+#alua-cc .cc-sec.white{background:#fff}
+#alua-cc .cc-sec.dark{background:var(--cc-dark);color:#fff}
+#alua-cc .cc-kicker{display:inline-flex;align-items:center;gap:10px;color:var(--cc-orange);font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin:0 0 12px}
+#alua-cc .cc-kicker:before{content:"";width:32px;height:1px;background:currentColor}
+#alua-cc h2{font-size:clamp(30px,5.4vw,62px);line-height:1;letter-spacing:-1.5px;margin:0 0 18px;font-weight:800;color:inherit;text-align:left}
+#alua-cc h3{font-size:clamp(20px,2.4vw,28px);line-height:1.15;margin:0 0 10px;font-weight:700;color:inherit;text-align:left}
+#alua-cc p,#alua-cc li{font-size:16px;line-height:1.75;color:var(--cc-muted);text-align:left}
+#alua-cc .dark p,#alua-cc .dark li{color:#D8C8BA}
+#alua-cc .dark .cc-kicker{color:#F0BE87}
+#alua-cc .cc-read{max-width:75ch}
+#alua-cc .cc-lead{font-size:clamp(17px,1.6vw,20px);color:var(--cc-text);font-weight:500}
+#alua-cc a{color:var(--cc-green-dark);font-weight:600}
+#alua-cc .dark a{color:#F1CBA4}
+#alua-cc .cc-grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:28px}
+#alua-cc .cc-card{background:#fff;border:1px solid var(--cc-line);border-radius:26px;padding:26px}
+#alua-cc .white .cc-card{background:var(--cc-bg)}
+#alua-cc .dark .cc-card{background:#261D17;border-color:rgba(255,255,255,.08)}
+#alua-cc .dark .cc-card h3{color:#F1CBA4}
+#alua-cc .cc-card p{margin:0}
+#alua-cc .cc-num{display:inline-flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;background:var(--cc-green);color:#fff;font-weight:700;margin-bottom:14px}
+#alua-cc ul{margin:14px 0 0;padding-left:1.2em}
+#alua-cc .cc-btns{display:flex;flex-direction:column;gap:10px;margin-top:26px}
+#alua-cc .cc-btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:14px 24px;border-radius:999px;background:var(--cc-green);color:#fff!important;text-decoration:none!important;font-weight:700;text-align:center}
+#alua-cc .cc-btn:hover{background:var(--cc-green-dark)}
+#alua-cc .cc-btn.light{background:#fff;color:var(--cc-text)!important;border:1px solid var(--cc-line)}
+#alua-cc .cc-faq{display:grid;grid-template-columns:1fr;gap:12px;margin-top:26px}
+#alua-cc details{background:#fff;border:1px solid var(--cc-line);border-radius:20px;padding:0 22px}
+#alua-cc summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:700;font-size:17px;line-height:1.4;color:var(--cc-text)}
+#alua-cc summary::-webkit-details-marker{display:none}
+#alua-cc summary:after{content:"+";float:right;color:var(--cc-orange);font-size:22px;line-height:1}
+#alua-cc details[open] summary:after{content:"–"}
+#alua-cc details p{margin:0 0 20px}
+@media (min-width:768px){
+ #alua-cc .cc-sec{padding:80px 0}
+ #alua-cc .cc-grid.g3{grid-template-columns:repeat(3,1fr)}
+ #alua-cc .cc-grid.g2{grid-template-columns:repeat(2,1fr)}
+ #alua-cc .cc-btns{flex-direction:row;flex-wrap:wrap}
+ #alua-cc .cc-faq{grid-template-columns:repeat(2,1fr);align-items:start}
+}
+@media (min-width:1200px){
+ #alua-cc .cc-split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:60px;align-items:start}
+ #alua-cc .cc-split .cc-grid{margin-top:0}
+}
+</style>
+<div id="alua-cc">
+<section class="cc-sec" id="comida-para-llevar">
+<div class="cc-wrap cc-split">
+<div>
+<p class="cc-kicker">Comida para llevar en Valencia</p>
+<h2>Comida para llevar en Valencia, casera y lista para comer</h2>
+<p class="cc-read cc-lead">Si buscas comida para llevar en Valencia que sea casera de verdad, en ALUA Catering cocinamos menús del día para casa y para oficinas. Te lo llevamos a domicilio o lo recoges tú, y lo pides en un momento por WhatsApp al <a href="https://wa.me/34653058456?text=Hola%2C%20quiero%20pedir%20comida%20casera%20para%20llevar">653 058 456</a>.</p>
+<p class="cc-read">Es una opción pensada para el día a día: platos caseros preparados en nuestra cocina, sin tener que cocinar ni depender cada día de una aplicación de reparto. Sirve para una persona que quiere comer bien en casa, para un equipo que come en la oficina y para empresas, clínicas, hospitales y entidades públicas que necesitan resolver la comida de su gente de forma estable.</p>
+</div>
+<div class="cc-grid">
+<div class="cc-card"><h3>A domicilio o para recoger</h3><p>Tú eliges: te llevamos la comida a casa o a tu trabajo, o pasas a recogerla.</p></div>
+<div class="cc-card"><h3>Para una persona o para todo el equipo</h3><p>Menú para casa, bandejas para la oficina y menús para empresas.</p></div>
+<div class="cc-card"><h3>Pedido por WhatsApp</h3><p>Nos dices la fecha, el lugar y cuántos sois, y te respondemos rápido.</p></div>
+</div>
+</div>
+</section>
+
+<section class="cc-sec white" id="comida-casera-a-domicilio">
+<div class="cc-wrap">
+<p class="cc-kicker">A domicilio en Valencia</p>
+<h2>Comida casera a domicilio en Valencia</h2>
+<p class="cc-read">La comida casera a domicilio es para quien quiere comer como en casa sin pasar la mañana en la cocina. Preparamos el menú y te lo dejamos listo para comer. Según dónde lo necesites, lo organizamos de una forma u otra:</p>
+<div class="cc-grid g3">
+<div class="cc-card"><span class="cc-num">1</span><h3>Para casa</h3><p>Menú con platos caseros listos para comer, para ti o para tu familia. Ideal para semanas de mucho trabajo o cuando no apetece cocinar.</p></div>
+<div class="cc-card"><span class="cc-num">2</span><h3>Para la oficina</h3><p>Bandejas y menú diario o semanal para que tu equipo coma en el trabajo sin salir a buscar dónde comer.</p></div>
+<div class="cc-card"><span class="cc-num">3</span><h3>Para empresas y centros</h3><p>Menús para equipos de empresas, clínicas, hospitales y entidades públicas que necesitan una solución para todos los días.</p></div>
+</div>
+</div>
+</section>
+
+<section class="cc-sec dark" id="oficinas">
+<div class="cc-wrap cc-split">
+<div>
+<p class="cc-kicker">Para la oficina</p>
+<h2>Comida casera a domicilio para empresas y oficinas</h2>
+<p class="cc-read">La comida para llevar a la oficina funciona mejor cuando no hay que improvisar cada día. Por eso trabajamos con menús diarios y semanales para equipos: tú nos dices cuántos sois y qué días coméis en la oficina, y lo organizamos para que la comida llegue a vuestro centro de trabajo.</p>
+<ul class="cc-read">
+<li><strong>Menú diario</strong> para el equipo que come cada día en la oficina.</li>
+<li><strong>Menú semanal a domicilio</strong> para dejar la semana resuelta de una vez.</li>
+<li><strong>Bandejas a oficina</strong> para comidas de trabajo o días con más gente.</li>
+</ul>
+<p class="cc-read">Si lo que buscas es un evento (una reunión larga, una formación o una celebración de empresa), mira nuestro <a href="https://aluacatering.es/catering-para-empresas-en-valencia/">catering para empresas en Valencia</a>, y para las pausas de café, el <a href="https://aluacatering.es/coffee-break-valencia/">coffee break en Valencia</a>.</p>
+</div>
+<div class="cc-grid">
+<div class="cc-card"><h3>¿Qué necesitamos saber?</h3><p>El número de personas, los días de la semana, la dirección de la oficina y si preferís que os lo llevemos o recogerlo.</p></div>
+<div class="cc-card"><h3>¿Y los días especiales?</h3><p>Para encargos concretos también hacemos <a href="https://aluacatering.es/paella-a-domicilio-valencia/">paella a domicilio en Valencia</a> y para llevar, desde 15 € la ración, y en estas fechas el <a href="https://aluacatering.es/menu-navidad-a-domicilio-valencia/">menú de Navidad a domicilio</a>.</p></div>
+</div>
+</div>
+</section>
+
+<section class="cc-sec" id="zona-y-como-pedir">
+<div class="cc-wrap">
+<p class="cc-kicker">Zona, horario y pedido</p>
+<h2>Zona de reparto, hora de entrega y cómo pedir</h2>
+<p class="cc-read">Cocinamos en Valencia y llevamos la comida a domicilio o la preparamos para que la recojas. Para la entrega a domicilio, confírmanos la dirección y la hora a la que quieres comer, y te indicamos la disponibilidad y las condiciones del servicio para ese día. Pedir es muy sencillo:</p>
+<div class="cc-grid g3">
+<div class="cc-card"><span class="cc-num">1</span><h3>Escríbenos</h3><p>Por WhatsApp al 653 058 456 o con el formulario de esta página.</p></div>
+<div class="cc-card"><span class="cc-num">2</span><h3>Danos los datos</h3><p>Fecha, lugar (casa u oficina), cuántas personas sois y si lo quieres a domicilio o para recoger.</p></div>
+<div class="cc-card"><span class="cc-num">3</span><h3>Te confirmamos</h3><p>Te respondemos rápido con el menú, el precio y la entrega o recogida.</p></div>
+</div>
+<div class="cc-btns">
+<a class="cc-btn" href="https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20pedir%20comida%20casera%20para%20llevar.%0AFecha%3A%0ALugar%20(casa%20u%20oficina)%3A%0APersonas%3A%0AA%20domicilio%20o%20para%20recoger%3A" target="_blank" rel="noopener">Pedir comida casera por WhatsApp</a>
+<a class="cc-btn light" href="#presu">Rellenar el formulario</a>
+</div>
+</div>
+</section>
+
+<section class="cc-sec white" id="preguntas-frecuentes">
+<div class="cc-wrap">
+<p class="cc-kicker">Preguntas frecuentes</p>
+<h2>Preguntas frecuentes sobre la comida casera para llevar</h2>
+<div class="cc-faq">
+<details><summary>¿Cuánto cuesta el menú del día para llevar?</summary><p>El precio depende del menú que elijas y de cuántas personas sois. Escríbenos por WhatsApp al 653 058 456 con la fecha y el número de personas y te decimos el precio exacto.</p></details>
+<details><summary>¿Hasta qué hora puedo hacer el pedido?</summary><p>Escríbenos con el día y la hora a la que quieres comer y te confirmamos si podemos tenerlo listo.</p></details>
+<details><summary>¿Hacéis comida casera a domicilio en Valencia? ¿En qué zonas?</summary><p>Sí, llevamos la comida casera a domicilio en Valencia, a casas y a centros de trabajo. Confírmanos la dirección y te indicamos la disponibilidad y las condiciones del servicio.</p></details>
+<details><summary>¿Se puede recoger la comida en lugar de pedirla a domicilio?</summary><p>Sí. Cuando hagas el pedido indica que es para recoger y te decimos cuándo estará lista.</p></details>
+<details><summary>¿Hacéis menús para oficinas y empresas?</summary><p>Sí. Hacemos comida casera a domicilio para empresas: menú diario o semanal y bandejas para oficinas, también para clínicas, hospitales y entidades públicas.</p></details>
+<details><summary>¿Cómo se pide la comida para llevar?</summary><p>Por WhatsApp al 653 058 456 o con el formulario de esta página, indicando la fecha, el lugar, cuántas personas sois y si lo quieres a domicilio o para recoger.</p></details>
+</div>
+</div>
+</section>
+</div>
+<script>(function(){var s=document.getElementById('alua-cc');if(!s)return;function f(){s.style.width='';s.style.marginLeft='0';var w=document.documentElement.clientWidth,l=s.getBoundingClientRect().left;if(s.offsetWidth<w){s.style.width=w+'px';s.style.marginLeft=(-l)+'px';}}f();window.addEventListener('resize',f);})();</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuánto cuesta el menú del día para llevar?","acceptedAnswer":{"@type":"Answer","text":"El precio depende del menú que elijas y de cuántas personas sois. Escríbenos por WhatsApp al 653 058 456 con la fecha y el número de personas y te decimos el precio exacto."}},{"@type":"Question","name":"¿Hasta qué hora puedo hacer el pedido?","acceptedAnswer":{"@type":"Answer","text":"Escríbenos con el día y la hora a la que quieres comer y te confirmamos si podemos tenerlo listo."}},{"@type":"Question","name":"¿Hacéis comida casera a domicilio en Valencia? ¿En qué zonas?","acceptedAnswer":{"@type":"Answer","text":"Sí, llevamos la comida casera a domicilio en Valencia, a casas y a centros de trabajo. Confírmanos la dirección y te indicamos la disponibilidad y las condiciones del servicio."}},{"@type":"Question","name":"¿Se puede recoger la comida en lugar de pedirla a domicilio?","acceptedAnswer":{"@type":"Answer","text":"Sí. Cuando hagas el pedido indica que es para recoger y te decimos cuándo estará lista."}},{"@type":"Question","name":"¿Hacéis menús para oficinas y empresas?","acceptedAnswer":{"@type":"Answer","text":"Sí. Hacemos comida casera a domicilio para empresas: menú diario o semanal y bandejas para oficinas, también para clínicas, hospitales y entidades públicas."}},{"@type":"Question","name":"¿Cómo se pide la comida para llevar?","acceptedAnswer":{"@type":"Answer","text":"Por WhatsApp al 653 058 456 o con el formulario de esta página, indicando la fecha, el lugar, cuántas personas sois y si lo quieres a domicilio o para recoger."}}]}</script>
