@@ -3186,7 +3186,8 @@
         "Do I need to book?"
       ],
       "accion": "nueva",
-      "department": "seo-romu"
+      "department": "seo-romu",
+      "estado": "pasado a propuesta destacada (Romu 17-dic: antes de Fallas)"
     },
     {
       "web": "aluacatering",
@@ -3924,6 +3925,30 @@
       "volumen": "«paella a domicilio valencia» 590/mes (1.000 en marzo), «paella para llevar valencia» 390, «paellas a domicilio» 320 (Keyword Planner, 16-dic)",
       "estado": "hecho (propuesta de Romu, orden del dueño con sus precios; publicada por Tuerca, 16-dic)",
       "hecho": "2026-12-16"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha": "2027-01-05",
+      "tema": "Juegos para jugar con amigos (en el bar o en casa): 10-12 juegos de grupo explicados en 2-3 frases cada uno, con el Impostor de ÚNICO como estrella, y un bloque final «Y si queréis jugar fuera de casa»: futbolín por parejas y dardos en ÚNICO (Joan Llorenç 55)",
+      "tipo": "articulo",
+      "busqueda": "juegos para jugar con amigos",
+      "volumen": 2400,
+      "intencion": "informarse → venir a jugar",
+      "competencia": "medios y blogs grandes de ocio; ningún bar",
+      "por_que": "Keyword Planner (España): «juegos para jugar con amigos» 2.400 al mes (4.400 en diciembre y 2.900 en enero), «juegos para jugar en grupo» 260, «juegos de grupo» 170. /juego-impostor/ ya sale en el puesto 10-11 para «impostor online» (107 veces en 28 días, 10 clics): un artículo vecino le pasa fuerza y lleva a futbolín y dardos.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), 10-16 dic 2026",
+        "Search Console unicovalencia.com 28 días a 13-dic"
+      ],
+      "titulo_sugerido": "Juegos para jugar con amigos: 12 ideas fáciles | ÚNICO",
+      "descripcion_sugerida": "Juegos para jugar con amigos sin preparar nada: el Impostor, mímica, preguntas y más. Y si queréis salir, futbolín y dardos en ÚNICO, Valencia.",
+      "enlaces_internos": [
+        "/juego-impostor/ (enlace principal, arriba)",
+        "/torneo-futbolin-valencia/",
+        "/dardos-en-valencia/",
+        "/agenda/"
+      ],
+      "notas": "Sin juegos de beber. No inventar eventos. Nunca en Benimaclet: Joan Llorenç 55, Extramurs."
     }
   ],
   "plan_semana_2026-12-07": {

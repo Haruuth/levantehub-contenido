@@ -165,3 +165,9 @@
 - «comida a domicilio valencia» 480 búsquedas/mes (720 en diciembre) y «menu del dia valencia» 390 (Keyword Planner, Valencia): en la ficha, si ALUA lo hace, servicio «Comida casera a domicilio y para llevar» con enlace a /comida-casera-para-llevar-en-valencia/.
 - Paellas: «paella a domicilio valencia» 590/mes, 1.000 en marzo (Fallas), y «paella para llevar valencia» 390 (720 en marzo). SOLO si el dueño confirma que ALUA hace paellas: servicio «Paellas a domicilio» y una publicación de Fallas a mediados de febrero.
 - «catering cerca de mi» 170/mes en Valencia (320 en septiembre): sigue siendo búsqueda de mapa.
+
+## ÚNICO · Romu 17-dic-2026 (09:17)
+- San Valentín: publicación en la ficha de ÚNICO el 1-feb enlazando a https://unicovalencia.com/san-valentin-en-valencia/ («san valentin valencia» 880 en febrero, «cena san valentin valencia» 720, Keyword Planner).
+- Fallas: publicación el 20-feb enlazando a https://unicovalencia.com/fallas-en-valencia/ («fallas valencia» 6.600/mes, 40.500 en marzo en el grupo de Fallas).
+- Si el dueño monta bingo musical o monólogos (propuestas de hoy), cada noche como publicación de evento con fecha y hora; y «bingo musical» / «monólogos» en la descripción de la ficha.
+- Turistas: «bars in valencia» 5.400/mes y «pubs in valencia» 1.900 (Valencia). Si la ficha permite descripción en inglés, una frase: «Pub in Valencia (Extramurs) with cocktails, shisha and table football.»
