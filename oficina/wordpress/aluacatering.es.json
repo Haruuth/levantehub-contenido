@@ -816,5 +816,39 @@
  {
   "id": "2026-12-17-tuerca-clarity-v15-purgar-alua",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-precios-pagina",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "titulo": "Precio de un catering en Valencia",
+  "slug": "precio-catering-valencia",
+  "plantilla": "elementor_header_footer",
+  "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/precio-catering-valencia.html",
+  "extracto": "Cuánto cuesta un catering en Valencia: menús desde 20 € por persona, bautizos desde 25 €, menú de Navidad a 35 € y paellas desde 15 € la ración, y qué cambia el precio.",
+  "seo_titulo": "Precio de un catering en Valencia: desde 20 €/persona | ALUA",
+  "seo_desc": "Cuánto cuesta un catering en Valencia: precios reales por persona para empresas, bautizos, cumpleaños y a domicilio, y qué cambia el precio. Pide presupuesto.",
+  "imagen_url": "https://aluacatering.es/wp-content/uploads/2026/11/buffet-catering-alua-valencia.jpeg",
+  "imagen_alt": "Mesa de buffet de ALUA Catering con canapés y tablas de quesos y embutidos",
+  "nota": "Tuerca 17-dic: propuesta de Romu aplicada sola (precio catering valencia ~400/mes), solo con precios ya publicados"
+ },
+ {
+  "id": "2026-12-17-tuerca-precios-enlace-cumple",
+  "accion": "reemplazar",
+  "post_id": 2991,
+  "buscar": "Escríbenos por WhatsApp y te enviamos el presupuesto en 24 h.</p></details>",
+  "poner": "Escríbenos por WhatsApp y te enviamos el presupuesto en 24 h. Mira también <a href=\"https://aluacatering.es/precio-catering-valencia/\">cuánto cuesta un catering en Valencia</a>.</p></details>"
+ },
+ {
+  "id": "2026-12-17-tuerca-precios-enlace-paella",
+  "accion": "reemplazar",
+  "post_id": 2996,
+  "buscar": "o el <a href=\"https://aluacatering.es/catering-para-empresas-en-valencia/\">catering para empresas</a>.</p>",
+  "poner": "o el <a href=\"https://aluacatering.es/catering-para-empresas-en-valencia/\">catering para empresas</a>. Y aquí tienes <a href=\"https://aluacatering.es/precio-catering-valencia/\">todos nuestros precios de catering</a>.</p>"
+ },
+ {
+  "id": "2026-12-17-tuerca-precios-purgar",
+  "accion": "purgar"
  }
 ]
