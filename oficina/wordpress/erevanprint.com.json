@@ -644,5 +644,51 @@
  {
   "id": "2026-12-17-tuerca-temporada-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-enlace-ny-705",
+  "accion": "reemplazar",
+  "post_id": 705,
+  "buscar": "<p class=\"xmas-note\">Տպում ենք Երևանում՝ ընկերությունների և անհատների համար։</p>",
+  "poner": "<p class=\"xmas-note\">Տպում ենք Երևանում՝ ընկերությունների և անհատների համար։</p><p class=\"xmas-note\">Ամանորից հետո՝ <a href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\" style=\"color:inherit;text-decoration:underline\">փետրվարի 14 և 23 →</a> · <a href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\" style=\"color:inherit;text-decoration:underline\">մարտի 8 →</a></p>"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-enlace-ny-706",
+  "accion": "reemplazar",
+  "post_id": 706,
+  "buscar": "<p class=\"xmas-note\">Печатаем в Ереване для компаний и частных клиентов.</p>",
+  "poner": "<p class=\"xmas-note\">Печатаем в Ереване для компаний и частных клиентов.</p><p class=\"xmas-note\">После Нового года: <a href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\" style=\"color:inherit;text-decoration:underline\">валентинки и подарки к 23 февраля →</a> · <a href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\" style=\"color:inherit;text-decoration:underline\">открытки и подарки на 8 марта →</a></p>"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-enlace-ny-707",
+  "accion": "reemplazar",
+  "post_id": 707,
+  "buscar": "<p class=\"xmas-note\">We print in Yerevan for companies and individuals.</p>",
+  "poner": "<p class=\"xmas-note\">We print in Yerevan for companies and individuals.</p><p class=\"xmas-note\">After New Year: <a href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\" style=\"color:inherit;text-decoration:underline\">Valentine's Day and February 23 →</a> · <a href=\"https://erevanprint.com/en/march-8-printing-yerevan/\" style=\"color:inherit;text-decoration:underline\">March 8 cards and gifts →</a></p>"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-enlace-st-653",
+  "accion": "reemplazar",
+  "post_id": 653,
+  "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
+  "poner": "<!-- wp:paragraph --><p>Տոների համար՝ <a href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\">փետրվարի 14 և 23 →</a> · <a href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\">մարտի 8 →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-enlace-st-654",
+  "accion": "reemplazar",
+  "post_id": 654,
+  "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
+  "poner": "<!-- wp:paragraph --><p>К праздникам: <a href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\">наклейки и подарки к 14 и 23 февраля →</a> · <a href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\">открытки и подарки на 8 марта →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-enlace-st-655",
+  "accion": "reemplazar",
+  "post_id": 655,
+  "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
+  "poner": "<!-- wp:paragraph --><p>For the holidays: <a href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\">Valentine's Day and February 23 →</a> · <a href=\"https://erevanprint.com/en/march-8-printing-yerevan/\">March 8 cards and gifts →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-enlaces-purgar",
+  "accion": "purgar"
  }
 ]
