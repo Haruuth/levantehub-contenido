@@ -938,7 +938,11 @@
         "¿Se puede recoger?",
         "¿Hacéis menús para oficinas y equipos?"
       ],
-      "nota": "Movido del 14-ene al 17-dic por el volumen real (1.900/mes)."
+      "nota": "Movido del 14-ene al 17-dic por el volumen real (1.900/mes).",
+      "estado": "hecho",
+      "hecho_en": "2026-12-17",
+      "hecho_por": "Monika",
+      "nota_monika_17dic": "Hecho: apartados comida para llevar en Valencia, comida casera a domicilio, para empresas y oficinas (menú diario, semanal, bandejas), zona/hora y cómo pedir, 6 preguntas frecuentes con FAQPage, enlaces a empresas, coffee break, paella y Navidad. Sin precio del menú del día, hora límite ni zonas: el dueño no los ha publicado."
     },
     {
       "web": "levantehub",
