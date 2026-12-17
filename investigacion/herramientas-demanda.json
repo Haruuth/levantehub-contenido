@@ -621,5 +621,28 @@
     "dia_mher": "Mejora rápida: miércoles 16-dic o sábado 19-dic",
     "por_que_ahora": "Ya está hecha: solo hay que dejarla bien en Google. En enero los negocios piden reseñas tras la campaña de Navidad.",
     "actualizado_romu": "2026-12-15 01:17"
+  },
+  {
+    "herramienta": "Comprobador de velocidad de tu web en el móvil (con los datos de Google PageSpeed Insights, explicado en español)",
+    "busqueda": "velocidad web / test velocidad web / google insights mobile / pagespeed insights",
+    "volumen": "velocidad web 480/mes y test velocidad web 170/mes (España); «google insights mobile» sin dato de volumen",
+    "fuente": "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 17-dic-2026 · Search Console (dato de Álex, recomendaciones del 17-dic): «google insights mobile» 246 impresiones en el puesto 17,3 sin clics; Google solo encuentra la guía en inglés /en/guides/page-speed-mobile (226 impresiones, puesto 24,4)",
+    "tendencia": "sin dato",
+    "competencia": "Keyword Planner: competencia de anuncios BAJA en «velocidad web» y «test velocidad web»",
+    "huecos": "No tenemos herramienta ni página en español para esta búsqueda: Google manda a la gente a una guía en inglés.",
+    "titulo_sugerido": "Test de velocidad de tu web en el móvil, gratis y en español",
+    "descripcion_sugerida": "Pega la dirección de tu web y mira en segundos si carga rápido en el móvil, qué la frena y cómo arreglarlo, con los datos de Google PageSpeed.",
+    "slug_sugerido": "test-velocidad-web",
+    "enlaces_internos": [
+      "desde /seo-valencia con el texto «test de velocidad de tu web»",
+      "desde /diagnostico (auditoría SEO gratis)",
+      "desde la guía /en/guides/page-speed-mobile hacia la versión en español"
+    ],
+    "faqs": [
+      "¿Qué es una buena puntuación de PageSpeed?",
+      "¿Por qué mi web va lenta en el móvil?",
+      "¿La velocidad influye en Google?"
+    ],
+    "anadido_por": "Lumen 17-dic-2026 (recomendación 2 de Álex: herramienta de velocidad en español)"
   }
 ]
