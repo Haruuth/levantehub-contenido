@@ -1,0 +1,67 @@
+<!-- wp:html -->
+<style>
+html,body{overflow-x:clip}
+.bc{--a:#0085FF;--a2:#e1151b;--ink:#f3f6fb;--mut:#c9d3e6;position:relative;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);color:var(--ink);background:radial-gradient(110% 70% at 80% 0%,#1d3a78 0%,#0e1734 42%,#070b1a 100%);font-family:inherit;isolation:isolate}
+.bc *{box-sizing:border-box}
+.bc-in{width:100%;max-width:none;margin:0;padding:clamp(40px,6vw,88px) 5vw clamp(48px,6vw,96px)}
+.bc-langs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.bc-langs a{color:var(--ink)!important;text-decoration:none!important;font-size:.88rem;padding:.35em .9em;border-radius:99px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
+.bc-langs a[aria-current]{background:var(--a);border-color:var(--a);font-weight:700}
+.bc-kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:.4em .9em;border-radius:99px}
+.bc h1{margin:.45em 0 .35em;font-size:clamp(2rem,4.6vw,4.2rem);line-height:1.06;font-weight:800;letter-spacing:-.01em;color:#fff}
+.bc h1 .acc{color:#7cc0ff}
+.bc h2{margin:0 0 .6em;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.2;color:#fff}
+.bc h3{margin:0 0 .45em;font-size:1.18rem;line-height:1.3;color:#fff}
+.bc p,.bc li{line-height:1.62;color:var(--mut)}
+.bc p{max-width:75ch;margin:.5em 0}
+.bc a{color:#8fcaff}
+.bc-lead{font-size:clamp(1.02rem,1.4vw,1.22rem)!important;color:var(--ink)!important}
+.bc-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:end}
+.bc-chips{display:grid;gap:12px}
+.bc-chip{display:flex;align-items:center;gap:12px;padding:16px 20px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff;font-weight:600}
+.bc-chip b{font-size:1.4rem}
+.bc-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.bc-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none!important;color:#fff!important;background:#25a244;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:transform .15s}
+.bc-btn.alt{background:transparent;border:1px solid rgba(255,255,255,.4);box-shadow:none}
+.bc-btn:hover{transform:translateY(-2px)}
+.bc-sec{margin-top:clamp(44px,5vw,80px);padding-top:clamp(28px,3vw,44px);border-top:1px solid rgba(255,255,255,.1)}
+.bc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+.bc-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:22px 24px;transition:transform .2s,box-shadow .2s}
+.bc-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.bc-card p{margin:.2em 0}
+.bc-ico{font-size:1.6rem;display:block;margin-bottom:8px}
+.bc-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(18px,3vw,48px)}
+.bc-steps{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;counter-reset:s}
+.bc-steps li{counter-increment:s;position:relative;padding:22px 24px 22px 74px;border-radius:18px;background:rgba(0,133,255,.12);border:1px solid rgba(0,133,255,.35);color:var(--ink)}
+.bc-steps li::before{content:counter(s);position:absolute;left:22px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--a);color:#fff;font-weight:800;display:grid;place-items:center}
+.bc-faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px;margin-top:22px}
+.bc-faq details{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px 20px}
+.bc-faq summary{cursor:pointer;font-weight:700;color:#fff;line-height:1.4}
+.bc-faq details p{margin:.7em 0 .2em}
+.bc-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.bc-links a{text-decoration:none!important;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff!important}
+.bc-final{margin-top:clamp(44px,5vw,80px);padding:clamp(26px,4vw,56px) 5vw;border-radius:24px;background:linear-gradient(135deg,#0061c2,#1b2a55 60%,#7a1020);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.bc-final h2{margin:0}
+@media (max-width:900px){.bc-hero{grid-template-columns:1fr}}
+@media (max-width:640px){.bc-in{padding-left:18px;padding-right:18px}.bc-faq,.bc-two{grid-template-columns:1fr}.bc-steps li{padding-left:66px}.bc-btn{width:100%;justify-content:center}.bc-final{padding:24px 18px}}
+.bc h1 .acc{color:#ff8fb0}
+.bc-season{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+</style>
+<section class="bc" lang="ru"><div class="bc-in">
+<nav class="bc-langs" aria-label="Язык"><a href="https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/" lang="hy" hreflang="hy">Հայերեն</a><a href="https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/" lang="ru" hreflang="ru" aria-current="page">Русский</a><a href="https://erevanprint.com/en/valentines-day-printing-yerevan/" lang="en" hreflang="en">English</a></nav>
+<div class="bc-hero"><div>
+<span class="bc-kicker">14 и 23 февраля · Ереван</span>
+<h1>Валентинки и подарки на <span class="acc">14 и 23 февраля</span> с вашим дизайном</h1>
+<p class="bc-lead">Erevan Print в Ереване печатает к 14 и 23 февраля валентинки и открытки, кружки с фото или надписью, фотографии, наклейки и подарочную упаковку, а для компаний — подарки коллегам с логотипом. Пришлите макет или идею в WhatsApp, укажите тираж и дату — уточните сроки в WhatsApp, лучше заранее.</p>
+<div class="bc-btns"><a class="bc-btn" href="https://wa.me/37441620002?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%2014/23%20%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F%3A%20__%2C%20%D1%82%D0%B8%D1%80%D0%B0%D0%B6%20__%2C%20%D0%BA%20__%20%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F." target="_blank" rel="noopener">💬 Написать в WhatsApp</a><a class="bc-btn alt" href="tel:+37441620002">📞 Позвонить +374 41 620002</a></div>
+</div><div class="bc-chips"><div class="bc-chip"><b aria-hidden="true">💌</b>Валентинки и открытки</div><div class="bc-chip"><b aria-hidden="true">☕</b>Кружки с фото или логотипом</div><div class="bc-chip"><b aria-hidden="true">📍</b>Тиграна Петросяна 45/2 · 07:00–00:00</div></div></div>
+<div class="bc-sec"><h2>Ко Дню святого Валентина: валентинки, открытки, кружки с фото</h2><p>Подарок с вашим фото, надписью или рисунком — для любимого человека или для клиентов вашего бизнеса.</p><div class="bc-grid"><div class="bc-card"><span class="bc-ico" aria-hidden="true">💌</span><h3>Валентинки и открытки</h3><p>Открытки по вашему макету или с вашим текстом.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">☕</span><h3>Кружки с фото</h3><p>Кружки с фото, надписью или рисунком.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🖼️</span><h3>Фотографии</h3><p>Печать фотографий для подарка разных размеров.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🏷️</span><h3>Наклейки и упаковка</h3><p>Наклейки, этикетки и коробки, чтобы подарок выглядел красиво.</p></div></div></div>
+<div class="bc-sec"><h2>К 23 февраля: подарки коллегам с логотипом</h2><p>Единый брендинг для всей команды: подарки сотрудникам и клиентам с логотипом компании.</p><div class="bc-grid"><div class="bc-card"><span class="bc-ico" aria-hidden="true">☕</span><h3>Кружки с логотипом</h3><p>Корпоративные подарки и мерч для сотрудников и клиентов.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">👕</span><h3>Футболки и сумки</h3><p>Футболки, худи и тканевые сумки с вашим брендом.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">✉️</span><h3>Открытки с логотипом</h3><p>Поздравительные открытки от имени компании.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🎁</span><h3>Подарочная упаковка</h3><p>Коробки, пакеты и этикетки с логотипом.</p></div></div></div>
+<div class="bc-sec bc-two"><div><h2>Сроки</h2><p>Сроки зависят от тиража и отделки — уточните сроки в WhatsApp. Чем раньше пришлёте макет, тем спокойнее успеем к празднику.</p><div class="bc-btns"><a class="bc-btn" href="https://wa.me/37441620002?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%2014/23%20%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F%3A%20__%2C%20%D1%82%D0%B8%D1%80%D0%B0%D0%B6%20__%2C%20%D0%BA%20__%20%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F." target="_blank" rel="noopener">💬 Написать в WhatsApp</a></div></div><div><h2>Как заказать</h2><ol class="bc-steps"><li>Напишите в WhatsApp (+374 41 620002): что нужно, тираж и к какой дате.</li><li>Пришлите макет, фото или логотип. Если готового макета нет, поможем подготовить файл к печати.</li><li>Получите расчёт и подтвердите заказ.</li></ol></div></div>
+<div class="bc-sec"><h2>Смотрите также</h2><div class="bc-links"><a href="https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/">🌷 Открытки и подарки на 8 марта</a><a href="https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/">🎄 Новогодняя полиграфия</a><a href="https://erevanprint.com/ru/pechat-nakleek-etiketok-erevan/">Наклейки и этикетки</a><a href="https://erevanprint.com/ru/">Все услуги</a></div></div>
+<div class="bc-sec"><h2>Частые вопросы</h2><div class="bc-faq"><details><summary>Когда лучше заказать подарки к 14 и 23 февраля?</summary><p>Чем раньше, тем лучше: сроки зависят от тиража и отделки. Уточните сроки в WhatsApp.</p></details><details><summary>Можно напечатать фото на кружке?</summary><p>Да, мы печатаем на кружках логотипы, надписи и фото. Пришлите изображение в WhatsApp.</p></details><details><summary>Печатаете ли вы для частных лиц?</summary><p>Да, для компаний и для частных лиц.</p></details><details><summary>Как узнать цену?</summary><p>Цена зависит от изделия, тиража и отделки. Напишите нам в WhatsApp — пришлём расчёт.</p></details></div></div>
+<div class="bc-final"><h2>Готовите подарки к 14 или 23 февраля? Напишите нам.</h2><a class="bc-btn" href="https://wa.me/37441620002?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%2014/23%20%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F%3A%20__%2C%20%D1%82%D0%B8%D1%80%D0%B0%D0%B6%20__%2C%20%D0%BA%20__%20%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F." target="_blank" rel="noopener">💬 Написать в WhatsApp</a></div>
+</div></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ru", "mainEntity": [{"@type": "Question", "name": "Когда лучше заказать подарки к 14 и 23 февраля?", "acceptedAnswer": {"@type": "Answer", "text": "Чем раньше, тем лучше: сроки зависят от тиража и отделки. Уточните сроки в WhatsApp."}}, {"@type": "Question", "name": "Можно напечатать фото на кружке?", "acceptedAnswer": {"@type": "Answer", "text": "Да, мы печатаем на кружках логотипы, надписи и фото. Пришлите изображение в WhatsApp."}}, {"@type": "Question", "name": "Печатаете ли вы для частных лиц?", "acceptedAnswer": {"@type": "Answer", "text": "Да, для компаний и для частных лиц."}}, {"@type": "Question", "name": "Как узнать цену?", "acceptedAnswer": {"@type": "Answer", "text": "Цена зависит от изделия, тиража и отделки. Напишите нам в WhatsApp — пришлём расчёт."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Печать валентинок и подарков к 14 и 23 февраля в Ереване", "serviceType": "Seasonal printing", "url": "https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/", "inLanguage": "ru", "areaServed": {"@type": "City", "name": "Yerevan"}, "provider": {"@type": "LocalBusiness", "name": "Erevan Print", "url": "https://erevanprint.com/", "telephone": "+37441620002", "email": "erevanprint2026@gmail.com", "openingHours": "Mo-Su 07:00-24:00", "address": {"@type": "PostalAddress", "streetAddress": "45/2 Tigran Petrosyan St", "addressLocality": "Yerevan", "postalCode": "0054", "addressCountry": "AM"}}}</script>
+<!-- /wp:html -->

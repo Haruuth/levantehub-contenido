@@ -558,5 +558,91 @@
  {
   "id": "2026-12-17-tuerca-clarity-purgar-erevan",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-feb-hy",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "Վալենտինկաներ և նվերներ փետրվարի 14-ի և 23-ի համար",
+  "slug": "petrvari-14-23-tpagrutyun-erevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/petrvari-14-23-tpagrutyun-erevan.html",
+  "seo_titulo": "Վալենտինի օր և փետրվարի 23՝ տպագրություն Երևանում | Erevan Print",
+  "seo_desc": "Վալենտինկաների, բացիկների, լուսանկարով գավաթների և լոգոյով նվերների տպագրություն փետրվարի 14-ի և 23-ի համար։ Տպարան Երևանում։ Գրեք WhatsApp-ով։"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-feb-ru",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "Валентинки и подарки на 14 и 23 февраля",
+  "slug": "valentinki-i-podarki-23-fevralya-erevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/valentinki-i-podarki-23-fevralya-erevan.html",
+  "seo_titulo": "Валентинки и подарки на 23 февраля — печать в Ереване | Erevan Print",
+  "seo_desc": "Печать валентинок, открыток, кружек с фото и подарков с логотипом к 14 и 23 февраля. Типография в Ереване. Пишите в WhatsApp.",
+  "padre": 105
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-feb-en",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "Valentine's Day and February 23 gift printing",
+  "slug": "valentines-day-printing-yerevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/valentines-day-printing-yerevan.html",
+  "seo_titulo": "Valentine's Day & February 23 Printing in Yerevan | Erevan Print",
+  "seo_desc": "Valentine cards, greeting cards, photo mugs and logo gifts for February 14 and 23. Print shop in Yerevan, 45/2 Tigran Petrosyan St. WhatsApp us.",
+  "padre": 108
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-mar-hy",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "Մարտի 8-ի բացիկներ և նվերներ՝ ձեր լոգոյով",
+  "slug": "marti-8-tpagrutyun-erevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/marti-8-tpagrutyun-erevan.html",
+  "seo_titulo": "Մարտի 8-ի բացիկներ և նվերներ լոգոյով Երևանում | Erevan Print",
+  "seo_desc": "Մարտի 8-ի բացիկների, գավաթների, պիտակների և լոգոյով փաթեթավորման տպագրություն աշխատակցուհիների և հաճախորդների համար։ Տիգրան Պետրոսյան 45/2։ Գրեք WhatsApp-ով։"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-mar-ru",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "Открытки и подарки на 8 марта с логотипом",
+  "slug": "otkrytki-i-podarki-8-marta-erevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/otkrytki-i-podarki-8-marta-erevan.html",
+  "seo_titulo": "Открытки и подарки на 8 марта с логотипом — печать в Ереване | Erevan Print",
+  "seo_desc": "Печать открыток на 8 марта, кружек, наклеек и упаковки с логотипом для сотрудниц и клиенток. Типография в Ереване, ул. Тиграна Петросяна 45/2. Пишите в WhatsApp.",
+  "padre": 105
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-mar-en",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "plantilla": "elementor_header_footer",
+  "titulo": "March 8 Women's Day cards and gifts",
+  "slug": "march-8-printing-yerevan",
+  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/march-8-printing-yerevan.html",
+  "seo_titulo": "March 8 Women's Day Cards & Gifts Printing in Yerevan | Erevan Print",
+  "seo_desc": "Women's Day (March 8) cards, mugs, stickers and packaging with your logo for staff and clients. Print shop in Yerevan, 45/2 Tigran Petrosyan St. WhatsApp us.",
+  "padre": 108
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-idiomas-v12",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-erevan-idiomas.php",
+  "nota": "hreflang y banderas: 14/23 febrero y 8 marzo"
+ },
+ {
+  "id": "2026-12-17-tuerca-temporada-purgar",
+  "accion": "purgar"
  }
 ]

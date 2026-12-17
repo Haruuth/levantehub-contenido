@@ -1,0 +1,67 @@
+<!-- wp:html -->
+<style>
+html,body{overflow-x:clip}
+.bc{--a:#0085FF;--a2:#e1151b;--ink:#f3f6fb;--mut:#c9d3e6;position:relative;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);color:var(--ink);background:radial-gradient(110% 70% at 80% 0%,#1d3a78 0%,#0e1734 42%,#070b1a 100%);font-family:inherit;isolation:isolate}
+.bc *{box-sizing:border-box}
+.bc-in{width:100%;max-width:none;margin:0;padding:clamp(40px,6vw,88px) 5vw clamp(48px,6vw,96px)}
+.bc-langs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.bc-langs a{color:var(--ink)!important;text-decoration:none!important;font-size:.88rem;padding:.35em .9em;border-radius:99px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
+.bc-langs a[aria-current]{background:var(--a);border-color:var(--a);font-weight:700}
+.bc-kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:.4em .9em;border-radius:99px}
+.bc h1{margin:.45em 0 .35em;font-size:clamp(2rem,4.6vw,4.2rem);line-height:1.06;font-weight:800;letter-spacing:-.01em;color:#fff}
+.bc h1 .acc{color:#7cc0ff}
+.bc h2{margin:0 0 .6em;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.2;color:#fff}
+.bc h3{margin:0 0 .45em;font-size:1.18rem;line-height:1.3;color:#fff}
+.bc p,.bc li{line-height:1.62;color:var(--mut)}
+.bc p{max-width:75ch;margin:.5em 0}
+.bc a{color:#8fcaff}
+.bc-lead{font-size:clamp(1.02rem,1.4vw,1.22rem)!important;color:var(--ink)!important}
+.bc-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:end}
+.bc-chips{display:grid;gap:12px}
+.bc-chip{display:flex;align-items:center;gap:12px;padding:16px 20px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff;font-weight:600}
+.bc-chip b{font-size:1.4rem}
+.bc-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.bc-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none!important;color:#fff!important;background:#25a244;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:transform .15s}
+.bc-btn.alt{background:transparent;border:1px solid rgba(255,255,255,.4);box-shadow:none}
+.bc-btn:hover{transform:translateY(-2px)}
+.bc-sec{margin-top:clamp(44px,5vw,80px);padding-top:clamp(28px,3vw,44px);border-top:1px solid rgba(255,255,255,.1)}
+.bc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+.bc-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:22px 24px;transition:transform .2s,box-shadow .2s}
+.bc-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.bc-card p{margin:.2em 0}
+.bc-ico{font-size:1.6rem;display:block;margin-bottom:8px}
+.bc-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(18px,3vw,48px)}
+.bc-steps{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;counter-reset:s}
+.bc-steps li{counter-increment:s;position:relative;padding:22px 24px 22px 74px;border-radius:18px;background:rgba(0,133,255,.12);border:1px solid rgba(0,133,255,.35);color:var(--ink)}
+.bc-steps li::before{content:counter(s);position:absolute;left:22px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--a);color:#fff;font-weight:800;display:grid;place-items:center}
+.bc-faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px;margin-top:22px}
+.bc-faq details{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px 20px}
+.bc-faq summary{cursor:pointer;font-weight:700;color:#fff;line-height:1.4}
+.bc-faq details p{margin:.7em 0 .2em}
+.bc-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.bc-links a{text-decoration:none!important;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff!important}
+.bc-final{margin-top:clamp(44px,5vw,80px);padding:clamp(26px,4vw,56px) 5vw;border-radius:24px;background:linear-gradient(135deg,#0061c2,#1b2a55 60%,#7a1020);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.bc-final h2{margin:0}
+@media (max-width:900px){.bc-hero{grid-template-columns:1fr}}
+@media (max-width:640px){.bc-in{padding-left:18px;padding-right:18px}.bc-faq,.bc-two{grid-template-columns:1fr}.bc-steps li{padding-left:66px}.bc-btn{width:100%;justify-content:center}.bc-final{padding:24px 18px}}
+.bc h1 .acc{color:#ff8fb0}
+.bc-season{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+</style>
+<section class="bc" lang="en"><div class="bc-in">
+<nav class="bc-langs" aria-label="Language"><a href="https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/" lang="hy" hreflang="hy">Հայերեն</a><a href="https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/" lang="ru" hreflang="ru">Русский</a><a href="https://erevanprint.com/en/valentines-day-printing-yerevan/" lang="en" hreflang="en" aria-current="page">English</a></nav>
+<div class="bc-hero"><div>
+<span class="bc-kicker">February 14 & 23 · Yerevan</span>
+<h1>Valentine's Day and <span class="acc">February 23</span> gifts printed with your design</h1>
+<p class="bc-lead">Erevan Print in Yerevan prints Valentine cards and greeting cards, mugs with your photo or message, photo prints, stickers and gift packaging for February 14 and 23, plus logo gifts for colleagues for companies. Send your design or idea on WhatsApp with the quantity and date, and check timing with us on WhatsApp early.</p>
+<div class="bc-btns"><a class="bc-btn" href="https://wa.me/37441620002?text=Hello%21%20I%20would%20like%20to%20order%20for%20February%2014/23%3A%20__%2C%20quantity%20__%2C%20by%20February%20__." target="_blank" rel="noopener">💬 Message us on WhatsApp</a><a class="bc-btn alt" href="tel:+37441620002">📞 Call +374 41 620002</a></div>
+</div><div class="bc-chips"><div class="bc-chip"><b aria-hidden="true">💌</b>Valentine and greeting cards</div><div class="bc-chip"><b aria-hidden="true">☕</b>Mugs with your photo or logo</div><div class="bc-chip"><b aria-hidden="true">📍</b>45/2 Tigran Petrosyan St · 07:00–00:00</div></div></div>
+<div class="bc-sec"><h2>For Valentine's Day: Valentine cards, greeting cards and photo mugs</h2><p>A gift with your photo, message or drawing, for someone you love or for your business customers.</p><div class="bc-grid"><div class="bc-card"><span class="bc-ico" aria-hidden="true">💌</span><h3>Valentine and greeting cards</h3><p>Cards with your design or your own text.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">☕</span><h3>Photo mugs</h3><p>Mugs with a photo, message or drawing.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🖼️</span><h3>Photo prints</h3><p>Photo prints in different sizes, ready to give.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🏷️</span><h3>Stickers and packaging</h3><p>Stickers, labels and boxes to make the gift look great.</p></div></div></div>
+<div class="bc-sec"><h2>For February 23: logo gifts for colleagues</h2><p>Consistent branding for the whole team: gifts for staff and clients with your company logo.</p><div class="bc-grid"><div class="bc-card"><span class="bc-ico" aria-hidden="true">☕</span><h3>Logo mugs</h3><p>Corporate gifts and merch for staff and clients.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">👕</span><h3>T-shirts and bags</h3><p>T-shirts, hoodies and tote bags with your brand.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">✉️</span><h3>Cards with your logo</h3><p>Greeting cards from your company.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🎁</span><h3>Gift packaging</h3><p>Boxes, bags and labels with your logo.</p></div></div></div>
+<div class="bc-sec bc-two"><div><h2>Timing</h2><p>Timing depends on the quantity and finishing, so check it with us on WhatsApp. The sooner you send your design, the easier it is to have it ready for the holiday.</p><div class="bc-btns"><a class="bc-btn" href="https://wa.me/37441620002?text=Hello%21%20I%20would%20like%20to%20order%20for%20February%2014/23%3A%20__%2C%20quantity%20__%2C%20by%20February%20__." target="_blank" rel="noopener">💬 Message us on WhatsApp</a></div></div><div><h2>How to order</h2><ol class="bc-steps"><li>Message us on WhatsApp (+374 41 620002): what you need, the quantity and the date.</li><li>Send your design, photo or logo. If you have no final design, we can help prepare the file for printing.</li><li>Get your quote and confirm the order.</li></ol></div></div>
+<div class="bc-sec"><h2>See also</h2><div class="bc-links"><a href="https://erevanprint.com/en/march-8-printing-yerevan/">🌷 March 8 cards and gifts</a><a href="https://erevanprint.com/en/new-year-printing-yerevan/">🎄 New Year printing</a><a href="https://erevanprint.com/en/sticker-label-printing-yerevan/">Stickers and labels</a><a href="https://erevanprint.com/en/">All services</a></div></div>
+<div class="bc-sec"><h2>Frequently asked questions</h2><div class="bc-faq"><details><summary>When should I order gifts for February 14 and 23?</summary><p>The earlier the better: timing depends on the quantity and finishing. Check it with us on WhatsApp.</p></details><details><summary>Can you print a photo on a mug?</summary><p>Yes, we print logos, messages and photos on mugs. Send us the image on WhatsApp.</p></details><details><summary>Do you print for individuals?</summary><p>Yes, for companies and for individuals.</p></details><details><summary>How do I get a price?</summary><p>The price depends on the product, quantity and finishing. Message us on WhatsApp and we will send you a quote.</p></details></div></div>
+<div class="bc-final"><h2>Preparing gifts for February 14 or 23? Message us.</h2><a class="bc-btn" href="https://wa.me/37441620002?text=Hello%21%20I%20would%20like%20to%20order%20for%20February%2014/23%3A%20__%2C%20quantity%20__%2C%20by%20February%20__." target="_blank" rel="noopener">💬 Message us on WhatsApp</a></div>
+</div></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "When should I order gifts for February 14 and 23?", "acceptedAnswer": {"@type": "Answer", "text": "The earlier the better: timing depends on the quantity and finishing. Check it with us on WhatsApp."}}, {"@type": "Question", "name": "Can you print a photo on a mug?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we print logos, messages and photos on mugs. Send us the image on WhatsApp."}}, {"@type": "Question", "name": "Do you print for individuals?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for companies and for individuals."}}, {"@type": "Question", "name": "How do I get a price?", "acceptedAnswer": {"@type": "Answer", "text": "The price depends on the product, quantity and finishing. Message us on WhatsApp and we will send you a quote."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Valentine's Day and February 23 gift printing in Yerevan", "serviceType": "Seasonal printing", "url": "https://erevanprint.com/en/valentines-day-printing-yerevan/", "inLanguage": "en", "areaServed": {"@type": "City", "name": "Yerevan"}, "provider": {"@type": "LocalBusiness", "name": "Erevan Print", "url": "https://erevanprint.com/", "telephone": "+37441620002", "email": "erevanprint2026@gmail.com", "openingHours": "Mo-Su 07:00-24:00", "address": {"@type": "PostalAddress", "streetAddress": "45/2 Tigran Petrosyan St", "addressLocality": "Yerevan", "postalCode": "0054", "addressCountry": "AM"}}}</script>
+<!-- /wp:html -->
