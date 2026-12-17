@@ -1,0 +1,573 @@
+<!-- wp:html -->
+<style>
+/* Fachadas Levante: arquitectura editorial, noviembre 2026 */
+body:has(.fl26) #masthead,body:has(.fl26) #colophon,body:has(.fl26) .elementor-location-header,body:has(.fl26) .elementor-location-footer,body:has(.fl26) .entry-header,body:has(.fl26) .post-navigation,body:has(.fl26) .ast-breadcrumbs-wrapper,body:has(.fl26) #secondary{display:none!important}
+body:has(.fl26),body:has(.fl26) #page,body:has(.fl26) #content,body:has(.fl26) .site-content,body:has(.fl26) .ast-container,body:has(.fl26) #primary,body:has(.fl26) article,body:has(.fl26) .entry-content{margin:0!important;padding:0!important;max-width:none!important;width:100%!important;background:#f7f6f2}
+body:has(.fl26) .entry-content>.fl26{margin:0!important;max-width:none!important}
+.fl26{--ink:#202826;--paper:#f7f6f2;--accent:#cb4a28;--line:#d9dcd5;--muted:#606a64;--soft:#eaece5;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.7;overflow:clip;-webkit-font-smoothing:antialiased}
+.fl26 *{box-sizing:border-box}.fl26 .wp-block-group{margin-block:0}.fl26 h1,.fl26 h2,.fl26 h3,.fl26 h4{font-family:Arial,Helvetica,sans-serif;color:inherit;font-weight:600;letter-spacing:-.045em;line-height:1.08;margin:0 0 22px;text-wrap:balance}.fl26 h1{font-size:clamp(44px,5.35vw,82px)}.fl26 h2{font-size:clamp(34px,3.5vw,52px)}.fl26 h3{font-size:25px;letter-spacing:-.025em;line-height:1.2}.fl26 p{margin:0 0 20px}.fl26 a{color:inherit;text-decoration:none}.fl26 a:hover{text-decoration:underline;text-underline-offset:5px}.fl26 a:focus-visible,.fl26 summary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}.fl26 img{display:block;width:100%;height:auto}.fl26 figure{margin:0}.fl26 .fl-wrap{width:calc(100% - clamp(48px,6vw,180px));margin-inline:auto!important}.fl26 .fl-section{padding:100px 0}.fl26 .fl-section-sm{padding:62px 0}.fl26 .fl-kicker{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;line-height:1.6;margin:0 0 24px;display:flex;align-items:center;gap:12px}.fl26 .fl-kicker:before{content:'';display:inline-block;width:22px;height:2px;background:var(--accent)}.fl26 .fl-lead{font-size:19px;line-height:1.65;color:var(--muted);max-width:620px}.fl26 .fl-small{font-size:13px;line-height:1.65;color:var(--muted)}.fl26 .fl-overline{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}.fl26 .fl-accent{color:var(--accent)}
+.fl26 .fl-topbar{background:var(--ink);color:#e6e8e1;font-size:11px;letter-spacing:.04em;padding:9px 0}.fl26 .fl-topbar p{margin:0}.fl26 .fl-toprow{display:flex;justify-content:space-between;gap:15px}.fl26 .fl-header{border-bottom:1px solid var(--line);background:var(--paper)}.fl26 .fl-header-inner{min-height:100px;display:flex;align-items:center;justify-content:space-between;gap:28px}.fl26 .fl-brand{font-size:18px;line-height:1.1;font-weight:700;letter-spacing:-.04em;margin:0;position:relative;padding-left:42px;white-space:nowrap}.fl26 .fl-brand:before{content:'';position:absolute;left:0;top:2px;width:9px;height:30px;background:var(--accent);box-shadow:12px -5px 0 var(--ink),24px -10px 0 var(--accent)}.fl26 .fl-brand span{font-size:10px;display:block;font-weight:400;letter-spacing:.08em;text-transform:uppercase;margin-top:7px}.fl26 .fl-nav{display:flex;gap:25px;align-items:center;font-size:13px;font-weight:600}.fl26 .fl-nav p{margin:0}.fl26 .fl-nav-cta a{display:block;background:var(--ink);color:white;padding:13px 19px}.fl26 .fl-mobile-nav{display:none}.fl26 .fl-hero{padding:72px 0 76px}.fl26 .fl-hero-grid{display:grid;grid-template-columns:1.03fr 1fr;gap:64px;align-items:center}.fl26 .fl-hero h1 em{font-style:normal;color:var(--accent)}.fl26 .fl-hero-copy{padding-bottom:10px}.fl26 .fl-hero-image{position:relative;isolation:isolate}.fl26 .fl-hero-image figure img{height:600px;object-fit:cover;object-position:45% 50%}.fl26 .fl-image-tag{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,.75));padding:65px 26px 24px;color:white;font-size:12px;letter-spacing:.04em;margin:0;z-index:2}.fl26 .fl-vertical-label{position:absolute;right:0;top:0;background:var(--accent);color:white;padding:14px 19px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.fl26 .fl-hero-note{border-top:1px solid var(--line);margin-top:35px;padding-top:18px;font-size:12px;color:var(--muted)}.fl26 .fl-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}.fl26 .wp-block-button{margin:0}.fl26 .wp-block-button__link{border-radius:0;padding:16px 23px;display:inline-flex;gap:18px;align-items:center;justify-content:center;background:var(--accent);color:white;font-family:inherit;font-size:13px;font-weight:700;line-height:1.4;border:1px solid var(--accent);text-decoration:none;box-shadow:none}.fl26 .wp-block-button__link:hover{background:#a9381c;border-color:#a9381c;text-decoration:none}.fl26 .fl-btn-secondary .wp-block-button__link{background:transparent;border-color:var(--ink);color:var(--ink)}.fl26 .fl-btn-secondary .wp-block-button__link:hover{background:var(--ink);color:white}.fl26 .fl-proof{border-block:1px solid var(--line)}.fl26 .fl-proof-grid{display:grid;grid-template-columns:repeat(4,1fr)}.fl26 .fl-proof-item{padding:27px 24px;border-right:1px solid var(--line)}.fl26 .fl-proof-item:first-child{padding-left:0}.fl26 .fl-proof-item:last-child{border:0}.fl26 .fl-proof-item strong{display:block;font-size:20px;letter-spacing:-.025em}.fl26 .fl-proof-item p{margin:0;font-size:12px;color:var(--muted)}.fl26 .fl-heading-row{display:grid;grid-template-columns:1.2fr .8fr;gap:80px;align-items:end;margin-bottom:45px}.fl26 .fl-heading-row h2,.fl26 .fl-heading-row p{margin-bottom:0}.fl26 .fl-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}.fl26 .fl-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:42px}.fl26 .fl-service{border-top:1px solid var(--ink);padding:28px 0 18px}.fl26 .fl-service .fl-number{font-size:12px;color:var(--accent);font-weight:700;margin-bottom:25px}.fl26 .fl-service p{color:var(--muted);font-size:15px}.fl26 .fl-service h3 a:hover{color:var(--accent)}.fl26 .fl-textlink{font-size:13px;font-weight:700;margin-top:24px}.fl26 .fl-textlink a{display:inline-block;border-bottom:1px solid currentColor;padding-bottom:3px}.fl26 .fl-dark{background:var(--ink);color:var(--paper)}.fl26 .fl-dark .fl-lead,.fl26 .fl-dark .fl-small,.fl26 .fl-dark .fl-muted{color:#bdc6bd}.fl26 .fl-dark .fl-kicker:before{background:#ee7854}.fl26 .fl-dark .fl-btn-secondary .wp-block-button__link{color:var(--paper);border-color:#748177}.fl26 .fl-dark .fl-btn-secondary .wp-block-button__link:hover{background:#36433b}.fl26 .fl-split{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:start}.fl26 .fl-rows{border-top:1px solid #566058}.fl26 .fl-row{display:grid;grid-template-columns:50px 1fr 24px;gap:20px;padding:25px 0;border-bottom:1px solid #566058}.fl26 .fl-row .fl-number{color:#ee7854;font-size:12px}.fl26 .fl-row h3{margin:0 0 10px;font-size:22px}.fl26 .fl-row p{margin:0;color:#bdc6bd;font-size:14px}.fl26 .fl-soft{background:var(--soft)}.fl26 .fl-picture-card img{height:300px;object-fit:cover}.fl26 .fl-picture-card h3{margin-top:22px;font-size:23px}.fl26 .fl-picture-card .fl-small{margin-bottom:8px}.fl26 .fl-caption{font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin:15px 0;color:var(--muted)}.fl26 .fl-image-wide img{height:450px;object-fit:cover}.fl26 .fl-audience{padding:38px;border:1px solid #526056}.fl26 .fl-audience h3{font-size:28px}.fl26 .fl-audience p{font-size:15px;color:#bdc6bd}.fl26 .fl-list{padding-left:20px;margin:20px 0;font-size:15px}.fl26 .fl-list li{padding-left:6px;margin:9px 0}.fl26 .fl-list li::marker{color:var(--accent)}.fl26 .fl-steps{counter-reset:step}.fl26 .fl-step{border-top:1px solid var(--line);padding-top:25px}.fl26 .fl-step .fl-number{color:var(--accent);font-size:14px;margin-bottom:24px}.fl26 .fl-step p{font-size:14px;color:var(--muted)}.fl26 .fl-faq{border-top:1px solid var(--line);padding:23px 0}.fl26 .fl-faq summary{font-size:18px;font-weight:600;cursor:pointer;line-height:1.4;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px}.fl26 .fl-faq summary:after{content:'+';font-size:24px;color:var(--accent);font-weight:400}.fl26 .fl-faq[open] summary:after{content:'−'}.fl26 .fl-faq>p{max-width:780px;margin:18px 0 0;font-size:15px;color:var(--muted)}.fl26 .fl-faq:last-child{border-bottom:1px solid var(--line)}.fl26 .fl-cta{background:var(--accent);color:white}.fl26 .fl-cta h2{font-size:clamp(38px,4.5vw,68px);max-width:800px}.fl26 .fl-cta p{max-width:700px;color:#fff2e9}.fl26 .fl-cta .wp-block-button__link{background:var(--paper);color:var(--ink);border-color:var(--paper)}.fl26 .fl-cta .fl-btn-secondary .wp-block-button__link{background:transparent;border-color:white;color:white}.fl26 .fl-footer{background:#18201c;color:#d3d9d1;padding:62px 0 26px;font-size:13px}.fl26 .fl-footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:60px}.fl26 .fl-footer h3{font-size:13px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:22px;color:white}.fl26 .fl-footer p{margin-bottom:12px}.fl26 .fl-footer .fl-brand{color:white;font-size:20px}.fl26 .fl-footer .fl-brand:before{box-shadow:12px -5px 0 #eee,24px -10px 0 var(--accent)}.fl26 .fl-legal{margin-top:46px;padding-top:22px;border-top:1px solid #465146;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:11px}.fl26 .fl-legal p{margin:0}.fl26 .fl-subhero{padding:65px 0 70px;border-bottom:1px solid var(--line)}.fl26 .fl-subhero h1{font-size:clamp(40px,4.5vw,68px);max-width:850px}.fl26 .fl-breadcrumb{font-size:11px;letter-spacing:.02em;color:var(--muted);margin:0 0 35px}.fl26 .fl-subgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:65px;align-items:center}.fl26 .fl-subgrid img{height:420px;object-fit:cover}.fl26 .fl-content{max-width:810px;margin-inline:auto!important}.fl26 .fl-content h2{font-size:34px;margin-top:55px}.fl26 .fl-content h3{margin-top:30px;font-size:24px}.fl26 .fl-content p,.fl26 .fl-content li{color:#46534a}.fl26 .fl-content a{color:var(--accent);text-decoration:underline;text-underline-offset:4px}.fl26 .fl-content .fl-callout{padding:28px;background:var(--soft);border-left:3px solid var(--accent);margin:30px 0}.fl26 .fl-callout p:last-child{margin-bottom:0}.fl26 .fl-table{overflow-x:auto;margin:30px 0}.fl26 table{width:100%;border-collapse:collapse;font-size:14px}.fl26 th{text-align:left;background:var(--ink);color:var(--paper);padding:15px}.fl26 td{padding:16px;border-bottom:1px solid var(--line);vertical-align:top}.fl26 .fl-article-card{border-top:1px solid var(--ink);padding-top:25px}.fl26 .fl-article-card p{font-size:14px;color:var(--muted)}.fl26 .fl-article-card h3{font-size:26px}.fl26 .fl-contact-card{padding:34px;border:1px solid var(--line)}.fl26 .fl-contact-card .fl-phone{font-size:38px;letter-spacing:-.045em;line-height:1.2}.fl26 .fl-inline-links{display:flex;flex-wrap:wrap;gap:16px 28px;font-size:13px}.fl26 .fl-mobile-cta{display:none}.fl26 .fl-anchor{scroll-margin-top:30px}.fl26 .fl-divider{height:1px;background:var(--line);margin:35px 0}.fl26 .fl-photo-credit{font-size:11px;color:var(--muted);margin-top:24px}.fl26 .fl-article-meta{font-size:12px;color:var(--muted)}
+@media(min-width:1600px){.fl26 .fl-hero h1{font-size:82px}}
+@media(max-width:1100px){.fl26 .fl-wrap{width:calc(100% - 56px)}.fl26 .fl-nav{gap:16px;font-size:12px}.fl26 .fl-hero-grid{gap:36px}.fl26 .fl-hero-image figure img{height:540px}.fl26 .fl-split{gap:45px}.fl26 .fl-subgrid{gap:35px}.fl26 .fl-heading-row{gap:40px}.fl26 .fl-header-inner{gap:18px}.fl26 .fl-nav-cta a{padding:12px}.fl26 .fl-brand{font-size:16px}}
+@media(max-width:820px){.fl26 .fl-wrap{width:calc(100% - 40px)}.fl26 .fl-section{padding:65px 0}.fl26 .fl-section-sm{padding:45px 0}.fl26 .fl-header-inner{min-height:86px}.fl26 .fl-nav{display:none}.fl26 .fl-mobile-nav{display:block;position:relative;font-size:13px}.fl26 .fl-mobile-nav summary{cursor:pointer;list-style:none;border:1px solid var(--line);padding:10px 16px}.fl26 .fl-mobile-nav[open]>.wp-block-group{position:absolute;right:0;top:50px;width:250px;padding:22px;background:var(--paper);border:1px solid var(--line);z-index:50;box-shadow:0 10px 40px #20282618}.fl26 .fl-mobile-nav p{margin:12px 0}.fl26 .fl-hero{padding:45px 0}.fl26 .fl-hero-grid,.fl26 .fl-heading-row,.fl26 .fl-split,.fl26 .fl-subgrid{grid-template-columns:1fr;gap:35px}.fl26 .fl-hero h1{max-width:650px;font-size:clamp(44px,8vw,67px)}.fl26 .fl-hero-image figure img{height:440px;object-position:center 40%}.fl26 .fl-hero-note{margin-top:25px}.fl26 .fl-heading-row{margin-bottom:34px}.fl26 .fl-grid3{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}.fl26 .fl-proof-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.fl26 .fl-proof-item{padding:22px 16px!important}.fl26 .fl-proof-item:nth-child(2){border-right:0}.fl26 .fl-proof-item:nth-child(-n+2){border-bottom:1px solid var(--line)}.fl26 .fl-footer-grid{grid-template-columns:1fr 1fr;gap:35px}.fl26 .fl-footer-grid>.wp-block-group:first-child{grid-column:1/-1}.fl26 .fl-subhero{padding:40px 0 50px}.fl26 .fl-subgrid img{height:360px}.fl26 .fl-toprow>p:last-child{display:none}.fl26 .fl-mobile-cta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:10000;background:var(--paper);padding:10px 14px;gap:10px;border-top:1px solid var(--line);padding-bottom:max(10px,env(safe-area-inset-bottom))}.fl26 .fl-mobile-cta>.wp-block-button{flex:1}.fl26 .fl-mobile-cta a{width:100%;padding:13px 12px;font-size:12px}.fl26 .fl-footer{padding-bottom:100px}}
+@media(max-width:540px){.fl26{font-size:16px}.fl26 h1{font-size:44px}.fl26 h2{font-size:35px}.fl26 .fl-hero h1{font-size:46px}.fl26 .fl-lead{font-size:17px}.fl26 .fl-grid3,.fl26 .fl-grid2{grid-template-columns:1fr;gap:26px}.fl26 .fl-hero-image figure img{height:390px}.fl26 .fl-proof-item strong{font-size:17px}.fl26 .fl-proof-item p{font-size:11px}.fl26 .fl-picture-card img{height:280px}.fl26 .fl-audience{padding:26px}.fl26 .fl-footer-grid{grid-template-columns:1fr}.fl26 .fl-contact-card{padding:25px}.fl26 .fl-actions{gap:10px}.fl26 .wp-block-button__link{padding:15px 18px;font-size:12px}.fl26 .fl-breadcrumb{font-size:10px}.fl26 .fl-kicker{font-size:10px;letter-spacing:.12em}.fl26 .fl-row{grid-template-columns:28px 1fr 15px;gap:14px}.fl26 .fl-row h3{font-size:21px}.fl26 .fl-topbar{font-size:10px}.fl26 .fl-image-wide img{height:300px}.fl26 .fl-content h2{font-size:30px}}
+@media(prefers-reduced-motion:no-preference){.fl26 a{transition:background-color .18s,color .18s}.fl26 .fl-picture-card img{transition:filter .25s}.fl26 .fl-picture-card:hover img{filter:brightness(1.04)}}
+
+/* Versión premium: identidad original, móvil primero */
+.fl26{--ink:#18262c;--paper:#f8f9f7;--accent:#e56c12;--soft:#edf0ec;--muted:#59676b;--line:#d9dfdc;font-size:17px;overflow:clip}.fl26 .fl-topbar{display:none}.fl26 .fl-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(18px)}.fl26 .fl-header-inner{min-height:92px}.fl26 .fl-logo{width:185px;flex:0 0 auto;margin:0}.fl26 .fl-logo img{width:100%;height:auto;object-fit:contain}.fl26 .fl-footer .fl-logo{background:white;padding:12px;width:205px;border-radius:4px;margin-bottom:25px}.fl26 .fl-nav-cta a{background:var(--ink);border-radius:5px;padding:15px 22px}.fl26 .wp-block-button__link{border-radius:5px;padding:18px 25px;transition:background .2s,transform .2s}.fl26 .wp-block-button__link:hover{background:#bf5200;border-color:#bf5200;transform:translateY(-2px)}.fl26 .fl-section{padding:112px 0}.fl26 .fl-wrap{width:calc(100% - clamp(56px,7vw,200px))}.fl26 h2{font-size:clamp(36px,4.6vw,66px);font-weight:500;letter-spacing:-.05em}.fl26 .fl-kicker{letter-spacing:.13em;font-size:11px}.fl26 .fl-hero-premium{position:relative;isolation:isolate;background:var(--ink);color:white;min-height:740px;min-height:min(880px,calc(100svh - 92px));display:flex;align-items:end;overflow:hidden;padding:110px 0 48px}.fl26 .fl-hero-backdrop{position:absolute;inset:0;z-index:-2}.fl26 .fl-hero-backdrop img{height:100%;width:100%;object-fit:cover;object-position:50% 44%;filter:brightness(.8)}.fl26 .fl-hero-premium:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,27,32,.92),rgba(12,27,32,.53) 50%,rgba(12,27,32,.1)),linear-gradient(0deg,rgba(12,27,32,.65),transparent 75%);z-index:-1}.fl26 .fl-hero-premium h1{font-size:clamp(64px,7.4vw,106px);font-weight:500;line-height:.99;letter-spacing:-.055em;max-width:900px;color:white;margin-bottom:30px}.fl26 .fl-hero-premium h1 em{font-style:normal;color:#ff9a4b}.fl26 .fl-hero-premium .fl-lead{color:#e4e9e7;max-width:590px;font-size:18px;line-height:1.6}.fl26 .fl-hero-premium .fl-kicker{color:#e4e9e7}.fl26 .fl-hero-premium .fl-btn-secondary .wp-block-button__link{color:white;border-color:#a5b1af}.fl26 .fl-hero-bottom{display:flex;justify-content:space-between;align-items:center;gap:30px;border-top:1px solid #ffffff42;margin-top:65px;padding-top:22px;font-size:11px;text-transform:uppercase;letter-spacing:.12em}.fl26 .fl-hero-bottom p{margin:0;color:#dae1df}.fl26 .fl-hero-bottom a{display:block}.fl26 .fl-intro-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:100px;align-items:start}.fl26 .fl-statement{font-size:clamp(36px,4.2vw,60px);line-height:1.12;letter-spacing:-.045em;font-weight:500}.fl26 .fl-intro-details{padding-top:8px}.fl26 .fl-ribbon{display:flex;gap:25px;justify-content:space-between;border-block:1px solid var(--line);padding:25px 0;margin-top:60px}.fl26 .fl-ribbon p{font-size:12px;margin:0;font-weight:600}.fl26 .fl-image-services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}.fl26 .fl-image-service{background:white;border:1px solid var(--line);border-radius:8px;overflow:hidden;transition:transform .25s}.fl26 .fl-image-service:hover{transform:translateY(-6px)}.fl26 .fl-image-service figure{overflow:hidden}.fl26 .fl-image-service img{height:285px;object-fit:cover;transition:transform .8s}.fl26 .fl-image-service:hover img{transform:scale(1.035)}.fl26 .fl-service-body{padding:28px}.fl26 .fl-service-body h3{font-size:27px;font-weight:500}.fl26 .fl-service-body p{font-size:14px;color:var(--muted)}.fl26 .fl-service-body .fl-number{font-size:11px;color:var(--accent);margin-bottom:18px}.fl26 .fl-feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.fl26 .fl-feature-grid img{height:630px;object-fit:cover;border-radius:8px}.fl26 .fl-feature-list{border-top:1px solid #ffffff40;margin:35px 0}.fl26 .fl-feature-list p{padding:18px 0;margin:0;border-bottom:1px solid #ffffff40;font-size:16px;color:#d3dedc}.fl26 .fl-feature-grid .fl-lead{color:#c2cfcb}.fl26 .fl-feature-strip .fl-textlink{color:#ffa45f}.fl26 .fl-project-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px}.fl26 .fl-project-grid img{object-fit:cover;border-radius:7px}.fl26 .fl-project-main img{height:660px}.fl26 .fl-project-side img{height:284px}.fl26 .fl-project-grid .fl-caption{margin-top:15px;margin-bottom:26px}.fl26 .fl-sticky-process{display:grid;grid-template-columns:.9fr 1.1fr;gap:100px;align-items:start}.fl26 .fl-sticky-intro{position:sticky;top:140px}.fl26 .fl-process-panel{padding:32px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:60px 1fr;gap:16px}.fl26 .fl-process-panel h3{font-size:28px;font-weight:500}.fl26 .fl-process-panel p{font-size:15px;color:var(--muted)}.fl26 .fl-process-panel>.fl-number{color:var(--accent);font-size:13px}.fl26 .fl-audience{border-radius:8px;background:#23363c;padding:42px}.fl26 .fl-audience h3{font-weight:500;font-size:36px}.fl26 .fl-cta{background:#e96d13}.fl26 .fl-cta h2{max-width:960px;font-weight:500}.fl26 .fl-footer{background:#142328}.fl26 .fl-subhero{background:#e9eeea;padding:66px 0 75px}.fl26 .fl-subhero h1{font-weight:500;font-size:clamp(44px,5vw,76px)}.fl26 .fl-subgrid img{height:480px;border-radius:7px}.fl26 .fl-breadcrumb{line-height:1.6}.fl26 .fl-picture-card img{border-radius:7px;height:380px}.fl26 .fl-contact-card{border-radius:8px;background:white}.fl26 .fl-progress{position:fixed;top:0;left:0;height:3px;background:var(--accent);width:100%;z-index:100;transform:scaleX(0);transform-origin:left}.fl26 .fl-posts{list-style:none;padding:0;margin:30px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.fl26 .fl-posts li{padding:28px 0;border-top:1px solid var(--line)}.fl26 .fl-posts .wp-block-latest-posts__post-title{font-size:27px;line-height:1.25;font-weight:500;letter-spacing:-.03em;display:block;margin-bottom:14px}.fl26 .fl-posts time{font-size:12px;color:var(--muted)}.fl26 .fl-posts .wp-block-latest-posts__post-excerpt{font-size:15px;color:var(--muted)}.fl26 .fl-posts .wp-block-latest-posts__featured-image img{height:240px;object-fit:cover;border-radius:6px;margin-bottom:22px}.fl26 .fl-faq summary{font-weight:500}.fl26 .fl-textlink{font-size:14px}.fl26 .fl-mobile-nav summary{padding:12px;border:1px solid var(--line);border-radius:5px;cursor:pointer}.fl26 .fl-mobile-nav[open]>div{background:white;border-radius:6px;box-shadow:0 16px 35px #18262c21}.fl26 .fl-content h2{font-size:34px}.fl26 .fl-content{overflow-wrap:anywhere}
+@supports(animation-timeline:scroll()){.fl26 .fl-progress{animation:fl-progress linear both;animation-timeline:scroll(root)}@keyframes fl-progress{to{transform:scaleX(1)}}}
+@supports(animation-timeline:view()){ @media(prefers-reduced-motion:no-preference){.fl26 .fl-reveal{animation:fl-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 80%}@keyframes fl-reveal{from{opacity:.35;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}.fl26 .fl-hero-backdrop img{animation:fl-parallax linear both;animation-timeline:view();animation-range:exit 0% exit 100%}@keyframes fl-parallax{to{transform:translateY(100px) scale(1.06)}}}}
+@media(max-width:1100px){.fl26 .fl-wrap{width:calc(100% - 64px)}.fl26 .fl-nav{gap:17px}.fl26 .fl-logo{width:165px}.fl26 .fl-intro-grid,.fl26 .fl-feature-grid,.fl26 .fl-sticky-process{gap:45px}.fl26 .fl-hero-premium{min-height:760px}.fl26 .fl-service-body{padding:23px}.fl26 .fl-service-body h3{font-size:24px}}
+@media(max-width:820px){.fl26 .fl-wrap{width:calc(100% - 40px)}.fl26 .fl-section{padding:72px 0}.fl26 .fl-header-inner{min-height:82px}.fl26 .fl-logo{width:145px}.fl26 .fl-header{top:0}.fl26 .fl-hero-premium{min-height:calc(100svh - 82px);padding:68px 0 28px;align-items:end}.fl26 .fl-hero-premium:after{background:linear-gradient(0deg,rgba(10,26,31,.95),rgba(10,26,31,.58) 65%,rgba(10,26,31,.12))}.fl26 .fl-hero-backdrop img{object-position:59% 35%}.fl26 .fl-hero-premium h1{font-size:clamp(45px,10.7vw,72px);line-height:1.03;max-width:580px;margin-bottom:22px}.fl26 .fl-hero-premium .fl-lead{font-size:16px;line-height:1.6;max-width:470px}.fl26 .fl-hero-premium .fl-kicker{font-size:9px;margin-bottom:26px;letter-spacing:.09em}.fl26 .fl-hero-bottom{margin-top:35px;padding-top:18px;font-size:9px;gap:12px}.fl26 .fl-hero-bottom p:first-child{max-width:190px}.fl26 .fl-intro-grid,.fl26 .fl-feature-grid,.fl26 .fl-sticky-process{grid-template-columns:1fr;gap:30px}.fl26 .fl-statement{font-size:37px}.fl26 .fl-ribbon{flex-wrap:wrap;gap:17px;margin-top:35px}.fl26 .fl-ribbon p{width:45%;font-size:11px}.fl26 .fl-image-services{grid-template-columns:1fr;gap:25px}.fl26 .fl-image-service img{height:300px}.fl26 .fl-service-body{padding:28px}.fl26 .fl-service-body h3{font-size:28px}.fl26 .fl-feature-grid img{height:480px}.fl26 .fl-project-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:18px;padding-bottom:10px}.fl26 .fl-project-main,.fl26 .fl-project-side{flex:0 0 88%;scroll-snap-align:start}.fl26 .fl-project-main img{height:500px}.fl26 .fl-project-side img{height:212px}.fl26 .fl-project-grid .fl-caption{font-size:9px;margin-bottom:20px}.fl26 .fl-sticky-intro{position:static}.fl26 .fl-process-panel{padding:28px 0;grid-template-columns:38px 1fr}.fl26 .fl-process-panel h3{font-size:25px}.fl26 .fl-audience{padding:30px}.fl26 .fl-audience h3{font-size:30px}.fl26 .fl-subhero{padding:38px 0 50px}.fl26 .fl-subhero h1{font-size:42px;line-height:1.08;overflow-wrap:anywhere}.fl26 .fl-subgrid img{height:390px}.fl26 .fl-posts{grid-template-columns:1fr}.fl26 .fl-posts .wp-block-latest-posts__post-title{font-size:28px}.fl26 .fl-footer{padding-bottom:115px}.fl26 .fl-mobile-cta{background:#fff;box-shadow:0 -3px 20px #0001;padding:10px 16px max(10px,env(safe-area-inset-bottom));gap:8px}.fl26 .fl-mobile-cta .wp-block-button__link{padding:13px 16px;min-height:46px}.fl26 .fl-mobile-cta .fl-btn-primary{flex:1}.fl26 .fl-mobile-cta .fl-btn-primary a{width:100%}.fl26 .fl-mobile-cta .fl-btn-secondary{flex:0 0 30%}.fl26 .fl-contact-card .fl-phone{font-size:33px}.fl26 .fl-content h2{font-size:29px}}
+@media(max-width:380px){.fl26 .fl-wrap{width:calc(100% - 32px)}.fl26 .fl-hero-premium h1{font-size:42px}.fl26 .fl-hero-premium{padding-top:45px}.fl26 .fl-hero-premium .fl-lead{font-size:15px}.fl26 .fl-hero-premium .fl-actions .wp-block-button__link{padding:15px 17px}.fl26 .fl-hero-bottom{font-size:8px}.fl26 .fl-statement{font-size:33px}.fl26 .fl-subhero h1{font-size:37px}}
+@media(prefers-reduced-motion:reduce){.fl26 *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.fl26 .fl-hero-backdrop{z-index:0}.fl26 .fl-hero-premium:after{z-index:1;pointer-events:none}.fl26 .fl-hero-premium>.fl-wrap{position:relative;z-index:2}
+.fl26 section[id]{scroll-margin-top:100px}
+body:has(.fl26) .entry-content>.fl26{padding:0!important;margin:0!important}.fl26 .wp-block-button__link{text-transform:none;letter-spacing:0}.fl26 summary{scroll-margin-top:110px}
+
+.fl26 .fl-btn-primary .wp-block-button__link{color:var(--ink)}.fl26 .fl-btn-primary .wp-block-button__link:hover{background:#ffa15c;border-color:#ffa15c}.fl26 .fl-cta{color:var(--ink)}.fl26 .fl-cta p{color:var(--ink)}.fl26 .fl-cta .fl-btn-secondary .wp-block-button__link{color:var(--ink);border-color:var(--ink)}.fl26 .fl-content a{color:#9c3e00}
+
+
+.fl26 .fl-header .fl-header-inner{gap:24px}
+.fl26 .fl-header .fl-nav{flex-wrap:nowrap;white-space:nowrap}
+.fl26 .fl-header .fl-nav-cta a{white-space:nowrap}
+@media(max-width:1050px){
+.fl26 .fl-header .fl-nav{display:none}
+.fl26 .fl-header .fl-mobile-nav{display:block;position:relative;font-size:13px}
+.fl26 .fl-header .fl-mobile-nav summary{cursor:pointer;list-style:none;border:1px solid var(--line);padding:12px;border-radius:5px}
+.fl26 .fl-header .fl-mobile-nav[open]>.wp-block-group{position:absolute;right:0;top:50px;width:min(280px,calc(100vw - 40px));padding:22px;background:#fff;border:1px solid var(--line);z-index:50;box-shadow:0 16px 35px #18262c21;border-radius:6px}
+.fl26 .fl-header .fl-mobile-nav p{margin:12px 0}
+.fl26 .fl-header .fl-mobile-nav .fl-nav-cta a{white-space:normal;font-size:13px;padding:13px 16px}
+}
+@media(min-width:783px){body.admin-bar .fl26 .fl-header{top:32px}}
+@media(min-width:601px) and (max-width:782px){body.admin-bar .fl26 .fl-header{top:46px}}
+</style>
+<!-- /wp:html -->
+<!-- wp:group {"className":"fl26","layout":{"type":"default"}} -->
+<div class="wp-block-group fl26"><!-- wp:group {"className":"fl-progress","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-progress"></div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-topbar","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-topbar"><!-- wp:group {"className":"fl-wrap fl-toprow","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap fl-toprow"><!-- wp:paragraph -->
+<p>Fachadas · Patios · Cubiertas</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/contacto/">Valencia y área metropolitana</a> &nbsp; / &nbsp; <a href="tel:+34746069546">746 069 546</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-header","layout":{"type":"default"},"tagName":"header"} -->
+<header class="wp-block-group fl-header"><!-- wp:group {"className":"fl-wrap fl-header-inner","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap fl-header-inner"><!-- wp:image {"id":154,"sizeSlug":"full","linkDestination":"custom","className":"fl-logo"} -->
+<figure class="wp-block-image size-full fl-logo"><a href="https://fachadaslevante.es/"><img src="https://fachadaslevante.es/wp-content/uploads/2026/04/cropped-logo-sin-fondo-2-1.png" alt="Fachadas Levante · Trabajos verticales" class="wp-image-154"/></a></figure>
+<!-- /wp:image -->
+<!-- wp:group {"className":"fl-nav","layout":{"type":"default"},"tagName":"nav"} -->
+<nav class="wp-block-group fl-nav"><!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/">Servicios</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/administradores-de-fincas-valencia/">Profesionales</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/trabajos-realizados/">Trabajos</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/guias/">Guías</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/contacto/">Contacto</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"fl-nav-cta"} -->
+<p class="fl-nav-cta"><a href="https://fachadaslevante.es/presupuesto-fachadas-valencia/">Simulador de presupuesto &#x2197;</a></p>
+<!-- /wp:paragraph -->
+</nav>
+<!-- /wp:group -->
+<!-- wp:details {"className":"fl-mobile-nav"} -->
+<details class="wp-block-details fl-mobile-nav"><summary>Menú ☰</summary><!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/">Servicios</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/administradores-de-fincas-valencia/">Profesionales</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/trabajos-realizados/">Trabajos</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/guias/">Guías</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/contacto/">Contacto</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"fl-nav-cta"} -->
+<p class="fl-nav-cta"><a href="https://fachadaslevante.es/presupuesto-fachadas-valencia/">Simulador de presupuesto &#x2197;</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</details>
+<!-- /wp:details -->
+</div>
+<!-- /wp:group -->
+</header>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-subhero","layout":{"type":"default"},"tagName":"section"} -->
+<section class="wp-block-group fl-subhero"><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:paragraph {"className":"fl-breadcrumb"} -->
+<p class="fl-breadcrumb"><a href="https://fachadaslevante.es/">Inicio</a> / Reformas y restauración en Valencia</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"className":"fl-subgrid","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-subgrid"><!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:paragraph {"className":"fl-kicker"} -->
+<p class="fl-kicker">Servicio / Valencia</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Reformas y restauración en Valencia</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"fl-lead"} -->
+<p class="fl-lead">Reformas interiores y recuperación de espacios con un alcance definido desde el principio. Cuéntanos qué necesitas cambiar y revisaremos el estado previo, los accesos y la coordinación de los trabajos.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"fl-actions"} -->
+<div class="wp-block-buttons fl-actions"><!-- wp:button {"className":"fl-btn-primary"} -->
+<div class="wp-block-button fl-btn-primary"><a class="wp-block-button__link wp-element-button" href="https://wa.me/34746069546?text=Hola%2C%20quiero%20solicitar%20una%20valoraci%C3%B3n%20para%20mi%20edificio%20en%20Valencia.">Solicitar valoración &#x2197;</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"fl-btn-secondary"} -->
+<div class="wp-block-button fl-btn-secondary"><a class="wp-block-button__link wp-element-button" href="tel:+34746069546">746 069 546</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+<!-- wp:image {"id":1741,"sizeSlug":"full","linkDestination":"none","className":""} -->
+<figure class="wp-block-image size-full "><img src="https://fachadaslevante.es/wp-content/uploads/2026/06/interiores.jpg" alt="Trabajo de reforma interior" class="wp-image-1741"/></figure>
+<!-- /wp:image -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-section ","layout":{"type":"default"},"tagName":"section"} -->
+<section class="wp-block-group fl-section "><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:group {"className":"fl-heading-row","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-heading-row"><!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:paragraph {"className":"fl-kicker"} -->
+<p class="fl-kicker">Fachadas Levante</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Qué conviene revisar.</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"fl-lead"} -->
+<p class="fl-lead">El síntoma ayuda a empezar. El alcance se define con el estado real del edificio.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-grid3","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-grid3"><!-- wp:group {"className":"fl-service","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-service"><!-- wp:paragraph {"className":"fl-number"} -->
+<p class="fl-number">01 /</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Espacios que necesitan renovación</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Acabados, revestimientos y distribución que conviene valorar dentro de un proyecto coherente.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-service","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-service"><!-- wp:paragraph {"className":"fl-number"} -->
+<p class="fl-number">02 /</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Daños por humedad</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Reparaciones interiores que deben coordinarse con la solución del origen de la entrada de agua.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-service","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-service"><!-- wp:paragraph {"className":"fl-number"} -->
+<p class="fl-number">03 /</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Obras con varios oficios</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Intervenciones en las que definir secuencias y encuentros ayuda a evitar rehacer trabajos.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-section fl-soft","layout":{"type":"default"},"tagName":"section"} -->
+<section class="wp-block-group fl-section fl-soft"><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:group {"className":"fl-split","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-split"><!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:paragraph {"className":"fl-kicker"} -->
+<p class="fl-kicker">Alcance de la intervención</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Primero definir.<br>Después ejecutar.</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:paragraph {"className":"fl-lead"} -->
+<p class="fl-lead">Si el inmueble está protegido o la actuación afecta a elementos que requieren proyecto, debe intervenir el técnico competente y tramitarse el título habilitante que corresponda. La restauración debe respetar la naturaleza del soporte y las condiciones del edificio.</p>
+<!-- /wp:paragraph -->
+<!-- wp:list {"className":"fl-list"} -->
+<ul class="wp-block-list fl-list"><!-- wp:list-item -->
+<li>Recogida de necesidades y revisión del estado existente.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Definición de partidas, materiales y límites del presupuesto.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Planificación de accesos y coordinación de trabajos.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Revisión final del alcance ejecutado.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-section ","layout":{"type":"default"},"tagName":"section"} -->
+<section class="wp-block-group fl-section "><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:group {"className":"fl-split","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-split"><!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:paragraph {"className":"fl-kicker"} -->
+<p class="fl-kicker">Presupuesto con criterio</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Qué determina<br>el coste.</h2>
+<!-- /wp:heading -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:paragraph {"className":"fl-lead"} -->
+<p class="fl-lead">Una cifra aislada no permite comparar dos intervenciones. El presupuesto debe concretar mediciones, preparación del soporte, materiales, medios de acceso y partidas incluidas.</p>
+<!-- /wp:paragraph -->
+<!-- wp:list {"className":"fl-list"} -->
+<ul class="wp-block-list fl-list"><!-- wp:list-item -->
+<li>Extensión y estado de la zona afectada.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Altura, acceso y protección del entorno.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Materiales y tratamiento de puntos singulares.</li>
+<!-- /wp:list-item -->
+<!-- wp:list-item -->
+<li>Coordinación, alcance técnico y condiciones de ejecución.</li>
+<!-- /wp:list-item -->
+</ul>
+<!-- /wp:list -->
+<!-- wp:paragraph {"className":"fl-textlink"} -->
+<p class="fl-textlink"><a href="https://fachadaslevante.es/contacto/">Solicitar valoración de mi caso &#x2197;</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-section ","layout":{"type":"default"},"tagName":"section","anchor":"proceso"} -->
+<section id="proceso" class="wp-block-group fl-section "><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:group {"className":"fl-sticky-process","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-sticky-process"><!-- wp:group {"className":"fl-sticky-intro","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-sticky-intro"><!-- wp:paragraph {"className":"fl-kicker"} -->
+<p class="fl-kicker">De la primera consulta a la obra</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Las grandes obras<br>empiezan con<br>un buen plan.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"fl-lead"} -->
+<p class="fl-lead">Una rehabilitación afecta al edificio y a quienes lo utilizan. Por eso, el proceso también importa.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph {"className":"fl-textlink"} -->
+<p class="fl-textlink"><a href="https://fachadaslevante.es/contacto/">Plantear una intervención &#x2197;</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:group {"className":"fl-process-panel fl-reveal","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-process-panel fl-reveal"><!-- wp:paragraph {"className":"fl-number"} -->
+<p class="fl-number">01</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">La necesidad del edificio</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Recogemos incidencias, fotografías y documentación disponible. Una visión del conjunto antes de plantear partidas.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-process-panel fl-reveal","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-process-panel fl-reveal"><!-- wp:paragraph {"className":"fl-number"} -->
+<p class="fl-number">02</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">El alcance de la intervención</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Revisamos zonas, accesos y condicionantes. Con coordinación técnica cuando la obra lo requiere.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-process-panel fl-reveal","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-process-panel fl-reveal"><!-- wp:paragraph {"className":"fl-number"} -->
+<p class="fl-number">03</p>
+<!-- /wp:paragraph -->
+<!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">La propuesta de ejecución</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Definimos partidas y condiciones para comparar con criterio y planificar la intervención con la comunidad.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-section ","layout":{"type":"default"},"tagName":"section"} -->
+<section class="wp-block-group fl-section "><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:paragraph {"className":"fl-kicker"} -->
+<p class="fl-kicker">Preguntas frecuentes</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Antes de decidir.</h2>
+<!-- /wp:heading -->
+<!-- wp:details {"className":"fl-faq"} -->
+<details class="wp-block-details fl-faq"><summary>¿Podéis valorar una reforma con fotografías?</summary><!-- wp:paragraph -->
+<p>Permiten entender la idea inicial. Para concretar mediciones, materiales y alcance puede ser necesaria una visita.</p>
+<!-- /wp:paragraph -->
+</details>
+<!-- /wp:details -->
+<!-- wp:details {"className":"fl-faq"} -->
+<details class="wp-block-details fl-faq"><summary>¿El presupuesto incluye todos los trabajos?</summary><!-- wp:paragraph -->
+<p>Debe detallar qué partidas se incluyen, qué queda fuera y cómo se tratarán los posibles imprevistos.</p>
+<!-- /wp:paragraph -->
+</details>
+<!-- /wp:details -->
+<!-- wp:details {"className":"fl-faq"} -->
+<details class="wp-block-details fl-faq"><summary>¿Se puede reformar después de una filtración?</summary><!-- wp:paragraph -->
+<p>Conviene resolver el origen y comprobar el estado y secado de los materiales afectados antes de cerrar o renovar los acabados.</p>
+<!-- /wp:paragraph -->
+</details>
+<!-- /wp:details -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-section fl-soft","layout":{"type":"default"},"tagName":"section"} -->
+<section class="wp-block-group fl-section fl-soft"><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:paragraph {"className":"fl-kicker"} -->
+<p class="fl-kicker">Servicios relacionados</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">El edificio se entiende en conjunto.</h2>
+<!-- /wp:heading -->
+<!-- wp:group {"className":"fl-grid3","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-grid3"><!-- wp:group {"className":"fl-service","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-service"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/">Rehabilitación de fachadas</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Recuperar una fachada empieza por conocer su estado.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-service","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-service"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="https://fachadaslevante.es/impermeabilizacion-de-terrazas-valencia/">Terrazas y cubiertas</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Una gotera es el síntoma; el punto de entrada puede estar en otro lugar.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-service","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-service"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="https://fachadaslevante.es/reparacion-de-grietas-valencia/">Grietas y revestimientos</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Antes de tapar una grieta hay que entender por qué aparece.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-service","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-service"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/">Bajantes e instalaciones</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Fugas, juntas deterioradas y conducciones en patios de difícil acceso.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-service","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-service"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading"><a href="https://fachadaslevante.es/rehabilitacion-patios-de-luces-valencia/">Patios de luces</a></h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Los patios concentran fachadas interiores, conducciones y encuentros difíciles de mantener.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-section fl-cta","layout":{"type":"default"},"tagName":"section"} -->
+<section class="wp-block-group fl-section fl-cta"><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:paragraph {"className":"fl-kicker"} -->
+<p class="fl-kicker">Hablemos de la solución</p>
+<!-- /wp:paragraph -->
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Cuéntanos qué ocurre.<br>Valoremos el siguiente paso.</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Envíanos fotos, ubicación y una breve descripción. Te orientaremos sobre el siguiente paso y la información necesaria para valorar la intervención.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"fl-actions"} -->
+<div class="wp-block-buttons fl-actions"><!-- wp:button {"className":"fl-btn-primary"} -->
+<div class="wp-block-button fl-btn-primary"><a class="wp-block-button__link wp-element-button" href="https://wa.me/34746069546?text=Hola%2C%20quiero%20solicitar%20una%20valoraci%C3%B3n%20para%20mi%20edificio%20en%20Valencia.">Solicitar valoración &#x2197;</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"fl-btn-secondary"} -->
+<div class="wp-block-button fl-btn-secondary"><a class="wp-block-button__link wp-element-button" href="tel:+34746069546">746 069 546</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+<!-- wp:paragraph {"className":"fl-overline"} -->
+<p class="fl-overline">Comunidades · Administradores · Arquitectos · Particulares</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-footer","layout":{"type":"default"},"tagName":"footer"} -->
+<footer class="wp-block-group fl-footer"><!-- wp:group {"className":"fl-wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-wrap"><!-- wp:group {"className":"fl-footer-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-footer-grid"><!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:image {"id":154,"sizeSlug":"full","linkDestination":"custom","className":"fl-logo"} -->
+<figure class="wp-block-image size-full fl-logo"><a href="https://fachadaslevante.es/"><img src="https://fachadaslevante.es/wp-content/uploads/2026/04/cropped-logo-sin-fondo-2-1.png" alt="Fachadas Levante · Trabajos verticales" class="wp-image-154"/></a></figure>
+<!-- /wp:image -->
+<!-- wp:paragraph -->
+<p>Cuidamos lo que sostiene tu edificio.</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>Carrer de Quart de les Valls, 1<br>46014 València, Valencia</p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="tel:+34746069546">746 069 546</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Servicios</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/">Rehabilitación de fachadas</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/pintura-de-fachadas-valencia/">Pintura de fachadas</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/impermeabilizacion-de-terrazas-valencia/">Terrazas y cubiertas</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/reparacion-de-grietas-valencia/">Grietas y revestimientos</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/">Bajantes e instalaciones</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/rehabilitacion-patios-de-luces-valencia/">Patios de luces</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/reformas-y-restauracion-valencia/">Reformas y restauración</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"","layout":{"type":"default"}} -->
+<div class="wp-block-group "><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Hablemos de tu edificio</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/administradores-de-fincas-valencia/">Administradores de fincas</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/arquitectos-rehabilitacion-valencia/">Arquitectos y técnicos</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/guias/">Guías de mantenimiento</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://www.google.com/maps?cid=46019126406115551">Ver ficha de Google &#x2197;</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/contacto/">Contacto</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"fl-legal","layout":{"type":"default"}} -->
+<div class="wp-block-group fl-legal"><!-- wp:paragraph -->
+<p>© Fachadas Levante · <a href="https://fachadaslevante.es/contacto/">Valencia</a></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p><a href="https://fachadaslevante.es/aviso-legal/">Aviso legal</a> &nbsp; · &nbsp; <a href="https://fachadaslevante.es/politica-de-privacidad/">Privacidad</a> &nbsp; · &nbsp; <a href="https://fachadaslevante.es/politica-de-cookies/">Cookies</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</footer>
+<!-- /wp:group -->
+<!-- wp:buttons {"className":"fl-mobile-cta"} -->
+<div class="wp-block-buttons fl-mobile-cta"><!-- wp:button {"className":"fl-btn-primary"} -->
+<div class="wp-block-button fl-btn-primary"><a class="wp-block-button__link wp-element-button" href="https://wa.me/34746069546?text=Hola%2C%20os%20env%C3%ADo%20fotos%20para%20valorar%20una%20intervenci%C3%B3n.">Enviar fotos &#x2197;</a></div>
+<!-- /wp:button -->
+<!-- wp:button {"className":"fl-btn-secondary"} -->
+<div class="wp-block-button fl-btn-secondary"><a class="wp-block-button__link wp-element-button" href="tel:+34746069546">Llamar</a></div>
+<!-- /wp:button -->
+</div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->

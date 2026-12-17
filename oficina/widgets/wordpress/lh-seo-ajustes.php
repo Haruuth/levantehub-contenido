@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 2.8 (17-dic-2026)
+ * Version: 2.9 (17-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -27,6 +27,15 @@ function lh_seo_ajuste() {
             '/reparacion-de-grietas-valencia/' => [
                 'd' => 'Reparación de grietas en fachadas en Valencia sin andamio: diagnóstico, sellado, malla y mortero, desde unos 40 €/m lineal. Calcula tu precio en 1 minuto.',
             ],
+            // 17-dic (Tuerca, propuesta de Romu aplicada sola + recomendación 2 de Álex): bajantes 915 impresiones en el puesto 23,5 con 2 clics; «cambio de bajantes valencia» 97 en el 45 (Search Console 16-nov a 13-dic). Precio de la calculadora.
+            '/reparacion-de-bajantes-sin-obras-valencia/' => [
+                't' => 'Cambio de bajantes en Valencia sin obras | Precio 2026',
+                'd' => 'Cambiamos bajantes por fuera del edificio, sin entrar en las viviendas: de fibrocemento a PVC. De 800 a 2.500 € por bajante y presupuesto gratis.',
+            ],
+            // 17-dic (Tuerca, propuesta de Romu aplicada sola): búsquedas de restauración ~1.000 impresiones y 1 clic repartidas en 3 páginas (Search Console 16-nov a 13-dic). Título sin tocar.
+            '/reformas-y-restauracion-valencia/' => [
+                'd' => 'Restauramos fachadas en Valencia sin andamio: molduras, cornisas, balcones y revocos de edificios antiguos. Precio orientativo y presupuesto gratis.',
+            ],
             '/servicios-de-trabajos-verticales-en-valencia/' => [
                 'd' => 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.',
             ],
@@ -47,8 +56,9 @@ function lh_seo_ajuste() {
                 't' => 'Coffee break y desayunos de empresa en Valencia | ALUA',
                 'd' => 'Coffee break y desayunos de empresa en Valencia para reuniones, cursos y congresos: opciones dulces, saladas y saludables. Pide presupuesto por WhatsApp.',
             ],
+            // 17-dic (Tuerca, recomendación 2 de Álex): la página salió 386 veces en el puesto 48,7 con 1 clic; «comida para oficinas valencia» 29 en el 72,2 (Search Console 16-nov a 13-dic).
             '/catering-para-empresas-en-valencia/' => [
-                't' => 'Catering para empresas en Valencia: reuniones y eventos | ALUA',
+                't' => 'Catering para empresas en Valencia: comidas y reuniones | ALUA',
             ],
             // 8-dic (Lumen, recomendaciones de Álex): canapés en puesto 12,1 sin clics y cumpleaños en puesto 6,2 con 1 clic (Search Console).
             // 16-dic (Tuerca, propuesta de Romu): cumpleaños vuelve a tener su página (/catering-cumpleanos-valencia/); canapés deja de pisarla y queda para «bandejas de canapés a domicilio valencia» (puesto 13).

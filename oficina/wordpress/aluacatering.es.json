@@ -782,5 +782,23 @@
  {
   "id": "2026-12-17-monika-casera-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-alua-empresas-oficinas",
+  "accion": "reemplazar",
+  "post_id": 2566,
+  "buscar": "<section class=\"alua-section alua-faq\" id=\"alua-faq\">",
+  "poner": "<section class=\"alua-section alua-section--food\" id=\"comida-oficinas\">\n  <div class=\"alua-container\">\n    <span class=\"alua-kicker\">Para el día a día</span>\n    <h2>Comida para oficinas en Valencia</h2>\n    <p>Además de los eventos, llevamos la comida diaria a tu oficina: <strong>menú diario o semanal y bandejas para el equipo</strong>, con comida casera preparada en nuestra cocina y lista para comer. También para clínicas, hospitales y entidades públicas.</p>\n    <p>Dinos cuántos sois, qué días coméis en la oficina y la dirección, y lo organizamos para que la comida llegue a vuestro centro de trabajo, o la recogéis vosotros. Más detalles en <a href=\"https://aluacatering.es/comida-casera-para-llevar-en-valencia/\">comida casera a domicilio para oficinas</a>.</p>\n    <p style=\"margin-top:22px\"><a class=\"alua-btn alua-btn--wa\" href=\"https://wa.me/34653058456?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20comida%20para%20la%20oficina%20en%20Valencia.\" target=\"_blank\" rel=\"noopener\">Pedir comida para mi oficina por WhatsApp</a></p>\n  </div>\n</section>\n<section class=\"alua-section alua-faq\" id=\"alua-faq\">",
+  "nota": "Recomendación 2 de Álex: apartado «Comida para oficinas en Valencia» con WhatsApp (solo datos ya publicados en comida casera); desayunos sin tocar (son de coffee break)"
+ },
+ {
+  "id": "2026-12-17-tuerca-seo-ajustes-v29-alua",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca 17-dic: título de catering para empresas «comidas y reuniones» (Álex)"
+ },
+ {
+  "id": "2026-12-17-tuerca-alua-empresas-purgar",
+  "accion": "purgar"
  }
 ]

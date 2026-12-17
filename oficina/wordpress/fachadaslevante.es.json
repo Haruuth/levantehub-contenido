@@ -573,5 +573,61 @@
  {
   "id": "2026-12-17-tuerca-grietas-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-bajantes-romu",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "post_id": 1929,
+  "titulo": "Cambio de bajantes en Valencia sin obras",
+  "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia.html",
+  "nota": "Tuerca 17-dic (propuesta de Romu aplicada sola + recomendación 2 de Álex). Copia anterior en contenido/fachadaslevante.es/antes/"
+ },
+ {
+  "id": "2026-12-17-tuerca-patios-romu",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "post_id": 1988,
+  "titulo": "Rehabilitación de patios de luces en Valencia",
+  "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/rehabilitacion-patios-de-luces-valencia.html",
+  "nota": "Tuerca 17-dic (propuesta de Romu aplicada sola). Copia anterior en antes/"
+ },
+ {
+  "id": "2026-12-17-tuerca-restauracion-romu",
+  "accion": "guardar",
+  "tipo": "page",
+  "estado": "publish",
+  "post_id": 1989,
+  "titulo": "Restauración de fachadas en Valencia",
+  "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/reformas-y-restauracion-valencia.html",
+  "nota": "Tuerca 17-dic (propuesta de Romu aplicada sola). Copia anterior en antes/"
+ },
+ {
+  "id": "2026-12-17-tuerca-seo-ajustes-v29-fach",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca 17-dic: título y descripción de bajantes, descripción de restauración (Romu)"
+ },
+ {
+  "id": "2026-12-17-tuerca-portada-restauracion",
+  "accion": "reemplazar",
+  "post_id": 308,
+  "buscar": "<a href=\"/reformas-y-restauracion-valencia/\">Restauración</a>",
+  "poner": "<a href=\"/reformas-y-restauracion-valencia/\">Restauración de fachadas</a>",
+  "nota": "Propuesta de Romu: texto exacto del enlace de la portada"
+ },
+ {
+  "id": "2026-12-17-tuerca-calc-enlace-bajantes",
+  "accion": "reemplazar",
+  "post_id": 2096,
+  "buscar": "<td>Cambio de bajante por el exterior</td>",
+  "poner": "<td><a href=\"/reparacion-de-bajantes-sin-obras-valencia/\">Cambio de bajante por el exterior</a></td>",
+  "nota": "Propuesta de Romu: fila de bajantes de la calculadora enlaza a su página"
+ },
+ {
+  "id": "2026-12-17-tuerca-romu-fach-purgar",
+  "accion": "purgar"
  }
 ]
