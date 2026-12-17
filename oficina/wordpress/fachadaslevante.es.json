@@ -724,5 +724,15 @@
   {
     "id": "2026-12-17-tuerca-fachadas-limpieza-ancho-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-17-tuerca-ancho-completo-v15",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Limpieza y mantenimiento de fachadas (2302) a todo el ancho"
+  },
+  {
+    "id": "2026-12-17-tuerca-ancho-completo-v15-purgar",
+    "accion": "purgar"
   }
 ]
