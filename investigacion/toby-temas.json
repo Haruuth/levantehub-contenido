@@ -1,6 +1,6 @@
 {
  "descripcion": "Temas SEO propuestos por Romu para toby.am. No van en la cola de Monika: los aplica Tuerca (ejecutor) solo, sin esperar al dueño, y los marca como hechos (decisión del dueño, 16-dic-2026). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17 17:50 (Romu)",
  "temas": [
   {
    "tema": "Diferenciar Toby.am de la tienda «Toby» de la avenida Gai (portada y datos estructurados, 3 idiomas)",
@@ -771,6 +771,42 @@
    "por_que": "⚠️ Dato del dueño: Toby solo vende Brit, Carnilove, Ontario y Vincent; Royal Canin suma 370 búsquedas/mes en Armenia y decenas de productos con 10-40 cada uno.",
    "fecha_propuesta": "2026-12-16",
    "propuesto_por": "Romu (marta)"
+  },
+  {
+   "tema": "Página de categoría nueva: dietas veterinarias (Brit Veterinary Diet) por problema: riñón, urinario, digestión, alergia — PROPUESTA DESTACADA 17-dic (tareas/2026-12-17_propuesta_toby-dietas-veterinarias)",
+   "idioma": "ru, hy y en",
+   "busqueda": "лечебный корм для кошек / уринари / ренал корм / гастроинтестинал / гипоаллергенный корм / royal canin gastrointestinal / brit veterinary diet",
+   "volumen": "unas 330 al mes: royal canin gastrointestinal 40 (30-50 todo el año), royal canin gi 40, y 10 cada una уринари, ренал корм, гастроинтестинал, лечебный/диетический/ветеринарный корм, гипоаллергенный корм, brit veterinary diet, urinary/renal cat food… (Keyword Planner, Armenia, 17-dic-2026)",
+   "fuente": "Google Ads Keyword Planner (API)",
+   "intencion": "comprar",
+   "competencia": "ZooVet solo «Ветеринарная аптека»; Joli vende Brit VD Gastrointestinal suelto sin página; en Google salen tiendas de Rusia/Ucrania y royalcanin.com (17-dic)",
+   "titulo_sugerido": "Лечебный корм для кошек и собак в Ереване — Brit Veterinary Diet | Toby.am",
+   "descripcion_sugerida": "Ветеринарные диеты Brit Veterinary Diet: Renal, Urinary, Gastrointestinal и другие. Доставка по Еревану в день заказа, Toby Box каждый месяц.",
+   "slug_sugerido": "/ru/veterinarnye-diety/ · /bujakan-ker/ · /en/veterinary-diets/",
+   "h2": [
+    "Для почек (Renal)",
+    "Для мочевыводящих путей (Urinary)",
+    "При проблемах с пищеварением (Gastrointestinal)",
+    "При аллергии",
+    "Аналог Royal Canin?",
+    "Как перейти на лечебный корм",
+    "Частые вопросы"
+   ],
+   "enlaces_internos": [
+    "/ru/korm-dlya-koshek/",
+    "/ru/korm-dlya-sobak/",
+    "/ru/brit/",
+    "/ru/blog/korm-dlya-sterilizovannyh-koshek/",
+    "/ru/blog/bezzernovoj-korm/"
+   ],
+   "faqs": [
+    "Нужен ли рецепт? (⚠️ dato del dueño)",
+    "Сколько идёт доставка?",
+    "Можно ли заказать через Toby Box?",
+    "Есть ли Royal Canin?"
+   ],
+   "prioridad": 1,
+   "fecha": "2026-12-17"
   }
  ]
 }
