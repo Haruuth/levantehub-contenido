@@ -3384,11 +3384,12 @@
    "fuentes": "Google Ads Keyword Planner (API), 12-dic-2026; Search Console levantehub.es 28 días hasta 9-dic",
    "titulo_sugerido": "Mantenimiento de WordPress en Valencia: seguridad, copias y cambios",
    "descripcion_sugerida": "Tu web siempre actualizada, con copias de seguridad y protegida contra hackeos. Incluido en el Plan Web de 99 €/mes.",
-   "estado": "pendiente",
+   "estado": "pasa a propuesta destacada",
    "por_que": "Decisión del dueño 12-dic-2026: LevanteHUB solo publica páginas que venden (servicios con búsqueda local de compra), no guías generales.",
    "quien": "Claude (chat del dueño) — no Monika",
    "notas_romu": "Romu 13-dic: añadir H2 «¿Te han hackeado la web?»: wordpress hackeado 40/mes España (110 en nov-2026, sube), copias de seguridad wordpress 70, seguridad wordpress 50. Usar el caso real del 11-dic sin dar el nombre del cliente si no lo autoriza.",
-   "nota": " · Romu 15-dic: añadir «hosting WordPress incluido» y «soporte y actualizaciones de WordPress» como H2/FAQ: «hosting wordpress» 720/mes España (1.300 en ene-2026) y 50 en Valencia; «soporte wordpress» 70 España; «actualizar wordpress» 70 España. Fuente: Google Ads Keyword Planner (API), consultado 15-dic-2026 00:19 (Valencia provincia y España); medias de 12 meses dic-2025 a nov-2026."
+   "nota": " · Romu 15-dic: añadir «hosting WordPress incluido» y «soporte y actualizaciones de WordPress» como H2/FAQ: «hosting wordpress» 720/mes España (1.300 en ene-2026) y 50 en Valencia; «soporte wordpress» 70 España; «actualizar wordpress» 70 España. Fuente: Google Ads Keyword Planner (API), consultado 15-dic-2026 00:19 (Valencia provincia y España); medias de 12 meses dic-2025 a nov-2026.",
+   "nota_romu_17dic": "Convertida en propuesta destacada 2026-12-17_propuesta_levantehub-mantenimiento-web (cluster ≈1.100/mes España con pico ene-mar; KP 17-dic). Tuerca la publica; no la hace Monika."
   },
   {
    "web": "erevanprint",
@@ -3492,7 +3493,7 @@
    "web": "levantehub",
    "tipo": "pagina-que-vende",
    "quien": "Claude (chat del dueño) — no Monika",
-   "estado": "pendiente",
+   "estado": "pasa a propuesta destacada",
    "intencion": "compra (servicio)",
    "origen": "romu-13dic",
    "fuentes": "Google Ads Keyword Planner (API), consultado 13-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (12-nov a 9-dic)",
@@ -3509,7 +3510,8 @@
     "/google-business",
     "página «Cuánto cuesta una página web» (24-dic)",
     "/diagnostico"
-   ]
+   ],
+   "nota_romu_17dic": "Adelantada a propuesta destacada 2026-12-17_propuesta_levantehub-precio-seo: el pico es en marzo (precio seo 260, auditoría 880) y hay que publicarla 8-12 semanas antes. Tuerca la publica."
   },
   {
    "web": "levantehub",
