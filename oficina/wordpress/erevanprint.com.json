@@ -690,5 +690,21 @@
  {
   "id": "2026-12-17-tuerca-temporada-enlaces-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-seo-ajustes-30-print-yerevan",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Romu: «Print Yerevan» al principio del título de la portada armenia"
+ },
+ {
+  "id": "2026-12-17-tuerca-indexnow-10",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-indexnow.php",
+  "nota": "Romu: IndexNow para Yandex y Bing"
+ },
+ {
+  "id": "2026-12-17-tuerca-indexnow-purgar",
+  "accion": "purgar"
  }
 ]
