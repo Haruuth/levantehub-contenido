@@ -655,5 +655,39 @@
  {
   "id": "2026-12-17-tuerca-romu-fach-purgar2",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-restauracion-precio-h2",
+  "accion": "reemplazar",
+  "post_id": 1989,
+  "buscar": "<h2 class=\"wp-block-heading\">Cuánto cuesta restaurar una fachada en Valencia</h2>",
+  "poner": "<h2 class=\"wp-block-heading\" id=\"precio-sin-andamios\">Precio de restauración de fachadas sin andamios en Valencia</h2>",
+  "nota": "Álex/Romu: 44 búsquedas «precio de restauración de fachadas sin andamios en …» 1.392 impresiones sin clics"
+ },
+ {
+  "id": "2026-12-17-tuerca-restauracion-precio-zonas",
+  "accion": "reemplazar",
+  "post_id": 1989,
+  "buscar": "el precio cerrado se da por partidas después de ver la fachada.</p>",
+  "poner": "el precio cerrado se da por partidas después de ver la fachada.</p><p class=\"fl-lead\">Siempre que el edificio lo permite, restauramos con trabajos verticales, sin andamio ni licencia de vía pública. Trabajamos en Valencia ciudad y en toda el área metropolitana: Mislata, Burjassot, Paterna, Torrent, Xirivella, Alboraya, Manises, Quart de Poblet y alrededores.</p>"
+ },
+ {
+  "id": "2026-12-17-tuerca-verticales-enlace-precio-restauracion",
+  "accion": "reemplazar",
+  "post_id": 1664,
+  "buscar": "Hacemos trabajos verticales en Valencia ciudad y en toda el área metropolitana: Mislata, Burjassot, Paterna, Torrent, Xirivella, Alboraya, Manises, Quart de Poblet y alrededores.</p>",
+  "poner": "Hacemos trabajos verticales en Valencia ciudad y en toda el área metropolitana: Mislata, Burjassot, Paterna, Torrent, Xirivella, Alboraya, Manises, Quart de Poblet y alrededores. Si tu fachada tiene molduras, balcones o revocos dañados, mira el <a href=\"https://fachadaslevante.es/reformas-y-restauracion-valencia/#precio-sin-andamios\">precio de restauración de fachadas sin andamios</a>.</p>"
+ },
+ {
+  "id": "2026-12-17-tuerca-portada-direccion-maps",
+  "accion": "reemplazar",
+  "post_id": 308,
+  "buscar": "<p>Carrer de Quart de les Valls, 1<br>46014 València</p>",
+  "poner": "<p><a href=\"https://www.google.com/maps/search/?api=1&query=Fachadas%20Levante%2C%20Carrer%20de%20Quart%20de%20les%20Valls%201%2C%2046014%20Val%C3%A8ncia\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">Carrer de Quart de les Valls, 1<br>46014 València</a></p>",
+  "nota": "Clarity: tocan la dirección de la portada en el móvil y no pasaba nada"
+ },
+ {
+  "id": "2026-12-17-tuerca-clarity-precio-purgar-fach",
+  "accion": "purgar"
  }
 ]

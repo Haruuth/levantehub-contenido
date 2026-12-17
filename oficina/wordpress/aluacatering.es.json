@@ -800,5 +800,21 @@
  {
   "id": "2026-12-17-tuerca-alua-empresas-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-17-tuerca-globo-tranquilo-v11-alua",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-globo-tranquilo.php",
+  "nota": "Tuerca: Clarity portada móvil, un solo aviso a la vez (el globo de novedades solo al tocar la campana)"
+ },
+ {
+  "id": "2026-12-17-tuerca-siguiente-paso-v15-alua",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-siguiente-paso.php",
+  "nota": "Tuerca: Clarity portada móvil, botón Llamar en la primera pantalla"
+ },
+ {
+  "id": "2026-12-17-tuerca-clarity-v15-purgar-alua",
+  "accion": "purgar"
  }
 ]

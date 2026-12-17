@@ -548,5 +548,15 @@
   "accion": "actualizar_archivo",
   "archivo": "lh-erevan-idiomas.php",
   "nota": "hreflang y banderas entre las 3 páginas de xerox"
+ },
+ {
+  "id": "2026-12-17-tuerca-globo-tranquilo-v11-erevan",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-globo-tranquilo.php",
+  "nota": "Tuerca: Clarity pegatinas móvil, un solo aviso de cookies (CookieAdmin), sin la segunda ventana de Cookie Notice"
+ },
+ {
+  "id": "2026-12-17-tuerca-clarity-purgar-erevan",
+  "accion": "purgar"
  }
 ]
