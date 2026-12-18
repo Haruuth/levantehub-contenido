@@ -171,3 +171,8 @@
 - Fallas: publicación el 20-feb enlazando a https://unicovalencia.com/fallas-en-valencia/ («fallas valencia» 6.600/mes, 40.500 en marzo en el grupo de Fallas).
 - Si el dueño monta bingo musical o monólogos (propuestas de hoy), cada noche como publicación de evento con fecha y hora; y «bingo musical» / «monólogos» en la descripción de la ficha.
 - Turistas: «bars in valencia» 5.400/mes y «pubs in valencia» 1.900 (Valencia). Si la ficha permite descripción en inglés, una frase: «Pub in Valencia (Extramurs) with cocktails, shisha and table football.»
+
+## ÚNICO · Romu 18-dic-2026 (09:17)
+- «eventos hoy valencia» 1.900 búsquedas/mes y «eventos valencia este fin de semana» 880 (2.400 y 1.300 en febrero) (Keyword Planner, Valencia). Una publicación de tipo evento cada semana con lo que hay en ÚNICO e ICONIC (tardeo, futbolín, 80 y 90) ayuda a salir en esas búsquedas, enlazando a https://unicovalencia.com/agenda/.
+- Solo si el dueño monta el intercambio de idiomas (propuesta de hoy): publicación de evento semanal «Language exchange / intercambio de idiomas en ÚNICO» con día y hora («language exchange valencia» 1.600/mes, 1.900 en abril).
+- Solo si ÚNICO emite partidos: añadir «se emiten partidos» en los atributos de la ficha y publicar los partidos grandes de Champions desde febrero («ver la champions» 1.300 en abril; «sports bar valencia» 590/mes).

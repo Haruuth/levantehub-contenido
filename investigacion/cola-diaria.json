@@ -3634,7 +3634,8 @@
         "¿Tengo que ir con alguien?",
         "¿Hace falta reservar?"
       ],
-      "pendiente_dueño": "Confirmar si ÚNICO hace o quiere hacer una noche de intercambio de idiomas (qué día). Sin eso, no se publica."
+      "pendiente_dueño": "Confirmar si ÚNICO hace o quiere hacer una noche de intercambio de idiomas (qué día). Sin eso, no se publica.",
+      "estado": "pasado a propuesta destacada (Romu 18-dic: language exchange valencia 1.600/mes, falta saber qué noche)"
     },
     {
       "web": "erevanprint",
