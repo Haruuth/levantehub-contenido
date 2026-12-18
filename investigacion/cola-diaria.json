@@ -1468,7 +1468,8 @@
         "/catering-cumpleanos-valencia/",
         "/contacto/"
       ],
-      "busqueda": "catering bautizo valencia"
+      "busqueda": "catering bautizo valencia",
+      "nota_romu_18dic": "El apartado de precio ya lo publicó Tuerca el 17-dic (#precio-bautizo, desde 25 €/persona): no repetirlo. Céntrate en «celebrar bautizo valencia» (63 impr., pos. 54) y «bautizo en casa» con menú de ejemplo y cantidades. SC 28 d hasta 15-dic: página 261 impr., 0 clics, pos. 48."
     },
     {
       "web": "levantehub",
@@ -4013,6 +4014,33 @@
         "/seo-valencia → esta página",
         "esta página → /google-business y /precio-seo-valencia"
       ]
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "fecha": "2027-01-07",
+      "fecha_objetivo": "2027-01-07",
+      "tipo": "mejora",
+      "accion": "mejorar https://aluacatering.es/comida-casera-para-llevar-en-valencia/",
+      "tema": "Mejorar comida casera para llevar: menú semanal a domicilio y comida saludable para enero en Valencia",
+      "busqueda": "menu semanal a domicilio",
+      "volumen": "«menu semanal a domicilio» 390/mes en España (720 en noviembre); «comida saludable a domicilio» 260 en España (390 en enero); en Valencia 10 cada una; «comida sana para llevar valencia» 10 (KP 18-dic)",
+      "intencion": "comprar / pedir ya",
+      "competencia": "servicios de táperes semanales de toda España; en Valencia no hay un catering local que lo responda en una página",
+      "por_que": "La página de comida casera es la que más sale en Google de ALUA (1.861 impr. en 28 días, pos. 32,9, SC hasta 15-dic) y enero es el pico de «comida saludable a domicilio» (390 en España). Solo usar el menú diario/semanal que ALUA ya publica; si no hay opción saludable publicada, no inventarla.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), pedido de Romu 18-dic-2026 (Valencia y España)",
+        "Search Console 18-nov a 15-dic-2026 (recolector)",
+        "Web pública leída 18-dic-2026"
+      ],
+      "titulo_sugerido": "Comida casera para llevar en Valencia: menú diario y semanal",
+      "descripcion_sugerida": "Comida casera para llevar o a domicilio en Valencia: menú del día y menú semanal para casa y oficinas. Encarga por WhatsApp.",
+      "enlaces_internos": [
+        "desde /catering-para-empresas-en-valencia/#comida-oficinas",
+        "hacia /paella-a-domicilio-valencia/",
+        "hacia /precio-catering-valencia/"
+      ],
+      "quien": "Monika"
     }
   ],
   "plan_semana_2026-12-07": {
