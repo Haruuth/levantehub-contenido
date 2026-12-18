@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Siguiente paso (Clarity)
  * Description: Botones de reservar o llamar donde Microsoft Clarity ve que la gente toca sin efecto o no llega al botón. Copia el botón que ya existe en la propia página (mismo diseño) y solo añade; si algo no está, no hace nada. No toca plantilla, cabecera, pie ni menús. Deshacer: borrar este archivo de mu-plugins.
- * Version: 1.5 (17-dic-2026, Clarity ALUA portada en el móvil: la mitad no pasa del 20 %; botón «Llamar» junto a «Pedir presupuesto» en la primera pantalla) · 1.4 (16-dic-2026, mapas de calor de Clarity: ALUA menú de Navidad «Ver los platos» baja visible a la carta; La Pizca precio del Menú La Pizca lleva a reservar y «llámanos» del menú del día es enlace de llamar; Charlie Brownie portada, «Reservar una mesa» baja al formulario y botón de reservar repetido tras las especialidades; ÚNICO barra para fiestas con WhatsApp arriba y fotos que se abren en grande) · 1.3: ALUA contacto, correos de la frase como enlaces, botón de WhatsApp junto a Llamar y Enviar correo, enlaces de «Contacto directo» como botones y dirección a Google Maps) · 1.2: ALUA coffee break, cada tarjeta de opción lleva a pedir presupuesto por WhatsApp) · 1.1: botones bien alineados en el móvil · La Pizca de Sal (carta y menú del día) y Charlie Brownie (carta), con OK del dueño en el panel de métricas.
+ * Version: 1.6 (18-dic-2026, Clarity: ÚNICO reserva de eventos, los textos del precio de la zona, de los tickets y de las mesas altas llevan a su paso del formulario; Erevan Print portadas, toda la tarjeta de cada servicio lleva a pedir presupuesto) · 1.5 (17-dic-2026, Clarity ALUA portada en el móvil: la mitad no pasa del 20 %; botón «Llamar» junto a «Pedir presupuesto» en la primera pantalla) · 1.4 (16-dic-2026, mapas de calor de Clarity: ALUA menú de Navidad «Ver los platos» baja visible a la carta; La Pizca precio del Menú La Pizca lleva a reservar y «llámanos» del menú del día es enlace de llamar; Charlie Brownie portada, «Reservar una mesa» baja al formulario y botón de reservar repetido tras las especialidades; ÚNICO barra para fiestas con WhatsApp arriba y fotos que se abren en grande) · 1.3: ALUA contacto, correos de la frase como enlaces, botón de WhatsApp junto a Llamar y Enviar correo, enlaces de «Contacto directo» como botones y dirección a Google Maps) · 1.2: ALUA coffee break, cada tarjeta de opción lleva a pedir presupuesto por WhatsApp) · 1.1: botones bien alineados en el móvil · La Pizca de Sal (carta y menú del día) y Charlie Brownie (carta), con OK del dueño en el panel de métricas.
  */
 if (!defined('ABSPATH')) exit;
 
@@ -63,6 +63,20 @@ JS;
     if ($host === 'aluacatering.es' && $path === '/') {
         // Clarity (móvil, 7 días): la mitad de la gente no pasa del 20 % de la portada; arriba solo había «Pedir presupuesto» por WhatsApp.
         $js = 'var g=document.querySelector(".alua-hero-copy .alua-btns");if(g&&!document.getElementById("lh-sp-tel")){var l=g.querySelector("a.alua-btn.light")||g.querySelector("a.alua-btn");if(l){var n=l.cloneNode(true);n.id="lh-sp-tel";n.className="alua-btn light";n.href="tel:+34653058456";n.removeAttribute("target");n.textContent="Llamar 653 058 456";g.appendChild(n);}}';
+    }
+    if ($host === 'unicovalencia.com' && $path === '/reserva-unico/') {
+        // Clarity (PC, 30 días): el 100 % de los clics de enfado y 11 de 13 clics sin efecto eran sobre los textos del precio de la zona y de los tickets.
+        echo '<style>.ur-info ul li:nth-child(2),.ur-info ul li:nth-child(3),.ur-info ul li:nth-child(4){cursor:pointer}.ur-info ul li:nth-child(2):hover,.ur-info ul li:nth-child(3):hover,.ur-info ul li:nth-child(4):hover{text-decoration:underline}.ur-info ul li:nth-child(2)::after,.ur-info ul li:nth-child(3)::after,.ur-info ul li:nth-child(4)::after{content:" ↓";color:#b8901f;font-weight:700}.ur-sec.lh-sp-mark{outline:3px solid #E8BE55;outline-offset:6px;border-radius:10px;transition:outline-color .6s}</style>' . "\n";
+        $js = <<<'JS'
+function sec(t){var l=document.querySelectorAll(".ur .ur-sec .ur-lab");for(var i=0;i<l.length;i++){if(l[i].textContent.indexOf(t)>-1)return l[i].closest(".ur-sec");}return null;}
+document.addEventListener("click",function(e){var li=e.target.closest&&e.target.closest(".ur-info ul li");if(!li||e.target.closest("a,button"))return;var x=li.textContent,s=null;
+if(x.indexOf("Reserva de la zona")>-1)s=sec("Local");else if(x.indexOf("tickets")>-1)s=sec("Tickets");else if(x.indexOf("mesas altas")>-1)s=sec("catering");
+if(!s)return;s.scrollIntoView({behavior:"smooth",block:"center"});s.classList.add("lh-sp-mark");setTimeout(function(){var n=sec(s.querySelector(".ur-lab").textContent);if(n)n.classList.remove("lh-sp-mark");},1800);});
+JS;
+    }
+    if ($host === 'erevanprint.com') {
+        // Clarity (/ru/, PC, 17-18 dic): el único clic sin efecto era en la tarjeta «Каталоги и брошюры»; solo su enlace del pie respondía.
+        $js = 'document.querySelectorAll(".services article.svc").forEach(function(c){var a=c.querySelector("a.svcLink");if(!a||c.getAttribute("data-lh-sp"))return;c.setAttribute("data-lh-sp","1");c.style.cursor="pointer";c.addEventListener("click",function(e){if(e.target.closest("a,summary,details,button"))return;a.click();});});';
     }
     if ($js === '') return;
     echo '<script>(function(){function go(){try{' . $js . '}catch(x){}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();})();</script>' . "\n";

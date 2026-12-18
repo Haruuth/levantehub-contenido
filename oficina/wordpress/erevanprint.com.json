@@ -706,5 +706,15 @@
  {
   "id": "2026-12-17-tuerca-indexnow-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-18-tuerca-siguiente-paso-16",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-siguiente-paso.php",
+  "nota": "Tuerca: Clarity portada rusa, toda la tarjeta de servicio lleva a pedir presupuesto"
+ },
+ {
+  "id": "2026-12-18-tuerca-siguiente-paso-16-purgar",
+  "accion": "purgar"
  }
 ]
