@@ -3,7 +3,7 @@
 Para no repetir nunca un contacto. Solo datos públicos de empresa. Nadie ha sido contactado salvo que el dueño lo diga.
 Formato: nombre · tipo · zona · contacto de empresa · fuente · fecha en que entró en la lista.
 Descartados habituales (no volver a meter): Castañeyra, Arrieta, Ecofincas/Fincaminium, Gescom, Elite Convivia, Yak, Juris Propiedad, St Fincas, La Base Abellán, Admon. J. Roig (C/ Alboraya; QDQ da 963 698 089), García Vidal (=AGV), M-G Administración de Fincas (¿=MG?), Almi Fincas, Estilvivenda, Batecs, Tormo & Canet (cerrada), Administraciones Urendes (=Urendes Llorens).
-Reserva: Geseco (L'Eliana, 961 352 235), Administraciones Rodríguez (Xirivella), Administraciones Gabaldón (C/ Ramón Asensio 2, 46020; sin teléfono, su web agabaldon.com no carga), Monzón (Ciutat Vella, 618 964 523), Salvador Alegre (Paiporta, sin teléfono), CPG Administraciones (Extramurs, sin teléfono).
+Reserva: Geseco (L'Eliana, 961 352 235), Administraciones Gabaldón (C/ Ramón Asensio 2, 46020; sin teléfono, su web agabaldon.com no carga), Monzón (Ciutat Vella, 618 964 523), Salvador Alegre (Paiporta, sin teléfono), CPG Administraciones (Extramurs, sin teléfono). Del 18-dic: Monrós Porcar (Algirós, 963 932 234), Fincas Maval (Algirós, 667 672 963), Espais per Conviure (Algirós, 602 691 517), Gesarcoval (Pla del Real, 665 397 074). Ojo: Servicios Inmobiliarios J. Seser (Burjassot) tiene el mismo teléfono que SPS: no meter.
 
 - Pérez Administradores · administrador de fincas · Valencia · Patraix · ver tarjeta 26-nov · panel · 2026-11-26
 - Fincas Andrés Cubel · administrador de fincas · Mislata · ver tarjeta 26-nov · panel · 2026-11-26
@@ -138,3 +138,18 @@ Reserva: Geseco (L'Eliana, 961 352 235), Administraciones Rodríguez (Xirivella)
 - Francisco Cutillas · administrador de fincas · Valencia · Ciutat Vella-La Seu (C/ Caballeros 35) · 963 919 921 · https://www.qdq.com/francisco-cutillas-789285 · 2026-12-17
 - Puig Roberto, A. · administrador de fincas · Valencia · Ciutat Vella-La Xerea (C/ Embajador Vich 13) · 963 517 296 · https://www.qdq.com/puig-roberto-a-477417 · 2026-12-17
 - David Mongay, C. · administrador de fincas · Valencia · Ciutat Vella-Sant Francesc (C/ Santa Irene 3) · 963 515 112 · https://www.qdq.com/david-mongay-c-477534 · 2026-12-17
+- Administraciones Rodríguez · administración de fincas · Xirivella (C/ Antonio Sánchez Moscardó 6, bajo) · 963 701 693 · https://www.qdq.com/administraciones-rodriguez-735262 · 2026-12-18 (antes en reserva sin teléfono)
+- Luquin-Ajuria · administración de fincas · Mislata (C/ Eliana 7, bajo dcha.) · 963 832 607 · https://www.qdq.com/luquin-ajuria-793384 · 2026-12-18
+- Administraciones Miska · administración de fincas · Valencia · Campanar-Sant Pau (Pl. Profesor López Ibor 18, bajo dcha.) · 963 485 006 · https://www.qdq.com/administraciones-miska-499665 · 2026-12-18
+- Administración de Fincas Afiser · administración de fincas · Valencia · Campanar-Sant Pau (Av. Corts Valencianes 41, 1G) · 963 385 730 · https://www.qdq.com/administracion-de-fincas-afiser-859949 (web afiser.com) · 2026-12-18
+- Pilar Sánchez · administración de fincas · Burjassot (C/ Mendizábal 76) · 649 919 297 · https://www.qdq.com/pilar-sanchez-1188273 · 2026-12-18
+- Lucía Bacete Sancho · administración de fincas · Burjassot (C/ Blasco Ibáñez 46, bajo) · 963 644 990 · https://www.qdq.com/lucia-bacete-sancho-1116653 · 2026-12-18
+- Malo Concepción, J. · administración de fincas · Valencia · Extramurs-La Petxina (C/ Palleter 44) · 963 847 340 · https://www.qdq.com/malo-concepcion-j-789427 · 2026-12-18
+- Despacho Azorín Cuchillo · administración de fincas · Valencia · Extramurs-El Botànic (C/ Fernando el Católico 70) · 963 919 548 · https://www.qdq.com/despacho-azorin-cuchillo-477513 · 2026-12-18
+- Orbalex · administración de fincas · Benetússer (Av. Camí de l'Obra 14) · 963 186 854 · https://www.qdq.com/orbalex-363160 · 2026-12-18
+- Afinsal C.B. · administración de fincas · Sedaví (C/ Morella 7, pta. 4) · 961 174 653 · https://www.qdq.com/afinsal-cb-347749 · 2026-12-18
+- Administraciones Cambralla S.L. · administración de fincas · Paterna (C/ Serra de Crevillent 63) · 963 646 718 · https://www.qdq.com/administraciones-cambralla-sl-1086391 · 2026-12-18
+- Valfincas · administración de fincas · Paterna-Valterna (C/ Murta 19) · 961 357 373 · https://www.qdq.com/valfincas-1114613 (web valfincas.com) · 2026-12-18
+- Ortíz, P. · administración de fincas · Paterna (C/ Metge Ballester 18, pta. 1) · 961 320 323 · https://www.qdq.com/ortiz-p-729902 · 2026-12-18
+- Fyneva Asociados · administración de fincas · Paterna (C/ Ceramistes 2) · 962 060 044 · https://www.qdq.com/fyneva-asociados-1086387 (web fyneva.com) · 2026-12-18
+- LDC Administración de Comunidades · administración de fincas · Valencia · Pla del Real-Mestalla (C/ Cardenal Benlloch 93, izda.) · 963 615 183 · https://www.qdq.com/ldc-administracion-de-comunidades-739098 (web ldc.es) · 2026-12-18
