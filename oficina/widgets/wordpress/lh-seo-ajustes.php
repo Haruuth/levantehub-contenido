@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.3 (18-dic-2026)
+ * Version: 3.4 (18-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -72,6 +72,13 @@ function lh_seo_ajuste() {
             '/catering-a-domicilio-en-valencia/' => [
                 't' => 'Catering a domicilio en Valencia: menús, montaje y camareros | ALUA',
                 'd' => 'Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp.',
+            ],
+            // 18-dic (Tuerca, propuesta de Romu aplicada sola): «catering valencia» y «catering en valencia» 880 búsquedas/mes cada una (Keyword Planner 18-dic);
+            // la portada sale en el puesto 37 para «catering valencia» y 39,5 para «catering en valencia» sin clics (Search Console 18-nov a 15-dic). Marca «alua catering» en el 1: se mantiene «ALUA».
+            // Precio «desde 20 €» y «presupuesto en 24 h» ya publicados en la web. H1 sin tocar. Para deshacer, borra estas líneas.
+            '/' => [
+                't' => 'Catering en Valencia para eventos y celebraciones | ALUA',
+                'd' => 'Catering en Valencia desde 20 € por persona: eventos, cumpleaños, comida casera y a domicilio, con montaje y camareros. Presupuesto por WhatsApp en 24 h.',
             ],
         ],
         'unicovalencia.com' => [
@@ -200,3 +207,22 @@ add_filter('the_content', function ($html) {
     $html = str_replace('El simulador te da el total para tu fachada.</p>', 'El simulador te da el total para tu fachada. Si solo quieres limpiarla, mira la <a href="https://fachadaslevante.es/limpieza-de-fachadas-valencia/">limpieza de fachadas en Valencia</a>.</p>', $html);
     return $html;
 }, PHP_INT_MAX);
+
+
+// 18-dic (Tuerca, propuesta de Romu aplicada sola, parte de la portada): la portada de ALUA no enlazaba cumpleaños, eventos corporativos, comida casera,
+// paellas ni precios (las tarjetas de «¿Qué evento estás organizando?» llevaban a #menus-alua). Ahora Corporativo y Cumpleaños llevan a su página
+// y bajo «Opciones de catering para tu evento» hay una línea de enlaces normales. Textos y diseño sin tocar. Para deshacer, borra este bloque.
+add_filter('elementor/widget/render_content', function ($html, $widget) {
+    $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
+    if ($host !== 'aluacatering.es' || !is_front_page()) return $html;
+    $n = $widget->get_name();
+    if ($n === 'html' && strpos($html, 'alua-event') !== false) {
+        $html = preg_replace('~<a class="alua-event" href="#menus-alua">(\s*<video[^>]*>\s*<source src="[^"]*video-4\.mp4")~', '<a class="alua-event" href="https://aluacatering.es/eventos-corporativos-valencia/">$1', $html, 1);
+        $html = preg_replace('~<a class="alua-event" href="#menus-alua">(\s*<video[^>]*>\s*<source src="[^"]*video-2\.mp4")~', '<a class="alua-event" href="https://aluacatering.es/catering-cumpleanos-valencia/">$1', $html, 1);
+    }
+    if ($n === 'text-editor' && strpos($html, 'Elige el formato que mejor se adapte a tu evento.') !== false && strpos($html, 'alua-mas-servicios') === false) {
+        $enl = '<p class="alua-mas-servicios" style="margin-top:12px;line-height:1.9">También: <a href="https://aluacatering.es/comida-casera-para-llevar-en-valencia/" style="text-decoration:underline">comida casera para llevar en Valencia</a> · <a href="https://aluacatering.es/paella-a-domicilio-valencia/" style="text-decoration:underline">paella a domicilio</a> · <a href="https://aluacatering.es/catering-cumpleanos-valencia/" style="text-decoration:underline">catering para cumpleaños</a> · <a href="https://aluacatering.es/precio-catering-valencia/" style="text-decoration:underline">precio de un catering en Valencia</a></p>';
+        $html = preg_replace('~(Nosotros nos encargamos del resto\.</p>)~u', '$1' . $enl, $html, 1);
+    }
+    return $html;
+}, 21, 2);
