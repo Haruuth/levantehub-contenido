@@ -726,5 +726,29 @@
  {
   "id": "2026-12-18-tuerca-seo-ajustes-33-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-18-tuerca-stiker-h2",
+  "accion": "reemplazar",
+  "post_id": 653,
+  "buscar": "Թղթե՞, վինիլայի՞ն, թե՞ թափանցիկ",
+  "poner": "Ստիկերների տպագրություն՝ թղթե, վինիլային և թափանցիկ"
+ },
+ {
+  "id": "2026-12-18-tuerca-stiker-intro",
+  "accion": "reemplazar",
+  "post_id": 653,
+  "buscar": "կիրառության հիման վրա։",
+  "poner": "կիրառության հիման վրա։ Ստիկերներ, սթիքերներ կամ լատինատառ stickerner՝ ինչպես էլ փնտրեք, Erevan Print-ում կպատվիրեք նույն ստիկերների տպագրությունը Երևանում։"
+ },
+ {
+  "id": "2026-12-18-tuerca-seo-ajustes-36-stiker",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Romu: título y descripción de la página de pegatinas en armenio con «ստիկերների»"
+ },
+ {
+  "id": "2026-12-18-tuerca-seo-ajustes-36-purgar",
+  "accion": "purgar"
  }
 ]

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.5 (18-dic-2026)
+ * Version: 3.6 (18-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -136,6 +136,11 @@ function lh_seo_ajuste() {
                 't' => 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print',
                 // 14-dic (Lumen, recomendación 3 de Álex): «print near me» 66 impresiones en el puesto 10,3 con 1 clic.
                 'd' => 'Print shop in Yerevan near you: 45/2 Tigran Petrosyan St, open 07:00–00:00. Business cards, booklets, stickers, labels and large-format printing. WhatsApp us.',
+            ],
+            // 18-dic (Tuerca, propuesta de Romu aplicada sola): «ստիկերների տպագրություն» 15 impresiones en el puesto 9,1 sin clics; la página solo decía «Սթիքերների» (Search Console 28 d hasta el 15-dic). Antes: título 'Սթիքերների և պիտակների տպագրություն Երևանում | Erevan Print' y descripción 'Սթիքերների և պիտակների տպագրություն Երևանում՝ …'.
+            '/sticker-label-printing-yerevan/' => [
+                't' => 'Սթիքերների (ստիկերների) և պիտակների տպագրություն Երևանում',
+                'd' => 'Ստիկերների և պիտակների տպագրություն Երևանում՝ ապրանքների ու փաթեթավորման համար։ Նյութի, ձևի և քանակի ընտրություն։ Հարցրեք գինը Erevan Print-ում։',
             ],
             // 18-dic (Tuerca, recomendación 2 de Álex): la página de pegatinas en inglés sale en el puesto 18,5 (163 impresiones, 6 clics) frente al 6,1 de la armenia y la rusa (Search Console 18-nov a 15-dic). Título sin tocar (ya empieza así). Antes: 'Custom sticker and label printing in Yerevan for products and packaging. Discuss materials, shapes and quantities and request a quote from Erevan Print.'
             '/en/sticker-label-printing-yerevan/' => [
