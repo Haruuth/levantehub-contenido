@@ -221,7 +221,11 @@
    "nota": "Versión armenia «Գամփռի կեր» y slug /blog/gampri-ker/ en una segunda fase. AÑADIDO 8-dic (Romu): sumar un apartado para «немецкая овчарка» (880/mes) y «хаски» (480/mes, pico 720), también razas grandes; «корм для немецкой овчарки» y «корм для хаски» solo 10/mes: la gente busca la raza, no el pienso.",
    "fecha_propuesta": "2026-12-07",
    "propuesto_por": "Romu (marta)",
-   "cambio": "9-dic (Romu): suma доберман, ротвейлер, лабрадор, кавказская овчарка y самоед (5.120 búsquedas/mes entre todas). Доберман, ротвейлер, кавказская овчарка y самоед no están en el buscador de razas de la portada."
+   "cambio": "9-dic (Romu): suma доберман, ротвейлер, лабрадор, кавказская овчарка y самоед (5.120 búsquedas/mes entre todas). Доберман, ротвейлер, кавказская овчарка y самоед no están en el buscador de razas de la portada.",
+   "estado": "hecho",
+   "hecho_en": "2026-12-19",
+   "enlace": "https://toby.am/ru/blog/korm-dlya-gampra-i-alabaya/",
+   "nota_tuerca": "19-dic 00:35: guía nueva en ru (/ru/blog/korm-dlya-gampra-i-alabaya/), hy (/blog/gampri-ker/) y en (/en/blog/large-breed-dog-food-gampr/) con apartados de гампр/алабай, щенок y взрослая собака, сухой/влажный, доберман y ротвейлер, немецкая овчарка, лабрадор, кавказская овчарка, самоед y хаски; 4 preguntas (FAQPage); enlazada desde las 3 categorías de perros, el blog y artículos de cachorros; sitemap. Sin gramos ni productos inventados (productos Large/Maxi del catálogo). Generador articulo_grandes.py. Pendiente: añadir доберман, ротвейлер, кавказская овчарка y самоед al buscador de razas de la portada."
   },
   {
    "tema": "Mejorar la categoría rusa «корм для собак» — PROPUESTA DESTACADA 18-dic (tareas/2026-12-18_propuesta_toby-categorias-guia-compra)",
