@@ -3846,8 +3846,11 @@
         "/contacto"
       ],
       "nota": "No duplicar: la guía /servicios-web/que-necesita-una-web-para-aparecer-en-google-y-en-las-ias explica; esta página vende. Si el dueño prefiere no hacer otra página, convertirlo en un H2 de /seo-valencia.",
-      "estado": "pasa a propuesta destacada (18-dic)",
-      "nota_romu_18dic": "Romu 18-dic: pasa a propuesta destacada 2026-12-18_propuesta_levantehub-seo-para-ia (pico ene-mar; el Plan Web ya dice «preparada para salir en Google y en las IAs», así que no hace falta precio nuevo)."
+      "estado": "hecho",
+      "nota_romu_18dic": "Romu 18-dic: pasa a propuesta destacada 2026-12-18_propuesta_levantehub-seo-para-ia (pico ene-mar; el Plan Web ya dice «preparada para salir en Google y en las IAs», así que no hace falta precio nuevo).",
+      "hecho": "2026-12-18",
+      "url": "https://levantehub.es/seo-para-ia-valencia",
+      "nota_hecho": "Tuerca 18-dic: creada desde la propuesta de Romu (Plan Web y Plan Ficha, sin precio nuevo). Que Monika no la repita."
     },
     {
       "web": "fachadaslevante",
