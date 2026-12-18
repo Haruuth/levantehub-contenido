@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.1 (18-dic-2026)
+ * Version: 3.2 (18-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -16,8 +16,10 @@ function lh_seo_ajuste() {
             '/' => ['t' => 'Fachadas en Valencia: rehabilitación, pintura y trabajos verticales'],
             // 14-dic (Lumen, recomendación 3 de Álex): «precio de restauración de fachadas sin andamios en valencia» 60 impresiones sin clics (Search Console 14-nov a 11-dic); precios que ya publica la página.
             // 16-dic (Tuerca, propuesta de Romu aplicada sola): «impermeabilizaciones valencia» 110/mes y subiendo; la página salía en el puesto 44,8 con 249 impresiones y 0 clics (Search Console 28 d hasta el 12-dic). Título sin tocar.
+            // 18-dic (Tuerca, recomendación 3 de Álex): «reparación de filtraciones en terrazas» 50 impresiones sin clics (la saca la ficha de Google en el puesto 3,6) y «reparación de terrazas con filtraciones» 5 en el 8,8 con esta página (Search Console 18-nov a 15-dic). Lo que ya publica la página.
             '/impermeabilizacion-de-terrazas-valencia/' => [
-                'd' => 'Impermeabilizamos terrazas, azoteas y cubiertas en Valencia: localizamos la filtración y la sellamos con lámina o membrana líquida. Visita gratis en 24-48 h.',
+                't' => 'Impermeabilización y reparación de filtraciones en terrazas en Valencia',
+                'd' => 'Reparación de filtraciones en terrazas en Valencia: localizamos la filtración y la impermeabilizamos con lámina o membrana líquida. Visita gratis en 24-48 h.',
             ],
             // 16-dic (Tuerca, recomendación 2 de Álex): «pintura de edificios valencia» 53 impresiones sin clics; la página de pintura en el puesto 36,7 (Search Console 16-nov a 13-dic).
             // 18-dic (Tuerca, propuesta de Romu aplicada sola): página rehecha; 312 impresiones en el puesto 38,8 sin clics (Search Console 18-nov a 15-dic). Título sin tocar.

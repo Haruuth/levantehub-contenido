@@ -762,5 +762,15 @@
   {
     "id": "2026-12-18-tuerca-pintura-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-18-tuerca-seo-ajustes-32-terrazas",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Recomendación 3 de Álex: título y descripción de terrazas con «reparación de filtraciones en terrazas»"
+  },
+  {
+    "id": "2026-12-18-tuerca-terrazas-purgar",
+    "accion": "purgar"
   }
 ]
