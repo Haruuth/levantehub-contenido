@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.0 (17-dic-2026)
+ * Version: 3.1 (18-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -20,8 +20,9 @@ function lh_seo_ajuste() {
                 'd' => 'Impermeabilizamos terrazas, azoteas y cubiertas en Valencia: localizamos la filtración y la sellamos con lámina o membrana líquida. Visita gratis en 24-48 h.',
             ],
             // 16-dic (Tuerca, recomendación 2 de Álex): «pintura de edificios valencia» 53 impresiones sin clics; la página de pintura en el puesto 36,7 (Search Console 16-nov a 13-dic).
+            // 18-dic (Tuerca, propuesta de Romu aplicada sola): página rehecha; 312 impresiones en el puesto 38,8 sin clics (Search Console 18-nov a 15-dic). Título sin tocar.
             '/pintura-de-fachadas-valencia/' => [
-                'd' => 'Pintura de edificios en Valencia y fachadas de comunidades, sin andamio: grietas, siloxano o pintura elástica. Calcula el precio de tu fachada en 1 minuto.',
+                'd' => 'Empresa de pintura de fachadas en Valencia: comunidades, edificios, casas y medianeras, sin andamio. Limpiamos y reparamos antes de pintar. Calcula tu precio.',
             ],
             // 17-dic (Tuerca, recomendación 2 de Álex): la página de grietas salió 793 veces en el puesto 28,4 sin clics; «reparacion de grietas en fachadas valencia» 54 veces en el 31,5 (Search Console 16-nov a 13-dic). Título y H1 ya lo decían; precio que ya publica la página.
             '/reparacion-de-grietas-valencia/' => [
@@ -178,3 +179,18 @@ add_filter('elementor/widget/render_content', function ($html, $widget) {
     if (strpos($html, '<h1 class="elementor-heading-title') === false || strpos($html, 'Catering para eventos en Valencia') === false) return $html;
     return str_replace(['<h1 class="elementor-heading-title', '</h1>'], ['<h2 class="elementor-heading-title', '</h2>'], $html);
 }, 20, 2);
+
+// 18-dic (Tuerca, propuesta de Romu aplicada sola): en la página de pintura de Fachadas, el bloque de precio (complemento flsl) se titulaba
+// «Pintura y limpieza de fachadas en Valencia: precio por m²» y le quitaba a la página de limpieza la búsqueda «limpieza de fachadas precio valencia».
+// Solo cambia ese título y añade un enlace a limpieza; el precio y el resto del bloque quedan igual. Para deshacer, borra este bloque.
+add_filter('the_content', function ($html) {
+    $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
+    $path = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
+    if ($host !== 'fachadaslevante.es' || $path !== '/pintura-de-fachadas-valencia/') return $html;
+    $viejo = 'Pintura y limpieza de fachadas en Valencia: precio por m²';
+    if (strpos($html, '<h2>' . $viejo . '</h2>') === false) return $html;
+    $html = str_replace('aria-label="' . $viejo . '"', 'aria-label="Calcula el precio de pintar tu fachada"', $html);
+    $html = str_replace('<h2>' . $viejo . '</h2>', '<h2>Calcula el precio de pintar tu fachada</h2>', $html);
+    $html = str_replace('El simulador te da el total para tu fachada.</p>', 'El simulador te da el total para tu fachada. Si solo quieres limpiarla, mira la <a href="https://fachadaslevante.es/limpieza-de-fachadas-valencia/">limpieza de fachadas en Valencia</a>.</p>', $html);
+    return $html;
+}, PHP_INT_MAX);

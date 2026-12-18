@@ -734,5 +734,33 @@
   {
     "id": "2026-12-17-tuerca-ancho-completo-v15-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-18-tuerca-pintura-romu",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 2190,
+    "titulo": "Pintura de fachadas en Valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/pintura-de-fachadas-valencia.html",
+    "nota": "Tuerca 18-dic (propuesta de Romu aplicada sola). Copia anterior en contenido/fachadaslevante.es/antes/pintura-de-fachadas-valencia-2026-12-18.html"
+  },
+  {
+    "id": "2026-12-18-tuerca-rehab-enlace-pintura",
+    "accion": "reemplazar",
+    "post_id": 1649,
+    "buscar": "La preparación del soporte determina gran parte del resultado.</p></details>",
+    "poner": "La preparación del soporte determina gran parte del resultado. Si solo necesitas renovar el acabado, mira la <a href=\"https://fachadaslevante.es/pintura-de-fachadas-valencia/\">pintura de fachadas en Valencia</a>.</p></details>",
+    "nota": "Propuesta de Romu: enlace con el texto «pintura de fachadas en Valencia»"
+  },
+  {
+    "id": "2026-12-18-tuerca-seo-ajustes-31",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Descripción nueva de pintura y título del bloque de precio «Calcula el precio de pintar tu fachada» con enlace a limpieza"
+  },
+  {
+    "id": "2026-12-18-tuerca-pintura-purgar",
+    "accion": "purgar"
   }
 ]
