@@ -3678,7 +3678,7 @@
       "web": "levantehub",
       "tipo": "pagina-que-vende",
       "quien": "Claude (chat del dueño) — no Monika",
-      "estado": "pendiente",
+      "estado": "pasa a propuesta destacada (18-dic)",
       "intencion": "compra (servicio, búsqueda «cerca de mí»)",
       "origen": "romu-14dic",
       "fuentes": "Google Ads Keyword Planner (API), consultado 14-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (13-nov a 10-dic); lector de la oficina (levantehub.es/seo-valencia y /servicios-web, 14-dic)",
@@ -3710,7 +3710,8 @@
         "/clientes",
         "/contacto"
       ],
-      "nota": " · Romu 15-dic: en el mismo cambio, en /servicios-web llamar al H2 «Diseño de páginas web en Valencia para negocios locales» «Diseño y desarrollo web en Valencia para negocios locales» («desarrollo web valencia» 110/mes en Valencia, puja hasta 6,83 €; hoy salimos en el puesto 91) y nombrar «agencia de diseño web» (70/mes) en el texto; en /seo-valencia, un H2 «SEO local y posicionamiento SEO en Valencia» («seo local valencia» 90/mes, «posicionamiento seo valencia» 50, «expertos seo valencia» 50, «empresa seo valencia» 40 con puja de hasta 30,62 € por clic). Fuente: Google Ads Keyword Planner (API), consultado 15-dic-2026 00:19 (Valencia provincia y España); medias de 12 meses dic-2025 a nov-2026. · Romu 15-dic (2): en /servicios-web, el bloque «Guías del taller» enseña los modelos 303 y 130 de Hacienda y el cierre de año; dejar solo guías de web (velocidad, qué debe tener una web, aparecer en Google y en las IAs, comprobar indexación) para que la página hable solo de vender webs."
+      "nota": " · Romu 15-dic: en el mismo cambio, en /servicios-web llamar al H2 «Diseño de páginas web en Valencia para negocios locales» «Diseño y desarrollo web en Valencia para negocios locales» («desarrollo web valencia» 110/mes en Valencia, puja hasta 6,83 €; hoy salimos en el puesto 91) y nombrar «agencia de diseño web» (70/mes) en el texto; en /seo-valencia, un H2 «SEO local y posicionamiento SEO en Valencia» («seo local valencia» 90/mes, «posicionamiento seo valencia» 50, «expertos seo valencia» 50, «empresa seo valencia» 40 con puja de hasta 30,62 € por clic). Fuente: Google Ads Keyword Planner (API), consultado 15-dic-2026 00:19 (Valencia provincia y España); medias de 12 meses dic-2025 a nov-2026. · Romu 15-dic (2): en /servicios-web, el bloque «Guías del taller» enseña los modelos 303 y 130 de Hacienda y el cierre de año; dejar solo guías de web (velocidad, qué debe tener una web, aparecer en Google y en las IAs, comprobar indexación) para que la página hable solo de vender webs.",
+      "nota_romu_18dic": "Romu 18-dic: pasa a propuesta destacada 2026-12-18_propuesta_levantehub-cerca-de-mi."
     },
     {
       "web": "fachadaslevante",
@@ -3844,7 +3845,9 @@
         "/diagnostico",
         "/contacto"
       ],
-      "nota": "No duplicar: la guía /servicios-web/que-necesita-una-web-para-aparecer-en-google-y-en-las-ias explica; esta página vende. Si el dueño prefiere no hacer otra página, convertirlo en un H2 de /seo-valencia."
+      "nota": "No duplicar: la guía /servicios-web/que-necesita-una-web-para-aparecer-en-google-y-en-las-ias explica; esta página vende. Si el dueño prefiere no hacer otra página, convertirlo en un H2 de /seo-valencia.",
+      "estado": "pasa a propuesta destacada (18-dic)",
+      "nota_romu_18dic": "Romu 18-dic: pasa a propuesta destacada 2026-12-18_propuesta_levantehub-seo-para-ia (pico ene-mar; el Plan Web ya dice «preparada para salir en Google y en las IAs», así que no hace falta precio nuevo)."
     },
     {
       "web": "fachadaslevante",
@@ -3897,7 +3900,7 @@
       "fecha": "2027-01-19",
       "tipo": "pagina-que-vende",
       "quien": "Claude (chat del dueño) — no Monika",
-      "estado": "pendiente",
+      "estado": "pasa a propuesta destacada (18-dic)",
       "tema": "Kit Digital y web en Valencia: estado real del programa y tu web sin esperar (página de servicio /kit-digital-valencia)",
       "busqueda": "kit digital / kit digital valencia / kit digital 2027 / kit digital pagina web / agente digitalizador valencia",
       "volumen": "kit digital 2.900/mes Valencia (3.600 en dic) y 27.100 España; kit digital 2027 260 España; kit digital valencia 40",
@@ -3917,7 +3920,8 @@
         "/seo-valencia",
         "/google-business",
         "/contacto"
-      ]
+      ],
+      "nota_romu_18dic": "Romu 18-dic: pasa a propuesta destacada 2026-12-18_propuesta_levantehub-kit-digital (kit digital 2026: 6.600/mes España; ⚠️ dato del dueño: ¿somos agente digitalizador?)."
     },
     {
       "web": "aluacatering",
@@ -3956,6 +3960,53 @@
         "/agenda/"
       ],
       "notas": "Sin juegos de beber. No inventar eventos. Nunca en Benimaclet: Joan Llorenç 55, Extramurs."
+    },
+    {
+      "web": "levantehub",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "origen": "romu-18dic",
+      "intencion": "contratar (servicio por sector)",
+      "fecha": "2027-01-21",
+      "tema": "SEO y web para clínicas dentales en Valencia (página de servicio por sector /seo-clinicas-dentales-valencia)",
+      "busqueda": "seo para dentistas / seo para clinicas dentales / marketing para dentistas / pagina web para clinica dental",
+      "volumen": "seo para dentistas 170/mes España (480 en mar-2026) y 30 Valencia; seo para clinicas dentales 170 España (390 en mar) y 20 Valencia; marketing para dentistas 20 España; CPC de anuncios hasta 19,02 €",
+      "competencia": "Media en anuncios (CPC alto: señal de que se contrata). Arriba agencias nacionales especializadas en dental; sin dato de una de Valencia con precio publicado.",
+      "por_que": "Pico en marzo: hay que publicarla 8-12 semanas antes (finales de enero como tarde). Sector con ticket alto y muchas clínicas en Valencia; reutiliza el Plan Web y el Plan Ficha sin precio nuevo.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), 18-dic-2026 00:21 (Valencia y España), medias dic-2025 a nov-2026"
+      ],
+      "titulo_sugerido": "SEO para clínicas dentales en Valencia: más pacientes desde Google | LevanteHUB",
+      "descripcion_sugerida": "Web y ficha de Google para tu clínica dental en Valencia: que te encuentren al buscar dentista cerca. Precio publicado: 600 € + 99 €/mes (+ IVA).",
+      "enlaces_internos": [
+        "/seo-valencia → esta página («SEO para clínicas»)",
+        "/servicios-web → esta página",
+        "esta página → /google-business y /diagnostico"
+      ]
+    },
+    {
+      "web": "levantehub",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "origen": "romu-18dic",
+      "intencion": "contratar (servicio por sector)",
+      "fecha": "2027-01-28",
+      "tema": "SEO y web para abogados y despachos en Valencia (página de servicio por sector /seo-abogados-valencia)",
+      "busqueda": "seo para abogados / marketing para abogados / pagina web para abogados / diseño web abogados",
+      "volumen": "seo para abogados 260/mes España (320 en abr) y 70 Valencia; marketing para abogados 110 España (210 en mar) y 30 Valencia; CPC de anuncios hasta 26,12 €",
+      "competencia": "Media en anuncios con CPC muy alto (26 €): se contrata. Arriba agencias nacionales de marketing jurídico.",
+      "por_que": "El CPC más alto de todo el nicho: cada cliente vale mucho. Pico mar-abr: publicar a finales de enero.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), 18-dic-2026 00:21"
+      ],
+      "titulo_sugerido": "SEO para abogados en Valencia: que tu despacho salga en Google | LevanteHUB",
+      "descripcion_sugerida": "Web y ficha de Google para despachos de abogados en Valencia, con precio publicado: 600 € + 99 €/mes (+ IVA). Sin permanencias raras.",
+      "enlaces_internos": [
+        "/seo-valencia → esta página",
+        "esta página → /google-business y /precio-seo-valencia"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {

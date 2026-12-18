@@ -483,7 +483,9 @@
     "prioridad": 19,
     "dia_mher": "2027-01-27 (miércoles)",
     "por_que_ahora": "≈1.500 búsquedas al mes entre todas (16-dic: «analisis seo gratis» 110 y «auditoria web gratis» 70 se suman), competencia que pide registro, y cada uso es un posible cliente de /seo-valencia. Romu propone adelantarla al primer miércoles libre de enero.",
-    "actualizado_romu": "2026-12-16 01:17"
+    "actualizado_romu": "2026-12-16 01:17",
+    "nota_romu_18dic": "Añadir una comprobación más: si la página tiene datos estructurados de negocio local (LocalBusiness/ProfessionalService con zona de servicio). Motivo: las búsquedas «cerca de mí» de nuestro nicho suben (seo cerca de mi 170/mes España, 320 en nov; marketing digital cerca de mi 210, 880 en oct; agencia seo cerca de mi 590, 4.400 en nov) y para «cerca de mí» Google y las IAs leen esos datos. FAQ nueva sugerida: «¿Mi web tiene los datos que Google usa para las búsquedas cerca de mí?». Enlace interno nuevo: herramienta → /seo-valencia (bloque «Zonas donde trabajamos»).",
+    "actualizado": "2026-12-18"
   },
   {
     "herramienta": "Generador de enlaces UTM: saber de dónde vienen tus clientes (Instagram, ficha de Google, WhatsApp, cartel)",
