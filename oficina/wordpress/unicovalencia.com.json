@@ -531,5 +531,37 @@
  {
   "id": "2026-12-18-tuerca-siguiente-paso-16-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-18-tuerca-grupos-enlace-eventos",
+  "accion": "reemplazar",
+  "post_id": 19987,
+  "buscar": "Os orientamos según el tamaño del grupo y la disponibilidad de cada pub.</p>",
+  "poner": "Os orientamos según el tamaño del grupo y la disponibilidad de cada pub. ¿Buscas un local para un evento privado? Mira cómo organizamos eventos en nuestro <a class=\"uv-link\" href=\"https://unicovalencia.com/local-para-eventos-valencia/\">local para eventos en Valencia</a>.</p>"
+ },
+ {
+  "id": "2026-12-18-tuerca-grupos-enlace-cumple",
+  "accion": "reemplazar",
+  "post_id": 19987,
+  "buscar": "Indica cuántas personas sois y a qué hora queréis llegar.</p>",
+  "poner": "Indica cuántas personas sois y a qué hora queréis llegar. Mira también cómo celebrar tu <a class=\"uv-link\" href=\"https://unicovalencia.com/cumpleanos-en-valencia/\">cumpleaños en Valencia</a> en ÚNICO.</p>"
+ },
+ {
+  "id": "2026-12-18-tuerca-grupos-enlace-afterwork",
+  "accion": "reemplazar",
+  "post_id": 19987,
+  "buscar": "Indica fecha, tamaño del grupo y si buscáis algún formato específico.</p>",
+  "poner": "Indica fecha, tamaño del grupo y si buscáis algún formato específico. Más ideas de <a class=\"uv-link\" href=\"https://unicovalencia.com/local-para-eventos-valencia/#empresas\">afterwork y team building</a>.</p>"
+ },
+ {
+  "id": "2026-12-18-tuerca-grupos-enlace-agenda",
+  "accion": "reemplazar",
+  "post_id": 19987,
+  "buscar": "las condiciones de la reserva.</p>",
+  "poner": "las condiciones de la reserva.</p><p class=\"uv-related\">Mira qué hay cada día en la <a class=\"uv-link\" href=\"https://unicovalencia.com/agenda/\">agenda de ÚNICO</a>.</p>"
+ },
+ {
+  "id": "2026-12-18-tuerca-grupos-enlaces-purgar",
+  "accion": "purgar"
  }
 ]
