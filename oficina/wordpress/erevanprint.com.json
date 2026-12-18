@@ -716,5 +716,15 @@
  {
   "id": "2026-12-18-tuerca-siguiente-paso-16-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-18-tuerca-seo-ajustes-33-stickers-en",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Álex: descripción de Google de /en/sticker-label-printing-yerevan/ empieza por «Sticker and label printing in Yerevan»"
+ },
+ {
+  "id": "2026-12-18-tuerca-seo-ajustes-33-purgar",
+  "accion": "purgar"
  }
 ]
