@@ -1,6 +1,6 @@
 {
  "descripcion": "Temas SEO propuestos por Romu para toby.am. No van en la cola de Monika: los aplica Tuerca (ejecutor) solo, sin esperar al dueño, y los marca como hechos (decisión del dueño, 16-dic-2026). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
- "actualizado": "2026-12-17 17:50 (Romu)",
+ "actualizado": "2026-12-18",
  "temas": [
   {
    "tema": "Diferenciar Toby.am de la tienda «Toby» de la avenida Gai (portada y datos estructurados, 3 idiomas)",
@@ -224,10 +224,10 @@
    "cambio": "9-dic (Romu): suma доберман, ротвейлер, лабрадор, кавказская овчарка y самоед (5.120 búsquedas/mes entre todas). Доберман, ротвейлер, кавказская овчарка y самоед no están en el buscador de razas de la portada."
   },
   {
-   "tema": "Mejorar la categoría rusa «корм для собак»",
+   "tema": "Mejorar la categoría rusa «корм для собак» — PROPUESTA DESTACADA 18-dic (tareas/2026-12-18_propuesta_toby-categorias-guia-compra)",
    "idioma": "ru",
    "busqueda": "корм для собак / собачий корм / сухой корм для собак / влажный корм для собак",
-   "volumen": "70 + 20 + 10 + 10 al mes",
+   "volumen": "70 + 20 + 10 + 10 al mes · 18-dic: SC 28 días: «корм для кошек» 9 impresiones en el puesto 9,3 pero Google enseña la guía /ru/blog/chem-kormit-koshku/, no la categoría; «корм для собак» categoría en el puesto 39",
    "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
    "intencion": "compra",
    "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
@@ -265,10 +265,10 @@
    "nota_12dic": "Romu 12-dic: «сухой корм для собак» 10-20 al mes todo el año, «консервы для собак» 10, «корм для пожилых собак» 10 (sube en nov), «корм для собак с чувствительным пищеварением» 10 (Keyword Planner, Armenia)."
   },
   {
-   "tema": "Mejorar la categoría rusa «корм для кошек»",
+   "tema": "Mejorar la categoría rusa «корм для кошек» — PROPUESTA DESTACADA 18-dic (tareas/2026-12-18_propuesta_toby-categorias-guia-compra)",
    "idioma": "ru",
    "busqueda": "корм для кошек / кошачий корм / сухой корм для кошек / влажный корм для кошек / корм для котят",
-   "volumen": "40 + 20 + 10 + 10 + 10 al mes",
+   "volumen": "40 + 20 + 10 + 10 + 10 al mes · 18-dic: SC 28 días: «корм для кошек» 9 impresiones en el puesto 9,3 pero Google enseña la guía /ru/blog/chem-kormit-koshku/, no la categoría; «корм для собак» categoría en el puesto 39",
    "fuente": "Google Ads Keyword Planner (API), Armenia, 7-dic-2026",
    "intencion": "compra",
    "competencia": "Revisado 7-dic: zoovet.am, joli.am, petmall.am, zoomarket.am, nemo.am y hafo.am venden con precios y entrega en Ereván (envío gratis desde 3.000 ֏ en hafo, 9.900 en nemo, 10.000 en zoovet, 15.000 en joli); ninguno ofrece suscripción mensual. En Google para «зоомагазин ереван» salen spyur.am (Haf-Haf), Yandex Maps y Glovo (zoovet).",
@@ -757,7 +757,7 @@
    "tema": "Marcas que no vende Toby con búsqueda real: decidir si se añaden al catálogo (Royal Canin, Monge) — NO es tarea de Tuerca hasta que decida el dueño",
    "idioma": "ru, hy y en",
    "busqueda": "royal canin / royal canin yerevan / monge / hills / felix",
-   "volumen": "260 / 110 / 140 / 880 (mezcla otras cosas) / 390 al mes",
+   "volumen": "260 / 110 / 140 / 880 (mezcla otras cosas) / 390 al mes · 18-dic: josera 50, grandorf 50, acana 20, farmina 20; felix 390, whiskas 70, pedigree 70, chappi 20 (Keyword Planner, Armenia)",
    "fuente": "Google Ads Keyword Planner (API), Armenia, 16-dic-2026",
    "intencion": "comprar marca",
    "competencia": "Joli, ZooVet y Nemo las venden con páginas de producto",
@@ -809,6 +809,39 @@
    "fecha": "2026-12-17",
    "estado": "hecho",
    "hecho": "2026-12-17 Tuerca: https://toby.am/ru/veterinarnye-diety/ (+ /bujakan-ker/ y /en/veterinary-diets/)"
+  },
+  {
+   "tema": "Guía comparativa: Felix, Whiskas, Pedigree o premium (Brit, Carnilove, Vincent): чем отличается состав и сколько стоит кормить в месяц",
+   "idioma": "ru (después hy y en)",
+   "busqueda": "felix / whiskas / pedigree / чем заменить felix / влажный корм для кошек",
+   "volumen": "felix 390/mes (260-590 todo el año), whiskas 70, pedigree 70, chappi 20, kitekat 10, влажный корм для кошек 10 (Keyword Planner, Armenia, 18-dic-2026)",
+   "fuente": "Google Ads Keyword Planner (API)",
+   "intencion": "comprar esa marca (sobre todo) y comparar; solo una parte se puede llevar a Toby",
+   "competencia": "sin dato de quién sale arriba en Armenia (WebSearch da resultados de EE. UU.); ninguna tienda armenia leída (Joli, ZooVet, Petmall) tiene guía comparativa",
+   "titulo_sugerido": "Felix, Whiskas или премиум-корм: в чём разница и сколько стоит | Toby.am",
+   "descripcion_sugerida": "Сравниваем состав эконом-кормов и Brit, Carnilove, Vincent: мясо, злаки, цена в день. Доставка корма по Еревану — Toby.am.",
+   "slug_sugerido": "/ru/blog/felix-whiskas-ili-premium/",
+   "h2": [
+    "Что внутри эконом-корма: читаем этикетку",
+    "Чем отличается премиум (Brit, Carnilove)",
+    "Сколько стоит кормить кошку и собаку в месяц (по ценам Toby.am)",
+    "Как перейти на новый корм без проблем",
+    "Частые вопросы"
+   ],
+   "enlaces_internos": [
+    "/ru/vlazhnyj-korm/",
+    "/ru/korm-dlya-koshek/",
+    "/ru/korm-dlya-sobak/",
+    "/ru/#box"
+   ],
+   "faqs": [
+    "Можно ли смешивать Felix и премиум-корм?",
+    "Почему премиум-корм дороже?",
+    "Сколько стоит влажный корм в Toby.am?"
+   ],
+   "prioridad": "media",
+   "nota": "No inventar precios de Felix/Whiskas: solo los de Toby (products.js) y composición de las etiquetas públicas de cada marca; si no se pueden leer, sin cifras de la competencia.",
+   "fecha": "2026-12-18"
   }
  ]
 }
