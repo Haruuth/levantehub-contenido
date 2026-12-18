@@ -182,6 +182,12 @@
    "text": "Con la ficha activa, completa horario, servicios y fotos, y empieza a pedir reseñas con el enlace oficial de tu ficha, sin ofrecer nada a cambio. Siguiente lección gratuita del temario de SEO local: elegir bien las categorías de tu ficha."
   },
   {
+   "type": "link",
+   "text": "Cuando la tengas, mira",
+   "label": "cómo subir al top 3 del mapa",
+   "href": "/google-business/guias/como-aparecer-en-google-maps-valencia"
+  },
+  {
    "type": "p",
    "text": "Y si prefieres delegarlo, LevanteHUB ofrece SEO local y gestión de la ficha de Google en Valencia, sin compromiso. Aviso de transparencia: no prometemos plazos ni posiciones; Google decide cuándo y cómo se muestra cada ficha."
   }
@@ -214,5 +220,6 @@
  ],
  "video": {
   "url": "https://cdn.jsdelivr.net/gh/Haruuth/levantehub-contenido@main/media/2026-12-01_alta-google-maps-valencia/reel-short.mp4"
- }
+ },
+ "updated": "2026-12-18"
 }
