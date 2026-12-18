@@ -262,7 +262,11 @@
    "por_que": "Título de 63 caracteres (recortar). Los productos se pintan con JavaScript y no están en el código de la página: Yandex (muy usado en ruso) puede no verlos. Hay que dejar la lista de productos con nombre y precio escrita en la página y llegar a unas 500 palabras (hoy ~280).",
    "fecha_propuesta": "2026-12-07",
    "propuesto_por": "Romu (marta)",
-   "nota_12dic": "Romu 12-dic: «сухой корм для собак» 10-20 al mes todo el año, «консервы для собак» 10, «корм для пожилых собак» 10 (sube en nov), «корм для собак с чувствительным пищеварением» 10 (Keyword Planner, Armenia)."
+   "nota_12dic": "Romu 12-dic: «сухой корм для собак» 10-20 al mes todo el año, «консервы для собак» 10, «корм для пожилых собак» 10 (sube en nov), «корм для собак с чувствительным пищеварением» 10 (Keyword Planner, Armenia).",
+   "estado": "hecho",
+   "hecho_en": "2026-12-18",
+   "enlace": "https://toby.am/ru/korm-dlya-sobak/",
+   "nota_tuerca": "18-dic: guía de compra debajo de los productos, título «…купить с доставкой» y 2 preguntas nuevas (también en hy y en)."
   },
   {
    "tema": "Mejorar la categoría rusa «корм для кошек» — PROPUESTA DESTACADA 18-dic (tareas/2026-12-18_propuesta_toby-categorias-guia-compra)",
@@ -301,7 +305,11 @@
    "por_que": "Mismo problema que perros: título de 63 caracteres y productos solo con JavaScript.",
    "fecha_propuesta": "2026-12-07",
    "propuesto_por": "Romu (marta)",
-   "nota_12dic": "Romu 12-dic: añadir estos apartados (Keyword Planner, Armenia: «корм для пожилых кошек» 10, «корм с лососем для кошек» 10, «влажный корм для кошек» 10 todos los meses, «паучи для кошек» 10). Sin piensos veterinarios (уринари, МКБ, riñón) en el catálogo: no prometerlos."
+   "nota_12dic": "Romu 12-dic: añadir estos apartados (Keyword Planner, Armenia: «корм для пожилых кошек» 10, «корм с лососем для кошек» 10, «влажный корм для кошек» 10 todos los meses, «паучи для кошек» 10). Sin piensos veterinarios (уринари, МКБ, riñón) en el catálogo: no prometerlos.",
+   "estado": "hecho",
+   "hecho_en": "2026-12-18",
+   "enlace": "https://toby.am/ru/korm-dlya-koshek/",
+   "nota_tuerca": "18-dic: guía de compra debajo de los productos, título «…купить с доставкой» y 2 preguntas nuevas (también en hy y en)."
   },
   {
    "tema": "Mejorar la página de marca Brit (ruso, armenio e inglés)",
