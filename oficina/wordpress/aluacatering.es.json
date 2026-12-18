@@ -872,5 +872,15 @@
   {
     "id": "2026-12-18-tuerca-seo-ajustes-v34-alua-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-18-tuerca-seo-ajustes-v35-alua",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 18-dic: línea de enlaces en el bloque visible «¿Qué evento estás organizando?» (el de «Opciones de catering» está oculto)"
+  },
+  {
+    "id": "2026-12-18-tuerca-seo-ajustes-v35-alua-purgar",
+    "accion": "purgar"
   }
 ]
