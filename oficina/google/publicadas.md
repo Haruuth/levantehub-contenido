@@ -44,3 +44,6 @@ fecha | ficha | tema | enlace del botón
 2026-12-16 | Charlie Brownie | Cocina fusión: entrantes para compartir (arepas, nachos, bravas con kimchi) + menú del día entre semana | https://charliebrownie.es/reservar/
 2026-12-16 | La Pizca de Sal | Menú La Pizca: 3 entrantes para compartir + segundo a elegir + postre o café, 30 € (bebidas aparte) | https://lapizcadesal.es/reserva-directa/
 2026-12-16 | ALUA Catering | Cumpleaños y fiestas privadas: Menú ALÚA Young + opción de barra, camareros y local de Grupo ÚNICO | https://aluacatering.es/presupuesto-whatsapp/
+2026-12-18 | LevanteHUB | (pendiente del 17-dic) Auditoría SEO gratis mejorada: tú contra los 3 primeros de tu sector en Maps, tu puesto en el mapa y hasta 4 páginas revisadas | https://levantehub.es/diagnostico
+2026-12-18 | LevanteHUB | Guía: cómo aparecer en Google Maps en Valencia (relevancia, distancia y prominencia + checklist de la ficha) | https://levantehub.es/google-business/guias/como-aparecer-en-google-maps-valencia
+2026-12-18 | Vahe Photo | (pendiente del 17-dic) Comuniones y bautizos: foto, vídeo, reels y dron; pedir fecha por WhatsApp | https://wa.me/34633878699?text=Hola%20Vahe%2C%20quiero%20pedir%20presupuesto%20para%20mi%20boda
