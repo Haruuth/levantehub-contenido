@@ -882,5 +882,15 @@
   {
     "id": "2026-12-18-tuerca-seo-ajustes-v35-alua-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-19-tuerca-siguiente-paso-17-empresas",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-siguiente-paso.php",
+    "nota": "Clarity (Álex): catering para empresas, botones de presupuesto y llamar encima del texto en la primera pantalla"
+  },
+  {
+    "id": "2026-12-19-tuerca-siguiente-paso-17-purgar",
+    "accion": "purgar"
   }
 ]

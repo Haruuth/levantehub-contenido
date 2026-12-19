@@ -750,5 +750,30 @@
  {
   "id": "2026-12-18-tuerca-seo-ajustes-36-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-19-tuerca-fiestas-portada-ru",
+  "accion": "reemplazar",
+  "post_id": 105,
+  "buscar": "<section class=\"section\" id=\"ryadom\"",
+  "poner": "<section class=\"section\" id=\"prazdniki\" aria-label=\"Ближайшие праздники\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Ближайшие праздники: печать к 14 и 23 февраля и 8 марта</h2><p class=\"sectionSub\">Открытки и подарки с вашим логотипом или дизайном для клиентов и коллектива. Пришлите макет в WhatsApp — рассчитаем заказ.</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>Новый год 2027</h3><p>Календари на 2027 год, новогодние открытки, кружки с логотипом и подарочная упаковка.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/\">Новогодняя полиграфия для компаний →</a></div></div><div class=\"mini\"><h3>14 и 23 февраля</h3><p>Валентинки, открытки, кружки с фото и подарки с логотипом.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\">Валентинки и подарки на 23 февраля →</a></div></div><div class=\"mini\"><h3>8 марта</h3><p>Открытки, кружки, наклейки и упаковка с логотипом для сотрудниц и клиенток.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\">Открытки и подарки на 8 марта →</a></div></div></div></section>\n<section class=\"section\" id=\"ryadom\""
+ },
+ {
+  "id": "2026-12-19-tuerca-fiestas-portada-en",
+  "accion": "reemplazar",
+  "post_id": 108,
+  "buscar": "<section class=\"section\" id=\"near-you\"",
+  "poner": "<section class=\"section\" id=\"holidays\" aria-label=\"Upcoming holidays\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Upcoming holidays: Valentine’s Day, February 23 and March 8 printing</h2><p class=\"sectionSub\">Cards and gifts with your logo or design for clients and staff. Send your file on WhatsApp and we’ll quote your order.</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>New Year 2027</h3><p>2027 calendars, greeting cards, mugs with your logo and gift packaging.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/new-year-printing-yerevan/\">New Year printing for companies →</a></div></div><div class=\"mini\"><h3>February 14 and 23</h3><p>Valentine cards, greeting cards, photo mugs and logo gifts.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\">Valentine’s Day and February 23 printing →</a></div></div><div class=\"mini\"><h3>March 8</h3><p>Women’s Day cards, mugs, stickers and packaging with your logo.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/march-8-printing-yerevan/\">March 8 cards and gifts with your logo →</a></div></div></div></section>\n<section class=\"section\" id=\"near-you\""
+ },
+ {
+  "id": "2026-12-19-tuerca-fiestas-portada-hy",
+  "accion": "reemplazar",
+  "post_id": 8,
+  "buscar": "<section class=\"section\" id=\"motakayqum\"",
+  "poner": "<section class=\"section\" id=\"tonner\" aria-label=\"Մոտակա տոները\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Մոտակա տոները՝ տպագրություն փետրվարի 14-ի, 23-ի և մարտի 8-ի համար</h2><p class=\"sectionSub\">Բացիկներ և նվերներ՝ ձեր լոգոյով կամ դիզայնով, հաճախորդների և աշխատակիցների համար։ Ուղարկեք ֆայլը WhatsApp-ով՝ կհաշվարկենք պատվերը։</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>Ամանոր 2027</h3><p>2027 թվականի օրացույցներ, շնորհավորական բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր ընկերության լոգոյով։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/new-year-printing-yerevan/\">Ամանորյա տպագրություն ընկերությունների համար →</a></div></div><div class=\"mini\"><h3>Փետրվարի 14 և 23</h3><p>Վալենտինկաներ, բացիկներ, լուսանկարով գավաթներ և լոգոյով նվերներ։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\">Վալենտինկաներ և նվերներ փետրվարի 14-ի և 23-ի համար →</a></div></div><div class=\"mini\"><h3>Մարտի 8</h3><p>Բացիկներ, գավաթներ, պիտակներ և լոգոյով փաթեթավորում աշխատակցուհիների և հաճախորդների համար։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\">Մարտի 8-ի բացիկներ և նվերներ՝ ձեր լոգոյով →</a></div></div></div></section>\n<section class=\"section\" id=\"motakayqum\""
+ },
+ {
+  "id": "2026-12-19-tuerca-fiestas-portadas-purgar",
+  "accion": "purgar"
  }
 ]
