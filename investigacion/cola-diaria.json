@@ -3658,7 +3658,7 @@
       "area": "SEO local Ereván",
       "tema": "Ценники, бейджи и дисконтные карты для магазинов и мероприятий в Ереване: etiquetas de precio, acreditaciones con cinta y tarjetas de descuento/fidelidad, con tiradas pequeñas y pedido por WhatsApp",
       "busqueda": "ценники / печать ценников / бейджи на заказ / печать бейджей / дисконтные карты / пластиковые карты / badge printing / plastic card printing",
-      "volumen": "40 / 10 / 10 / 10 / 10 / 10 / 10 / 10 al mes; «ценники» 20-50 todos los meses, «дисконтные карты» 10 en 11 de 12 meses, «бейджи на заказ» 10 en 8 de 12 (Keyword Planner, Armenia, 13-dic-2026)",
+      "volumen": "40 / 10 / 10 / 10 / 10 / 10 / 10 / 10 al mes; «ценники» 20-50 todos los meses, «дисконтные карты» 10 en 11 de 12 meses, «бейджи на заказ» 10 en 8 de 12 (Keyword Planner, Armenia, 13-dic-2026) · Actualizado 19-dic: «бейджи» (sin «на заказ») 70/mes todo el año en Armenia (Keyword Planner) → subir prioridad de esta página.",
       "intencion": "compra (tiendas, farmacias, organizadores de eventos)",
       "competencia": "baja (Keyword Planner LOW, salvo plastic card printing MEDIUM); sin dato de quién sale arriba en ruso para Ereván: mirarlo antes de escribir",
       "por_que": "«ценники» (40/mes) es la búsqueda rusa estable más grande de esta ronda y Erevan Print no tiene nada que la trabaje. Junta en una página tres cosas que compran las mismas empresas (tiendas y eventos), suma unas 110 búsquedas al mes y no compite con ninguna página nuestra. Ojo: parte de «ценники» puede ser gente que busca precios; por eso el título lleva «печать ценников» y «на заказ».",
@@ -4124,6 +4124,86 @@
       ],
       "accion": "crear",
       "department": "seo-romu"
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "ru",
+        "hy",
+        "en"
+      ],
+      "fecha": "2027-01-20",
+      "fecha_objetivo": "2027-01-20",
+      "tipo": "temporada",
+      "accion": "nueva (comprobado 19-dic: no hay página de Pascua ni del 7 de abril)",
+      "department": "seo-romu",
+      "area": "SEO local Ereván · temporada",
+      "tema": "Открытки и подарки на Пасху (Զատիկ) и 7 апреля в Ереване: postales con logo para empresas, pegatinas y etiquetas para huevos y cajas de regalo, tarjetas para el Día de la Maternidad y la Belleza (7 de abril), pedido por WhatsApp",
+      "busqueda": "открытки на пасху / 7 апреля открытки / наклейки на пасху / день матери армения / zatik",
+      "volumen": "«открытки на пасху» 20/mes (260 en abril), «7 апреля открытки» 20/mes (210 en abril), «наклейки на пасху» 10, «день матери армения» 10; «zatik» 1.300/mes y 9.900 en abril (sobre todo informativa: la fiesta, no impresos) (Keyword Planner, Armenia, 19-dic-2026)",
+      "intencion": "compra estacional (postales y regalos con logo) + informativa (zatik)",
+      "competencia": "baja (KP LOW / sin dato); ninguna imprenta de Ereván tiene página de estas fechas (comprobado el 17-dic para 8 de marzo con el mismo grupo de rivales)",
+      "por_que": "Dos picos seguidos en abril (Pascua armenia 2027: 28 de marzo; 7 de abril, Día de la Maternidad y la Belleza) con 470 búsquedas de postales en el pico. Hay que publicar entre 8 y 12 semanas antes (enero) para que Google la tenga lista. Repite la fórmula de las páginas de 14/23 de febrero y 8 de marzo.",
+      "condicion": "Solo productos que ya hace Erevan Print (postales, pegatinas, etiquetas, tazas, camisetas). Sin precios inventados.",
+      "h2": [
+        "Открытки на Пасху с логотипом компании",
+        "Наклейки и бирки для пасхальных подарков",
+        "Открытки и подарки на 7 апреля",
+        "Сроки и заказ в WhatsApp"
+      ],
+      "titulo_sugerido": "Открытки на Пасху и 7 апреля с логотипом — печать в Ереване | Erevan Print",
+      "descripcion_sugerida": "Пасхальные открытки, наклейки и подарки к 7 апреля с вашим логотипом в Ереване. Малые тиражи, работаем 07:00–00:00, расчёт в WhatsApp.",
+      "slug_sugerido": "ru: /ru/otkrytki-na-pashu-i-7-aprelya-erevan/ · hy: /zatik-aprili-7-tpagrutyun-erevan/ · en: /en/easter-april-7-printing-yerevan/",
+      "enlaces_internos": [
+        "/ru/otkrytki-i-podarki-8-marta-erevan/ (enlace cruzado)",
+        "/ru/pechat-nakleek-etiketok-erevan/",
+        "/ru/ (bloque de fiestas próximas)"
+      ],
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Ereván (ruso) y Armenia (sin filtro de idioma), 19-dic-2026",
+        "Search Console erevanprint.com 28 d hasta 16-dic"
+      ],
+      "nota_marta": "Romu 19-dic 17:17"
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "ru",
+        "hy",
+        "en"
+      ],
+      "fecha": "2027-02-03",
+      "fecha_objetivo": "2027-02-03",
+      "tipo": "temporada",
+      "accion": "nueva (comprobado 19-dic: no hay página de fin de curso; la portada no nombra грамоты ni ленты)",
+      "department": "seo-romu",
+      "area": "SEO local Ereván · temporada",
+      "tema": "Последний звонок и выпускной в Ереване: печать грамот, дипломов, благодарственных писем, лент выпускника, бейджей y fotoálbumes de clase para escuelas, guarderías y universidades",
+      "busqueda": "последний звонок / выпускной / грамоты / бейджи / дипломы печать / ленты выпускник / выпускной альбом",
+      "volumen": "«последний звонок» 210/mes (1.300 en mayo), «выпускной» 110 (480 en mayo), «грамоты» 70 todo el año, «бейджи» 70 todo el año, «дипломы печать» 10, «ленты выпускник» 10, «ленты на последний звонок» 10 (Keyword Planner, Armenia, 19-dic-2026)",
+      "intencion": "compra estacional (escuelas y padres) + compra todo el año (грамоты, бейджи)",
+      "competencia": "baja (KP LOW); sin dato de quién sale arriba: mirarlo con ./scripts/leer-web.sh antes de escribir",
+      "por_que": "Pico de mayo grande (1.780 búsquedas en mayo entre «последний звонок» y «выпускной») y dos búsquedas de compra estables todo el año (грамоты y бейджи, 140 al mes) que la web no trabaja. Publicar a primeros de febrero (12 semanas antes) y actualizar cada año en la misma URL.",
+      "condicion": "⚠️ Dato del dueño: ¿hacéis ленты de выпускник (cinta satinada impresa) y бейджи con cordón? Si no, quitar esos apartados. Sin precios inventados.",
+      "h2": [
+        "Грамоты, дипломы и благодарственные письма",
+        "Ленты и бейджи для последнего звонка",
+        "Выпускные альбомы и фото класса",
+        "Сроки для школ и заказ в WhatsApp"
+      ],
+      "titulo_sugerido": "Печать к последнему звонку и выпускному в Ереване: грамоты, ленты | Erevan Print",
+      "descripcion_sugerida": "Грамоты, дипломы, ленты выпускника, бейджи и альбомы для школ и садиков в Ереване. Срочная печать 07:00–00:00, расчёт в WhatsApp.",
+      "slug_sugerido": "ru: /ru/pechat-k-poslednemu-zvonku-vypusknomu-erevan/ · hy: /verjin-zang-avartakan-tpagrutyun-erevan/ · en: /en/graduation-printing-yerevan/",
+      "enlaces_internos": [
+        "página de papelería de empresa (cola 23-dic, грамоты/сертификаты)",
+        "página de ценники и бейджи (cola 24-feb)",
+        "/ru/kseroks-erevan/"
+      ],
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Ereván (ruso) y Armenia (sin filtro de idioma), 19-dic-2026",
+        "Search Console erevanprint.com 28 d hasta 16-dic"
+      ],
+      "nota_marta": "Romu 19-dic 17:17"
     }
   ],
   "plan_semana_2026-12-07": {
