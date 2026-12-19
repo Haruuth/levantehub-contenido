@@ -1362,7 +1362,9 @@
       "nota_romu_8dic": "Search Console (28 d): «bares para festejar cumpleaños valencia» 44 impresiones en posición 36 y «bares en valencia para celebrar cumpleaños» 14 en posición 9,4. Usar «bares para celebrar cumpleaños en Valencia» en el primer párrafo y en un H2.",
       "nota_romu_9dic": "La web NO alquila el local entero: reserva una zona con el pub abierto (lo dice la propia web). «local fiestas privadas valencia», «pub para cumpleaños valencia», «sitio para celebrar cumpleaños valencia» y «fiesta de cumpleaños adultos valencia»: 0 búsquedas; «alquilar local para fiesta valencia» 50. No prometer alquiler de local: usar el H2 «Local para tu cumpleaños sin alquilar sala». Search Console: «bares en valencia para celebrar cumpleaños» 15 impr. en posición 9,4-9,7 (la portada y esta página se reparten la búsqueda): que la portada enlace aquí con ese texto.",
       "nota_romu_10dic": "Pasa del 15 al 29-dic para dejar sitio al Impostor, que tiene el pico en Navidad. Sigue antes del pico de enero (390). Recordatorio: zona reservada con el pub abierto, sin alquilar el local.",
-      "nota_romu_14dic": "Volúmenes nuevos (Keyword Planner 14-dic, Valencia): «donde celebrar cumpleaños en valencia para adultos» 140/mes con pico en enero (320) y el CPC más alto del nicho (hasta 1,53 €: quien lo busca va a gastar); «donde celebrar 18 cumpleaños en valencia» 50 (enero 110); «celebrar 40 cumpleaños valencia» 10 (enero 20). «bares para festejar/celebrar cumpleaños valencia» y «celebrar 30 cumpleaños valencia»: sin volumen propio (Google las agrupa). Search Console 28 d (14-nov a 11-dic): «bares para festejar cumpleaños valencia» 57 impr. en puesto 38 (22 de ellas con esta página en el 47), «donde celebrar cumpleaños en valencia para adultos» 16 impr. en puesto 19,6, «bares en valencia para celebrar cumpleaños» 12 en puesto 9,8-12,2. Título actual (lo cambió Lumen el 8-dic): «Celebrar tu cumpleaños en Valencia: bar con zona reservada | ÚNICO»; no dice «adultos». Propuesta: H2 «Dónde celebrar un cumpleaños en Valencia para adultos» y H3 «Tus 18, tus 30, tus 40» con frases reales; y en la descripción «para adultos». Competencia arriba: Salir.com (11 sitios, actualizado en abril de 2025, ningún pub con juegos) y Venuu (listado de salas de alquiler con precio por persona). Tenemos lo que no tienen: zona reservada sin alquilar sala, catering de ALUA, futbolín y dardos."
+      "nota_romu_14dic": "Volúmenes nuevos (Keyword Planner 14-dic, Valencia): «donde celebrar cumpleaños en valencia para adultos» 140/mes con pico en enero (320) y el CPC más alto del nicho (hasta 1,53 €: quien lo busca va a gastar); «donde celebrar 18 cumpleaños en valencia» 50 (enero 110); «celebrar 40 cumpleaños valencia» 10 (enero 20). «bares para festejar/celebrar cumpleaños valencia» y «celebrar 30 cumpleaños valencia»: sin volumen propio (Google las agrupa). Search Console 28 d (14-nov a 11-dic): «bares para festejar cumpleaños valencia» 57 impr. en puesto 38 (22 de ellas con esta página en el 47), «donde celebrar cumpleaños en valencia para adultos» 16 impr. en puesto 19,6, «bares en valencia para celebrar cumpleaños» 12 en puesto 9,8-12,2. Título actual (lo cambió Lumen el 8-dic): «Celebrar tu cumpleaños en Valencia: bar con zona reservada | ÚNICO»; no dice «adultos». Propuesta: H2 «Dónde celebrar un cumpleaños en Valencia para adultos» y H3 «Tus 18, tus 30, tus 40» con frases reales; y en la descripción «para adultos». Competencia arriba: Salir.com (11 sitios, actualizado en abril de 2025, ningún pub con juegos) y Venuu (listado de salas de alquiler con precio por persona). Tenemos lo que no tienen: zona reservada sin alquilar sala, catering de ALUA, futbolín y dardos.",
+      "estado": "pasado a propuesta destacada (Romu 19-dic: pico de enero, 740 búsquedas/mes, puesto 12,1)",
+      "nota_romu_19dic": "Pasa a propuesta destacada 2026-12-19_propuesta_unicovalencia-cumpleanos-enero (la aplica Tuerca). Monika no la hace."
     },
     {
       "web": "erevanprint",
@@ -4090,6 +4092,35 @@
         "https://fachadaslevante.es/presupuesto-fachadas-valencia/"
       ],
       "creado_por": "Romu 19-dic"
+    },
+    {
+      "web": "unicovalencia",
+      "fecha_objetivo": "2026-12-29",
+      "fecha": "2026-12-29",
+      "tipo": "articulo-nuevo",
+      "tema": "Planes con amigos en Valencia en enero: 10 ideas para la cuesta de enero (de tarde y de noche), cada una en 2-3 frases, con las de ÚNICO e ICONIC enlazadas (torneo de futbolín, dardos, tardeo, juego del impostor, agenda de la semana) y otras de la ciudad sin inventar fechas. Termina con «Si sois un grupo, reservad zona en ÚNICO».",
+      "busqueda": "planes con amigos",
+      "keyword_principal": "planes para hacer con amigos",
+      "volumen": "España: «planes para hacer con amigos» 480/mes (enero 590), «planes con amigos» 320 (enero 590); Valencia: «planes hoy valencia» 1.600, «planes fin de semana valencia» 320 (Keyword Planner, 16 a 18-dic-2026)",
+      "intencion": "informarse y quedar (lleva a reservar)",
+      "competencia": "Arriba salen listas genéricas de medios y Fever, sin un bar que diga qué se puede hacer esta semana",
+      "por_que": "Pico en enero (590 cada una en España) y la agenda de ÚNICO aún no sale en Google: este artículo le da enlaces. No pisa la portada ni ICONIC.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), 16 a 18-dic-2026 (levantehub-web seguimiento/datos/keywords/ultimo.json)",
+        "Search Console unicovalencia.com 28 días 19-nov a 16-dic-2026"
+      ],
+      "titulo_sugerido": "Planes con amigos en Valencia: 10 ideas para enero | ÚNICO",
+      "descripcion_sugerida": "Ideas de planes con amigos en Valencia para enero: torneo de futbolín, dardos, tardeo, juegos y más, de tarde y de noche. Reserva para tu grupo en ÚNICO.",
+      "enlaces_internos": [
+        "/agenda/",
+        "/torneo-futbolin-valencia/",
+        "/dardos-en-valencia/",
+        "/tardeo-en-valencia/",
+        "/juego-impostor/",
+        "/reservas-para-grupos-valencia/"
+      ],
+      "accion": "crear",
+      "department": "seo-romu"
     }
   ],
   "plan_semana_2026-12-07": {
