@@ -1,8 +1,8 @@
 {
   "slug": "responder-resenas-negativas-google-y-denunciar-falsas",
-  "title": "Cómo responder a reseñas negativas en Google (y denunciar las falsas)",
-  "seoTitle": "Cómo responder a reseñas negativas en Google",
-  "description": "Cómo responder a las reseñas negativas de Google My Business, con ejemplos por tipo de negocio, qué no hacer y cuándo denunciar una falsa.",
+  "title": "Reseñas negativas en Google: cómo responderlas, denunciarlas o quitarlas",
+  "seoTitle": "Reseñas negativas en Google: responder, denunciar o eliminar",
+  "description": "Cómo responder a una reseña negativa en Google, cuándo puedes denunciarla y pedir que la eliminen (y cuándo no), con ejemplos por tipo de negocio.",
   "intro": "Una mala reseña en Google no tiene por qué hundir tu negocio, pero una respuesta impulsiva sí puede hacerlo. Te explicamos cómo contestar con cabeza, cuándo denunciar una reseña y cómo montar una rutina sencilla.",
   "department": "google-business",
   "date": "2026-11-18",
@@ -13,13 +13,37 @@
     "reputación online",
     "ficha de Google",
     "google business profile",
-    "negocio local valencia"
+    "negocio local valencia",
+    "eliminar reseñas google",
+    "denunciar reseña google",
+    "quitar reseñas google"
   ],
   "body": [
     {
       "type": "answer",
       "question": "¿Cómo se responde a una reseña negativa en Google y cuándo se puede eliminar?",
       "text": "Responde en público, rápido, con tono amable y profesional, sin datos privados ni ataques, reconociendo lo que sea cierto y ofreciendo continuar la conversación por un canal privado. Una reseña solo se puede eliminar si incumple las políticas de contenido de Google (spam, contenido falso, ofensivo, conflicto de interés, extorsión…): se denuncia desde la ficha y Google decide. Que una opinión sea negativa o injusta, por sí sola, no es motivo suficiente."
+    },
+    {
+      "type": "h2",
+      "text": "¿Se puede eliminar una reseña de Google?"
+    },
+    {
+      "type": "p",
+      "text": "Tú no puedes borrar una reseña de tu ficha. Solo Google la quita si incumple sus normas: falsa, spam, ofensiva, de un competidor o de alguien con conflicto de intereses. Lo que sí puedes hacer es denunciarla desde tu Perfil de Empresa, responderla con calma y conseguir más reseñas reales."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sí se pueden denunciar: reseñas de alguien que nunca fue cliente o que hablan de otro negocio, spam o publicidad, insultos o datos personales, reseñas de competidores, del propio negocio o de su personal, e intentos de extorsión.",
+        "No se quitan por denunciarlas: una crítica real, aunque te parezca injusta o exagerada, ni una puntuación baja sin texto de alguien que sí fue cliente. A esas se responde con educación."
+      ]
+    },
+    {
+      "type": "link",
+      "text": "Cómo hacer la denuncia paso a paso y qué pruebas guardar:",
+      "label": "ver el paso 4 de esta guía",
+      "href": "/google-business/guias/responder-resenas-negativas-google-y-denunciar-falsas#paso-4-cuando-y-como-denunciar-una-resena"
     },
     {
       "type": "h2",
@@ -79,6 +103,12 @@
       "type": "tip",
       "title": "Responde pensando en el lector, no en el autor",
       "text": "Quien escribió la reseña probablemente no volverá a leer tu respuesta; el cliente nuevo que compara tres talleres, clínicas o restaurantes sí lo hará. Escribe para él: claro, educado y con datos útiles (horarios, qué has cambiado)."
+    },
+    {
+      "type": "link",
+      "text": "Si te cuesta empezar, prueba nuestro",
+      "label": "generador de respuestas a reseñas",
+      "href": "/herramientas/respuestas-resenas-google"
     },
     {
       "type": "h2",
@@ -167,11 +197,23 @@
     },
     {
       "type": "h2",
-      "text": "Si necesitas ayuda"
+      "text": "¿Te han llenado la ficha de reseñas falsas? Te ayudamos"
     },
     {
       "type": "p",
-      "text": "Gestionar la reputación online lleva tiempo y es fácil caer en respuestas impulsivas. En LevanteHUB ayudamos a negocios de Valencia a ordenar su ficha de Google, preparar plantillas de respuesta propias y montar una rutina sencilla de seguimiento. Si quieres que le echemos un vistazo a tu ficha, escríbenos sin compromiso."
+      "text": "Si te han llegado varias reseñas falsas o no sabes cuáles se pueden denunciar, las revisamos contigo, las denunciamos a Google por su canal oficial y te ayudamos a responder con calma. Quitarlas lo decide Google: nadie puede garantizarlo, y nosotros tampoco lo prometemos. Si quieres que llevemos tu ficha cada mes (reseñas, fotos, novedades e informe), es el Plan Ficha Google por 74,95 € + IVA al mes."
+    },
+    {
+      "type": "link",
+      "text": "Cuéntanos qué le pasa a tu ficha:",
+      "label": "ayuda con reseñas falsas y fichas de Google",
+      "href": "/google-business#te-ayudamos"
+    },
+    {
+      "type": "link",
+      "text": "O escríbenos directamente por WhatsApp desde",
+      "label": "nuestra página de contacto",
+      "href": "/contacto"
     }
   ],
   "faq": [
@@ -198,6 +240,14 @@
     {
       "q": "¿Qué hago si sospecho que es un competidor?",
       "a": "Denuncia la reseña indicando el conflicto de interés, guarda pruebas y, si el daño es importante, consulta con un abogado sobre la vía civil."
+    },
+    {
+      "q": "¿Puedo pagar a una empresa para que borre una reseña de Google?",
+      "a": "Nadie puede garantizar que una reseña se borre: solo Google decide si incumple sus políticas. Desconfía de quien te lo prometa a cambio de dinero. Lo que sí puede hacer una agencia es ayudarte a denunciarla bien y a responderla."
+    },
+    {
+      "q": "¿Cómo elimino una reseña de Google que escribí yo?",
+      "a": "Si la reseña es tuya, puedes borrarla tú mismo desde Google Maps, en Tus contribuciones > Reseñas: abre sus opciones y elige eliminar."
     }
   ],
   "related": [
@@ -206,5 +256,6 @@
     "crear-y-verificar-ficha-google-business",
     "ficha-google-suspendida-que-hacer",
     "como-aparecer-en-google-maps-valencia"
-  ]
+  ],
+  "updated": "2026-12-19"
 }

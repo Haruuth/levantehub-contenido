@@ -118,6 +118,12 @@
       "text": "Si la reseña es de alguien que nunca fue cliente, contiene datos personales, insultos, publicidad o parece escrita por un competidor o por el propio personal, no se trata de una crítica: es contenido que puede incumplir la política de Google. Denúncialo desde tu perfil, guarda capturas con fecha y, mientras Google decide, responde de forma neutra. Google no garantiza ni publica un plazo fijo y los menús cambian, así que confirma la ruta en su ayuda oficial («Denunciar reseñas inapropiadas»)."
     },
     {
+      "type": "link",
+      "text": "Qué reseñas se pueden quitar y cómo hacerlo, en la guía",
+      "label": "cómo responder, denunciar o eliminar reseñas negativas",
+      "href": "/google-business/guias/responder-resenas-negativas-google-y-denunciar-falsas"
+    },
+    {
       "type": "h2",
       "text": "Un ejemplo completo, paso a paso"
     },
