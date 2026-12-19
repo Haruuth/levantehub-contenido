@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.6 (18-dic-2026)
+ * Version: 3.7 (19-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -231,3 +231,15 @@ add_filter('elementor/widget/render_content', function ($html, $widget) {
     }
     return $html;
 }, 21, 2);
+
+
+// 19-dic (Tuerca, propuesta de Romu aplicada sola): la página de grietas de Fachadas, rehecha hoy, tiene un solo bloque de preguntas frecuentes (con FAQPage).
+// El bloque de precio (complemento flsl) repetía tres de esas preguntas en un segundo bloque: se quita solo esa lista y se deja un enlace a las preguntas.
+// Precio y resto del bloque sin tocar. Para deshacer, borra este bloque.
+add_filter('the_content', function ($html) {
+    $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
+    $path = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
+    if ($host !== 'fachadaslevante.es' || $path !== '/reparacion-de-grietas-valencia/') return $html;
+    if (strpos($html, '<div class="flsl-seo-faq">') === false) return $html;
+    return preg_replace('~<div class="flsl-seo-faq">.*?</details></div>~s', '<p class="flsl-seo-tel"><a href="#preguntas-frecuentes">Ver las preguntas frecuentes sobre grietas</a></p>', $html, 1);
+}, PHP_INT_MAX);

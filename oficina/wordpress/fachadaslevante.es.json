@@ -802,5 +802,15 @@
   {
     "id": "2026-12-19-tuerca-grietas-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-19-tuerca-seo-ajustes-37",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Grietas: un solo bloque de preguntas (se quita la lista repetida del bloque de precio flsl)"
+  },
+  {
+    "id": "2026-12-19-tuerca-grietas-purgar-2",
+    "accion": "purgar"
   }
 ]
