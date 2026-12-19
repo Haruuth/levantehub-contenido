@@ -4041,6 +4041,29 @@
         "hacia /precio-catering-valencia/"
       ],
       "quien": "Monika"
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2026-12-30",
+      "tema": "Tienda online para negocios de Valencia (página de servicio /tienda-online-valencia)",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "busqueda": "crear tienda online",
+      "volumen": "crear tienda online 590/mes España (1.000 en mar; puja hasta 8,79 €/clic) y 50 Valencia; seo para ecommerce 110 España; tienda online wordpress 70; tienda online precio 70; cuanto cuesta una tienda online 30; tienda online valencia 20 Valencia; woocommerce valencia 10",
+      "intencion": "contratar",
+      "competencia": "Arriba para «tienda online valencia»: directorios y agencias (sin dato de puestos hoy); para «crear tienda online» las plataformas (Shopify, Wix, IONOS)",
+      "por_que": "Clúster de ≈900 búsquedas al mes en España con pico enero-marzo y pujas altas (gente que quiere pagar). Hoy ninguna página nuestra habla de tiendas online. ⚠️ Dato del dueño: ¿hacemos tiendas online? ¿con qué plataforma y a qué precio (+ IVA)? Sin ese dato no se publica.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), 13 y 19-dic-2026"
+      ],
+      "titulo_sugerido": "Tienda online en Valencia: tu web para vender, con precio cerrado",
+      "descripcion_sugerida": "Creamos la tienda online de tu negocio en Valencia: catálogo, pagos, envíos y Google. Precio cerrado + IVA y mantenimiento incluido.",
+      "enlaces_internos": [
+        "/servicios-web → /tienda-online-valencia",
+        "/precio-pagina-web-valencia (apartado tienda online) → /tienda-online-valencia",
+        "/mantenimiento-web-valencia → /tienda-online-valencia"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {

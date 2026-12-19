@@ -1,5 +1,52 @@
 [
   {
+    "herramienta": "Calendario 2027 para imprimir (con festivos nacionales y de la Comunitat Valenciana, por meses, en PDF A4) — URGENTE: el pico es ahora",
+    "busqueda": "calendario 2027 / calendario 2027 para imprimir / calendario laboral valencia 2027",
+    "volumen": "calendario 2027 90.500/mes España (301.000 en nov-2026) y 9.900 en la zona Valencia (33.100 en nov); calendario 2027 para imprimir 4.400 España (18.100 en nov) y 480 Valencia; calendario laboral valencia 2027 1.900 zona Valencia (8.100 en nov)",
+    "fuente": "Google Ads Keyword Planner (API), 19-dic-2026 (medias dic-2025 a nov-2026)",
+    "tendencia": "Búsqueda de temporada: sube desde septiembre, pico en noviembre-diciembre y sigue fuerte en enero. URL fija sin año no sirve aquí: la gente busca el año, así que URL /herramientas/calendario-2027 y cada año una nueva (2028 en septiembre de 2027).",
+    "competencia": "Arriba (WebSearch 19-dic): calendarr.com (calendario y página de imprimir), wincalendar.com (PDF y Excel), visu.network (herramienta para imprimir), worldtimeserver.com (PDF A4), icalendario.net, jibble.io y diainternacionalde.com (festivos), Vozpópuli (noticia de festivos). Casi todos son genéricos de España o de muchos países y llenos de anuncios.",
+    "huecos": "Ninguno de los de arriba está hecho para un negocio de Valencia: calendario con los festivos de la Comunitat Valenciana y los locales de Valencia ciudad marcados, para imprimir y colgar en el local o descargar en PDF, con el logo o nombre del negocio arriba (eso no lo hace nadie) y sin anuncios. ⚠️ Solo festivos publicados en el BOE (nacionales) y el DOGV (Comunitat Valenciana); si algún festivo aún no está publicado, decirlo en la página en vez de inventarlo.",
+    "titulo_sugerido": "Calendario 2027 para imprimir con festivos de Valencia (PDF gratis)",
+    "descripcion_sugerida": "Descarga gratis el calendario 2027 con los festivos nacionales y de la Comunitat Valenciana. En PDF A4, por meses o en una hoja, con el nombre de tu negocio.",
+    "slug_sugerido": "/herramientas/calendario-2027",
+    "enlaces_internos": [
+      "Desde /herramientas (botón arriba hasta el 31-ene)",
+      "Desde la portada, bloque «Lo más buscado, gratis y sin registro» (hasta el 31-ene)",
+      "Desde la guía de horarios especiales de la ficha: /google-business/guias/horarios-especiales-festivos-ficha-google-negocio (con el texto «calendario 2027 con festivos de Valencia») y al revés: «pon los festivos en tu ficha de Google»"
+    ],
+    "faqs": [
+      "¿Cuáles son los festivos de 2027 en Valencia? (solo los publicados en BOE y DOGV, con enlace a la fuente)",
+      "¿Puedo poner el nombre de mi negocio en el calendario?",
+      "¿Se puede imprimir en A4 y en una sola hoja?",
+      "¿Cómo pongo los festivos en mi ficha de Google para que no vengan clientes con el local cerrado?"
+    ],
+    "prioridad": "1 (urgente: el pico es ahora; si se publica antes de Navidad aún recoge enero)"
+  },
+  {
+    "herramienta": "MEJORAR la herramienta que ya existe: generador de enlace de WhatsApp (https://levantehub.es/herramientas/generador-enlace-whatsapp)",
+    "busqueda": "link whatsapp / crear enlace whatsapp / generador enlace whatsapp",
+    "volumen": "link whatsapp 1.000/mes España (1.600 en mar) y 170 Valencia; crear enlace whatsapp 260 España (390 en ene); generador enlace whatsapp 90 España (210 en feb)",
+    "fuente": "Google Ads Keyword Planner (API), 19-dic-2026 (medias dic-2025 a nov-2026)",
+    "tendencia": "Estable con subida en enero-marzo",
+    "competencia": "sin dato de puestos (Search Console aún no muestra la herramienta: 0 apariciones en 28 días hasta el 15-dic)",
+    "huecos": "El título actual empieza por «Crear enlace de WhatsApp con mensaje gratis (wa.me), botón y QR» (79 caracteres con la marca: se corta). La búsqueda más grande es «link whatsapp» y no sale en el título.",
+    "titulo_sugerido": "Link de WhatsApp: crea tu enlace con mensaje gratis (wa.me)",
+    "descripcion_sugerida": "Crea gratis tu link de WhatsApp con mensaje ya escrito para Instagram, tu web o tu ficha de Google. Con botón para la web y código QR. Sin registro.",
+    "slug_sugerido": "no cambiar la URL",
+    "enlaces_internos": [
+      "Desde /google-business (bloque de la ficha: «pon tu link de WhatsApp en la ficha»)",
+      "Desde /web-restaurantes-valencia (reservas por WhatsApp)",
+      "Desde /herramientas/generador-codigo-qr"
+    ],
+    "faqs": [
+      "¿Cómo se hace un link de WhatsApp con mensaje?",
+      "¿Funciona el link de WhatsApp en Instagram y en la ficha de Google?",
+      "¿Es gratis el link de WhatsApp?"
+    ],
+    "prioridad": "2 (cambio pequeño: título, descripción y una pregunta)"
+  },
+  {
     "herramienta": "Calculadora de IVA (sumar/quitar, IRPF)",
     "busqueda": "calculadora iva / calcular iva / quitar iva / calcular iva 21 / sumar iva",
     "volumen": "calculadora iva 49.500/mes; calcular iva 49.500/mes (60.500 en ene y mar); calcular iva 21 1.900; quitar iva 1.600; sumar iva 590; calcular iva inverso 110. Nuestra página: 70 impresiones en 28 días, pos. 29; «quitar iva a una cantidad» pos. 16",
@@ -107,7 +154,7 @@
   {
     "herramienta": "Calculadora de IRPF y sueldo neto",
     "busqueda": "calculadora sueldo neto / calculadora irpf / calculadora irpf autonomos",
-    "volumen": "calculadora sueldo neto 135.000/mes; calculadora irpf 49.500/mes (74.000 en ene); calculadora irpf autonomos 480/mes",
+    "volumen": "calculadora sueldo neto 135.000/mes; calculadora irpf 49.500/mes (74.000 en ene); calculadora irpf autonomos 480/mes · 19-dic: calculadora de nomina 1.000/mes España (1.600 en ene) y 110 Valencia",
     "fuente": "Google Ads Keyword Planner (API), España, 7-dic-2026; últimos 12 meses nov-2025 a oct-2026",
     "tendencia": "Muy alta todo el año; pico en enero (cambio de nómina) y en primavera (renta)",
     "competencia": "Arriba (búsqueda web 7-dic): Taxdown, Coverflex, cuestioneslaborales, nettocalc, gestoria247, oie.es. Competencia fuerte y muchas calculadoras; es para asalariados más que para autónomos.",
