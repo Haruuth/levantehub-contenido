@@ -772,5 +772,35 @@
   {
     "id": "2026-12-18-tuerca-terrazas-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-19-tuerca-grietas-romu",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 1883,
+    "titulo": "Reparación de grietas en fachadas en Valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/reparacion-de-grietas-valencia.html",
+    "nota": "Tuerca 19-dic (propuesta de Romu aplicada sola). Copia anterior en contenido/fachadaslevante.es/antes/reparacion-de-grietas-valencia-2026-12-19.html"
+  },
+  {
+    "id": "2026-12-19-tuerca-rehab-enlace-grietas",
+    "accion": "reemplazar",
+    "post_id": 1649,
+    "buscar": "<p>Apertura, sellado, malla y mortero. Antes de tapar una grieta hay que entender por qué aparece.</p>",
+    "poner": "<p>Apertura, sellado, malla y mortero. Antes de tapar una grieta hay que entender por qué aparece: mira la <a href=\"https://fachadaslevante.es/reparacion-de-grietas-valencia/\">reparación de grietas en fachadas en Valencia</a>.</p>",
+    "nota": "Propuesta de Romu: enlace con el texto «reparación de grietas en fachadas en Valencia»"
+  },
+  {
+    "id": "2026-12-19-tuerca-portada-tarjeta-grietas",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "<h3>Grietas</h3><p>Diagnóstico y sellado con malla.</p>",
+    "poner": "<h3>Reparación de grietas</h3><p>Reparación de grietas en fachadas: diagnóstico y sellado con malla.</p>",
+    "nota": "Propuesta de Romu: texto de la tarjeta de la portada"
+  },
+  {
+    "id": "2026-12-19-tuerca-grietas-purgar",
+    "accion": "purgar"
   }
 ]
