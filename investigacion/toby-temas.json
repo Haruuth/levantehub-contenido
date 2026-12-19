@@ -768,7 +768,13 @@
       ],
       "prioridad": 1,
       "fecha": "2026-12-15",
-      "estado": "propuesta destacada 19-dic (tareas/2026-12-19_propuesta_toby-cachorro-compra)"
+      "estado": "hecho",
+      "hecho": {
+        "fecha": "2026-12-19 18:20",
+        "por": "Tuerca",
+        "que": "Página de compra (ru/hy/en) con 27 productos de cachorro en el HTML, entrega y Toby Box; guía por edades con título nuevo; enlazadas entre sí y desde las categorías de perros",
+        "enlace": "https://toby.am/ru/blog/korm-dlya-shchenkov/"
+      }
     },
     {
       "tema": "Marcas que no vende Toby con búsqueda real: decidir si se añaden al catálogo (Royal Canin, Monge) — NO es tarea de Tuerca hasta que decida el dueño",
