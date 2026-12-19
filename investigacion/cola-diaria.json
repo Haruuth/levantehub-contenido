@@ -2240,7 +2240,7 @@
     {
       "web": "fachadaslevante",
       "department": "seo-romu",
-      "fecha": "2027-01-18",
+      "fecha": "2027-01-04",
       "fecha_objetivo": "2027-01-18",
       "tipo": "guia",
       "accion": "nuevo (guía informativa; la página de servicio /reparacion-de-grietas-valencia/ se enlaza y no se duplica: responde «reparación», esta guía responde «¿es grave?»)",
@@ -2250,7 +2250,7 @@
       "volumen": "210/mes en España y SUBIENDO (140 en nov-2025 → 320 en ago-oct-2026), 30/mes zona Valencia; «desprendimiento fachada» 70/mes España, también subiendo (10 → 140). Fuente: Keyword Planner 7-dic",
       "intencion": "informativa con intención de compra (urgencia)",
       "competencia": "Sin revisar a fondo hoy (siguiente ronda de Fachadas). Página nuestra de servicio: /reparacion-de-grietas-valencia/ con 474 impr./28 d en pos. 29 (Search Console).",
-      "por_que": "Es la búsqueda del nicho que más crece en el último año según Keyword Planner, y la página de grietas es ya la 3.ª con más impresiones de la web. Una guía que explique tipos de grieta, señales de peligro (desprendimientos), responsabilidad de la comunidad e IEEV lleva tráfico a la página de servicio y al simulador. · 11-dic (Romu): añadir un apartado de medianeras: Search Console (28 d) da «reparacion de medianeras valencia» 22 impr. (pos. 5,1 en la página de grietas) e «impermeabilizacion de medianeras valencia» 17 impr.; Keyword Planner da solo 10/mes a «impermeabilizar medianera» y «medianera humedad»: no merece página propia, sí un apartado. · 17-dic: añadir H2/FAQ «desprendimiento de fachada» (70 búsquedas/mes en España, pico julio 140; Keyword Planner).",
+      "por_que": "Es la búsqueda del nicho que más crece en el último año según Keyword Planner, y la página de grietas es ya la 3.ª con más impresiones de la web. Una guía que explique tipos de grieta, señales de peligro (desprendimientos), responsabilidad de la comunidad e IEEV lleva tráfico a la página de servicio y al simulador. · 11-dic (Romu): añadir un apartado de medianeras: Search Console (28 d) da «reparacion de medianeras valencia» 22 impr. (pos. 5,1 en la página de grietas) e «impermeabilizacion de medianeras valencia» 17 impr.; Keyword Planner da solo 10/mes a «impermeabilizar medianera» y «medianera humedad»: no merece página propia, sí un apartado. · 17-dic: añadir H2/FAQ «desprendimiento de fachada» (70 búsquedas/mes en España, pico julio 140; Keyword Planner). | 19-dic (Romu): adelantada al 4-ene. KP Valencia: grietas en fachada 30/mes (pico septiembre 50), grietas estructurales 20 (pico enero 30); España: 210 y 110. La página de servicio /reparacion-de-grietas-valencia/ se rehace hoy (propuesta): la guía debe ser informativa (cuándo es peligrosa, quién paga en la comunidad, cuándo llamar a un técnico) y enlazar a esa página con «reparación de grietas en fachadas en Valencia»; no repetir su contenido.",
       "fuentes": [
         "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 7-dic-2026 04:18 (pedida de Romu), zona Valencia salvo que se diga España",
         "Search Console 6-nov a 3-dic-2026 (recolector, levantehub-web), leído 7-dic 05:17",
@@ -2259,10 +2259,10 @@
       "titulo_sugerido": "Grietas en la fachada: cuándo preocuparse y qué debe hacer la comunidad",
       "descripcion_sugerida": "Tipos de grietas, señales de peligro y desprendimientos, quién paga y cómo se reparan sin andamio en Valencia.",
       "enlaces_internos": [
-        "/reparacion-de-grietas-valencia/",
-        "/rehabilitacion-de-edificios-valencia/",
-        "/servicios-de-trabajos-verticales-en-valencia/",
-        "/presupuesto-fachadas-valencia/"
+        "https://fachadaslevante.es/reparacion-de-grietas-valencia/",
+        "https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
+        "https://fachadaslevante.es/ite-valencia-informe-evaluacion-edificio/",
+        "https://fachadaslevante.es/presupuesto-fachadas-valencia/"
       ],
       "h2": [
         "Grietas y humedad en las medianeras (la pared lateral del edificio): qué hacer"
@@ -2593,7 +2593,9 @@
         "/presupuesto-fachadas-valencia/"
       ],
       "notas": "Precios solo si los da el dueño o el simulador; si no, decir de qué depende. Fotos reales de trabajos de monocapa si las hay.",
-      "nota_romu": "16-dic: movida del 2027-02-01 al 2027-01-04 (Romu): los huecos de las mejoras que pasan a propuesta; temporada adelantada 8-12 semanas."
+      "nota_romu": "16-dic: movida del 2027-02-01 al 2027-01-04 (Romu): los huecos de las mejoras que pasan a propuesta; temporada adelantada 8-12 semanas.",
+      "estado": "pasa a propuesta de Romu (19-dic): tareas/2026-12-19_propuesta_fachadaslevante-revestimientos",
+      "fecha_original": "2027-01-04"
     },
     {
       "web": "unicovalencia",
@@ -3248,7 +3250,7 @@
       "volumen": "«humedad por capilaridad» 210/mes en zona Valencia (pico 320 en ene-2026) y 2.400/mes en España (3.600 de enero a marzo), competencia alta, CPC 0,40-6,18 € (Keyword Planner 12-dic); «humedades en fachada» 20 Valencia / 170 España y subiendo (40 en dic-2025 → 320 en nov-2026; Keyword Planner 8-dic); «filtraciones por lluvia» 10 / 10 · 16-dic: «humedades valencia» 1.000/mes en zona Valencia (pico 3.600 en jul-2026; 720 en ene), «empresa humedades valencia» 30 (CPC hasta 6,47 €). Fuente: Keyword Planner 16-dic. Mucha es humedad interior: la guía se centra en la exterior (fachada, patio, terraza) y lo dice al principio.",
       "intencion": "informativa → compra (vecino o administrador con manchas o humedad en la fachada o en los bajos)",
       "competencia": "Arriba salen Habitissimo (humedades por filtración: media 120 €/m², 90-350 €/m²; reparar grietas y humedad en muro exterior 4.500 € para 50 m²), OCU y fabricantes o empresas de tratamientos. Todo de España en general: nadie lo explica para edificios de Valencia ni dice qué paga la comunidad.",
-      "por_que": "Es la búsqueda con más volumen de las 72 pedidas hoy (12-dic) que encaja con el negocio, su pico es de enero a marzo (época de lluvias) y no tenemos página. Lleva a rehabilitación, grietas, terrazas y al simulador. Si la empresa no hace tratamientos de capilaridad (inyecciones en muros), decirlo claro y centrarse en lo que sí hace.",
+      "por_que": "Es la búsqueda con más volumen de las 72 pedidas hoy (12-dic) que encaja con el negocio, su pico es de enero a marzo (época de lluvias) y no tenemos página. Lleva a rehabilitación, grietas, terrazas y al simulador. Si la empresa no hace tratamientos de capilaridad (inyecciones en muros), decirlo claro y centrarse en lo que sí hace. | 19-dic (Romu, KP Valencia): «humedades por filtracion» 40/mes (pico enero 90), «humedades en fachada» 20, «empresa de humedades» 30 (pico agosto 210); centrar la guía en la humedad que entra por fachada, patio y terraza (la nuestra), no en la capilaridad de bajos.",
       "fuentes": [
         "Keyword Planner (API) 12-dic y 8-dic",
         "https://www.habitissimo.es/presupuestos/humedades-filtracion",
@@ -4064,6 +4066,30 @@
         "/precio-pagina-web-valencia (apartado tienda online) → /tienda-online-valencia",
         "/mantenimiento-web-valencia → /tienda-online-valencia"
       ]
+    },
+    {
+      "web": "fachadaslevante",
+      "fecha": "2027-01-18",
+      "tema": "Balcones y frentes de forjado deteriorados en comunidades de Valencia: señales de peligro (óxido, desprendimientos), quién paga y cómo se reparan sin andamio",
+      "tipo": "guia",
+      "busqueda": "frentes de forjado",
+      "volumen": "10/mes Valencia; España: frentes de forjado 70 (pico febrero 110), reparación de balcones 40 (pico febrero 50) (Google Ads Keyword Planner API, 19-dic-2026)",
+      "intencion": "informarse → contratar (comunidades y administradores)",
+      "competencia": "baja: sin páginas locales; responden fabricantes y directorios",
+      "por_que": "Pico en febrero en España; la página de grietas tiene un apartado de balcones y frentes de forjado y Search Console ya enseña «reparación de desprendimientos en fachadas» (23 impr., puesto 5,5) sin página que lo explique. Guía informativa que lleve a grietas y restauración.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API) 19-dic-2026",
+        "Search Console 19-nov a 16-dic-2026"
+      ],
+      "titulo_sugerido": "Balcones y frentes de forjado dañados: qué hacer en tu comunidad",
+      "descripcion_sugerida": "Óxido, grietas o trozos que caen del balcón: cuándo es peligroso, quién paga en la comunidad y cómo se repara sin andamio en Valencia.",
+      "enlaces_internos": [
+        "https://fachadaslevante.es/reparacion-de-grietas-valencia/",
+        "https://fachadaslevante.es/reformas-y-restauracion-valencia/",
+        "https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/",
+        "https://fachadaslevante.es/presupuesto-fachadas-valencia/"
+      ],
+      "creado_por": "Romu 19-dic"
     }
   ],
   "plan_semana_2026-12-07": {
