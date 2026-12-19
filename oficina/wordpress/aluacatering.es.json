@@ -892,5 +892,15 @@
   {
     "id": "2026-12-19-tuerca-siguiente-paso-17-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-19-tuerca-siguiente-paso-18-empresas",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-siguiente-paso.php",
+    "nota": "Clarity paso 3 (Álex): catering para empresas, sin ventana de Instagram en el móvil, los 6 tipos de evento llevan a presupuesto por WhatsApp y formatos + Navidad suben bajo la primera pantalla"
+  },
+  {
+    "id": "2026-12-19-tuerca-siguiente-paso-18-purgar",
+    "accion": "purgar"
   }
 ]
