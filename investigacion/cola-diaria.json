@@ -2602,8 +2602,11 @@
       ],
       "notas": "Precios solo si los da el dueño o el simulador; si no, decir de qué depende. Fotos reales de trabajos de monocapa si las hay.",
       "nota_romu": "16-dic: movida del 2027-02-01 al 2027-01-04 (Romu): los huecos de las mejoras que pasan a propuesta; temporada adelantada 8-12 semanas.",
-      "estado": "pasa a propuesta de Romu (19-dic): tareas/2026-12-19_propuesta_fachadaslevante-revestimientos",
-      "fecha_original": "2027-01-04"
+      "estado": "hecho",
+      "fecha_original": "2027-01-04",
+      "hecho": "2026-12-20",
+      "url_hecha": "https://fachadaslevante.es/revestimiento-de-fachadas-valencia/",
+      "nota_tuerca": "Tuerca 20-dic: hecha como página de servicio de reparación de monocapa y revestimientos (el dueño: solo reparar y pintar; sin precio por m² ni aplicar monocapa nuevo). No crear otra guía de monocapa: Romu rellena la fecha del 4-ene."
     },
     {
       "web": "unicovalencia",
