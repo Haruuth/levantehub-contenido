@@ -822,5 +822,42 @@
   {
     "id": "2026-12-20-tuerca-purgar-38-fachadaslevante",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-revestimiento-nueva",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Reparación de monocapa y revestimientos de fachada en Valencia",
+    "slug": "revestimiento-de-fachadas-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/revestimiento-de-fachadas-valencia.html",
+    "seo_titulo": "Reparar monocapa y revestimiento de fachada en Valencia",
+    "seo_desc": "Reparamos el monocapa y el revestimiento de fachadas en Valencia sin andamio: zonas huecas, trozos caídos y grietas, y pintura final. Presupuesto gratis.",
+    "nota": "Tuerca 20-dic: propuesta de Romu con la respuesta del dueño (solo reparar el monocapa y pintar)."
+  },
+  {
+    "id": "2026-12-20-tuerca-grietas-enlace-monocapa",
+    "accion": "reemplazar",
+    "post_id": 1883,
+    "buscar": "trozos de revestimiento sueltos o caídos que hay que sanear.",
+    "poner": "trozos de revestimiento sueltos o caídos que hay que sanear. Si es el monocapa lo que se cae a trozos, mira la <a href=\"https://fachadaslevante.es/revestimiento-de-fachadas-valencia/\">reparación de monocapa y revestimientos de fachada</a>."
+  },
+  {
+    "id": "2026-12-20-tuerca-pintura-enlace-monocapa",
+    "accion": "reemplazar",
+    "post_id": 2190,
+    "buscar": "Elegimos la pintura después de ver el soporte: monocapa, revoco, ladrillo u hormigón.",
+    "poner": "Elegimos la pintura después de ver el soporte: monocapa, revoco, ladrillo u hormigón. Si el monocapa está hueco o se cae, antes hacemos la <a href=\"https://fachadaslevante.es/revestimiento-de-fachadas-valencia/\">reparación del monocapa y el revestimiento</a>."
+  },
+  {
+    "id": "2026-12-20-tuerca-rehab-enlace-monocapa",
+    "accion": "reemplazar",
+    "post_id": 1649,
+    "buscar": "se retiran y se repara el revestimiento antes de dar el acabado.",
+    "poner": "se retiran y se repara el revestimiento antes de dar el acabado. Más detalle en la <a href=\"https://fachadaslevante.es/revestimiento-de-fachadas-valencia/\">reparación de monocapa y revestimientos de fachada en Valencia</a>."
+  },
+  {
+    "id": "2026-12-20-tuerca-revestimiento-purgar",
+    "accion": "purgar"
   }
 ]
