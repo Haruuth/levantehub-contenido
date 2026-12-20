@@ -859,5 +859,11 @@
   {
     "id": "2026-12-20-tuerca-revestimiento-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-og-tarjetas-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-og-tarjetas.php",
+    "nota": "Tuerca 20-dic: tarjetas cuadradas para compartir (og:image 800x800) en todas las páginas, orden del dueño"
   }
 ]

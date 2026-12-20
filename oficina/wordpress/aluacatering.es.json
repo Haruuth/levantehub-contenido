@@ -1033,5 +1033,11 @@
   {
     "id": "2026-12-20-tuerca-bautizos-purgar-3",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-og-tarjetas-aluacatering",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-og-tarjetas.php",
+    "nota": "Tuerca 20-dic: tarjetas cuadradas para compartir (og:image 800x800) en todas las páginas, orden del dueño"
   }
 ]
