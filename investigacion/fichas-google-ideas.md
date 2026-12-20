@@ -190,3 +190,7 @@
 ## ALUA Catering · Romu 19-dic-2026 (13:17) · comida para llevar
 - «comida para llevar cerca de mí» se busca 12.100 veces al mes en la zona de Valencia y «comida para llevar» + pueblo suma 2.070 (Paterna 390, Manises 260, Mislata 210, Burjassot 210, Aldaia 170, Torrent 140, Xirivella 140, Quart de Poblet 140, Alboraya 90) (Keyword Planner 19-dic). Lo gana el mapa: las casas de comidas que salen tienen 78-118 opiniones. Si ALUA vende comida para llevar, que la ficha tenga una categoría secundaria de comida para llevar, la zona de servicio con los pueblos que confirme el dueño y el horario de recogida, y pedir opinión a cada cliente de Navidad.
 - Si el dueño confirma que el menú de Navidad sirve para Nochevieja, una novedad en la ficha antes del 28-dic con enlace a https://aluacatering.es/menu-navidad-a-domicilio-valencia/ («comida para llevar nochevieja» 390 en España en diciembre).
+
+## ALUA Catering · ideas de Romu (20-dic-2026)
+- Bautizos y comuniones (temporada marzo-mayo): publicación en la ficha desde febrero con «catering para bautizos en Valencia desde 25 € por persona» (precio ya publicado en la web) y enlace a https://aluacatering.es/catering-para-bautizos-en-valencia/ . En España «celebrar bautizo» llega a 390 búsquedas en marzo (Keyword Planner, 20-dic).
+- Esmorzaret para fallas y oficinas: «esmorzaret valencia» 880/mes y 1.300 en marzo. Solo si el dueño confirma que ALUA lo prepara (propuesta de Romu del 20-dic).
