@@ -595,5 +595,21 @@
  {
   "id": "2026-12-18-tuerca-grupos-enlaces-purgar-2",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-20-tuerca-siguiente-paso-19-dardos",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-siguiente-paso.php",
+  "nota": "Tuerca: Clarity dardos, tarjeta Dardos a reservar y dirección a Google Maps (v1.9)"
+ },
+ {
+  "id": "2026-12-20-tuerca-globo-tranquilo-12-dardos",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-globo-tranquilo.php",
+  "nota": "Tuerca: Clarity dardos, globo y aviso de LevanteHUB no se abren solos en el móvil (v1.2)"
+ },
+ {
+  "id": "2026-12-20-tuerca-dardos-purgar",
+  "accion": "purgar"
  }
 ]
