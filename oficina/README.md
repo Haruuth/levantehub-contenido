@@ -106,4 +106,7 @@ LevanteHUB tenía 147 páginas en Google y solo 8 clics en 28 días: las guías 
 - Las fotos `futbolin`, `u-catering` y `u-catering2` son de ICONIC (sala oscura con pantalla). PROHIBIDO usarlas en páginas, posts o fichas de ÚNICO.
 - Cada foto tiene que coincidir con lo que dice el texto de al lado: cachimbas → `u-shisha`/`shisha`; dardos y futbolín → `u-dardos`/`u-dardos2`; el local → `hero`/`u-barra`/`ambiente`; DJ → `dj`.
 - Horario real de ÚNICO: tardeo con DJ y música comercial viernes y sábado de 19:00 a 22:00; martes, miércoles y domingo dardos y futbolín (se paga por partida); abre martes a domingo de 18:00 a 02:00; lunes cerrado. No escribir «tardeo todos los días desde las 18:00».
+- Las fotos `u-catering-mesa` y `u-catering-mesa2` (mesas blancas, pared verde oscura) SOLO en apartados de eventos con catering.
+- Fotos reales nuevas de ÚNICO (dic-2026): `tardeo-hero`, `tardeo-pista`, `tardeo-barra`, `tardeo-cachimbas`, `tardeo-brindis`, `tardeo-ambiente`, `tardeo-mesas`. Usarlas para tardeo y ambiente.
+- «tardeo valencia» = 1.000 búsquedas/mes (Keyword Planner, 20-dic); sus variantes salen dentro de esa. Página objetivo: /tardeo-en-valencia/.
 - Antes de publicar una página nueva de ÚNICO, mirar cada foto y cada horario contra esta lista.
