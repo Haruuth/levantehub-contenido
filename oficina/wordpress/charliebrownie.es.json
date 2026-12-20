@@ -227,5 +227,15 @@
  {
   "id": "2026-12-16-tuerca-clarity-v14-purgar-cb",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-20-tuerca-cb-sin-autor-grupos",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-sin-autor.php",
+  "nota": "OK del dueño (Aplicar en la supervisión de Tuerca): quitar «Por admin» de /menu-grupos-valencia/"
+ },
+ {
+  "id": "2026-12-20-tuerca-cb-sin-autor-purgar",
+  "accion": "purgar"
  }
 ]
