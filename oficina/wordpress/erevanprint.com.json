@@ -785,5 +785,15 @@
  {
   "id": "2026-12-20-tuerca-purgar-38-erevanprint",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-20-tuerca-seo-ajustes-310-erevanprint",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca 20-dic: título y descripción de /ru/ con «печать» y horario (Romu)"
+ },
+ {
+  "id": "2026-12-20-tuerca-purgar-310-erevanprint",
+  "accion": "purgar"
  }
 ]

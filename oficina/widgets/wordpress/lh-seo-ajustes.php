@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.9 (20-dic-2026)
+ * Version: 3.10 (20-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -133,9 +133,11 @@ function lh_seo_ajuste() {
                 'd' => 'Տպարան Երևանում (tparan, tpagrutyun)՝ Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Այցեքարտեր, պիտակներ, բուկլետներ։ Գրեք WhatsApp-ով։',
             ],
             '/ru/' => [
-                't' => 'Типография в Ереване: визитки, буклеты, наклейки | Erevan Print',
-                // 16-dic (Tuerca, recomendación 2 de Álex): «печать ереван» 26 impresiones en el puesto 8,3 y «печать» 24 en el 7,3, sin clics (Search Console 16-nov a 13-dic). Título sin tocar.
-                'd' => 'Печать в Ереване: типография на ул. Тиграна Петросяна 45/2, 07:00–00:00. Визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.',
+                // 20-dic (Tuerca, propuesta de Romu aplicada sola): «типография» 43 impresiones en el puesto 5,3, «печать» 28 en el 7,5, «печать ереван» 23 en el 8,2: 115 impresiones y 0 clics (Search Console 28 d hasta 17-dic). Se mantiene «Типография в Ереване» delante («типография ереван» trae 13 clics). Antes: 'Типография в Ереване: визитки, буклеты, наклейки | Erevan Print'. Si «типография ереван» baja de 13 a menos de 8 clics en 28 días, volver al anterior.
+                't' => 'Типография в Ереване: печать до 00:00 | Erevan Print',
+                // 16-dic (Tuerca, recomendación 2 de Álex): «печать ереван» 26 impresiones en el puesto 8,3 y «печать» 24 en el 7,3, sin clics (Search Console 16-nov a 13-dic).
+                // 20-dic (Tuerca, propuesta de Romu): descripción con «печать», «полиграфия» y distribución de documentos (ya publicado en la página de ксерокс). Antes: 'Печать в Ереване: типография на ул. Тиграна Петросяна 45/2, 07:00–00:00. Визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.'
+                'd' => 'Печать и полиграфия в Ереване: визитки, наклейки, буклеты и распечатка документов. Ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Пишите в WhatsApp.',
             ],
             '/en/' => [
                 // 20-dic (Tuerca, recomendación 2 de Álex): «print near me» 73 impresiones en el puesto 10,8 sin clics, siempre con /en/; la portada inglesa en el puesto 22,2 (Search Console 20-nov a 17-dic). Antes: 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print'.
