@@ -301,5 +301,15 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-og-tarjetas.php",
     "nota": "Tuerca 20-dic: lh-og-tarjetas 1.2, tarjetas para compartir también en Charlie Brownie y La Pizca de Sal (OK del dueño en el chat, 20-dic 20:12)"
+  },
+  {
+    "id": "2026-12-20-tuerca-pizca-movil-10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-pizca-movil.php",
+    "nota": "Orden del dueño (chat 20-dic 20:38): en el móvil las fotos de arriba de menú, vinos, arroces, empresas y reservas a su proporción y nítidas; menú del día con espacio bajo la cabecera"
+  },
+  {
+    "id": "2026-12-20-tuerca-pizca-movil-10-purgar",
+    "accion": "purgar"
   }
 ]
