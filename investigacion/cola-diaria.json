@@ -1259,7 +1259,7 @@
   {
    "web": "fachadaslevante",
    "department": "seo-romu",
-   "fecha": "2027-02-08",
+   "fecha": "2027-01-04",
    "fecha_objetivo": "2027-02-08",
    "tipo": "guia",
    "accion": "guía nueva (no hay página nuestra sobre aluminosis)",
@@ -1269,7 +1269,7 @@
    "volumen": "720/mes «aluminosis» en zona Valencia (590-1.000 según el mes; pico 1.000 en abril) y 5.400/mes en España (pico 9.900 en abril); «aluminosis valencia» 70/mes (pico 320 en mayo-2026). Fuente: Keyword Planner 8-dic",
    "intencion": "informativa con miedo (vecinos que temen por su edificio) → compra de revisión y reparación",
    "competencia": "Baja (competencia LOW en Keyword Planner). Búsqueda web 8-dic: salen trabajos de la UPV, prensa, Consumer y Certicalia (definiciones); ninguna empresa de Valencia explica qué hacer y qué obra viene después. Las grandes del sector no lo trabajan.",
-   "por_que": "Es la búsqueda con más volumen del nicho que aún no tenemos: 720/mes en Valencia, más que «ite valencia» (320) y que todas las de rehabilitación juntas. Sube en primavera (abril-mayo): publicar el 28-dic deja 3-4 meses para que Google la posicione antes del pico. Conecta con la guía ITE/IEEV (14-dic), grietas (25-ene) y frentes de forjado. Ojo: la aluminosis la diagnostica un técnico (arquitecto o aparejador con ensayos); la guía no debe prometer diagnóstico, sino explicar señales, pasos y derivar a la revisión. · 14-dic (Romu): se mueve del 28-dic al 8-feb para dejar el 28-dic a la mejora de terrazas (pico en enero-marzo). El 8-feb sigue quedando 8 semanas antes del pico de abril.",
+   "por_que": "Es la búsqueda con más volumen del nicho que aún no tenemos: 720/mes en Valencia, más que «ite valencia» (320) y que todas las de rehabilitación juntas. Sube en primavera (abril-mayo): publicar el 28-dic deja 3-4 meses para que Google la posicione antes del pico. Conecta con la guía ITE/IEEV (14-dic), grietas (25-ene) y frentes de forjado. Ojo: la aluminosis la diagnostica un técnico (arquitecto o aparejador con ensayos); la guía no debe prometer diagnóstico, sino explicar señales, pasos y derivar a la revisión. · 14-dic (Romu): se mueve del 28-dic al 8-feb para dejar el 28-dic a la mejora de terrazas (pico en enero-marzo). El 8-feb sigue quedando 8 semanas antes del pico de abril. · 20-dic (Romu): adelantada del 8-feb al 4-ene para rellenar el hueco que dejó la guía de grietas (ya cubierta por la página) y llegar con unas 13 semanas al pico de abril (1.000/mes en Valencia). Es la búsqueda informativa más grande del nicho sin página (720/mes en Valencia). Enlazar a ITE, rehabilitación y grietas; sin prometer que reparamos la estructura (la decide un técnico).",
    "fuentes": [
     "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 8-dic-2026 04:19 (pedida de Romu), zona Valencia salvo que se diga España",
     "Búsqueda web 8-dic-2026 «aluminosis Valencia edificios comunidad» (riunet.upv.es, consumer.es, certicalia.com)",
@@ -1298,7 +1298,8 @@
     "¿La aluminosis tiene arreglo?",
     "¿Es obligatorio revisarla en la ITE/IEEV?",
     "¿Quién paga la reparación en una comunidad?"
-   ]
+   ],
+   "estado_cambio": "adelantada 20-dic"
   },
   {
    "web": "levantehub",
@@ -4230,6 +4231,30 @@
     "/dominios → /precio-pagina-web-valencia",
     "portada (bloque «¿Está libre el dominio?») → /dominios"
    ]
+  },
+  {
+   "web": "fachadaslevante",
+   "fecha": "2027-01-11",
+   "tema": "Cómo paga una comunidad la obra de la fachada: derrama, fondo de reserva o préstamo (Valencia)",
+   "tipo": "guia",
+   "busqueda": "prestamo comunidad de propietarios",
+   "volumen": "10/mes Valencia y 140/mes España (pico 260 en febrero); «fondo de reserva comunidad de propietarios» 20 Valencia (pico 30 en enero); «derrama fachada comunidad» 10 Valencia / 40 España (pico 110 en marzo). Fuente: Google Ads Keyword Planner (API) 14 y 20-dic-2026",
+   "intencion": "informarse → contratar (comunidades y administradores que ya han decidido hacer la obra)",
+   "competencia": "responden bancos (préstamos a comunidades) y webs de administradores; ninguna empresa de fachadas lo explica junto a la obra",
+   "por_que": "El pico de estas búsquedas es enero-marzo, justo cuando las comunidades aprueban las obras del año. Quien busca cómo pagar la fachada ya ha decidido hacerla: la guía lleva a rehabilitación, al simulador y a la página para administradores. Volumen pequeño en Valencia pero muy cerca de la contratación. Sin prometer ayudas (la convocatoria europea de rehabilitación cerró el 27-feb-2026).",
+   "fuentes": [
+    "Google Ads Keyword Planner (API) 14 y 20-dic-2026"
+   ],
+   "titulo_sugerido": "Derrama, fondo de reserva o préstamo: cómo pagar la fachada",
+   "descripcion_sugerida": "Cómo puede pagar una comunidad de Valencia la obra de su fachada: derrama, fondo de reserva o préstamo, quién vota y cómo se reparte entre vecinos.",
+   "enlaces_internos": [
+    "https://fachadaslevante.es/rehabilitacion-de-edificios-valencia/",
+    "https://fachadaslevante.es/administradores-de-fincas-valencia/",
+    "https://fachadaslevante.es/presupuesto-fachadas-valencia/",
+    "https://fachadaslevante.es/ite-valencia-informe-evaluacion-edificio/"
+   ],
+   "quien": "Monika",
+   "creado": "Romu 20-dic-2026"
   }
  ],
  "plan_semana_2026-12-07": {
