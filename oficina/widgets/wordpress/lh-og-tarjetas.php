@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Tarjetas para compartir
  * Description: Cada página lleva su tarjeta cuadrada 800x800 (foto real del negocio, logo original y 1-2 líneas grandes) cuando se comparte por WhatsApp, Facebook o X (orden del dueño, 20-dic-2026). Las tarjetas están en oficina/widgets/wordpress/og/<web>/ del repositorio Haruuth/levantehub-contenido; este complemento las sube una sola vez a la biblioteca de medios y cambia solo las etiquetas og:image / twitter:image de Yoast. No cambia nada visible de las páginas. Para deshacer una página, borra su línea del mapa.
- * Version: 1.0 (20-dic-2026)
+ * Version: 1.1 (20-dic-2026): + revestimiento de Fachadas
  */
 if (!defined('ABSPATH')) exit;
 
@@ -77,6 +77,7 @@ function lh_og_mapa() {
             '/pintura-de-fachadas-valencia/' => ['pintura-de-fachadas-valencia.jpg', 'f400654f', 'Pintura de fachadas · Fachadas Levante'],
             '/reparacion-de-grietas-valencia/' => ['reparacion-de-grietas-valencia.jpg', '8cc42d2c', 'Reparación de grietas · Fachadas Levante'],
             '/rehabilitacion-de-edificios-valencia/' => ['rehabilitacion-de-edificios-valencia.jpg', 'fe86611e', 'Rehabilitación de edificios · Fachadas Levante'],
+            '/revestimiento-de-fachadas-valencia/' => ['revestimiento-de-fachadas-valencia.jpg', 'c646a605', 'Reparación de monocapa · Fachadas Levante'],
             '/aviso-legal/' => ['aviso-legal.jpg', 'f7aaba6e', 'Fachadas en Valencia · Fachadas Levante'],
             '/politica-de-privacidad/' => ['politica-de-privacidad.jpg', 'f7aaba6e', 'Fachadas en Valencia · Fachadas Levante'],
             '/politica-de-cookies/' => ['politica-de-cookies.jpg', 'f7aaba6e', 'Fachadas en Valencia · Fachadas Levante'],

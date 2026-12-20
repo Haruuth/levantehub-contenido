@@ -895,5 +895,11 @@
   {
     "id": "2026-12-20-tuerca-revestimiento-purgar-3",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-og-tarjetas-11-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-og-tarjetas.php",
+    "nota": "Tuerca 20-dic: lh-og-tarjetas 1.1 (+ tarjeta de revestimiento de Fachadas)"
   }
 ]

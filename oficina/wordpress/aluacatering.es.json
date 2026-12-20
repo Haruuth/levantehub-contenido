@@ -1039,5 +1039,11 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-og-tarjetas.php",
     "nota": "Tuerca 20-dic: tarjetas cuadradas para compartir (og:image 800x800) en todas las páginas, orden del dueño"
+  },
+  {
+    "id": "2026-12-20-tuerca-og-tarjetas-11-aluacatering",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-og-tarjetas.php",
+    "nota": "Tuerca 20-dic: lh-og-tarjetas 1.1 (+ tarjeta de revestimiento de Fachadas)"
   }
 ]
