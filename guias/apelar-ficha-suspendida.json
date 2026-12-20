@@ -165,6 +165,26 @@
     },
     {
       "type": "h2",
+      "text": "¿Tu ficha sigue suspendida? Lo hacemos por ti"
+    },
+    {
+      "type": "p",
+      "text": "Si no tienes tiempo o Google te ha rechazado la apelación, revisamos tu ficha contigo, preparamos las pruebas y enviamos la apelación juntos por el formulario oficial. Después dejamos la ficha al día para que no vuelva a pasar. Recuperarla lo decide Google: nadie puede garantizarlo, y nosotros tampoco lo prometemos. Si quieres que llevemos tu ficha cada mes, es el Plan Ficha Google por 74,95 € + IVA al mes."
+    },
+    {
+      "type": "link",
+      "text": "Mira cómo te ayudamos:",
+      "label": "ayuda con fichas suspendidas y de Google",
+      "href": "/google-business#te-ayudamos"
+    },
+    {
+      "type": "link",
+      "text": "O escríbenos por WhatsApp («tengo la ficha de Google suspendida») desde",
+      "label": "nuestra página de contacto",
+      "href": "/contacto"
+    },
+    {
+      "type": "h2",
       "text": "Errores típicos y cómo arreglarlos"
     },
     {
@@ -222,6 +242,10 @@
     {
       "q": "¿Por qué no hay rutas de menú exactas en este tutorial?",
       "a": "Porque hoy no hemos podido leer la ayuda oficial de Google y no escribimos pasos que no podamos verificar. Usa el formulario enlazado en la ayuda oficial."
+    },
+    {
+      "q": "¿Podéis apelar la suspensión por mí?",
+      "a": "Sí: revisamos la ficha contigo, preparamos las pruebas y enviamos la apelación juntos, sin garantizar el resultado porque lo decide Google. Lo tienes explicado en el apartado «¿Tu ficha sigue suspendida? Lo hacemos por ti» de esta guía."
     }
   ],
   "video": {
