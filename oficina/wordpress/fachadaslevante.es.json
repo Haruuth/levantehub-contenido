@@ -878,5 +878,22 @@
   {
     "id": "2026-12-20-tuerca-revestimiento-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-revestimiento-colores",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 2404,
+    "titulo": "Reparación de monocapa y revestimientos de fachada en Valencia",
+    "slug": "revestimiento-de-fachadas-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/revestimiento-de-fachadas-valencia.html",
+    "seo_titulo": "Reparar monocapa y revestimiento de fachada en Valencia",
+    "seo_desc": "Reparamos el monocapa y el revestimiento de fachadas en Valencia sin andamio: zonas huecas, trozos caídos y grietas, y pintura final. Presupuesto gratis.",
+    "nota": "Alternar fondos claro/oscuro como en grietas"
+  },
+  {
+    "id": "2026-12-20-tuerca-revestimiento-purgar-3",
+    "accion": "purgar"
   }
 ]
