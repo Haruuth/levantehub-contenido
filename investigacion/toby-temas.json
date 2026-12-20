@@ -603,7 +603,9 @@
       ],
       "prioridad": 4,
       "fecha": "2026-12-12",
-      "nota": "Solo con los premios que hay en el catálogo (hoy, carne deshidratada 150 g). Volumen pequeño pero estable; sube el ticket del pedido. · 19-dic: «жевательные палочки для собак» 10/mes nueva; «лакомства для собак купить» 0. Petmall tiene categoría /ru/product-categories/lakomstva-dlia-sobak (H1 y productos, sin texto propio): con texto y venta cruzada (añadir al pedido de pienso) podemos ganarle."
+      "nota": "Solo con los premios que hay en el catálogo (hoy, carne deshidratada 150 g). Volumen pequeño pero estable; sube el ticket del pedido. · 19-dic: «жевательные палочки для собак» 10/mes nueva; «лакомства для собак купить» 0. Petmall tiene categoría /ru/product-categories/lakomstva-dlia-sobak (H1 y productos, sin texto propio): con texto y venta cruzada (añadir al pedido de pienso) podemos ganarle.",
+      "estado": "propuesta",
+      "nota_20dic": "PROPUESTA DESTACADA 20-dic: tareas/2026-12-20_propuesta_toby-snacks-venta-cruzada (la aplica Tuerca; ⚠️ dato del dueño: qué snacks hay de verdad)."
     },
     {
       "tema": "Guía: Корм для пожилых собак и кошек (7+): cuándo cambiar y qué elegir",
@@ -896,7 +898,39 @@
       ],
       "prioridad": 3,
       "fecha": "2026-12-19",
-      "nota": "Solo con los productos Kitten que haya en el catálogo; si no hay, ⚠️ Dato del dueño. Romu 19-dic."
+      "nota": "Solo con los productos Kitten que haya en el catálogo; si no hay, ⚠️ Dato del dueño. Romu 19-dic.",
+      "estado": "propuesta",
+      "nota_20dic": "PROPUESTA DESTACADA 20-dic: tareas/2026-12-20_propuesta_toby-gatitos-compra (la aplica Tuerca)."
+    },
+    {
+      "tema": "Productos de compra dentro de las guías de gatos esterilizados y comida sin cereales (6 páginas)",
+      "idioma": "hy, ru y en",
+      "busqueda": "корм для стерилизованных кошек / sterilised cat food / беззерновой корм для собак / grain free dog food",
+      "volumen": "≈50/mes (10 cada una: корм для стерилизованных кошек, ...котов, royal canin sterilised, grain free dog food, grain free cat food) (Keyword Planner, Armenia, 18-20 dic)",
+      "fuente": "Google Ads Keyword Planner (API) + Search Console 28 d hasta 17-dic",
+      "intencion": "comprar / informarse",
+      "competencia": "Petmall y Joli: filtros de catálogo sin texto; nadie tiene guía con productos",
+      "titulo_sugerido": "Корм для стерилизованных кошек в Ереване: как выбрать и купить | Toby.am",
+      "descripcion_sugerida": "Какой корм выбрать стерилизованной кошке и где купить в Ереване: Brit, Carnilove и Vincent с доставкой в день заказа, бесплатно от 15 000 ֏.",
+      "slug_sugerido": "sin cambio (/ru/blog/korm-dlya-sterilizovannyh-koshek/ y las otras 5)",
+      "h2": [
+        "Какой корм выбрать стерилизованной кошке",
+        "Корм для стерилизованных кошек в наличии",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/korm-dlya-koshek/",
+        "/ru/veterinarnye-diety/",
+        "/ru/blog/chem-kormit-koshku/"
+      ],
+      "faqs": [
+        "Можно ли стерилизованной кошке обычный корм?",
+        "Сухой или влажный корм после стерилизации?"
+      ],
+      "prioridad": 2,
+      "estado": "propuesta",
+      "nota_20dic": "PROPUESTA DESTACADA 20-dic: tareas/2026-12-20_propuesta_toby-esterilizados-sin-cereales-compra.",
+      "fecha": "2026-12-20"
     }
   ]
 }
