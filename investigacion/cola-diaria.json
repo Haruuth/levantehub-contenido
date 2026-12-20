@@ -3695,7 +3695,7 @@
       "web": "levantehub",
       "tipo": "pagina-que-vende",
       "quien": "Claude (chat del dueño) — no Monika",
-      "estado": "pasa a propuesta destacada (18-dic)",
+      "estado": "hecho 20-dic (Tuerca): bloque «Dónde trabajamos» con Valencia y 10 pueblos en /seo-valencia, /servicios-web y /google-business + areaServed",
       "intencion": "compra (servicio, búsqueda «cerca de mí»)",
       "origen": "romu-14dic",
       "fuentes": "Google Ads Keyword Planner (API), consultado 14-dic-2026 00:19 (Valencia y España); medias de 12 meses dic-2025 a nov-2026; Search Console levantehub.es 28 días (13-nov a 10-dic); lector de la oficina (levantehub.es/seo-valencia y /servicios-web, 14-dic)",
@@ -3728,7 +3728,8 @@
         "/contacto"
       ],
       "nota": " · Romu 15-dic: en el mismo cambio, en /servicios-web llamar al H2 «Diseño de páginas web en Valencia para negocios locales» «Diseño y desarrollo web en Valencia para negocios locales» («desarrollo web valencia» 110/mes en Valencia, puja hasta 6,83 €; hoy salimos en el puesto 91) y nombrar «agencia de diseño web» (70/mes) en el texto; en /seo-valencia, un H2 «SEO local y posicionamiento SEO en Valencia» («seo local valencia» 90/mes, «posicionamiento seo valencia» 50, «expertos seo valencia» 50, «empresa seo valencia» 40 con puja de hasta 30,62 € por clic). Fuente: Google Ads Keyword Planner (API), consultado 15-dic-2026 00:19 (Valencia provincia y España); medias de 12 meses dic-2025 a nov-2026. · Romu 15-dic (2): en /servicios-web, el bloque «Guías del taller» enseña los modelos 303 y 130 de Hacienda y el cierre de año; dejar solo guías de web (velocidad, qué debe tener una web, aparecer en Google y en las IAs, comprobar indexación) para que la página hable solo de vender webs.",
-      "nota_romu_18dic": "Romu 18-dic: pasa a propuesta destacada 2026-12-18_propuesta_levantehub-cerca-de-mi."
+      "nota_romu_18dic": "Romu 18-dic: pasa a propuesta destacada 2026-12-18_propuesta_levantehub-cerca-de-mi.",
+      "hecho": "2026-12-20"
     },
     {
       "web": "fachadaslevante",
