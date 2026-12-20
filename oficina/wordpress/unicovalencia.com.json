@@ -611,5 +611,15 @@
  {
   "id": "2026-12-20-tuerca-dardos-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-20-tuerca-siguiente-paso-191-dardos",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-siguiente-paso.php",
+  "nota": "Tuerca: dardos, script sin la palabra que bloquea el aviso de cookies (v1.9.1)"
+ },
+ {
+  "id": "2026-12-20-tuerca-dardos-purgar-2",
+  "accion": "purgar"
  }
 ]
