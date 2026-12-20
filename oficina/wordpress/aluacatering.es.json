@@ -912,5 +912,16 @@
   {
     "id": "2026-12-20-tuerca-purgar-38-aluacatering",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-wa-canapes",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "https://wa.me/0034653058456",
+    "poner": "https://wa.me/34653058456"
+  },
+  {
+    "id": "2026-12-20-tuerca-wa-canapes-purgar",
+    "accion": "purgar"
   }
 ]
