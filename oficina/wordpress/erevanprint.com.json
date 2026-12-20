@@ -775,5 +775,15 @@
  {
   "id": "2026-12-19-tuerca-fiestas-portadas-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-20-tuerca-seo-ajustes-38-erevanprint",
+  "accion": "actualizar_archivo",
+  "archivo": "lh-seo-ajustes.php",
+  "nota": "Tuerca 20-dic: título de /en/ «Print Shop Near You in Yerevan» (Álex)"
+ },
+ {
+  "id": "2026-12-20-tuerca-purgar-38-erevanprint",
+  "accion": "purgar"
  }
 ]

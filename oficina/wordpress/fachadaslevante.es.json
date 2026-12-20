@@ -812,5 +812,15 @@
   {
     "id": "2026-12-19-tuerca-grietas-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-seo-ajustes-38-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 20-dic: misma versión en todas las webs"
+  },
+  {
+    "id": "2026-12-20-tuerca-purgar-38-fachadaslevante",
+    "accion": "purgar"
   }
 ]

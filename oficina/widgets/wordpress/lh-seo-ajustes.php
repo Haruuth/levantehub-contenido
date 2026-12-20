@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.7 (19-dic-2026)
+ * Version: 3.8 (20-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -133,7 +133,8 @@ function lh_seo_ajuste() {
                 'd' => 'Печать в Ереване: типография на ул. Тиграна Петросяна 45/2, 07:00–00:00. Визитки, буклеты, наклейки, этикетки и широкоформатная печать. Пишите в WhatsApp.',
             ],
             '/en/' => [
-                't' => 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print',
+                // 20-dic (Tuerca, recomendación 2 de Álex): «print near me» 73 impresiones en el puesto 10,8 sin clics, siempre con /en/; la portada inglesa en el puesto 22,2 (Search Console 20-nov a 17-dic). Antes: 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print'.
+                't' => 'Print Shop Near You in Yerevan: Cards, Stickers | Erevan Print',
                 // 14-dic (Lumen, recomendación 3 de Álex): «print near me» 66 impresiones en el puesto 10,3 con 1 clic.
                 'd' => 'Print shop in Yerevan near you: 45/2 Tigran Petrosyan St, open 07:00–00:00. Business cards, booklets, stickers, labels and large-format printing. WhatsApp us.',
             ],
@@ -243,3 +244,20 @@ add_filter('the_content', function ($html) {
     if (strpos($html, '<div class="flsl-seo-faq">') === false) return $html;
     return preg_replace('~<div class="flsl-seo-faq">.*?</details></div>~s', '<p class="flsl-seo-tel"><a href="#preguntas-frecuentes">Ver las preguntas frecuentes sobre grietas</a></p>', $html, 1);
 }, PHP_INT_MAX);
+
+
+// 20-dic (Tuerca, recomendación 3 de Álex): «catering valencia» 880 búsquedas/mes (Keyword Planner) y ALUA sale en el puesto 39,4 sin clics; la portada en el 27,8
+// (Search Console 20-nov a 17-dic). Bajo «¿Qué evento estás organizando?» se añade un bloque corto «Catering en Valencia» con enlaces a empresas, Navidad,
+// bautizos y coffee break (páginas que ya existen). Mismo estilo que la línea «También». Para deshacer, borra este bloque.
+add_filter('elementor/widget/render_content', function ($html, $widget) {
+    $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
+    if ($host !== 'aluacatering.es' || !is_front_page() || $widget->get_name() !== 'html') return $html;
+    if (strpos($html, 'alua-mas-servicios') === false || strpos($html, 'alua-catering-valencia') !== false) return $html;
+    $a = ' style="color:inherit;text-decoration:underline"';
+    $b = '<p class="alua-p alua-catering-valencia" style="margin-top:10px;line-height:1.9"><strong>Catering en Valencia</strong> para cada ocasión: '
+       . '<a href="https://aluacatering.es/catering-para-empresas-en-valencia/"' . $a . '>catering para empresas</a> · '
+       . '<a href="https://aluacatering.es/menu-navidad-a-domicilio-valencia/"' . $a . '>menú de Navidad a domicilio</a> · '
+       . '<a href="https://aluacatering.es/catering-para-bautizos-en-valencia/"' . $a . '>catering para bautizos</a> · '
+       . '<a href="https://aluacatering.es/coffee-break-valencia/"' . $a . '>coffee break en Valencia</a></p>';
+    return preg_replace('~(<p class="alua-p alua-mas-servicios"[^>]*>.*?</p>)~su', '$1' . $b, $html, 1);
+}, 22, 2);

@@ -902,5 +902,15 @@
   {
     "id": "2026-12-19-tuerca-siguiente-paso-18-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-seo-ajustes-38-aluacatering",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 20-dic: bloque «Catering en Valencia» en la portada con enlaces a empresas, Navidad, bautizos y coffee break (Álex)"
+  },
+  {
+    "id": "2026-12-20-tuerca-purgar-38-aluacatering",
+    "accion": "purgar"
   }
 ]
