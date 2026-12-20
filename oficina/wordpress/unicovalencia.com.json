@@ -621,5 +621,55 @@
  {
   "id": "2026-12-20-tuerca-dardos-purgar-2",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-20-tuerca-unico-barra-movil",
+  "accion": "guardar",
+  "tipo": "post",
+  "estado": "publish",
+  "post_id": 19986,
+  "titulo": "Camareros y barra móvil para eventos en Valencia",
+  "slug": "barra-camareros-eventos-privados-valencia",
+  "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/barra-camareros-eventos-privados-valencia.html",
+  "extracto": "Barra móvil, cócteles y camareros para tu evento en Valencia: bodas, cumpleaños y fiestas privadas en casa, finca o terraza. Pide presupuesto por WhatsApp.",
+  "seo_titulo": "Camareros y barra móvil para eventos en Valencia | ÚNICO",
+  "seo_desc": "Barra móvil, cócteles y camareros para tu evento en Valencia: bodas, cumpleaños y fiestas privadas en casa, finca o terraza. Pide presupuesto por WhatsApp."
+ },
+ {
+  "id": "2026-12-20-tuerca-unico-barra-movil-sin-article",
+  "accion": "meta",
+  "post_id": 19986,
+  "meta": {
+   "_yoast_wpseo_schema_article_type": "None"
+  }
+ },
+ {
+  "id": "2026-12-20-tuerca-unico-horarios-2027",
+  "accion": "guardar",
+  "tipo": "post",
+  "estado": "publish",
+  "post_id": 19896,
+  "titulo": "Horarios de bares, pubs y discotecas en Valencia",
+  "slug": "horarios-bares-pubs-discotecas-valencia",
+  "contenido_archivo": "oficina/wordpress/contenido/unicovalencia.com/horarios-bares-pubs-discotecas-valencia.html",
+  "extracto": "Horarios generales de bares, pubs y discotecas en Valencia en 2026 y qué cambia en 2027: a qué hora cierran, ampliaciones y fechas especiales.",
+  "seo_titulo": "Horarios de bares y pubs en Valencia y cambios de 2027 | ÚNICO",
+  "seo_desc": "Horarios generales de bares, pubs y discotecas en Valencia en 2026 y qué cambia en 2027: a qué hora cierran, ampliaciones y fechas especiales."
+ },
+ {
+  "id": "2026-12-20-tuerca-unico-horarios-redir",
+  "accion": "redireccion",
+  "de": "/horarios-bares-pubs-discotecas-valencia-2026/",
+  "a": "/horarios-bares-pubs-discotecas-valencia/"
+ },
+ {
+  "id": "2026-12-20-tuerca-unico-horarios-enlaces",
+  "accion": "reemplazar",
+  "buscar": "https://unicovalencia.com/horarios-bares-pubs-discotecas-valencia-2026/",
+  "poner": "https://unicovalencia.com/horarios-bares-pubs-discotecas-valencia/"
+ },
+ {
+  "id": "2026-12-20-tuerca-unico-purgar-barra-horarios",
+  "accion": "purgar"
  }
 ]

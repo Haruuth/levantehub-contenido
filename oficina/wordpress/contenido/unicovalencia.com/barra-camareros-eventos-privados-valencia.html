@@ -1,0 +1,172 @@
+<!-- wp:html -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+.uv-sales,.uv-sales *{box-sizing:border-box}
+.uv-sales{--uv-black:#08090c;--uv-card:#18181c;--uv-red:#e72c33;--uv-button:#d3202a;--uv-cream:#f7f5f1;--uv-ink:#19191a;--uv-copy:#49494e;--uv-muted:#d2d2d7;--uv-radius:22px;display:block;width:100%;max-width:none;margin:0;color:var(--uv-ink);background:var(--uv-cream);font-family:Montserrat,Arial,sans-serif;font-size:15px;line-height:1.65}
+.uv-sales :is(h1,h2,h3,p,span,a,label,input,select,textarea,button,summary){font-family:inherit}
+.uv-sale-block,.uv-sale-block>.e-con-inner,.uv-sale-block .elementor-widget-html,.uv-sale-block .elementor-widget-html>.elementor-widget-container{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;gap:0!important}
+.uv-sales .uv-wrap{width:100%;max-width:none;margin-inline:auto;padding:60px max(20px,5vw)}
+.uv-sales :is(h1,h2,h3,p){margin:0;overflow-wrap:break-word}
+.uv-sales h1{max-width:19ch;color:#fff;font-size:clamp(32px,7vw,56px);line-height:1.08;font-weight:900;letter-spacing:-.045em}
+.uv-sales h2{max-width:25ch;color:var(--uv-ink);font-size:clamp(28px,5vw,42px);line-height:1.14;font-weight:900;letter-spacing:-.04em}
+.uv-sales h3{color:var(--uv-ink);font-size:clamp(19px,2.5vw,23px);line-height:1.2;font-weight:800;letter-spacing:-.02em}
+.uv-sales p{color:var(--uv-copy);line-height:1.7}
+.uv-sales p+p{margin-top:12px}
+.uv-sales .uv-lead{max-width:68ch;margin-top:16px;font-size:clamp(15px,2vw,17px)}
+.uv-sales .uv-dark{background:var(--uv-black);color:#fff}
+.uv-sales .uv-dark :is(h1,h2,h3){color:#fff}
+.uv-sales .uv-dark p{color:var(--uv-muted)}
+.uv-sales .uv-kicker{display:flex;align-items:center;gap:9px;margin-bottom:14px;color:#a61822;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.uv-sales .uv-kicker::before{content:"";width:24px;height:2px;flex:0 0 24px;background:var(--uv-red)}
+.uv-sales .uv-dark .uv-kicker{color:#ff878a}
+.uv-sales .uv-hero{display:grid;align-items:center;min-height:490px;background:radial-gradient(ellipse at 90% 22%,#532126 0%,transparent 57%),linear-gradient(125deg,#08090c 30%,#1a1418 100%)}
+.uv-sales .uv-hero-photo{background:linear-gradient(90deg,rgba(5,7,10,.97),rgba(5,7,10,.88) 56%,rgba(5,7,10,.68)),url('https://unicovalencia.com/wp-content/uploads/2025/05/2K806775-fotor-20250521142942.png') center/cover no-repeat;background-color:var(--uv-black)}
+.uv-sales .uv-hero .uv-wrap{padding-block:76px 65px}
+.uv-sales .uv-badges,.uv-sales .uv-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.uv-sales .uv-badge{padding:5px 12px;border:1px solid #77747b;border-radius:999px;color:#fff;font-size:11px;font-weight:700}
+.uv-sales .uv-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;max-width:100%;padding:12px 20px;border:1px solid transparent;border-radius:999px;background:var(--uv-button);color:#fff!important;font-size:14px;font-weight:800;line-height:1.25;text-align:center;text-decoration:none!important;cursor:pointer}
+.uv-sales .uv-btn:hover{background:#b91d26}
+.uv-sales .uv-btn-outline{background:transparent;border-color:#c4c2c8}
+.uv-sales .uv-btn-outline:hover{background:#343138}
+.uv-sales .uv-nav{background:#101014;border-top:1px solid #37353a;border-bottom:1px solid #37353a}
+.uv-sales .uv-nav .uv-wrap{display:flex;flex-wrap:wrap;gap:8px;padding-block:12px}
+.uv-sales .uv-nav a{padding:7px 12px;border:1px solid #56535b;border-radius:999px;color:#fff;font-size:12px;font-weight:750;text-decoration:none}
+.uv-sales .uv-nav a:hover{background:#333037}
+.uv-sales section[id]{scroll-margin-top:90px}
+.uv-sales .uv-grid{display:grid;gap:16px;margin-top:26px}
+.uv-sales .uv-card{min-width:0;overflow:hidden;border:1px solid #dedbd6;border-radius:var(--uv-radius);background:#fff;box-shadow:0 12px 32px rgba(0,0,0,.07)}
+.uv-sales .uv-card-body{padding:23px}
+.uv-sales .uv-card h3+p{margin-top:10px}
+.uv-sales .uv-card img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover}
+.uv-sales .uv-number{display:inline-block;margin-bottom:8px;color:#a61822;font-size:13px;font-weight:900}
+.uv-sales .uv-link{color:#a61822!important;font-weight:800;text-underline-offset:.2em}
+.uv-sales .uv-dark .uv-link{color:#ff9396!important}
+.uv-sales .uv-card .uv-link{display:inline-block;margin-top:13px}
+.uv-sales .uv-book{display:grid;gap:26px;align-items:start}
+.uv-sales .uv-form{display:grid;gap:14px;padding:20px;border:1px solid #4a484e;border-radius:var(--uv-radius);background:var(--uv-card)}
+.uv-sales .uv-field{display:grid;gap:5px;min-width:0;color:#f6f6f8;font-size:13px;font-weight:750}
+.uv-sales .uv-field :is(input,select,textarea){width:100%;min-width:0;min-height:48px;margin:0;padding:9px 12px;border:1px solid #74717a;border-radius:12px;background:#121216!important;color:#fff!important;-webkit-text-fill-color:#fff;font-size:16px;font-weight:500;line-height:1.4;color-scheme:dark}
+.uv-sales .uv-field textarea{min-height:88px;resize:vertical}
+.uv-sales .uv-field input::placeholder,.uv-sales .uv-field textarea::placeholder{color:#bdbbc4;opacity:1}
+.uv-sales .uv-field input:-webkit-autofill{box-shadow:0 0 0 1000px #18181e inset!important;-webkit-text-fill-color:#fff!important}
+.uv-sales .uv-form [hidden]{display:none!important}
+.uv-sales .uv-form .uv-small{color:#c7c5ce;font-size:12px}
+.uv-sales :is(a,button,summary,input,select,textarea):focus-visible{outline:2px solid #e96c72;outline-offset:3px}
+.uv-sales .uv-faq{display:grid;gap:10px;margin-top:24px}
+.uv-sales details{border:1px solid #dedbd6;border-radius:17px;background:#fff}
+.uv-sales summary{padding:15px 18px;color:var(--uv-ink);font-size:15px;font-weight:800;cursor:pointer}
+.uv-sales details p{padding:0 18px 16px}
+.uv-sales .uv-related{margin-top:24px}
+@media(max-width:599px){.uv-sales .uv-actions>*{flex:1 1 100%}}
+@media(min-width:600px){.uv-sales .uv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.uv-sales .uv-form{grid-template-columns:repeat(2,minmax(0,1fr));padding:25px}.uv-sales .uv-wide{grid-column:1/-1}}
+@media(min-width:800px){.uv-sales .uv-wrap{padding:78px 32px}.uv-sales .uv-nav .uv-wrap{padding-block:12px}.uv-sales .uv-hero .uv-wrap{padding-block:98px 86px}.uv-sales .uv-three{grid-template-columns:repeat(3,minmax(0,1fr))}.uv-sales .uv-book{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:42px}}
+@media(min-width:1100px){.uv-sales .uv-wrap{padding-inline:40px}.uv-sales .uv-hero{min-height:560px}}
+.uv-sales .uv-hero-layout{display:grid;align-items:center;gap:28px;width:100%}.uv-sales .uv-hero-visual{margin:0}.uv-sales .uv-hero-visual img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:20px}.uv-sales .uv-hero-visual figcaption{color:var(--uv-muted);font-size:12px;margin-top:8px}.uv-sales .uv-examples{border-top:1px solid #dedbd6}.uv-sales .uv-examples figcaption p{margin-top:8px}.uv-sales .uv-gallery-note{margin-top:14px;font-size:13px}@media(min-width:900px){.uv-sales .uv-hero-layout{grid-template-columns:1fr 1fr;gap:42px}}
+.uv-sales h2.uv-card-h{max-width:none;font-size:clamp(20px,2.6vw,24px);line-height:1.2;font-weight:800;letter-spacing:-.02em}
+@media(min-width:800px){.uv-sales .uv-four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1300px){.uv-sales .uv-four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.single-post .post-navigation,.single-post nav.navigation.post-navigation{display:none!important}
+</style>
+<div class="uv-sales"><header class="uv-dark uv-hero"><div class="uv-wrap uv-hero-layout"><div>
+<span class="uv-kicker">ÚNICO Valencia · Servicio en tu espacio</span><h1>Camareros y barra móvil para eventos en Valencia</h1><p class="uv-lead">Llevamos barra móvil, coctelería y camareros a tu evento en Valencia y sus municipios: bodas, cumpleaños y fiestas privadas en casa, finca, terraza o piscina. Puedes contratar solo camareros, la barra con cócteles, DJ o la organización completa. Rellena el formulario y te preparamos el presupuesto por WhatsApp.</p>
+<div class="uv-badges"><span class="uv-badge">Camareros para eventos</span><span class="uv-badge">Barra móvil y cócteles</span><span class="uv-badge">Organización integral y DJ</span></div>
+<div class="uv-actions"><a class="uv-btn" href="#presupuesto-barra">Pedir presupuesto</a><a class="uv-btn uv-btn-outline" href="#opciones-barra">Ver servicios</a></div>
+</div><figure class="uv-hero-visual"><img src="https://unicovalencia.com/wp-content/uploads/2026/12/unico-barra-terraza-madera.jpg" width="1320" height="880" alt="Barra de madera clara y equipo de DJ en una terraza privada de Valencia" fetchpriority="high"><figcaption>Recreación de un montaje en terraza.</figcaption></figure></div></header><nav class="uv-nav" aria-label="En esta página"><div class="uv-wrap">
+<a href="#opciones-barra">Ver servicios</a><a href="#ideas-montaje">Ver montajes</a><a href="#presupuesto-barra">Pedir presupuesto</a><a href="#preguntas-barra">Preguntas frecuentes</a>
+</div></nav></div>
+<div class="uv-sales"><section id="opciones-barra"><div class="uv-wrap"><span class="uv-kicker">Elige el servicio</span><p class="uv-lead" style="margin-top:0">Elige qué quieres delegar: solo camareros, la barra móvil con cócteles, la barra de una boda o la celebración completa con DJ, en el espacio que hayas elegido.</p>
+<div class="uv-grid uv-four"><article class="uv-card"><div class="uv-card-body"><h2 class="uv-card-h">Camareros para eventos y fiestas privadas</h2><p>Si ya tienes barra, bebidas o catering, puedes contratar solo el personal de barra o pedir refuerzo para una parte del evento. Cuéntanos qué aporta el espacio y durante cuántas horas necesitas servicio.</p><p>ÚNICO no sirve comida: coordinamos la barra con tu catering. Si aún no tienes, puedes pedirlo a <a class="uv-link" href="https://aluacatering.es/">ALUA Catering</a>.</p></div></article><article class="uv-card"><div class="uv-card-body"><h2 class="uv-card-h">Barra móvil y coctelería para eventos</h2><p>Llevamos el servicio de barra al espacio de tu evento. Pide una propuesta de cócteles, bebidas y opciones sin alcohol e indica si necesitas barra móvil, hielo, vasos, refrigeración, montaje y recogida. Podemos valorar un formato de barra libre según invitados y duración.</p><a class="uv-link" href="https://unicovalencia.com/cocteles/">Ver los cócteles de ÚNICO</a></div></article><article class="uv-card"><div class="uv-card-body"><h2 class="uv-card-h">Cocteleros para bodas: cóctel de bienvenida y barra libre</h2><p>En una boda en una finca, llevamos barra móvil y camareros para servir el cóctel de bienvenida o cubrir la barra libre de la fiesta. Dinos el número de invitados y el horario y te preparamos la propuesta.</p></div></article><article class="uv-card"><div class="uv-card-body"><h2 class="uv-card-h">Organización integral con DJ</h2><p>Cuéntanos qué celebración tienes en mente, dónde será y cuánto quieres invertir. Podemos preparar una propuesta que reúna montaje, DJ, barra, bebidas y coordinación durante la fiesta. Acordamos contigo el horario y qué incluye cada servicio.</p></div></article></div>
+</div></section><section id="ideas-montaje" class="uv-wrap uv-examples" aria-label="Montaje para fiestas privadas"><h2>Fiestas de verano en Valencia: piscina, terraza o finca</h2><p class="uv-lead">Para una fiesta en piscina podemos montar la barra a la sombra, con hielo, bebidas frías y cócteles sin alcohol. Si eliges una terraza o una finca, coordinamos contigo dónde instalar la barra y el DJ. Antes del montaje revisamos el acceso, la electricidad y la opción de un espacio cubierto.</p><div class="uv-grid uv-three"><figure class="uv-card" style="margin:0"><img src="https://unicovalencia.com/wp-content/uploads/2026/12/unico-barra-movil-porche.jpg" alt="Barra de cócteles montada bajo un porche junto a la piscina" loading="lazy" decoding="async" style="aspect-ratio:3/2"><figcaption class="uv-card-body"><h3>Fiesta junto a la piscina</h3><p>Una barra bajo el porche, bebidas frías y cócteles para una fiesta privada de día.</p></figcaption></figure><figure class="uv-card" style="margin:0"><img src="https://unicovalencia.com/wp-content/uploads/2026/12/unico-barra-terraza-madera.jpg" alt="Barra móvil y equipo de DJ en una terraza privada al atardecer" loading="lazy" decoding="async" style="aspect-ratio:3/2"><figcaption class="uv-card-body"><h3>Cumpleaños en una terraza</h3><p>Barra de coctelería y equipo de DJ para un cumpleaños sorpresa al atardecer en tu terraza.</p></figcaption></figure><figure class="uv-card" style="margin:0"><img src="https://unicovalencia.com/wp-content/uploads/2026/12/barra-cocteleria-boda.jpg" alt="Barra de coctelería iluminada en el patio de una finca" loading="lazy" decoding="async" style="aspect-ratio:3/2"><figcaption class="uv-card-body"><h3>Boda en una finca</h3><p>Barra móvil y camareros para servir el cóctel de bienvenida o cubrir la barra libre de la fiesta.</p></figcaption></figure></div><p class="uv-gallery-note">Imágenes recreadas para ilustrar posibles montajes.</p></section></div>
+<div class="uv-sales"><section class="uv-dark" id="presupuesto-barra"><div class="uv-wrap uv-book"><div><span class="uv-kicker">Consulta directa</span><h2>Pide presupuesto para tu evento en Valencia</h2><p class="uv-lead">Envíanos la fecha, el municipio, el número de invitados y el horario. Si ya tienes un presupuesto orientativo, inclúyelo para que podamos plantearte una propuesta con los servicios que más te interesan.</p><p class="uv-related"><a class="uv-link" href="https://wa.me/34637030809?text=Hola%2C%20%C3%9ANICO%20Valencia.%20Quiero%20pedir%20presupuesto%20para%20un%20evento%20privado%20en%20mi%20espacio.%20Fecha%2C%20municipio%2C%20invitados%20y%20servicio%3A%20">Abrir WhatsApp directamente</a></p></div>
+<form class="uv-form" data-uv-quote="Hola, ÚNICO Valencia. Quiero pedir presupuesto para un evento privado en mi espacio.">
+<label class="uv-field uv-wide">Servicio<select name="Servicio" required><option value="">Selecciona una opción</option><option>Solo camareros</option><option>Organización integral del evento</option><option>Barra móvil, bebidas y coctelería</option><option>Refuerzo de personal</option><option>Quiero orientación</option></select></label>
+<label class="uv-field">Fecha<input name="Fecha" type="date" required></label>
+<label class="uv-field">Invitados<input name="Invitados" type="number" min="1" inputmode="numeric" required></label>
+<label class="uv-field">Municipio o barrio<input name="Municipio o barrio" type="text" maxlength="90" placeholder="Ej. Valencia, Extramurs" required></label>
+<label class="uv-field">Horario aproximado<input name="Horario" type="text" maxlength="60" placeholder="Ej. de 20:00 a 00:00" required></label>
+<label class="uv-field uv-wide">Presupuesto orientativo (€), opcional<input name="Presupuesto orientativo (€)" type="text" inputmode="text" maxlength="60" placeholder="Indica un importe o un rango"></label>
+<label class="uv-field uv-wide">Detalles opcionales<textarea name="Detalles" maxlength="350" placeholder="¿Celebras en una finca, una casa u otro espacio? ¿Necesitas DJ, montaje u otro servicio?"></textarea></label>
+<button class="uv-btn uv-wide" type="submit" disabled hidden>Consultar presupuesto por WhatsApp</button>
+<p class="uv-small uv-wide">El formulario prepara tu mensaje. Puedes revisarlo en WhatsApp antes de enviarlo. <a class="uv-link" href="https://unicovalencia.com/politica-de-privacidad/">Privacidad</a></p>
+</form></div></section></div><script>
+(() => {
+  const section = document.querySelector('#presupuesto-barra');
+  const form = section?.querySelector('form[data-uv-quote]');
+  const direct = section?.querySelector('a[href^="https://wa.me/"]');
+  if (!form || !direct) return;
+
+  const fromCard = new URLSearchParams(location.search).get('origen') === 'tarjeta_eventos';
+  const sourceLine = 'Origen: tarjeta «Eventos fuera del local» de la portada de ÚNICO.';
+  const tracker = () => {
+    if (!document.cookie.split(';').some(cookie => cookie.trim() === 'cmplz_statistics=allow')) return;
+    return window.__gtagTracker || window.gtag;
+  };
+  const measure = (name, params) => {
+    const send = tracker();
+    if (typeof send !== 'function') return false;
+    send('event', name, { send_to: 'G-S5ZTNSV0S0', ...params });
+    return true;
+  };
+
+  let arrivalSent = false;
+  function logArrival() {
+    if (fromCard && !arrivalSent) arrivalSent = measure('unico_eventos_llegada_tarjeta');
+  }
+  logArrival();
+  window.addEventListener('load', logArrival, { once: true });
+  document.addEventListener('cmplz_status_change', logArrival);
+
+  if (fromCard) {
+    const url = new URL(direct.href);
+    url.searchParams.set('text', url.searchParams.get('text').trimEnd() + '\n' + sourceLine);
+    direct.href = url.href;
+  }
+
+  function openWhatsApp(url, method) {
+    logArrival();
+    const eventName = fromCard ? 'unico_eventos_whatsapp_tarjeta' : 'unico_eventos_whatsapp_otras';
+    let opened = false;
+    const go = () => {
+      if (opened) return;
+      opened = true;
+      window.location.assign(url);
+    };
+    if (measure(eventName, { contact_method: method, event_callback: go, event_timeout: 350 })) {
+      window.setTimeout(go, 400);
+    } else {
+      go();
+    }
+  }
+
+  direct.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+      logArrival();
+      measure(fromCard ? 'unico_eventos_whatsapp_tarjeta' : 'unico_eventos_whatsapp_otras', { contact_method: 'directo' });
+      return;
+    }
+    event.preventDefault();
+    openWhatsApp(direct.href, 'directo');
+  });
+
+  const submit = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const lines = [form.dataset.uvQuote];
+    if (fromCard) lines.push(sourceLine);
+    for (const [key, value] of new FormData(form)) {
+      const clean = String(value).trim();
+      if (!clean) continue;
+      const shown = key === 'Fecha' ? clean.split('-').reverse().join('/') : clean;
+      lines.push(key + ': ' + shown);
+    }
+    openWhatsApp('https://wa.me/34637030809?text=' + encodeURIComponent(lines.join('\n')), 'formulario');
+  });
+  submit.disabled = false;
+  submit.hidden = false;
+})();
+</script>
+<div class="uv-sales"><section id="preguntas-barra"><div class="uv-wrap"><span class="uv-kicker">Preguntas frecuentes</span><h2>Preguntas sobre camareros, barra móvil y coctelería a domicilio</h2>
+<div class="uv-faq"><details><summary>¿Podéis montar una barra móvil para una fiesta en piscina?</summary><p>Sí. Indícanos el municipio, el horario y los invitados. Revisaremos dónde instalar la barra, qué material aporta el espacio y si necesitas bebidas, hielo, vasos, camareros o DJ.</p></details><details><summary>¿Podéis organizar un cumpleaños sorpresa en una finca o en casa?</summary><p>Sí. Indícanos el municipio, el tipo de espacio, el horario y los invitados. Revisaremos el acceso, el montaje y las condiciones del sitio para proponerte un formato que encaje.</p></details><details><summary>¿Puedo contratar solo camareros para mi evento?</summary><p>Sí. Si ya tienes el material y las bebidas, puedes contratar solo el personal de barra o un refuerzo para parte del evento. También puedes pedir solo la barra móvil con coctelería. Coordinamos el servicio con tu catering.</p></details><details><summary>¿Cuánto cuesta contratar barra o la organización completa?</summary><p>Depende de los invitados, la duración, el lugar y los servicios que quieras incluir. Si compartes un rango de presupuesto, podremos plantearte un formato ajustado a lo que tienes previsto invertir.</p></details></div>
+<div class="uv-final" style="margin:2rem 0 1rem;padding:1.5rem;border-radius:14px;text-align:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18)"><p style="margin:0 0 .4rem;font-size:1.2rem;font-weight:700">¿Hablamos de tu fiesta?</p><p style="margin:0 0 1rem">Cuéntanos fecha, municipio, invitados y qué servicio quieres, y te pasamos presupuesto.</p><div style="display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center"><a class="uv-btn" href="https://wa.me/34637030809?text=Hola%2C%20%C3%9ANICO%20Valencia.%20Quiero%20pedir%20presupuesto%20para%20un%20evento%20privado%20en%20mi%20espacio.%20Fecha%2C%20municipio%2C%20invitados%20y%20servicio%3A%20">Pedir presupuesto por WhatsApp</a><a class="uv-btn" href="#presupuesto-barra">Ir al formulario</a></div></div><p class="uv-related">Si buscáis un pub para reuniros, consulta las <a class="uv-link" href="https://unicovalencia.com/reservas-para-grupos-valencia/">reservas para grupos en ÚNICO e ICONIC</a>.</p></div></section></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Service", "name": "Camareros y barra móvil para eventos en Valencia", "serviceType": "Camareros y barra móvil para eventos", "url": "https://unicovalencia.com/barra-camareros-eventos-privados-valencia/", "description": "Barra móvil, coctelería, camareros, DJ u organización completa para bodas, cumpleaños y fiestas privadas en Valencia y sus municipios.", "areaServed": {"@type": "City", "name": "Valencia"}, "provider": {"@type": "BarOrPub", "name": "ÚNICO Valencia", "url": "https://unicovalencia.com/", "telephone": "+34637030809", "address": {"@type": "PostalAddress", "streetAddress": "Carrer de Joan Llorenç, 55", "addressLocality": "Valencia", "postalCode": "46008", "addressRegion": "Valencia", "addressCountry": "ES"}}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Podéis montar una barra móvil para una fiesta en piscina?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Indícanos el municipio, el horario y los invitados. Revisaremos dónde instalar la barra, qué material aporta el espacio y si necesitas bebidas, hielo, vasos, camareros o DJ."}}, {"@type": "Question", "name": "¿Podéis organizar un cumpleaños sorpresa en una finca o en casa?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Indícanos el municipio, el tipo de espacio, el horario y los invitados. Revisaremos el acceso, el montaje y las condiciones del sitio para proponerte un formato que encaje."}}, {"@type": "Question", "name": "¿Puedo contratar solo camareros para mi evento?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Si ya tienes el material y las bebidas, puedes contratar solo el personal de barra o un refuerzo para parte del evento. También puedes pedir solo la barra móvil con coctelería. Coordinamos el servicio con tu catering."}}, {"@type": "Question", "name": "¿Cuánto cuesta contratar barra o la organización completa?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de los invitados, la duración, el lugar y los servicios que quieras incluir. Si compartes un rango de presupuesto, podremos plantearte un formato ajustado a lo que tienes previsto invertir."}}]}]}</script>
+<!-- /wp:html -->
