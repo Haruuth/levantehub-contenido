@@ -4303,5 +4303,24 @@
     "viernes 11": [
       "levantehub · modelo-390-resumen-anual-iva (guía nueva; incluye el IVA anual de 2027 como apartado)"
     ]
+  },
+  "levantehub_temas_juntados_no_crear": {
+    "fecha": "2026-12-20",
+    "por": "Tuerca (orden del dueño: limpieza de LevanteHUB)",
+    "regla": "Romu, Monika y Lumen: NO crear más guías ni noticias de LevanteHUB sobre estos temas; ya hay UNA guía fuerte de cada uno. Si hay algo nuevo, se añade a esa guía fuerte.",
+    "temas": {
+      "mi web/negocio no aparece en Google, comprobar indexación": "/diagnostico/guias/como-saber-si-tu-negocio-aparece-en-google",
+      "alta, crear y verificar la ficha de Google / Google Maps": "/google-business/guias/crear-y-verificar-ficha-google-business",
+      "subir en el mapa (top 3 de Google Maps)": "/google-business/guias/como-aparecer-en-google-maps-valencia",
+      "ficha de Google suspendida, apelar": "/google-business/guias/apelar-ficha-suspendida",
+      "pedir o conseguir reseñas, enlace y QR de reseñas": "/google-business/guias/conseguir-resenas-google",
+      "reseñas negativas, plantillas, denunciar reseñas falsas": "/google-business/guias/responder-resenas-negativas-google-y-denunciar-falsas",
+      "Search Console, sitemap, indexación, informe de rendimiento, medir con Analytics": "/servicios-web/tutorial-sitemap-y-solicitar-indexacion-search-console",
+      "velocidad web, PageSpeed Insights": "/servicios-web/velocidad-web-movil",
+      "comprar dominio .es": "/servicios-web/comprar-dominio-es",
+      "aparecer en ChatGPT e IAs": "/academia/guias/aparecer-en-chatgpt-y-ias",
+      "cursos de SEO": "/cursos/seo-local-y-web-para-google-e-ias",
+      "cursos de ficha de Google": "/cursos/google-maps-y-resenas-para-negocios-locales"
+    }
   }
 }
