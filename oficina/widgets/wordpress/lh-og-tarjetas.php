@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Tarjetas para compartir
  * Description: Cada página lleva su tarjeta cuadrada 800x800 (foto real del negocio, logo original y 1-2 líneas grandes) cuando se comparte por WhatsApp, Facebook o X (orden del dueño, 20-dic-2026). Las tarjetas están en oficina/widgets/wordpress/og/<web>/ del repositorio Haruuth/levantehub-contenido; este complemento las sube una sola vez a la biblioteca de medios y cambia solo las etiquetas og:image / twitter:image de Yoast. No cambia nada visible de las páginas. Para deshacer una página, borra su línea del mapa.
- * Version: 1.1 (20-dic-2026): + revestimiento de Fachadas
+ * Version: 1.2 (20-dic-2026): + Charlie Brownie y La Pizca de Sal (OK del dueño en el chat)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -81,6 +81,32 @@ function lh_og_mapa() {
             '/aviso-legal/' => ['aviso-legal.jpg', 'f7aaba6e', 'Fachadas en Valencia · Fachadas Levante'],
             '/politica-de-privacidad/' => ['politica-de-privacidad.jpg', 'f7aaba6e', 'Fachadas en Valencia · Fachadas Levante'],
             '/politica-de-cookies/' => ['politica-de-cookies.jpg', 'f7aaba6e', 'Fachadas en Valencia · Fachadas Levante'],
+        ],
+        'charliebrownie.es' => [
+            '/' => ['inicio.jpg', 'a31a069e', 'Cocina fusión · Charlie Brownie'],
+            '/reservar/' => ['reservar.jpg', '1ea30cbd', 'Reserva tu mesa · Charlie Brownie'],
+            '/contacto/' => ['contacto.jpg', 'e6b980df', 'Contacto y reservas · Charlie Brownie'],
+            '/carta/' => ['carta.jpg', '05f5063b', 'Nuestra carta · Charlie Brownie'],
+            '/menu-del-dia-valencia/' => ['menu-del-dia-valencia.jpg', '9d109101', 'Menú del día · Charlie Brownie'],
+            '/menu-grupos-valencia/' => ['menu-grupos-valencia.jpg', 'b053a018', 'Menú para grupos · Charlie Brownie'],
+            '/que-comer-charlie-brownie-valencia/' => ['que-comer-charlie-brownie-valencia.jpg', '1ac614eb', 'Qué pedir en charlie · Charlie Brownie'],
+            '/aviso-legal/' => ['aviso-legal.jpg', '2e099afd', 'Cocina fusión · Charlie Brownie'],
+            '/politica-de-privacidad/' => ['politica-de-privacidad.jpg', '2e099afd', 'Cocina fusión · Charlie Brownie'],
+            '/politica-de-cookies/' => ['politica-de-cookies.jpg', '2e099afd', 'Cocina fusión · Charlie Brownie'],
+        ],
+        'lapizcadesal.es' => [
+            '/' => ['inicio.jpg', 'ecaa1202', 'La pizca de sal · La Pizca de Sal'],
+            '/menu-del-dia-valencia/' => ['menu-del-dia-valencia.jpg', '9cb03fc5', 'Menú del día · La Pizca de Sal'],
+            '/reserva-directa/' => ['reserva-directa.jpg', '7feb2705', 'Reserva tu mesa · La Pizca de Sal'],
+            '/reservar-mesa-restaurante-valencia/' => ['reservar-mesa-restaurante-valencia.jpg', '7feb2705', 'Reserva tu mesa · La Pizca de Sal'],
+            '/comidas-y-cenas-de-empresa/' => ['comidas-y-cenas-de-empresa.jpg', '0e117297', 'Comidas y cenas de empresa · La Pizca de Sal'],
+            '/menu-la-pizca-de-sal/' => ['menu-la-pizca-de-sal.jpg', 'a06a129d', 'Nuestro menú · La Pizca de Sal'],
+            '/carta-de-vinos/' => ['carta-de-vinos.jpg', 'c0690559', 'Carta de vinos · La Pizca de Sal'],
+            '/carta/' => ['carta.jpg', 'ed08627d', 'Nuestra carta · La Pizca de Sal'],
+            '/arroces-valencia-centro/' => ['arroces-valencia-centro.jpg', '482485c9', 'Arroces en Valencia · La Pizca de Sal'],
+            '/aviso-legal/' => ['aviso-legal.jpg', 'ecaa1202', 'La pizca de sal · La Pizca de Sal'],
+            '/politica-de-privacidad/' => ['politica-de-privacidad.jpg', 'ecaa1202', 'La pizca de sal · La Pizca de Sal'],
+            '/politica-de-cookies/' => ['politica-de-cookies.jpg', 'ecaa1202', 'La pizca de sal · La Pizca de Sal'],
         ],
         // MAPA-FIN
     ];
