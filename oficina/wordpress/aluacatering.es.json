@@ -923,5 +923,87 @@
   {
     "id": "2026-12-20-tuerca-wa-canapes-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-bautizos-donde",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "<!-- wp:group {\"className\":\"ab-section ab-service\"} -->",
+    "poner": "<!-- wp:group {\"className\":\"ab-section\"} -->\n<!-- wp:heading {\"anchor\":\"donde-celebrar-bautizo\"} -->\n<h2 id=\"donde-celebrar-bautizo\">Dónde celebrar el bautizo en Valencia: en casa, en una terraza o en un local</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p><strong>Puedes celebrar el bautizo en casa, en una terraza o en un local de Valencia:</strong> ALUA lleva el catering a la dirección que nos digas, con canapés y picoteo, buffet familiar o mesa dulce, y menús desde 25 € por persona. Si quieres, dejamos la mesa montada antes de que lleguen los invitados.</p>\n<!-- /wp:paragraph -->\n<!-- wp:group {\"className\":\"ab-grid\"} -->\n<!-- wp:group {\"className\":\"ab-card\"} -->\n<!-- wp:heading {\"level\":3} -->\n<h3>En casa</h3>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>El catering llega listo a tu casa. Si lo pides, dejamos la mesa montada antes de que lleguen los invitados y tú solo te ocupas de tu familia.</p>\n<!-- /wp:paragraph -->\n<!-- /wp:group -->\n<!-- wp:group {\"className\":\"ab-card\"} -->\n<!-- wp:heading {\"level\":3} -->\n<h3>En una terraza</h3>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>Para un aperitivo después de la ceremonia encajan los canapés y el picoteo: los invitados pueden conversar y moverse. Cuéntanos cómo es el espacio y lo organizamos.</p>\n<!-- /wp:paragraph -->\n<!-- /wp:group -->\n<!-- wp:group {\"className\":\"ab-card\"} -->\n<!-- wp:heading {\"level\":3} -->\n<h3>En un local que ya tengas</h3>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>Si ya tienes un local o salón, llevamos el menú allí. Según el espacio y el formato, podemos valorar bebidas, menaje y camareros.</p>\n<!-- /wp:paragraph -->\n<!-- /wp:group -->\n<!-- /wp:group -->\n<!-- /wp:group -->\n<!-- wp:group {\"className\":\"ab-section\"} -->\n<!-- wp:heading {\"anchor\":\"ideas-menu-bautizo\"} -->\n<h2 id=\"ideas-menu-bautizo\">Ideas de menú para un bautizo</h2>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>Tres formas de plantear el menú, según la hora y lo que quieras que dure la celebración:</p>\n<!-- /wp:paragraph -->\n<!-- wp:list -->\n<ul><li><strong>Aperitivo de pie:</strong> canapés y picoteo, con vasitos individuales, mini bocadillos y tablas de quesos y embutidos para compartir.</li><li><strong>Buffet familiar:</strong> una mesa para que cada invitado se sirva. Dinos cuántos adultos y niños vienen y ajustamos las cantidades.</li><li><strong>Mesa dulce para el café:</strong> postres para acompañar el café o cerrar el aperitivo. Dinos si ya tienes tarta.</li></ul>\n<!-- /wp:list -->\n<!-- wp:buttons -->\n<!-- wp:button -->\n<a href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20pedir%20presupuesto%20para%20un%20bautizo%20en%20Valencia.%0AFecha%3A%0AUbicaci%C3%B3n%3A%0AInvitados%20(adultos%20y%20ni%C3%B1os)%3A%0AHorario%3A%0AFormato%20o%20servicios%20que%20nos%20interesan%3A\">Pedir presupuesto por WhatsApp</a>\n<!-- /wp:button -->\n<!-- /wp:buttons -->\n<!-- /wp:group -->\n<!-- wp:group {\"className\":\"ab-section ab-service\"} -->",
+    "nota": "Tuerca 20-dic (propuesta de Romu aplicada sola: bautizos 285 impresiones en el puesto 48,7 sin clics; «celebrar bautizo valencia» 70 en el 55): apartados «Dónde celebrar el bautizo» e «Ideas de menú» (contenido)"
+  },
+  {
+    "id": "2026-12-20-tuerca-bautizos-donde-el",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "<div class=\"wp-block-group ab-section ab-service is-layout-flow wp-block-group-is-layout-flow\">",
+    "poner": "<div class=\"wp-block-group ab-section is-layout-flow wp-block-group-is-layout-flow\">\n<h2 class=\"wp-block-heading\" id=\"donde-celebrar-bautizo\">Dónde celebrar el bautizo en Valencia: en casa, en una terraza o en un local</h2>\n<p class=\"wp-block-paragraph\"><strong>Puedes celebrar el bautizo en casa, en una terraza o en un local de Valencia:</strong> ALUA lleva el catering a la dirección que nos digas, con canapés y picoteo, buffet familiar o mesa dulce, y menús desde 25 € por persona. Si quieres, dejamos la mesa montada antes de que lleguen los invitados.</p>\n<div class=\"wp-block-group ab-grid is-layout-flow wp-block-group-is-layout-flow\">\n<div class=\"wp-block-group ab-card is-layout-flow wp-block-group-is-layout-flow\">\n<h3 class=\"wp-block-heading\">En casa</h3>\n<p class=\"wp-block-paragraph\">El catering llega listo a tu casa. Si lo pides, dejamos la mesa montada antes de que lleguen los invitados y tú solo te ocupas de tu familia.</p>\n</div>\n<div class=\"wp-block-group ab-card is-layout-flow wp-block-group-is-layout-flow\">\n<h3 class=\"wp-block-heading\">En una terraza</h3>\n<p class=\"wp-block-paragraph\">Para un aperitivo después de la ceremonia encajan los canapés y el picoteo: los invitados pueden conversar y moverse. Cuéntanos cómo es el espacio y lo organizamos.</p>\n</div>\n<div class=\"wp-block-group ab-card is-layout-flow wp-block-group-is-layout-flow\">\n<h3 class=\"wp-block-heading\">En un local que ya tengas</h3>\n<p class=\"wp-block-paragraph\">Si ya tienes un local o salón, llevamos el menú allí. Según el espacio y el formato, podemos valorar bebidas, menaje y camareros.</p>\n</div>\n</div>\n</div>\n\n<div class=\"wp-block-group ab-section is-layout-flow wp-block-group-is-layout-flow\">\n<h2 class=\"wp-block-heading\" id=\"ideas-menu-bautizo\">Ideas de menú para un bautizo</h2>\n<p class=\"wp-block-paragraph\">Tres formas de plantear el menú, según la hora y lo que quieras que dure la celebración:</p>\n<ul class=\"wp-block-list\"><li><strong>Aperitivo de pie:</strong> canapés y picoteo, con vasitos individuales, mini bocadillos y tablas de quesos y embutidos para compartir.</li><li><strong>Buffet familiar:</strong> una mesa para que cada invitado se sirva. Dinos cuántos adultos y niños vienen y ajustamos las cantidades.</li><li><strong>Mesa dulce para el café:</strong> postres para acompañar el café o cerrar el aperitivo. Dinos si ya tienes tarta.</li></ul>\n<div class=\"wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex\">\n<div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20pedir%20presupuesto%20para%20un%20bautizo%20en%20Valencia.%0AFecha%3A%0AUbicaci%C3%B3n%3A%0AInvitados%20(adultos%20y%20ni%C3%B1os)%3A%0AHorario%3A%0AFormato%20o%20servicios%20que%20nos%20interesan%3A\">Pedir presupuesto por WhatsApp</a></div>\n</div>\n</div>\n\n<div class=\"wp-block-group ab-section ab-service is-layout-flow wp-block-group-is-layout-flow\">",
+    "nota": "Tuerca 20-dic (propuesta de Romu aplicada sola: bautizos 285 impresiones en el puesto 48,7 sin clics; «celebrar bautizo valencia» 70 en el 55): lo mismo en el diseño de Elementor"
+  },
+  {
+    "id": "2026-12-20-tuerca-bautizos-faq-precio",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "¿Cuánto cuesta el catering para un bautizo?",
+    "poner": "¿Cuánto cuesta el menú de un bautizo en Valencia?",
+    "nota": "Tuerca 20-dic (propuesta de Romu aplicada sola: bautizos 285 impresiones en el puesto 48,7 sin clics; «celebrar bautizo valencia» 70 en el 55): pregunta de precio con «menú de un bautizo en Valencia»"
+  },
+  {
+    "id": "2026-12-20-tuerca-bautizos-faq-donde",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "<!-- wp:group {\"className\":\"ab-qa\"} -->\n<!-- wp:heading {\"level\":3} -->\n<h3>¿Cómo se confirma la fecha?</h3>",
+    "poner": "<!-- wp:group {\"className\":\"ab-qa\"} -->\n<!-- wp:heading {\"level\":3} -->\n<h3>¿Dónde puedo celebrar el bautizo si no tengo local?</h3>\n<!-- /wp:heading -->\n<!-- wp:paragraph -->\n<p>Puedes celebrarlo en casa, en una terraza o en un local de Valencia: ALUA lleva el catering a la dirección que nos digas, con canapés, buffet familiar o mesa dulce desde 25 € por persona. Si quieres, dejamos la mesa montada antes de que lleguen los invitados.</p>\n<!-- /wp:paragraph -->\n<!-- /wp:group -->\n<!-- wp:group {\"className\":\"ab-qa\"} -->\n<!-- wp:heading {\"level\":3} -->\n<h3>¿Cómo se confirma la fecha?</h3>",
+    "nota": "Tuerca 20-dic (propuesta de Romu aplicada sola: bautizos 285 impresiones en el puesto 48,7 sin clics; «celebrar bautizo valencia» 70 en el 55): pregunta «¿Dónde puedo celebrar el bautizo si no tengo local?» (contenido)"
+  },
+  {
+    "id": "2026-12-20-tuerca-bautizos-faq-donde-el",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "<div class=\"wp-block-group ab-qa is-layout-flow wp-block-group-is-layout-flow\">\n<h3 class=\"wp-block-heading\">¿Cómo se confirma la fecha?</h3>",
+    "poner": "<div class=\"wp-block-group ab-qa is-layout-flow wp-block-group-is-layout-flow\">\n<h3 class=\"wp-block-heading\">¿Dónde puedo celebrar el bautizo si no tengo local?</h3>\n\n<p class=\"wp-block-paragraph\">Puedes celebrarlo en casa, en una terraza o en un local de Valencia: ALUA lleva el catering a la dirección que nos digas, con canapés, buffet familiar o mesa dulce desde 25 € por persona. Si quieres, dejamos la mesa montada antes de que lleguen los invitados.</p>\n</div>\n\n\n\n<div class=\"wp-block-group ab-qa is-layout-flow wp-block-group-is-layout-flow\">\n<h3 class=\"wp-block-heading\">¿Cómo se confirma la fecha?</h3>",
+    "nota": "Tuerca 20-dic (propuesta de Romu aplicada sola: bautizos 285 impresiones en el puesto 48,7 sin clics; «celebrar bautizo valencia» 70 en el 55): la misma pregunta en Elementor"
+  },
+  {
+    "id": "2026-12-20-tuerca-casera-tuppers",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "<section class=\"cc-sec dark\" id=\"oficinas\">",
+    "poner": "<section class=\"cc-sec\" id=\"tuppers\">\n<div class=\"cc-wrap\">\n<p class=\"cc-kicker\">Tu menú de la semana</p>\n<h2>Tuppers de comida casera a domicilio en Valencia</h2>\n<p class=\"cc-read cc-lead\">En ALUA preparamos menús diarios y semanales de comida casera y te los dejamos listos para comer, en casa o en la oficina. Te los llevamos a domicilio en Valencia o los recoges tú. Escríbenos por WhatsApp los días, cuántas personas sois y la dirección, y te confirmamos el pedido.</p>\n<div class=\"cc-grid g3\">\n<div class=\"cc-card\"><span class=\"cc-num\">1</span><h3>Elige los días</h3><p>Un día suelto, varios o toda la semana: tú decides qué días quieres comer casero sin cocinar.</p></div>\n<div class=\"cc-card\"><span class=\"cc-num\">2</span><h3>Dinos cuántos sois y dónde</h3><p>Para ti, para tu familia o para el equipo de la oficina, y la dirección de entrega.</p></div>\n<div class=\"cc-card\"><span class=\"cc-num\">3</span><h3>Te lo llevamos o lo recoges</h3><p>Te lo llevamos a domicilio en Valencia o lo preparamos para que lo recojas. Te confirmamos el menú, el precio y la hora.</p></div>\n</div>\n<div class=\"cc-btns\">\n<a class=\"cc-btn\" href=\"https://wa.me/34653058456?text=Hola%2C%20ALUA%20Catering.%20Quiero%20tuppers%20de%20comida%20casera%20para%20la%20semana.%0AD%C3%ADas%3A%0APersonas%3A%0ADirecci%C3%B3n%3A\" target=\"_blank\" rel=\"noopener\">Pedir tuppers para la semana por WhatsApp</a>\n</div>\n</div>\n</section>\n\n<section class=\"cc-sec dark\" id=\"oficinas\">",
+    "nota": "Tuerca 20-dic (propuesta de Romu aplicada sola: «tuppers a domicilio valencia» puesto 26,6 y «tuppers de comida casera a domicilio valencia» 22,7 sin clics; la palabra «tupper» no estaba): apartado #tuppers"
+  },
+  {
+    "id": "2026-12-20-tuerca-casera-tuppers-faq",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "<details><summary>¿Cómo se pide la comida para llevar?</summary>",
+    "poner": "<details><summary>¿Hacéis tuppers de comida casera para toda la semana?</summary><p>En ALUA preparamos menús diarios y semanales de comida casera y te los dejamos listos para comer, en casa o en la oficina. Te los llevamos a domicilio en Valencia o los recoges tú. Escríbenos por WhatsApp los días, cuántas personas sois y la dirección, y te confirmamos el pedido.</p></details>\n<details><summary>¿Cómo se pide la comida para llevar?</summary>",
+    "nota": "Tuerca 20-dic (propuesta de Romu aplicada sola: «tuppers a domicilio valencia» puesto 26,6 y «tuppers de comida casera a domicilio valencia» 22,7 sin clics; la palabra «tupper» no estaba): pregunta frecuente"
+  },
+  {
+    "id": "2026-12-20-tuerca-casera-tuppers-ld",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "{\"@type\":\"Question\",\"name\":\"¿Cómo se pide la comida para llevar?\"",
+    "poner": "{\"@type\":\"Question\",\"name\":\"¿Hacéis tuppers de comida casera para toda la semana?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"En ALUA preparamos menús diarios y semanales de comida casera y te los dejamos listos para comer, en casa o en la oficina. Te los llevamos a domicilio en Valencia o los recoges tú. Escríbenos por WhatsApp los días, cuántas personas sois y la dirección, y te confirmamos el pedido.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo se pide la comida para llevar?\"",
+    "nota": "Tuerca 20-dic (propuesta de Romu aplicada sola: «tuppers a domicilio valencia» puesto 26,6 y «tuppers de comida casera a domicilio valencia» 22,7 sin clics; la palabra «tupper» no estaba): la misma pregunta en el FAQPage que ya existe"
+  },
+  {
+    "id": "2026-12-20-tuerca-cumple-enlace-bautizos",
+    "accion": "reemplazar",
+    "post_id": 2991,
+    "buscar": "catering a domicilio en Valencia</a>.</p>",
+    "poner": "catering a domicilio en Valencia</a>. Y si la celebración es un bautizo, tenemos <a href=\"https://aluacatering.es/catering-para-bautizos-en-valencia/\">catering para bautizos en Valencia</a>.</p>",
+    "nota": "Tuerca 20-dic (Romu): enlace de cumpleaños a bautizos"
+  },
+  {
+    "id": "2026-12-20-tuerca-seo-ajustes-39-alua",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 20-dic (Romu): título de bautizos «desde 25 €», preguntas y Service de bautizos, descripción de comida casera con tuppers y enlace de la portada a #tuppers"
+  },
+  {
+    "id": "2026-12-20-tuerca-bautizos-tuppers-purgar",
+    "accion": "purgar"
   }
 ]

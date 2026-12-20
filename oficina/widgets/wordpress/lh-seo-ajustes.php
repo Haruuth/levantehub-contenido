@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.8 (20-dic-2026)
+ * Version: 3.9 (20-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -47,7 +47,12 @@ function lh_seo_ajuste() {
             '/comida-casera-para-llevar-en-valencia/' => [
                 't' => 'Comida casera a domicilio en Valencia y para llevar | ALUA',
                 // 16-dic (Tuerca, recomendación 2 de Álex): «comida para empresas a domicilio» 25 impresiones en el puesto 12,4 sin clics (Search Console 16-nov a 13-dic).
-                'd' => 'Comida casera y comida para empresas a domicilio en Valencia: menú del día listo para comer en la oficina o en casa. Pide por WhatsApp con ALUA.',
+                // 20-dic (Tuerca, propuesta de Romu aplicada sola): «tuppers a domicilio valencia» en el puesto 26,6 y «tuppers de comida casera a domicilio valencia» en el 22,7, sin clics (Search Console 20-nov a 17-dic); «tuppers a domicilio» 880/mes en enero (España).
+                'd' => 'Comida casera a domicilio en Valencia: menú del día y tuppers para la semana, en casa, en la oficina o para empresas. Pide por WhatsApp con ALUA.',
+            ],
+            // 20-dic (Tuerca, propuesta de Romu aplicada sola): bautizos 285 impresiones en el puesto 48,7 sin clics; «precio menu bautizo valencia» 65 en el 52-55 (Search Console 20-nov a 17-dic). Precio ya publicado (desde 25 €). Descripción sin tocar.
+            '/catering-para-bautizos-en-valencia/' => [
+                't' => 'Catering para bautizos en Valencia: menú desde 25 € | ALUA',
             ],
             '/menu-navidad-a-domicilio-valencia/' => [
                 't' => 'Menú de Navidad 2026 a domicilio en Valencia por 35 €/persona',
@@ -258,6 +263,17 @@ add_filter('elementor/widget/render_content', function ($html, $widget) {
        . '<a href="https://aluacatering.es/catering-para-empresas-en-valencia/"' . $a . '>catering para empresas</a> · '
        . '<a href="https://aluacatering.es/menu-navidad-a-domicilio-valencia/"' . $a . '>menú de Navidad a domicilio</a> · '
        . '<a href="https://aluacatering.es/catering-para-bautizos-en-valencia/"' . $a . '>catering para bautizos</a> · '
-       . '<a href="https://aluacatering.es/coffee-break-valencia/"' . $a . '>coffee break en Valencia</a></p>';
+       . '<a href="https://aluacatering.es/coffee-break-valencia/"' . $a . '>coffee break en Valencia</a> · '
+       . '<a href="https://aluacatering.es/comida-casera-para-llevar-en-valencia/#tuppers"' . $a . '>tuppers de comida casera</a></p>';
     return preg_replace('~(<p class="alua-p alua-mas-servicios"[^>]*>.*?</p>)~su', '$1' . $b, $html, 1);
 }, 22, 2);
+
+
+// 20-dic (Tuerca, propuesta de Romu aplicada sola): la página de bautizos de ALUA solo tenía datos estructurados de artículo (Yoast).
+// Se añaden sus 5 preguntas frecuentes (FAQPage, una sola vez) y el servicio con el precio ya publicado (desde 25 € por persona). Para deshacer, borra este bloque.
+add_action('wp_head', function () {
+    $host = strtolower(preg_replace('/^www\./', '', $_SERVER['HTTP_HOST'] ?? ''));
+    $path = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
+    if ($host !== 'aluacatering.es' || $path !== '/catering-para-bautizos-en-valencia/') return;
+    echo "\n" . '<script type="application/ld+json">' . '{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "@id": "https://aluacatering.es/catering-para-bautizos-en-valencia/#preguntas", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta el menú de un bautizo en Valencia?", "acceptedAnswer": {"@type": "Answer", "text": "Los menús para bautizos de ALUA empiezan desde 25 € por persona. El presupuesto final depende del menú, del número de invitados, de la ubicación y de los servicios que quieras añadir. Indícanos si necesitas solo la entrega o también montaje, bebida, menaje o personal."}}, {"@type": "Question", "name": "¿Podéis adaptar la propuesta si vienen niños?", "acceptedAnswer": {"@type": "Answer", "text": "Dinos cuántos adultos y niños esperas y si hay preferencias, alergias o intolerancias. Revisaremos qué opciones podemos ofrecer para ese menú antes de cerrar la propuesta."}}, {"@type": "Question", "name": "¿Podéis llevar el catering a las afueras de Valencia?", "acceptedAnswer": {"@type": "Answer", "text": "Indícanos el municipio y la dirección del evento. Con esos datos podemos confirmar disponibilidad y valorar el traslado y el montaje."}}, {"@type": "Question", "name": "¿Dónde puedo celebrar el bautizo si no tengo local?", "acceptedAnswer": {"@type": "Answer", "text": "Puedes celebrarlo en casa, en una terraza o en un local de Valencia: ALUA lleva el catering a la dirección que nos digas, con canapés, buffet familiar o mesa dulce desde 25 € por persona. Si quieres, dejamos la mesa montada antes de que lleguen los invitados."}}, {"@type": "Question", "name": "¿Cómo se confirma la fecha?", "acceptedAnswer": {"@type": "Answer", "text": "Primero consultamos disponibilidad y concretamos el servicio. Según las condiciones de reserva de ALUA, una vez aceptado el presupuesto se solicita un anticipo para confirmar el servicio."}}]}, {"@type": "Service", "name": "Catering para bautizos", "serviceType": "Catering para bautizos", "url": "https://aluacatering.es/catering-para-bautizos-en-valencia/", "areaServed": {"@type": "City", "name": "Valencia"}, "provider": {"@id": "https://aluacatering.es/#negocio-local", "@type": "FoodEstablishment", "name": "ALUA Catering", "url": "https://aluacatering.es/", "telephone": "+34653058456"}, "offers": {"@type": "Offer", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "25", "priceCurrency": "EUR", "unitText": "por persona"}}}]}' . '</script>' . "\n";
+}, 30);
