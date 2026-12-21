@@ -907,5 +907,26 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-og-tarjetas.php",
     "nota": "Tuerca 20-dic: lh-og-tarjetas 1.2, tarjetas para compartir también en Charlie Brownie y La Pizca de Sal (OK del dueño en el chat, 20-dic 20:12)"
+  },
+  {
+    "id": "2026-12-21-monika-impermeabilizacion-fachadas",
+    "accion": "guardar",
+    "tipo": "post",
+    "estado": "publish",
+    "titulo": "Impermeabilización de fachadas en Valencia: cuándo hace falta y qué sistema elegir",
+    "slug": "impermeabilizacion-de-fachadas-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/impermeabilizacion-de-fachadas-valencia.html",
+    "extracto": "¿Entra agua o humedad por la fachada? Cómo saber si viene de la fachada, qué sistema conviene (sellado, siloxano, pintura elástica o hidrofugante), quién paga en una comunidad y cómo se hace sin andamio en Valencia.",
+    "seo_titulo": "Impermeabilización de fachadas en Valencia: sistemas",
+    "seo_desc": "¿Entra humedad por la fachada? Cómo saber si viene de fuera, qué sistema conviene (siloxano, elástica, hidrofugante) y cómo se hace sin andamio en Valencia.",
+    "categorias": [
+      1
+    ],
+    "imagen_url": "https://fachadaslevante.es/wp-content/uploads/2026/11/fachadas-levante-worker-google-original.jpg",
+    "imagen_alt": "Operario de Fachadas Levante trabajando colgado con cuerdas en una fachada de Valencia"
+  },
+  {
+    "id": "2026-12-21-monika-impermeabilizacion-fachadas-purgar",
+    "accion": "purgar"
   }
 ]
