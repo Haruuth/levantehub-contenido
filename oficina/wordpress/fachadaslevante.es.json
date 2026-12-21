@@ -965,5 +965,28 @@
   {
     "id": "2026-12-21-monika-impermeabilizacion-fachadas-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-21-monika-impermeabilizacion-fachadas-movil",
+    "accion": "guardar",
+    "tipo": "post",
+    "estado": "publish",
+    "titulo": "Impermeabilización de fachadas en Valencia: cuándo hace falta y qué sistema elegir",
+    "slug": "impermeabilizacion-de-fachadas-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/impermeabilizacion-de-fachadas-valencia.html",
+    "extracto": "¿Entra agua o humedad por la fachada? Cómo saber si viene de la fachada, qué sistema conviene (sellado, siloxano, pintura elástica o hidrofugante), quién paga en una comunidad y cómo se hace sin andamio en Valencia.",
+    "seo_titulo": "Impermeabilización de fachadas en Valencia: sistemas",
+    "seo_desc": "¿Entra humedad por la fachada? Cómo saber si viene de fuera, qué sistema conviene (siloxano, elástica, hidrofugante) y cómo se hace sin andamio en Valencia.",
+    "categorias": [
+      1
+    ],
+    "imagen_url": "https://fachadaslevante.es/wp-content/uploads/2026/11/fachadas-levante-worker-google-original.jpg",
+    "imagen_alt": "Operario de Fachadas Levante trabajando colgado con cuerdas en una fachada de Valencia",
+    "post_id": 2432,
+    "nota": "H1 sin partir la palabra en el móvil"
+  },
+  {
+    "id": "2026-12-21-monika-impermeabilizacion-fachadas-purgar-3",
+    "accion": "purgar"
   }
 ]
