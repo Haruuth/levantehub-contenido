@@ -202,3 +202,5 @@
 ## ÚNICO · Romu 21-dic-2026
 - Publicación en la ficha «Alquila ÚNICO a mediodía (12:00-17:30, hasta 70 personas)» enlazando a https://unicovalencia.com/local-para-eventos-valencia/#exclusiva: «sala de eventos valencia» sube a 210 búsquedas en abril y «alquiler local por horas valencia» 210/mes (Keyword Planner). Datos ya publicados por el dueño; precio a consultar.
 - Enero: publicación de cumpleaños y quedadas de grupo enlazando a /reservas-para-grupos-valencia/ (la de Navidad caduca el 26-dic).
+
+- 21-dic (Romu, ALUA): en enero, una publicación en la ficha de ALUA sobre «desayunos y coffee break para empresas en Valencia» (vuelta al trabajo; «working lunch» y «comedor de empresa» tienen su pico en enero, KP) y, a principios de febrero, otra de eventos de empresa («catering eventos valencia» 140 en febrero, KP 21-dic). Sin precios que el dueño no haya publicado.
