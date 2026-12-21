@@ -988,5 +988,16 @@
   {
     "id": "2026-12-21-monika-impermeabilizacion-fachadas-purgar-3",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-21-monika-impermeabilizacion-fachadas-movil-2",
+    "accion": "reemplazar",
+    "post_id": 2432,
+    "buscar": "font-size:clamp(28px,8.4vw,40px)",
+    "poner": "font-size:clamp(26px,7.4vw,36px)"
+  },
+  {
+    "id": "2026-12-21-monika-impermeabilizacion-fachadas-purgar-4",
+    "accion": "purgar"
   }
 ]
