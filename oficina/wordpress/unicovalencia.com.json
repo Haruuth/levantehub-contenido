@@ -689,5 +689,16 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-og-tarjetas.php",
     "nota": "Tuerca 20-dic: lh-og-tarjetas 1.2, tarjetas para compartir también en Charlie Brownie y La Pizca de Sal (OK del dueño en el chat, 20-dic 20:12)"
+  },
+  {
+    "id": "2026-12-21-tuerca-grupos-enlace-sala-eventos",
+    "accion": "reemplazar",
+    "post_id": 19987,
+    "buscar": "Mira cómo organizamos eventos en nuestro <a class=\"uv-link\" href=\"https://unicovalencia.com/local-para-eventos-valencia/\">local para eventos en Valencia</a>.</p>",
+    "poner": "Mira cómo organizamos eventos en nuestro <a class=\"uv-link\" href=\"https://unicovalencia.com/local-para-eventos-valencia/\">local para eventos en Valencia</a> o, a mediodía, alquila ÚNICO en exclusiva como <a class=\"uv-link\" href=\"https://unicovalencia.com/local-para-eventos-valencia/#exclusiva\">espacio para eventos en Valencia</a> (12:00 a 17:30, hasta 70 personas).</p>"
+  },
+  {
+    "id": "2026-12-21-tuerca-grupos-enlace-sala-eventos-purgar",
+    "accion": "purgar"
   }
 ]
