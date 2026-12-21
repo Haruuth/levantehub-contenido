@@ -952,5 +952,18 @@
   {
     "id": "2026-12-21-tuerca-ite-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-21-monika-impermeabilizacion-fachadas-titulo",
+    "accion": "meta",
+    "post_id": 2432,
+    "meta": {
+      "site-post-title": "disabled"
+    },
+    "nota": "Un solo H1: la guía ya lleva el suyo"
+  },
+  {
+    "id": "2026-12-21-monika-impermeabilizacion-fachadas-purgar-2",
+    "accion": "purgar"
   }
 ]
