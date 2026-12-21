@@ -24,6 +24,56 @@
   "prioridad": "1 (urgente: el pico es ahora; si se publica antes de Navidad aún recoge enero)"
  },
  {
+  "herramienta": "Convertir fotos HEIC del iPhone a JPG en el navegador (sin subir las fotos a ningún servidor; varias a la vez)",
+  "busqueda": "convertir heic a jpg / heic a jpg",
+  "volumen": "convertir heic a jpg 9.900/mes España (12.100 en dic-2025: pico ahora, fotos de Navidad); competencia de anuncios BAJA (puja hasta 0,23 €)",
+  "fuente": "Google Ads Keyword Planner (API), 21-dic-2026",
+  "tendencia": "estable todo el año, sube en diciembre",
+  "competencia": "WebSearch 21-dic: Adobe Express, Canva (4 versiones de país), FreeConvert, Cloudinary, Zamzar, ezgif, CapCut, Kapwing, Wix. Casi todos piden subir la foto a su servidor o registrarse",
+  "huecos": "ninguno insiste en la privacidad (convertir en el propio móvil u ordenador, sin subir nada) ni explica para qué sirve en un negocio (subir fotos a la web, a la ficha de Google o a WhatsApp, que no aceptan bien HEIC)",
+  "titulo_sugerido": "Convertir HEIC a JPG gratis, sin subir tus fotos | LevanteHUB",
+  "descripcion_sugerida": "Pasa las fotos HEIC del iPhone a JPG en tu navegador, varias a la vez y sin subirlas a ningún servidor. Listas para tu web, tu ficha de Google o WhatsApp.",
+  "slug_sugerido": "/herramientas/convertir-heic-a-jpg",
+  "enlaces_internos": [
+   "/herramientas/comprimir-imagen (si existe el compresor) o la herramienta de imágenes WebP",
+   "/google-business (fotos de la ficha)",
+   "/servicios-web/velocidad-web-movil"
+  ],
+  "faqs": [
+   "¿Qué es un archivo HEIC?",
+   "¿Se pierde calidad al pasar de HEIC a JPG?",
+   "¿Mis fotos se suben a algún sitio?",
+   "¿Cómo hago que el iPhone haga las fotos en JPG?",
+   "¿Qué formato de foto acepta la ficha de Google?"
+  ],
+  "prioridad": "alta (mucho volumen, competencia baja, pico ahora)",
+  "fecha": "2026-12-21"
+ },
+ {
+  "herramienta": "Generador de carteles para el local: cerrado por vacaciones, horario, festivos y «volvemos el día…» (PDF A4 listo para imprimir)",
+  "busqueda": "cartel cerrado por vacaciones / generador de horarios / plantilla horario comercial / cartel horario negocio",
+  "volumen": "cartel cerrado por vacaciones 880/mes España (2.900 en ago-2026); generador de horarios 110 (320 en sep); plantilla horario comercial 40; cartel horario negocio 10",
+  "fuente": "Google Ads Keyword Planner (API), 21-dic-2026",
+  "tendencia": "picos en agosto y en Navidad-Reyes",
+  "competencia": "WebSearch 21-dic: yo-facturo.com tiene un «Generador de carteles para el local», visu.network «Carteles para imprimir para tu negocio», el resto son plantillas de Canva y MiriCanvas (piden cuenta)",
+  "huecos": "sin registro, en PDF A4 directo y con el recordatorio de cambiar también el horario de la ficha de Google (enlace a la guía)",
+  "titulo_sugerido": "Cartel de cerrado por vacaciones y horario para imprimir gratis",
+  "descripcion_sugerida": "Crea en un minuto el cartel de tu local: cerrado por vacaciones, horario de Navidad o festivos. Descarga el PDF sin registrarte y ponlo también en Google.",
+  "slug_sugerido": "/herramientas/cartel-cerrado-por-vacaciones",
+  "enlaces_internos": [
+   "/google-business/guias/horarios-especiales-festivos-ficha-google-negocio",
+   "/google-business",
+   "/herramientas"
+  ],
+  "faqs": [
+   "¿Qué debe poner un cartel de cerrado por vacaciones?",
+   "¿Con cuánta antelación lo pongo?",
+   "¿Tengo que cambiar también el horario en Google Maps?"
+  ],
+  "prioridad": "media (publicar antes de junio para el pico de agosto; sirve también en Navidad)",
+  "fecha": "2026-12-21"
+ },
+ {
   "herramienta": "MEJORAR la herramienta que ya existe: generador de enlace de WhatsApp (https://levantehub.es/herramientas/generador-enlace-whatsapp)",
   "busqueda": "link whatsapp / crear enlace whatsapp / generador enlace whatsapp",
   "volumen": "link whatsapp 1.000/mes España (1.600 en mar) y 170 Valencia; crear enlace whatsapp 260 España (390 en ene); generador enlace whatsapp 90 España (210 en feb)",
@@ -674,7 +724,7 @@
  {
   "herramienta": "Comprobador de velocidad de tu web en el móvil (con los datos de Google PageSpeed Insights, explicado en español)",
   "busqueda": "velocidad web / test velocidad web / google insights mobile / pagespeed insights",
-  "volumen": "velocidad web 480/mes y test velocidad web 170/mes (España); «google insights mobile» sin dato de volumen",
+  "volumen": "velocidad web 480/mes y test velocidad web 170/mes (España); «google insights mobile» sin dato de volumen · 21-dic: test velocidad web 170/mes (260 en abr); velocidad pagina web 110 (170 en sep); comprobar velocidad web 40. Search Console: «google insights mobile» da 246 apariciones en 28 d a nuestras guías (puesto 16-20; la mejor está en inglés y en noindex) → conviene que la herramienta esté en español",
   "fuente": "Google Ads Keyword Planner (API), seguimiento/datos/keywords/ultimo.json del 17-dic-2026 · Search Console (dato de Álex, recomendaciones del 17-dic): «google insights mobile» 246 impresiones en el puesto 17,3 sin clics; Google solo encuentra la guía en inglés /en/guides/page-speed-mobile (226 impresiones, puesto 24,4)",
   "tendencia": "sin dato",
   "competencia": "Keyword Planner: competencia de anuncios BAJA en «velocidad web» y «test velocidad web»",
