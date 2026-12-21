@@ -3313,7 +3313,8 @@
       "enlaces_internos": [
         "/pintura-de-fachadas-valencia/",
         "/presupuesto-fachadas-valencia/"
-      ]
+      ],
+      "nota_romu_21dic": "Incluir una línea sobre fachadas de ladrillo caravista (limpieza e hidrofugado): «fachada ladrillo caravista» 70/mes en España, 10 en Valencia (Keyword Planner API, 21-dic). No hablar de grafitis (no consta que lo hagamos)."
     },
     {
       "web": "levantehub",
@@ -4103,7 +4104,13 @@
         "https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/",
         "https://fachadaslevante.es/presupuesto-fachadas-valencia/"
       ],
-      "creado_por": "Romu 19-dic"
+      "creado_por": "Romu 19-dic",
+      "busquedas_secundarias": [
+        "pasivado de armaduras",
+        "reparacion de hormigon",
+        "hierros oxidados balcon"
+      ],
+      "nota_romu_21dic": "Añadir un apartado «Hierros oxidados y pasivado de armaduras»: «pasivado de armaduras» 30/mes en Valencia y 210 en España (pico marzo-mayo 260), «reparacion de hormigon» 10 en Valencia y 90 en España (Keyword Planner API, 21-dic). Enlazar a /reparacion-de-grietas-valencia/ (balcones y frentes de forjado) y /reformas-y-restauracion-valencia/."
     },
     {
       "web": "unicovalencia",
