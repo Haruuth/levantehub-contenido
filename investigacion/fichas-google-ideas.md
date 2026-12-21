@@ -198,3 +198,7 @@
 ## Fachadas Levante · Romu 21-dic-2026 (05:17)
 - La ficha sale en el puesto 1,2 de «trabajos verticales valencia» (223 veces en 28 días hasta el 18-dic) y en el 2-4 de «trabajos verticales», «trabajo vertical valencia», «empresa de trabajos verticales valencia», «tejados valencia» y «limpieza de fachadas valencia» (Search Console, enlace de la ficha). Solo 1 clic a la web: el resto llama o pide ruta desde la ficha. Que la ficha tenga fotos reales recientes de trabajos verticales y una publicación en enero (pico de «trabajos verticales valencia»: 590 en febrero, Keyword Planner) con enlace a https://fachadaslevante.es/servicios-de-trabajos-verticales-en-valencia/ .
 - La ficha también sale para «instalaciones de pladur valencia» (42 veces, puesto 2) y «restauracion de suelo valencia» (25, puesto 2,5), que no son servicios de Fachadas Levante. Revisar la lista de servicios y categorías de la ficha y quitar lo que no se hace (pladur, suelos) para que Google la enseñe en búsquedas de fachadas y no gaste apariciones en otras.
+
+## ÚNICO · Romu 21-dic-2026
+- Publicación en la ficha «Alquila ÚNICO a mediodía (12:00-17:30, hasta 70 personas)» enlazando a https://unicovalencia.com/local-para-eventos-valencia/#exclusiva: «sala de eventos valencia» sube a 210 búsquedas en abril y «alquiler local por horas valencia» 210/mes (Keyword Planner). Datos ya publicados por el dueño; precio a consultar.
+- Enero: publicación de cumpleaños y quedadas de grupo enlazando a /reservas-para-grupos-valencia/ (la de Navidad caduca el 26-dic).
