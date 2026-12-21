@@ -49,3 +49,6 @@ fecha | ficha | tema | enlace del botón
 2026-12-18 | Vahe Photo | (pendiente del 17-dic) Comuniones y bautizos: foto, vídeo, reels y dron; pedir fecha por WhatsApp | https://wa.me/34633878699?text=Hola%20Vahe%2C%20quiero%20pedir%20presupuesto%20para%20mi%20boda
 2026-12-19 | LevanteHUB | Herramienta gratis: generador de firma de email (teléfono, WhatsApp, web, redes, logo y enlace de reseñas; Gmail, Outlook y Apple Mail) | https://levantehub.es/herramientas/generador-firma-email
 2026-12-20 | LevanteHUB | Guía: apelar una ficha de Google suspendida (corregir antes, pruebas según tipo de negocio, una sola apelación con ID de caso) | https://levantehub.es/google-business/guias/apelar-ficha-suspendida
+2026-12-21 | LevanteHUB | Curso gratis: Kit Digital, qué pasa ahora y cómo digitalizar tu negocio sin esperar (6 lecciones, 1 h) | https://levantehub.es/cursos/kit-digital-que-hacer-ahora
+2026-12-21 | Reformanova SL | Reparación de tejados y goteras tras las lluvias de diciembre, con trabajos verticales sin andamio | Llamar 642 58 00 70
+2026-12-21 | Fachadas Levante | Impermeabilización de fachadas sin andamio (sellado + siloxano, pintura elástica o hidrofugante) y guía nueva en la web | https://fachadaslevante.es/presupuesto-fachadas-valencia/
