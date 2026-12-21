@@ -1,9 +1,9 @@
-Fecha: 2026-12-14 (hora Madrid 05:00)
-Título: Curso de SEO gratis para tu negocio: aparece en Google sin pagar
-URL: https://levantehub.es/cursos/curso-seo-gratis-negocio-local (curl: 200, título de la página comprobado)
-Tema: «curso seo gratis» 210/mes, «curso seo» 390, «que es el seo» 1.300, «palabras clave» 880 (Keyword Planner, España, datos de Romu). Prioridad 3 de Romu; el GEO (prioridad 2) ya se publicó el 7-dic.
-Temario: 1 Qué es el SEO y cómo decide Google · 2 Palabras clave · 3 Ficha de Google (incl. zona de servicio) · 4 Reseñas · 5 Tu web: página por servicio y zona · 6 Directorios, Search Console y rutina semanal.
-Ejercicios: 6 (uno por lección) · FAQ: 7 · Fuentes: 6 (https)
-Vídeos: 6 lecciones con voz de Lumen (media/2026-12-14_curso-seo-gratis-negocio-local/leccion-N.mp4, 15-20 s). Una generación ElevenLabs por lección en un solo flow (~890 créditos). Sin reel ni Short (Instagram y YouTube pausados).
+Fecha: 2026-12-21 (hora Madrid 05:10)
+Título: Kit Digital: qué pasa ahora y cómo digitalizar tu negocio sin esperar
+URL: https://levantehub.es/cursos/kit-digital-que-hacer-ahora (curl: 200, título de la página comprobado)
+Tema: «kit digital» 27.100/mes España (2.900 Valencia), «kit digital 2026» 6.600, «kit digital 2027» 260 (Keyword Planner, datos de Romu, prioridad 1 sin publicar; el SEO ya salió el 14-dic).
+Temario: 1 Qué es y en qué punto está hoy · 2 ¿En qué caso estás? (bono, denegado, nunca) · 3 Prepara tu expediente · 4 Ofertas falsas y agentes · 5 Tu web mínima ya · 6 Ficha de Google, reseñas y cobro.
+Ejercicios: 6 (uno por lección) · FAQ: 6 · Fuentes: 6 (https)
+Vídeos: 6 lecciones con voz de Tuerca (media/2026-12-21_kit-digital-que-hacer-ahora/leccion-N.mp4, 17-24 s). 18 frases en un solo flow ElevenLabs, 1 generación cada una (~1.200 créditos). Guiones en rama contenido-instagram. Sin reel ni Short (Instagram y YouTube pausados).
 Faltan: nada.
-Notas: las páginas oficiales de Google (guía de inicio SEO, ayuda de Perfil de Empresa, título, LocalBusiness) NO se pudieron leer (permiso WebFetch sin respuesta en ejecución sin persona): el curso no afirma nada de ellas; se apoya en Semrush, Ahrefs, Shopify, Neil Patel (leídas hoy) y en la guía de Google para IA leída el 7-dic. Las URL de vídeo en jsDelivr no se pudieron comprobar desde aquí (proxy bloquea el host). Search Console propio de levantehub.es sin datos aún. WebSearch no da «la gente también pregunta».
+Notas: NO se pudieron leer BOE (Orden TDF/39/2026), Acelera pyme, Red.es, Europa Press ni La Moncloa IA360 (permiso WebFetch sin respuesta en ejecución sin persona): se citan como «según las webs que los citan» y los 200 M€ como anuncio de prensa. Leídas: nota del Ministerio 17-nov-2025, La Moncloa 2023/24 y 5 webs de agentes. Hay una discrepancia entre webs en el cierre de los segmentos IV y V; el curso remite a la sede de Red.es. URL jsDelivr de vídeos no comprobable desde aquí (proxy). WebSearch no da «la gente también pregunta». db_write no disponible: tarjeta en oficina/estado/2026-12-21/pendientes.json.

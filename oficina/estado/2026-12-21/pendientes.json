@@ -1,0 +1,26 @@
+{
+ "_nota": "db_write no disponible en esta ejecución (herramienta mcp__claude-artifacts__db_write ausente). Tarjeta para volcar al artefacto e329682e-9a42-4a74-8d51-b71a934fbac9.",
+ "ops": [
+  {
+   "op": "set",
+   "path": "tareas/2026-12-21_contenido_curso",
+   "data": {
+    "fecha": "2026-12-21",
+    "hora": "05:10",
+    "depto": "contenido",
+    "agente": "teo",
+    "web": "levantehub",
+    "tipo": "curso",
+    "estado": "hecho",
+    "tarea": "Curso gratis: Kit Digital, qué pasa ahora (6 lecciones)",
+    "resumen": "Curso gratis con 6 lecciones, 6 ejercicios, FAQ de 6 y 6 vídeos con voz de Tuerca. Publicado (200). BOE, Red.es y Acelera pyme no se pudieron leer: citados como «según las webs que los citan».",
+    "enlaces": [
+     {
+      "t": "Ver el curso",
+      "u": "https://levantehub.es/cursos/kit-digital-que-hacer-ahora"
+     }
+    ]
+   }
+  }
+ ]
+}
