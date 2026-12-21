@@ -4335,6 +4335,36 @@
       "nota": "No inventar precios ni clientes: solo lo que ya dice la web (camareros y barra, montaje, factura, presupuesto en 24 h, caso de 55 asistentes). Cortador de jamón o showcooking solo si el dueño confirma que ALUA lo ofrece.",
       "estado": null,
       "quien": "Monika"
+    },
+    {
+      "web": "erevanprint",
+      "idiomas": [
+        "ru",
+        "hy",
+        "en"
+      ],
+      "fecha": "2027-03-03",
+      "fecha_objetivo": "2027-03-03",
+      "tipo": "articulo-nuevo",
+      "tema": "Армянский алфавит: таблица 39 букв с произношением и плакат для печати (PDF A4) — с предложением напечатать плакат A3/A2 и карточки в Erevan Print",
+      "busqueda": "армянский алфавит / armenian alphabet / армянские буквы",
+      "volumen": "армянский алфавит 2.900/mes (pico 5.400 en septiembre: vuelta al cole), armenian alphabet 1.000-1.300, армянские буквы 210-320 → unas 4.100/mes; «армянский алфавит распечатать» y «armenian alphabet printable»: 0",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), Armenia, 21-dic-2026",
+        "Search Console erevanprint.com (sale por «տպատառ ա / հ», puesto 7,9-8,8, 28 días hasta 18-dic)"
+      ],
+      "intencion": "informativa (con salida a compra: plakat y carточки)",
+      "competencia": "Wikipedia y webs de idiomas; ninguna imprenta (búsqueda del 21-dic). Posibilidad media-baja: es un experimento",
+      "por_que": "Es el grupo de búsquedas más grande que hemos encontrado cerca de la imprenta (4.100/mes en Armenia). Publicado en marzo, le da tiempo a posicionar antes del pico de septiembre. Muchas familias rusohablantes en Ereván aprenden las letras.",
+      "titulo_sugerido": "Армянский алфавит: 39 букв с произношением + плакат для печати | Erevan Print",
+      "descripcion_sugerida": "Все 39 букв армянского алфавита с произношением и русскими соответствиями. Скачайте плакат A4 или закажите печать плаката и карточек в Ереване.",
+      "enlaces_internos": [
+        "/ru/",
+        "/ru/pechat-nakleek-etiketok-erevan/",
+        "/ru/kseroks-erevan/"
+      ],
+      "quien": "Monika",
+      "nota": "⚠️ Dato del dueño: ¿imprimís plakaty A3/A2 y plastificado? Si no, solo el PDF y el enlace a xerox/печать."
     }
   ],
   "plan_semana_2026-12-07": {

@@ -1,6 +1,6 @@
 {
   "descripcion": "Temas SEO propuestos por Romu para toby.am. No van en la cola de Monika: los aplica Tuerca (ejecutor) solo, sin esperar al dueño, y los marca como hechos (decisión del dueño, 16-dic-2026). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
-  "actualizado": "2026-12-19",
+  "actualizado": "2026-12-21 17:55 (Romu)",
   "temas": [
     {
       "tema": "Diferenciar Toby.am de la tienda «Toby» de la avenida Gai (portada y datos estructurados, 3 idiomas)",
@@ -346,7 +346,9 @@
       "prioridad": 3,
       "por_que": "Toby es la tienda de Brit: la marca es suya. Hoy 2 H2 y ~250 palabras; falta explicar las líneas con productos y precios visibles. Añadido 13-dic: «brit premium by nature» 10/mes (8 de 12 meses), «brit care mini» 10, «brit fresh» 10 (Keyword Planner, Armenia): un H2 por línea (Brit Care, Brit Premium by Nature, Brit Fresh) con enlace a sus productos.",
       "fecha_propuesta": "2026-12-07",
-      "propuesto_por": "Romu (marta)"
+      "propuesto_por": "Romu (marta)",
+      "estado": "propuesta",
+      "nota_romu_21dic": "Pasa a PROPUESTA DESTACADA (tareas/2026-12-21_propuesta_toby-marcas-brit-carnilove), junto con Carnilove. KP 21-dic: brit care 10-20/mes todo el año, brit premium 10, brit fresh 10, carnilove salmon 10, carnilove cat 10. Las páginas de marca solo tienen ~40 palabras de texto y ningún H2 por línea; Joli titula su página «Brit Care в Армении — официальный дистрибьютор» con «57 товаров, цены от 750 ֏» en la descripción."
     },
     {
       "tema": "Comparativa: Brit, Royal Canin или Pro Plan — что выбрать",
@@ -931,6 +933,54 @@
       "estado": "propuesta",
       "nota_20dic": "PROPUESTA DESTACADA 20-dic: tareas/2026-12-20_propuesta_toby-esterilizados-sin-cereales-compra.",
       "fecha": "2026-12-20"
+    },
+    {
+      "tema": "Títulos y descripciones de categorías y marcas con número de productos y precio «desde» (sacados del catálogo al publicar)",
+      "idioma": "hy, ru y en",
+      "busqueda": "корм для собак / корм для кошек / shan ker / katvi ker / dog food / cat food / brit",
+      "volumen": "корм для собак 70, корм 70, корм для кошек 40, кошачий корм 20, shan ker 90, katvi ker 20, dog food 110, cat food 30 al mes (Keyword Planner, Armenia, 21-dic)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 21-dic-2026; Search Console toby.am 28 días hasta 18-dic",
+      "intencion": "compra",
+      "competencia": "Joli: descripción «57 товаров, цены от 750 ֏. Доставка по Еревану в тот же день, по регионам 1–4 дня» (leído 21-dic)",
+      "titulo_sugerido": "Корм для собак в Ереване — <N> кормов от <X> ֏ | Toby.am",
+      "descripcion_sugerida": "<N> сухих и влажных кормов Brit, Carnilove, Ontario, Vincent от <X> ֏. Доставка по Еревану в день заказа, бесплатно от 15 000 ֏.",
+      "slug_sugerido": "sin cambio",
+      "h2": [],
+      "enlaces_internos": [],
+      "faqs": [],
+      "prioridad": 1,
+      "estado": "propuesta",
+      "nota_romu_21dic": "PROPUESTA DESTACADA tareas/2026-12-21_propuesta_toby-titulos-numero-precio"
+    },
+    {
+      "tema": "Comparativa «Лучший корм для собак и кошек: холистик, супер-премиум и премиум» (Carnilove, Brit Care, Brit Premium, Ontario, Vincent)",
+      "idioma": "ru (después en)",
+      "busqueda": "лучший корм для собак / лучший корм для кошек / рейтинг кормов / какой корм лучше / холистик корм / best dog food brands",
+      "volumen": "10 cada una al mes en ruso (лучший корм для собак 10 los 12 meses; холистик корм 10 en 11 de 12); best dog food brands 70 de media pero 590 en dic-2025 y 10 el resto: patrón raro, no se usa. Total real ≈100/mes (Keyword Planner, Armenia, 21-dic)",
+      "fuente": "Google Ads Keyword Planner (API), Armenia, 21-dic-2026",
+      "intencion": "comparar",
+      "competencia": "Google enseña webs rusas (t-j.ru, Yandex Market) y ninguna armenia (búsqueda del 21-dic)",
+      "titulo_sugerido": "Какой корм лучше для собак и кошек: холистик, супер-премиум, премиум | Toby.am",
+      "descripcion_sugerida": "Чем отличаются классы кормов и какой выбрать: Carnilove, Brit Care, Brit Premium, Ontario. Состав, для кого и цены в Ереване.",
+      "slug_sugerido": "/ru/blog/kakoj-korm-luchshe/",
+      "h2": [
+        "Классы кормов: эконом, премиум, супер-премиум, холистик",
+        "Таблица: наши марки по классам",
+        "Как читать состав",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/brit/",
+        "/ru/carnilove/",
+        "/ru/korm-dlya-sobak/",
+        "/ru/korm-dlya-koshek/"
+      ],
+      "faqs": [
+        "Что значит холистик?",
+        "Чем Brit Care отличается от Brit Premium?"
+      ],
+      "prioridad": 4,
+      "estado": null
     }
   ]
 }
