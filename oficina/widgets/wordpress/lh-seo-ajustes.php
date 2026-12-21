@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.10 (20-dic-2026)
+ * Version: 3.11 (21-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -38,6 +38,11 @@ function lh_seo_ajuste() {
             // 17-dic (Tuerca, propuesta de Romu aplicada sola): búsquedas de restauración ~1.000 impresiones y 1 clic repartidas en 3 páginas (Search Console 16-nov a 13-dic). Título sin tocar.
             '/reformas-y-restauracion-valencia/' => [
                 'd' => 'Restauramos fachadas en Valencia sin andamio: molduras, cornisas, balcones y revocos de edificios antiguos. Precio orientativo y presupuesto gratis.',
+            ],
+            // 21-dic (Tuerca, propuesta de Romu aplicada sola): la guía ITE (publicada el 14-dic) en el puesto 12,5 de «ite valencia», 13-17 de «informe de evaluacion del edificio valencia» y 36 de «inspeccion tecnica de edificios valencia» (Search Console 28 d hasta el 18-dic); 320/mes en Valencia, 390-480 en feb-abr (Keyword Planner 21-dic). Antes: 'ITE en Valencia (IEEV.CV): a quién obliga y qué hacer' y 'Guía para comunidades de Valencia: qué edificios deben pasar el informe IEEV.CV, plazos, ayudas, multas y cómo reparar las deficiencias sin andamio.'
+            '/ite-valencia-informe-evaluacion-edificio/' => [
+                't' => 'ITE en Valencia: informe de evaluación del edificio (IEEV)',
+                'd' => 'Qué es la ITE o inspección técnica de edificios en Valencia (IEEV.CV): qué edificios deben tenerla, plazos, multas y cómo reparar las deficiencias sin andamio.',
             ],
             '/servicios-de-trabajos-verticales-en-valencia/' => [
                 'd' => 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.',
@@ -141,9 +146,11 @@ function lh_seo_ajuste() {
             ],
             '/en/' => [
                 // 20-dic (Tuerca, recomendación 2 de Álex): «print near me» 73 impresiones en el puesto 10,8 sin clics, siempre con /en/; la portada inglesa en el puesto 22,2 (Search Console 20-nov a 17-dic). Antes: 'Print Shop & Printing in Yerevan: Cards, Stickers | Erevan Print'.
-                't' => 'Print Shop Near You in Yerevan: Cards, Stickers | Erevan Print',
+                // 21-dic (Tuerca, recomendación 2 de Álex): la portada inglesa 1.152 impresiones en el puesto 13,2 con 22 clics (1,9 %) frente a la rusa con 50 de 1.000 (5 %) (Search Console 21-nov a 18-dic). Se mantiene «Near You». Antes: 'Print Shop Near You in Yerevan: Cards, Stickers | Erevan Print' y 'Print shop in Yerevan near you: 45/2 Tigran Petrosyan St, open 07:00–00:00. Business cards, booklets, stickers, labels and large-format printing. WhatsApp us.'
+                't' => 'Printing in Yerevan: Print Shop Near You | Erevan Print',
                 // 14-dic (Lumen, recomendación 3 de Álex): «print near me» 66 impresiones en el puesto 10,3 con 1 clic.
-                'd' => 'Print shop in Yerevan near you: 45/2 Tigran Petrosyan St, open 07:00–00:00. Business cards, booklets, stickers, labels and large-format printing. WhatsApp us.',
+                // 21-dic: Año Nuevo con lo que ya publica /en/new-year-printing-yerevan/ (calendarios 2027 y tarjetas de felicitación).
+                'd' => 'Printing in Yerevan near you: 45/2 Tigran Petrosyan St, 07:00–00:00. Business cards, stickers, 2027 New Year calendars and greeting cards. WhatsApp us.',
             ],
             // 18-dic (Tuerca, propuesta de Romu aplicada sola): «ստիկերների տպագրություն» 15 impresiones en el puesto 9,1 sin clics; la página solo decía «Սթիքերների» (Search Console 28 d hasta el 15-dic). Antes: título 'Սթիքերների և պիտակների տպագրություն Երևանում | Erevan Print' y descripción 'Սթիքերների և պիտակների տպագրություն Երևանում՝ …'.
             '/sticker-label-printing-yerevan/' => [

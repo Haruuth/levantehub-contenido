@@ -1,799 +1,809 @@
 [
- {
-  "id": "2026-12-05-prueba-instalacion",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-06-ejecutor-erevan-titulo-en",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 108,
-  "seo_titulo": "Printing in Yerevan: cards, booklets, stickers | Erevan Print"
- },
- {
-  "id": "2026-12-06-ejecutor-erevan-web-en",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 720,
-  "seo_titulo": "Website Design and Management in Yerevan | LevanteHUB",
-  "seo_desc": "We build and run your website so it shows up on Google and brings in orders. Special price for Armenia: 1000 € + VAT. Order on WhatsApp."
- },
- {
-  "id": "2026-12-06-ejecutor-erevan-web-ru",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 719,
-  "seo_titulo": "Создание и обслуживание сайтов в Ереване | LevanteHUB",
-  "seo_desc": "Мы создаём и ведём ваш сайт так, чтобы его находили в Google и он приносил заказы. Специальная цена для Армении: 1000 € + НДС. Закажите в WhatsApp."
- },
- {
-  "id": "2026-12-06-ejecutor-erevan-web-hy",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 718,
-  "seo_titulo": "Կայքերի ստեղծում և սպասարկում Երևանում | LevanteHUB",
-  "seo_desc": "Ստեղծում և վարում ենք ձեր կայքը այնպես, որ այն երևա Google-ում և բերի պատվերներ: Հատուկ գին Հայաստանի համար՝ 1000 € + ԱԱՀ: Պատվիրեք WhatsApp-ով:"
- },
- {
-  "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-en",
-  "accion": "reemplazar",
-  "post_id": 108,
-  "buscar": "<!-- SERVICES -->",
-  "poner": "<section aria-label=\"New Year printing\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/en/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 New Year 2027 for companies</b><span style=\"color:#dfe6ff\">2027 calendars, greeting cards, mugs with your logo and gift packaging.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">See New Year printing →</span></a></section>\n<!-- SERVICES -->"
- },
- {
-  "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-ru",
-  "accion": "reemplazar",
-  "post_id": 105,
-  "buscar": "<!-- SERVICIOS -->",
-  "poner": "<section aria-label=\"Новогодняя полиграфия\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Новый год 2027 для компаний</b><span style=\"color:#dfe6ff\">Календари на 2027 год, новогодние открытки, кружки с логотипом и подарочная упаковка.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Новогодняя полиграфия →</span></a></section>\n<!-- SERVICIOS -->"
- },
- {
-  "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-hy",
-  "accion": "reemplazar",
-  "post_id": 8,
-  "buscar": "<!-- SERVICIOS -->",
-  "poner": "<section aria-label=\"Ամանորյա տպագրություն\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Ամանոր 2027 ընկերությունների համար</b><span style=\"color:#dfe6ff\">2027 թվականի օրացույցներ, շնորհավորական բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր լոգոյով։</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Ամանորյա տպագրություն →</span></a></section>\n<!-- SERVICIOS -->"
- },
- {
-  "id": "2026-12-06-ejecutor-erevan-purgar-ano-nuevo",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-06-v12-comprobar",
-  "accion": "actualizar_archivo",
-  "archivo": "levantehub-oficina-cola.php"
- },
- {
-  "id": "2026-12-06-erevan-seo-ajustes-v12",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php"
- },
- {
-  "id": "2026-12-06-deshacer-ano-nuevo-portada-hy",
-  "accion": "reemplazar",
-  "post_id": 8,
-  "buscar": "<section aria-label=\"Ամանորյա տպագրություն\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Ամանոր 2027 ընկերությունների համար</b><span style=\"color:#dfe6ff\">2027 թվականի օրացույցներ, շնորհավորական բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր լոգոյով։</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Ամանորյա տպագրություն →</span></a></section>\n<!-- SERVICIOS -->",
-  "poner": "<!-- SERVICIOS -->"
- },
- {
-  "id": "2026-12-06-deshacer-ano-nuevo-portada-ru",
-  "accion": "reemplazar",
-  "post_id": 105,
-  "buscar": "<section aria-label=\"Новогодняя полиграфия\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Новый год 2027 для компаний</b><span style=\"color:#dfe6ff\">Календари на 2027 год, новогодние открытки, кружки с логотипом и подарочная упаковка.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Новогодняя полиграфия →</span></a></section>\n<!-- SERVICIOS -->",
-  "poner": "<!-- SERVICIOS -->"
- },
- {
-  "id": "2026-12-06-deshacer-ano-nuevo-portada-en",
-  "accion": "reemplazar",
-  "post_id": 108,
-  "buscar": "<section aria-label=\"New Year printing\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/en/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 New Year 2027 for companies</b><span style=\"color:#dfe6ff\">2027 calendars, greeting cards, mugs with your logo and gift packaging.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">See New Year printing →</span></a></section>\n<!-- SERVICES -->",
-  "poner": "<!-- SERVICES -->"
- },
- {
-  "id": "2026-12-06-deshacer-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-06-v13-elementor-seguro",
-  "accion": "actualizar_archivo",
-  "archivo": "levantehub-oficina-cola.php"
- },
- {
-  "id": "2026-12-06-v14-menus",
-  "accion": "actualizar_archivo",
-  "archivo": "levantehub-oficina-cola.php"
- },
- {
-  "id": "2026-12-06-rehacer-diseno-web-hy",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 718,
-  "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-hy.html"
- },
- {
-  "id": "2026-12-06-rehacer-diseno-web-ru",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 719,
-  "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-ru.html"
- },
- {
-  "id": "2026-12-06-rehacer-diseno-web-en",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 720,
-  "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-en.html"
- },
- {
-  "id": "2026-12-06-rehacer-diseno-web-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-06-anuncio-web",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-anuncio-web.php"
- },
- {
-  "id": "2026-12-06-aviso-navidad-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-aviso-navidad.php"
- },
- {
-  "id": "2026-12-06-diseno-web-v2-hy",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 718,
-  "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-hy.html"
- },
- {
-  "id": "2026-12-06-diseno-web-v2-ru",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 719,
-  "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-ru.html"
- },
- {
-  "id": "2026-12-06-diseno-web-v2-en",
-  "accion": "guardar",
-  "tipo": "page",
-  "post_id": 720,
-  "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-en.html"
- },
- {
-  "id": "2026-12-06-franja-unica-a",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-aviso-navidad.php"
- },
- {
-  "id": "2026-12-06-franja-unica-b",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-anuncio-web.php"
- },
- {
-  "id": "2026-12-06-diseno-web-v2-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-07-estilo-paginas-v1",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-estilo-paginas.php"
- },
- {
-  "id": "2026-12-07-claude-clarity",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-clarity.php"
- },
- {
-  "id": "2026-12-07-claude-clarity-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-clarity.php",
-  "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
- },
- {
-  "id": "2026-12-07-anuncio-v21",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-anuncio-web.php",
-  "nota": "Año Nuevo y LevanteHUB a la vez en todas las páginas (pedido por el dueño)"
- },
- {
-  "id": "2026-12-07-anuncio-v21-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-07-lumen-seo-ajustes-v13",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Lumen: recomendaciones de Álex (título Navidad ALUA con 35 €; descripción EN/RU de Erevan con dirección y horario)"
- },
- {
-  "id": "2026-12-07-lumen-seo-ajustes-v13-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-08-ejecutor-seo-ajustes-v16",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php"
- },
- {
-  "id": "2026-12-08-ejecutor-erevan-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-08-clarity-v12-interno",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-clarity.php",
-  "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
- },
- {
-  "id": "2026-12-08-clarity-v12-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-08-clarity-v13-interno",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-clarity.php",
-  "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
- },
- {
-  "id": "2026-12-08-clarity-v13-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-08-lumen-seo-ajustes-v18",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php"
- },
- {
-  "id": "2026-12-08-lumen-v18-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-11-ejecutor-seguridad-v10",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seguridad.php",
-  "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."
- },
- {
-  "id": "2026-12-11-ejecutor-seguridad-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seguridad.php",
-  "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
- },
- {
-  "id": "2026-12-13-lumen-en-enlace-pegatinas",
-  "accion": "reemplazar",
-  "post_id": 108,
-  "buscar": "Labeling, packaging, promotions and quick branding for businesses.",
-  "poner": "Labeling, packaging, promotions and quick branding for businesses. More about <a href=\"https://erevanprint.com/en/sticker-label-printing-yerevan/\">sticker printing in Yerevan</a>: materials, shapes and what affects the price."
- },
- {
-  "id": "2026-12-13-lumen-en-enlace-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-14-lumen-erevan-seo-ajustes-v21",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Lumen (recomendación 3 de Álex): descripción de Google con la búsqueda que ya sale"
- },
- {
-  "id": "2026-12-14-lumen-erevan-v21-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-tparan-frase",
-  "accion": "reemplazar",
-  "post_id": 8,
-  "buscar": "ուղարկեք դիզայնը կամ գրեք՝ մենք արագ կհաշվարկենք։",
-  "poner": "ուղարկեք դիզայնը կամ գրեք՝ մենք արագ կհաշվարկենք։ Փնտրում եք tparan կամ tpagrutyun Երևանում՝ մենք Տիգրան Պետրոսյան 45/2-ում ենք, ամեն օր 07:00–00:00։"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-tparan-alt",
-  "accion": "reemplazar",
-  "post_id": 8,
-  "buscar": "alt=\"Տպարան Երևան\"",
-  "poner": "alt=\"Tparan Erevan Print — tpagrutyun Yerevan\""
- },
- {
-  "id": "2026-12-16-tuerca-erevan-seo-ajustes-v23",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Tuerca (propuesta de Romu): descripción de la portada armenia con tparan y tpagrutyun"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-near-en",
-  "accion": "reemplazar",
-  "post_id": 108,
-  "buscar": "<!-- SERVICES -->",
-  "poner": "<section class=\"section\" id=\"near-you\" aria-label=\"Print shop near you\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Print shop near you in Yerevan</h2><p class=\"sectionSub\">Looking for a print shop near you? Erevan Print is at <b>45/2 Tigran Petrosyan St, Yerevan 0054</b>, open from 07:00 to 00:00. Send your file by WhatsApp (+374 41 620002) and we print business cards, stickers, brochures, banners and office documents.</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Call</a></div></div><details class=\"mini\"><summary><h3>Where is Erevan Print?</h3></summary><p>At 45/2 Tigran Petrosyan St, Yerevan 0054, Armenia. Working hours: 07:00 to 00:00.</p></details><details class=\"mini\"><summary><h3>Can I print today?</h3></summary><p>Write to us on WhatsApp and we will tell you the time.</p></details></section>\n<!-- SERVICES -->"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-near-ru",
-  "accion": "reemplazar",
-  "post_id": 105,
-  "buscar": "<!-- SERVICIOS -->",
-  "poner": "<section class=\"section\" id=\"ryadom\" aria-label=\"Типография рядом\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Типография рядом: ул. Тиграна Петросяна 45/2</h2><p class=\"sectionSub\">Ищете типографию рядом? Erevan Print находится по адресу <b>ул. Тиграна Петросяна 45/2, Ереван 0054</b>, работаем с 07:00 до 00:00. Отправьте файл в WhatsApp (+374 41 620002) — напечатаем визитки, наклейки, буклеты, баннеры и документы.</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Позвонить</a></div></div><details class=\"mini\"><summary><h3>Где находится Erevan Print?</h3></summary><p>Ул. Тиграна Петросяна 45/2, Ереван 0054, Армения. Часы работы: с 07:00 до 00:00.</p></details><details class=\"mini\"><summary><h3>Можно напечатать сегодня?</h3></summary><p>Напишите нам в WhatsApp, и мы скажем срок.</p></details></section>\n<!-- SERVICIOS -->"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-near-hy",
-  "accion": "reemplazar",
-  "post_id": 8,
-  "buscar": "<!-- SERVICIOS -->",
-  "poner": "<section class=\"section\" id=\"motakayqum\" aria-label=\"Տպարան ձեր մոտակայքում\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Տպարան ձեր մոտակայքում</h2><p class=\"sectionSub\">Փնտրում եք տպարան ձեր մոտակայքում։ Erevan Print-ը գտնվում է <b>Տիգրան Պետրոսյան 45/2, Երևան 0054</b> հասցեում, աշխատում ենք 07:00–00:00։ Ուղարկեք ֆայլը WhatsApp-ով (+374 41 620002)՝ կտպենք այցեքարտեր, պիտակներ, բուկլետներ, պաստառներ և փաստաթղթեր։</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Զանգել</a></div></div><details class=\"mini\"><summary><h3>Որտե՞ղ է գտնվում Erevan Print-ը</h3></summary><p>Տիգրան Պետրոսյան 45/2, Երևան 0054, Հայաստան։ Աշխատանքային ժամեր՝ 07:00–00:00։</p></details><details class=\"mini\"><summary><h3>Կարո՞ղ եմ տպել այսօր</h3></summary><p>Գրեք մեզ WhatsApp-ով, և մենք կասենք ժամկետը։</p></details></section>\n<!-- SERVICIOS -->"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-tparan-sin-dias",
-  "accion": "reemplazar",
-  "post_id": 8,
-  "buscar": "45/2-ում ենք, ամեն օր 07:00–00:00։",
-  "poner": "45/2-ում ենք, աշխատում ենք 07:00–00:00։"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-purgar-2",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-clarity-sticker-final",
-  "accion": "reemplazar",
-  "post_id": 653,
-  "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
-  "poner": "<!-- wp:buttons --><div class=\"wp-block-buttons\"><!-- wp:button --><div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"https://wa.me/37441620002?text=%D5%8D%D5%A9%D5%AB%D6%84%D5%A5%D6%80%D5%B6%D5%A5%D6%80%D5%AB%20%D6%87%20%D5%BA%D5%AB%D5%BF%D5%A1%D5%AF%D5%B6%D5%A5%D6%80%D5%AB%20%D5%BF%D5%BA%D5%A1%D5%A3%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%20%D4%B5%D6%80%D6%87%D5%A1%D5%B6%D5%B8%D6%82%D5%B4\">Ստանալ գնային առաջարկ</a></div><!-- /wp:button --><!-- wp:button {\"className\":\"ep-secondary\"} --><div class=\"wp-block-button ep-secondary\"><a class=\"wp-block-button__link wp-element-button\" href=\"tel:+37441620002\">Զանգահարել</a></div><!-- /wp:button --></div><!-- /wp:buttons --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-clarity-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-claude-ancho-xmas",
-  "accion": "reemplazar",
-  "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
-  "poner": ".xmas-in{max-width:none;margin:0 auto}"
- },
- {
-  "id": "2026-12-16-claude-ancho-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-ancho-completo-v10",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-ancho-completo.php",
-  "nota": "Orden del dueño 16-dic: pegatinas y etiquetas a todo el ancho"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-movil-v10",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-erevan-movil.php",
-  "nota": "Clarity 16-dic: un solo aviso de cookies, globo de novedades sin abrirse solo, WhatsApp/Llamar fijos abajo en el móvil de las 3 portadas y franjas de arriba sin salirse de la pantalla"
- },
- {
-  "id": "2026-12-16-tuerca-ancho-completo-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-ancho-completo-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-ancho-completo.php",
-  "nota": "Medición del Chrome de casa: pegatinas al 68 % por el diseño constrained de los bloques; ahora a todo el ancho"
- },
- {
-  "id": "2026-12-16-tuerca-ancho-completo-v11-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-ancho-completo-v12",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-ancho-completo.php",
-  "nota": "Pegatinas: selector sin .entry-content (la página no lo tiene)"
- },
- {
-  "id": "2026-12-16-tuerca-ancho-completo-v12-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-monika-cola-v15",
-  "accion": "actualizar_archivo",
-  "archivo": "levantehub-oficina-cola.php",
-  "nota": "Monika: guardar acepta padre (páginas /ru/ y /en/) y plantilla"
- },
- {
-  "id": "2026-12-16-monika-vizitki-hy",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Այցեքարտերի տպագրություն Երևանում՝ գին և ժամկետներ",
-  "slug": "aycekarteri-tpagrutyun-erevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/aycekarteri-tpagrutyun-erevan.html",
-  "seo_titulo": "Այցեքարտեր Երևանում (vizitka)՝ տպագրության գին և ժամկետ | Erevan Print",
-  "seo_desc": "Ինչից է կախված այցեքարտերի գինը՝ քանակ, թուղթ, մեկ կամ երկու կողմ, ավարտում և ժամկետ։ Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Հաշվարկ WhatsApp-ով։"
- },
- {
-  "id": "2026-12-16-monika-vizitki-ru",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "padre": 105,
-  "plantilla": "elementor_header_footer",
-  "titulo": "Печать визиток в Ереване: цена и сроки",
-  "slug": "pechat-vizitok-erevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/pechat-vizitok-erevan.html",
-  "seo_titulo": "Визитки в Ереване: цена печати и сроки | Erevan Print",
-  "seo_desc": "От чего зависит цена визиток: тираж, бумага, одна или две стороны, отделка и срок. Ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Расчёт в WhatsApp."
- },
- {
-  "id": "2026-12-16-monika-vizitki-en",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "padre": 108,
-  "plantilla": "elementor_header_footer",
-  "titulo": "Business card printing in Yerevan: prices and turnaround",
-  "slug": "business-card-printing-yerevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/business-card-printing-yerevan.html",
-  "seo_titulo": "Business Cards in Yerevan: Printing Prices & Turnaround | Erevan Print",
-  "seo_desc": "What business card prices depend on: quantity, paper, one or two sides, finish and deadline. 45/2 Tigran Petrosyan St, open 07:00–00:00. Quote on WhatsApp."
- },
- {
-  "id": "2026-12-16-monika-idiomas-v10",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-erevan-idiomas.php",
-  "nota": "Monika: hreflang y banderas entre las 3 páginas de tarjetas de visita"
- },
- {
-  "id": "2026-12-16-monika-vizitki-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-seo-ajustes-v26",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Tuerca 16-dic: descripción rusa de /ru/ empieza por «Печать в Ереване» (Álex)"
- },
- {
-  "id": "2026-12-16-tuerca-vizitki-titulo-hy",
-  "accion": "guardar",
-  "post_id": 812,
-  "tipo": "page",
-  "estado": "publish",
-  "seo_titulo": "Այցեքարտեր Երևանում (vizitka)՝ գին և ժամկետ | Erevan Print"
- },
- {
-  "id": "2026-12-16-tuerca-vizitki-titulo-en",
-  "accion": "guardar",
-  "post_id": 814,
-  "tipo": "page",
-  "estado": "publish",
-  "seo_titulo": "Business Cards in Yerevan: Prices & Turnaround | Erevan Print"
- },
- {
-  "id": "2026-12-16-tuerca-vizitki-titulo-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-erevan-analytics-sin-retraso-v10",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-analytics-sin-retraso.php",
-  "nota": "Propuesta de Romu (orden del dueño): Analytics cuenta la visita al abrir la página; LiteSpeed ya no retrasa gtag.js de Site Kit"
- },
- {
-  "id": "2026-12-16-tuerca-xerox-hy",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Xerox Երևանում՝ պատճենահանում և փաստաթղթերի տպում",
-  "slug": "xerox-yerevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-yerevan.html",
-  "seo_titulo": "Xerox Երևանում՝ պատճենահանում և տպում | Erevan Print",
-  "seo_desc": "Xerox Երևանում՝ փաստաթղթերի պատճենահանում և տպում Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Ուղարկեք ֆայլը WhatsApp-ով, կասենք գինը։"
- },
- {
-  "id": "2026-12-16-tuerca-xerox-ru",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Ксерокс в Ереване: копии и печать документов",
-  "slug": "kseroks-erevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/kseroks-erevan.html",
-  "seo_titulo": "Ксерокс в Ереване: копии и печать документов | Erevan Print",
-  "seo_desc": "Ксерокс и печать документов в Ереване: ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Отправьте файл в WhatsApp — скажем цену и срок.",
-  "padre": 105
- },
- {
-  "id": "2026-12-16-tuerca-xerox-en",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Xerox and copy shop near you in Yerevan",
-  "slug": "xerox-copy-shop-yerevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-copy-shop-yerevan.html",
-  "seo_titulo": "Xerox & Copy Shop Near You in Yerevan | Erevan Print",
-  "seo_desc": "Xerox near you in Yerevan: copies and document printing at 45/2 Tigran Petrosyan St, open 07:00–00:00. Send your file on WhatsApp.",
-  "padre": 108
- },
- {
-  "id": "2026-12-16-tuerca-xerox-enlace-ru",
-  "accion": "reemplazar",
-  "post_id": 105,
-  "buscar": "баннеры и документы",
-  "poner": "баннеры и <a href=\"https://erevanprint.com/ru/kseroks-erevan/\">документы (ксерокс)</a>"
- },
- {
-  "id": "2026-12-16-tuerca-xerox-enlace-en",
-  "accion": "reemplazar",
-  "post_id": 108,
-  "buscar": "banners and office documents",
-  "poner": "banners and <a href=\"https://erevanprint.com/en/xerox-copy-shop-yerevan/\">office documents (xerox)</a>"
- },
- {
-  "id": "2026-12-16-tuerca-xerox-enlace-hy",
-  "accion": "reemplazar",
-  "post_id": 8,
-  "buscar": "պաստառներ և փաստաթղթեր",
-  "poner": "պաստառներ և <a href=\"https://erevanprint.com/xerox-yerevan/\">փաստաթղթեր (xerox)</a>"
- },
- {
-  "id": "2026-12-16-tuerca-xerox-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-16-tuerca-idiomas-v11",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-erevan-idiomas.php",
-  "nota": "hreflang y banderas entre las 3 páginas de xerox"
- },
- {
-  "id": "2026-12-17-tuerca-globo-tranquilo-v11-erevan",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-globo-tranquilo.php",
-  "nota": "Tuerca: Clarity pegatinas móvil, un solo aviso de cookies (CookieAdmin), sin la segunda ventana de Cookie Notice"
- },
- {
-  "id": "2026-12-17-tuerca-clarity-purgar-erevan",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-feb-hy",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Վալենտինկաներ և նվերներ փետրվարի 14-ի և 23-ի համար",
-  "slug": "petrvari-14-23-tpagrutyun-erevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/petrvari-14-23-tpagrutyun-erevan.html",
-  "seo_titulo": "Վալենտինի օր և փետրվարի 23՝ տպագրություն Երևանում | Erevan Print",
-  "seo_desc": "Վալենտինկաների, բացիկների, լուսանկարով գավաթների և լոգոյով նվերների տպագրություն փետրվարի 14-ի և 23-ի համար։ Տպարան Երևանում։ Գրեք WhatsApp-ով։"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-feb-ru",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Валентинки и подарки на 14 и 23 февраля",
-  "slug": "valentinki-i-podarki-23-fevralya-erevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/valentinki-i-podarki-23-fevralya-erevan.html",
-  "seo_titulo": "Валентинки и подарки на 23 февраля — печать в Ереване | Erevan Print",
-  "seo_desc": "Печать валентинок, открыток, кружек с фото и подарков с логотипом к 14 и 23 февраля. Типография в Ереване. Пишите в WhatsApp.",
-  "padre": 105
- },
- {
-  "id": "2026-12-17-tuerca-temporada-feb-en",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Valentine's Day and February 23 gift printing",
-  "slug": "valentines-day-printing-yerevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/valentines-day-printing-yerevan.html",
-  "seo_titulo": "Valentine's Day & February 23 Printing in Yerevan | Erevan Print",
-  "seo_desc": "Valentine cards, greeting cards, photo mugs and logo gifts for February 14 and 23. Print shop in Yerevan, 45/2 Tigran Petrosyan St. WhatsApp us.",
-  "padre": 108
- },
- {
-  "id": "2026-12-17-tuerca-temporada-mar-hy",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Մարտի 8-ի բացիկներ և նվերներ՝ ձեր լոգոյով",
-  "slug": "marti-8-tpagrutyun-erevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/marti-8-tpagrutyun-erevan.html",
-  "seo_titulo": "Մարտի 8-ի բացիկներ և նվերներ լոգոյով Երևանում | Erevan Print",
-  "seo_desc": "Մարտի 8-ի բացիկների, գավաթների, պիտակների և լոգոյով փաթեթավորման տպագրություն աշխատակցուհիների և հաճախորդների համար։ Տիգրան Պետրոսյան 45/2։ Գրեք WhatsApp-ով։"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-mar-ru",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "Открытки и подарки на 8 марта с логотипом",
-  "slug": "otkrytki-i-podarki-8-marta-erevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/otkrytki-i-podarki-8-marta-erevan.html",
-  "seo_titulo": "Открытки и подарки на 8 марта с логотипом — печать в Ереване | Erevan Print",
-  "seo_desc": "Печать открыток на 8 марта, кружек, наклеек и упаковки с логотипом для сотрудниц и клиенток. Типография в Ереване, ул. Тиграна Петросяна 45/2. Пишите в WhatsApp.",
-  "padre": 105
- },
- {
-  "id": "2026-12-17-tuerca-temporada-mar-en",
-  "accion": "guardar",
-  "tipo": "page",
-  "estado": "publish",
-  "plantilla": "elementor_header_footer",
-  "titulo": "March 8 Women's Day cards and gifts",
-  "slug": "march-8-printing-yerevan",
-  "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/march-8-printing-yerevan.html",
-  "seo_titulo": "March 8 Women's Day Cards & Gifts Printing in Yerevan | Erevan Print",
-  "seo_desc": "Women's Day (March 8) cards, mugs, stickers and packaging with your logo for staff and clients. Print shop in Yerevan, 45/2 Tigran Petrosyan St. WhatsApp us.",
-  "padre": 108
- },
- {
-  "id": "2026-12-17-tuerca-temporada-idiomas-v12",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-erevan-idiomas.php",
-  "nota": "hreflang y banderas: 14/23 febrero y 8 marzo"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-enlace-ny-705",
-  "accion": "reemplazar",
-  "post_id": 705,
-  "buscar": "<p class=\"xmas-note\">Տպում ենք Երևանում՝ ընկերությունների և անհատների համար։</p>",
-  "poner": "<p class=\"xmas-note\">Տպում ենք Երևանում՝ ընկերությունների և անհատների համար։</p><p class=\"xmas-note\">Ամանորից հետո՝ <a href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\" style=\"color:inherit;text-decoration:underline\">փետրվարի 14 և 23 →</a> · <a href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\" style=\"color:inherit;text-decoration:underline\">մարտի 8 →</a></p>"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-enlace-ny-706",
-  "accion": "reemplazar",
-  "post_id": 706,
-  "buscar": "<p class=\"xmas-note\">Печатаем в Ереване для компаний и частных клиентов.</p>",
-  "poner": "<p class=\"xmas-note\">Печатаем в Ереване для компаний и частных клиентов.</p><p class=\"xmas-note\">После Нового года: <a href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\" style=\"color:inherit;text-decoration:underline\">валентинки и подарки к 23 февраля →</a> · <a href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\" style=\"color:inherit;text-decoration:underline\">открытки и подарки на 8 марта →</a></p>"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-enlace-ny-707",
-  "accion": "reemplazar",
-  "post_id": 707,
-  "buscar": "<p class=\"xmas-note\">We print in Yerevan for companies and individuals.</p>",
-  "poner": "<p class=\"xmas-note\">We print in Yerevan for companies and individuals.</p><p class=\"xmas-note\">After New Year: <a href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\" style=\"color:inherit;text-decoration:underline\">Valentine's Day and February 23 →</a> · <a href=\"https://erevanprint.com/en/march-8-printing-yerevan/\" style=\"color:inherit;text-decoration:underline\">March 8 cards and gifts →</a></p>"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-enlace-st-653",
-  "accion": "reemplazar",
-  "post_id": 653,
-  "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
-  "poner": "<!-- wp:paragraph --><p>Տոների համար՝ <a href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\">փետրվարի 14 և 23 →</a> · <a href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\">մարտի 8 →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-enlace-st-654",
-  "accion": "reemplazar",
-  "post_id": 654,
-  "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
-  "poner": "<!-- wp:paragraph --><p>К праздникам: <a href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\">наклейки и подарки к 14 и 23 февраля →</a> · <a href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\">открытки и подарки на 8 марта →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-enlace-st-655",
-  "accion": "reemplazar",
-  "post_id": 655,
-  "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
-  "poner": "<!-- wp:paragraph --><p>For the holidays: <a href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\">Valentine's Day and February 23 →</a> · <a href=\"https://erevanprint.com/en/march-8-printing-yerevan/\">March 8 cards and gifts →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
- },
- {
-  "id": "2026-12-17-tuerca-temporada-enlaces-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-17-tuerca-seo-ajustes-30-print-yerevan",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Romu: «Print Yerevan» al principio del título de la portada armenia"
- },
- {
-  "id": "2026-12-17-tuerca-indexnow-10",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-indexnow.php",
-  "nota": "Romu: IndexNow para Yandex y Bing"
- },
- {
-  "id": "2026-12-17-tuerca-indexnow-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-18-tuerca-siguiente-paso-16",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-siguiente-paso.php",
-  "nota": "Tuerca: Clarity portada rusa, toda la tarjeta de servicio lleva a pedir presupuesto"
- },
- {
-  "id": "2026-12-18-tuerca-siguiente-paso-16-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-18-tuerca-seo-ajustes-33-stickers-en",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Álex: descripción de Google de /en/sticker-label-printing-yerevan/ empieza por «Sticker and label printing in Yerevan»"
- },
- {
-  "id": "2026-12-18-tuerca-seo-ajustes-33-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-18-tuerca-stiker-h2",
-  "accion": "reemplazar",
-  "post_id": 653,
-  "buscar": "Թղթե՞, վինիլայի՞ն, թե՞ թափանցիկ",
-  "poner": "Ստիկերների տպագրություն՝ թղթե, վինիլային և թափանցիկ"
- },
- {
-  "id": "2026-12-18-tuerca-stiker-intro",
-  "accion": "reemplazar",
-  "post_id": 653,
-  "buscar": "կիրառության հիման վրա։",
-  "poner": "կիրառության հիման վրա։ Ստիկերներ, սթիքերներ կամ լատինատառ stickerner՝ ինչպես էլ փնտրեք, Erevan Print-ում կպատվիրեք նույն ստիկերների տպագրությունը Երևանում։"
- },
- {
-  "id": "2026-12-18-tuerca-seo-ajustes-36-stiker",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Romu: título y descripción de la página de pegatinas en armenio con «ստիկերների»"
- },
- {
-  "id": "2026-12-18-tuerca-seo-ajustes-36-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-19-tuerca-fiestas-portada-ru",
-  "accion": "reemplazar",
-  "post_id": 105,
-  "buscar": "<section class=\"section\" id=\"ryadom\"",
-  "poner": "<section class=\"section\" id=\"prazdniki\" aria-label=\"Ближайшие праздники\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Ближайшие праздники: печать к 14 и 23 февраля и 8 марта</h2><p class=\"sectionSub\">Открытки и подарки с вашим логотипом или дизайном для клиентов и коллектива. Пришлите макет в WhatsApp — рассчитаем заказ.</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>Новый год 2027</h3><p>Календари на 2027 год, новогодние открытки, кружки с логотипом и подарочная упаковка.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/\">Новогодняя полиграфия для компаний →</a></div></div><div class=\"mini\"><h3>14 и 23 февраля</h3><p>Валентинки, открытки, кружки с фото и подарки с логотипом.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\">Валентинки и подарки на 23 февраля →</a></div></div><div class=\"mini\"><h3>8 марта</h3><p>Открытки, кружки, наклейки и упаковка с логотипом для сотрудниц и клиенток.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\">Открытки и подарки на 8 марта →</a></div></div></div></section>\n<section class=\"section\" id=\"ryadom\""
- },
- {
-  "id": "2026-12-19-tuerca-fiestas-portada-en",
-  "accion": "reemplazar",
-  "post_id": 108,
-  "buscar": "<section class=\"section\" id=\"near-you\"",
-  "poner": "<section class=\"section\" id=\"holidays\" aria-label=\"Upcoming holidays\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Upcoming holidays: Valentine’s Day, February 23 and March 8 printing</h2><p class=\"sectionSub\">Cards and gifts with your logo or design for clients and staff. Send your file on WhatsApp and we’ll quote your order.</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>New Year 2027</h3><p>2027 calendars, greeting cards, mugs with your logo and gift packaging.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/new-year-printing-yerevan/\">New Year printing for companies →</a></div></div><div class=\"mini\"><h3>February 14 and 23</h3><p>Valentine cards, greeting cards, photo mugs and logo gifts.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\">Valentine’s Day and February 23 printing →</a></div></div><div class=\"mini\"><h3>March 8</h3><p>Women’s Day cards, mugs, stickers and packaging with your logo.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/march-8-printing-yerevan/\">March 8 cards and gifts with your logo →</a></div></div></div></section>\n<section class=\"section\" id=\"near-you\""
- },
- {
-  "id": "2026-12-19-tuerca-fiestas-portada-hy",
-  "accion": "reemplazar",
-  "post_id": 8,
-  "buscar": "<section class=\"section\" id=\"motakayqum\"",
-  "poner": "<section class=\"section\" id=\"tonner\" aria-label=\"Մոտակա տոները\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Մոտակա տոները՝ տպագրություն փետրվարի 14-ի, 23-ի և մարտի 8-ի համար</h2><p class=\"sectionSub\">Բացիկներ և նվերներ՝ ձեր լոգոյով կամ դիզայնով, հաճախորդների և աշխատակիցների համար։ Ուղարկեք ֆայլը WhatsApp-ով՝ կհաշվարկենք պատվերը։</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>Ամանոր 2027</h3><p>2027 թվականի օրացույցներ, շնորհավորական բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր ընկերության լոգոյով։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/new-year-printing-yerevan/\">Ամանորյա տպագրություն ընկերությունների համար →</a></div></div><div class=\"mini\"><h3>Փետրվարի 14 և 23</h3><p>Վալենտինկաներ, բացիկներ, լուսանկարով գավաթներ և լոգոյով նվերներ։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\">Վալենտինկաներ և նվերներ փետրվարի 14-ի և 23-ի համար →</a></div></div><div class=\"mini\"><h3>Մարտի 8</h3><p>Բացիկներ, գավաթներ, պիտակներ և լոգոյով փաթեթավորում աշխատակցուհիների և հաճախորդների համար։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\">Մարտի 8-ի բացիկներ և նվերներ՝ ձեր լոգոյով →</a></div></div></div></section>\n<section class=\"section\" id=\"motakayqum\""
- },
- {
-  "id": "2026-12-19-tuerca-fiestas-portadas-purgar",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-20-tuerca-seo-ajustes-38-erevanprint",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Tuerca 20-dic: título de /en/ «Print Shop Near You in Yerevan» (Álex)"
- },
- {
-  "id": "2026-12-20-tuerca-purgar-38-erevanprint",
-  "accion": "purgar"
- },
- {
-  "id": "2026-12-20-tuerca-seo-ajustes-310-erevanprint",
-  "accion": "actualizar_archivo",
-  "archivo": "lh-seo-ajustes.php",
-  "nota": "Tuerca 20-dic: título y descripción de /ru/ con «печать» y horario (Romu)"
- },
- {
-  "id": "2026-12-20-tuerca-purgar-310-erevanprint",
-  "accion": "purgar"
- }
+  {
+    "id": "2026-12-05-prueba-instalacion",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-titulo-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 108,
+    "seo_titulo": "Printing in Yerevan: cards, booklets, stickers | Erevan Print"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-web-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 720,
+    "seo_titulo": "Website Design and Management in Yerevan | LevanteHUB",
+    "seo_desc": "We build and run your website so it shows up on Google and brings in orders. Special price for Armenia: 1000 € + VAT. Order on WhatsApp."
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-web-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 719,
+    "seo_titulo": "Создание и обслуживание сайтов в Ереване | LevanteHUB",
+    "seo_desc": "Мы создаём и ведём ваш сайт так, чтобы его находили в Google и он приносил заказы. Специальная цена для Армении: 1000 € + НДС. Закажите в WhatsApp."
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-web-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 718,
+    "seo_titulo": "Կայքերի ստեղծում և սպասարկում Երևանում | LevanteHUB",
+    "seo_desc": "Ստեղծում և վարում ենք ձեր կայքը այնպես, որ այն երևա Google-ում և բերի պատվերներ: Հատուկ գին Հայաստանի համար՝ 1000 € + ԱԱՀ: Պատվիրեք WhatsApp-ով:"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<!-- SERVICES -->",
+    "poner": "<section aria-label=\"New Year printing\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/en/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 New Year 2027 for companies</b><span style=\"color:#dfe6ff\">2027 calendars, greeting cards, mugs with your logo and gift packaging.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">See New Year printing →</span></a></section>\n<!-- SERVICES -->"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<!-- SERVICIOS -->",
+    "poner": "<section aria-label=\"Новогодняя полиграфия\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Новый год 2027 для компаний</b><span style=\"color:#dfe6ff\">Календари на 2027 год, новогодние открытки, кружки с логотипом и подарочная упаковка.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Новогодняя полиграфия →</span></a></section>\n<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-ano-nuevo-portada-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<!-- SERVICIOS -->",
+    "poner": "<section aria-label=\"Ամանորյա տպագրություն\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Ամանոր 2027 ընկերությունների համար</b><span style=\"color:#dfe6ff\">2027 թվականի օրացույցներ, շնորհավորական բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր լոգոյով։</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Ամանորյա տպագրություն →</span></a></section>\n<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-06-ejecutor-erevan-purgar-ano-nuevo",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-v12-comprobar",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-06-erevan-seo-ajustes-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php"
+  },
+  {
+    "id": "2026-12-06-deshacer-ano-nuevo-portada-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<section aria-label=\"Ամանորյա տպագրություն\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Ամանոր 2027 ընկերությունների համար</b><span style=\"color:#dfe6ff\">2027 թվականի օրացույցներ, շնորհավորական բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր լոգոյով։</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Ամանորյա տպագրություն →</span></a></section>\n<!-- SERVICIOS -->",
+    "poner": "<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-06-deshacer-ano-nuevo-portada-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<section aria-label=\"Новогодняя полиграфия\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 Новый год 2027 для компаний</b><span style=\"color:#dfe6ff\">Календари на 2027 год, новогодние открытки, кружки с логотипом и подарочная упаковка.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">Новогодняя полиграфия →</span></a></section>\n<!-- SERVICIOS -->",
+    "poner": "<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-06-deshacer-ano-nuevo-portada-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<section aria-label=\"New Year printing\" style=\"max-width:1180px;margin:22px auto;padding:0 16px\"><a href=\"https://erevanprint.com/en/new-year-printing-yerevan/\" style=\"display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.18);background:linear-gradient(135deg,#7a1020,#1b2a55);color:#fff;text-decoration:none\"><span style=\"display:block;min-width:240px;flex:1\"><b style=\"display:block;font-size:1.25rem;margin-bottom:4px\">🎄 New Year 2027 for companies</b><span style=\"color:#dfe6ff\">2027 calendars, greeting cards, mugs with your logo and gift packaging.</span></span><span style=\"display:inline-block;padding:12px 20px;border-radius:999px;background:#fff;color:#7a1020;font-weight:700\">See New Year printing →</span></a></section>\n<!-- SERVICES -->",
+    "poner": "<!-- SERVICES -->"
+  },
+  {
+    "id": "2026-12-06-deshacer-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-v13-elementor-seguro",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-06-v14-menus",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php"
+  },
+  {
+    "id": "2026-12-06-rehacer-diseno-web-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 718,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-hy.html"
+  },
+  {
+    "id": "2026-12-06-rehacer-diseno-web-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 719,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-ru.html"
+  },
+  {
+    "id": "2026-12-06-rehacer-diseno-web-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 720,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-en.html"
+  },
+  {
+    "id": "2026-12-06-rehacer-diseno-web-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-06-anuncio-web",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-anuncio-web.php"
+  },
+  {
+    "id": "2026-12-06-aviso-navidad-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-aviso-navidad.php"
+  },
+  {
+    "id": "2026-12-06-diseno-web-v2-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 718,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-hy.html"
+  },
+  {
+    "id": "2026-12-06-diseno-web-v2-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 719,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-ru.html"
+  },
+  {
+    "id": "2026-12-06-diseno-web-v2-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "post_id": 720,
+    "contenido_archivo": "oficina/wordpress/contenido/erevan-diseno-web-en.html"
+  },
+  {
+    "id": "2026-12-06-franja-unica-a",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-aviso-navidad.php"
+  },
+  {
+    "id": "2026-12-06-franja-unica-b",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-anuncio-web.php"
+  },
+  {
+    "id": "2026-12-06-diseno-web-v2-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-07-estilo-paginas-v1",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-estilo-paginas.php"
+  },
+  {
+    "id": "2026-12-07-claude-clarity",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php"
+  },
+  {
+    "id": "2026-12-07-claude-clarity-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php",
+    "nota": "Microsoft Clarity; en Charlie Brownie y La Pizca de Sal aprobado por el dueño el 7-dic-2026 (solo medición)"
+  },
+  {
+    "id": "2026-12-07-anuncio-v21",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-anuncio-web.php",
+    "nota": "Año Nuevo y LevanteHUB a la vez en todas las páginas (pedido por el dueño)"
+  },
+  {
+    "id": "2026-12-07-anuncio-v21-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-07-lumen-seo-ajustes-v13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Lumen: recomendaciones de Álex (título Navidad ALUA con 35 €; descripción EN/RU de Erevan con dirección y horario)"
+  },
+  {
+    "id": "2026-12-07-lumen-seo-ajustes-v13-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-08-ejecutor-seo-ajustes-v16",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php"
+  },
+  {
+    "id": "2026-12-08-ejecutor-erevan-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-08-clarity-v12-interno",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php",
+    "nota": "Excluir del recuento al dueño, su equipo y los agentes (?interno=1), pedido por el dueño 8-dic-2026"
+  },
+  {
+    "id": "2026-12-08-clarity-v12-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-08-clarity-v13-interno",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-clarity.php",
+    "nota": "La marca de equipo se ejecuta al momento aunque la caché retrase los scripts"
+  },
+  {
+    "id": "2026-12-08-clarity-v13-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-08-lumen-seo-ajustes-v18",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php"
+  },
+  {
+    "id": "2026-12-08-lumen-v18-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-11-ejecutor-seguridad-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seguridad.php",
+    "nota": "Pedido por el dueño el 11-dic-2026 tras el hackeo de La Pizca: sistema de seguridad y vigilante nocturno."
+  },
+  {
+    "id": "2026-12-11-ejecutor-seguridad-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seguridad.php",
+    "nota": "v1.1: sin falsas alarmas por los index.php vacíos de los plugins en uploads."
+  },
+  {
+    "id": "2026-12-13-lumen-en-enlace-pegatinas",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "Labeling, packaging, promotions and quick branding for businesses.",
+    "poner": "Labeling, packaging, promotions and quick branding for businesses. More about <a href=\"https://erevanprint.com/en/sticker-label-printing-yerevan/\">sticker printing in Yerevan</a>: materials, shapes and what affects the price."
+  },
+  {
+    "id": "2026-12-13-lumen-en-enlace-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-14-lumen-erevan-seo-ajustes-v21",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Lumen (recomendación 3 de Álex): descripción de Google con la búsqueda que ya sale"
+  },
+  {
+    "id": "2026-12-14-lumen-erevan-v21-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-tparan-frase",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "ուղարկեք դիզայնը կամ գրեք՝ մենք արագ կհաշվարկենք։",
+    "poner": "ուղարկեք դիզայնը կամ գրեք՝ մենք արագ կհաշվարկենք։ Փնտրում եք tparan կամ tpagrutyun Երևանում՝ մենք Տիգրան Պետրոսյան 45/2-ում ենք, ամեն օր 07:00–00:00։"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-tparan-alt",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "alt=\"Տպարան Երևան\"",
+    "poner": "alt=\"Tparan Erevan Print — tpagrutyun Yerevan\""
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-seo-ajustes-v23",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca (propuesta de Romu): descripción de la portada armenia con tparan y tpagrutyun"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-near-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<!-- SERVICES -->",
+    "poner": "<section class=\"section\" id=\"near-you\" aria-label=\"Print shop near you\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Print shop near you in Yerevan</h2><p class=\"sectionSub\">Looking for a print shop near you? Erevan Print is at <b>45/2 Tigran Petrosyan St, Yerevan 0054</b>, open from 07:00 to 00:00. Send your file by WhatsApp (+374 41 620002) and we print business cards, stickers, brochures, banners and office documents.</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Call</a></div></div><details class=\"mini\"><summary><h3>Where is Erevan Print?</h3></summary><p>At 45/2 Tigran Petrosyan St, Yerevan 0054, Armenia. Working hours: 07:00 to 00:00.</p></details><details class=\"mini\"><summary><h3>Can I print today?</h3></summary><p>Write to us on WhatsApp and we will tell you the time.</p></details></section>\n<!-- SERVICES -->"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-near-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<!-- SERVICIOS -->",
+    "poner": "<section class=\"section\" id=\"ryadom\" aria-label=\"Типография рядом\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Типография рядом: ул. Тиграна Петросяна 45/2</h2><p class=\"sectionSub\">Ищете типографию рядом? Erevan Print находится по адресу <b>ул. Тиграна Петросяна 45/2, Ереван 0054</b>, работаем с 07:00 до 00:00. Отправьте файл в WhatsApp (+374 41 620002) — напечатаем визитки, наклейки, буклеты, баннеры и документы.</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Позвонить</a></div></div><details class=\"mini\"><summary><h3>Где находится Erevan Print?</h3></summary><p>Ул. Тиграна Петросяна 45/2, Ереван 0054, Армения. Часы работы: с 07:00 до 00:00.</p></details><details class=\"mini\"><summary><h3>Можно напечатать сегодня?</h3></summary><p>Напишите нам в WhatsApp, и мы скажем срок.</p></details></section>\n<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-near-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<!-- SERVICIOS -->",
+    "poner": "<section class=\"section\" id=\"motakayqum\" aria-label=\"Տպարան ձեր մոտակայքում\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Տպարան ձեր մոտակայքում</h2><p class=\"sectionSub\">Փնտրում եք տպարան ձեր մոտակայքում։ Erevan Print-ը գտնվում է <b>Տիգրան Պետրոսյան 45/2, Երևան 0054</b> հասցեում, աշխատում ենք 07:00–00:00։ Ուղարկեք ֆայլը WhatsApp-ով (+374 41 620002)՝ կտպենք այցեքարտեր, պիտակներ, բուկլետներ, պաստառներ և փաստաթղթեր։</p></div><div class=\"row\"><a class=\"btn\" href=\"https://wa.me/37441620002\">💬 WhatsApp</a> <a class=\"btn\" href=\"tel:+37441620002\">📞 Զանգել</a></div></div><details class=\"mini\"><summary><h3>Որտե՞ղ է գտնվում Erevan Print-ը</h3></summary><p>Տիգրան Պետրոսյան 45/2, Երևան 0054, Հայաստան։ Աշխատանքային ժամեր՝ 07:00–00:00։</p></details><details class=\"mini\"><summary><h3>Կարո՞ղ եմ տպել այսօր</h3></summary><p>Գրեք մեզ WhatsApp-ով, և մենք կասենք ժամկետը։</p></details></section>\n<!-- SERVICIOS -->"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-tparan-sin-dias",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "45/2-ում ենք, ամեն օր 07:00–00:00։",
+    "poner": "45/2-ում ենք, աշխատում ենք 07:00–00:00։"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-purgar-2",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-clarity-sticker-final",
+    "accion": "reemplazar",
+    "post_id": 653,
+    "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
+    "poner": "<!-- wp:buttons --><div class=\"wp-block-buttons\"><!-- wp:button --><div class=\"wp-block-button\"><a class=\"wp-block-button__link wp-element-button\" href=\"https://wa.me/37441620002?text=%D5%8D%D5%A9%D5%AB%D6%84%D5%A5%D6%80%D5%B6%D5%A5%D6%80%D5%AB%20%D6%87%20%D5%BA%D5%AB%D5%BF%D5%A1%D5%AF%D5%B6%D5%A5%D6%80%D5%AB%20%D5%BF%D5%BA%D5%A1%D5%A3%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6%20%D4%B5%D6%80%D6%87%D5%A1%D5%B6%D5%B8%D6%82%D5%B4\">Ստանալ գնային առաջարկ</a></div><!-- /wp:button --><!-- wp:button {\"className\":\"ep-secondary\"} --><div class=\"wp-block-button ep-secondary\"><a class=\"wp-block-button__link wp-element-button\" href=\"tel:+37441620002\">Զանգահարել</a></div><!-- /wp:button --></div><!-- /wp:buttons --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-clarity-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-xmas",
+    "accion": "reemplazar",
+    "buscar": ".xmas-in{max-width:1240px;margin:0 auto}",
+    "poner": ".xmas-in{max-width:none;margin:0 auto}"
+  },
+  {
+    "id": "2026-12-16-claude-ancho-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Orden del dueño 16-dic: pegatinas y etiquetas a todo el ancho"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-movil-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-movil.php",
+    "nota": "Clarity 16-dic: un solo aviso de cookies, globo de novedades sin abrirse solo, WhatsApp/Llamar fijos abajo en el móvil de las 3 portadas y franjas de arriba sin salirse de la pantalla"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Medición del Chrome de casa: pegatinas al 68 % por el diseño constrained de los bloques; ahora a todo el ancho"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v11-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php",
+    "nota": "Pegatinas: selector sin .entry-content (la página no lo tiene)"
+  },
+  {
+    "id": "2026-12-16-tuerca-ancho-completo-v12-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-monika-cola-v15",
+    "accion": "actualizar_archivo",
+    "archivo": "levantehub-oficina-cola.php",
+    "nota": "Monika: guardar acepta padre (páginas /ru/ y /en/) y plantilla"
+  },
+  {
+    "id": "2026-12-16-monika-vizitki-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Այցեքարտերի տպագրություն Երևանում՝ գին և ժամկետներ",
+    "slug": "aycekarteri-tpagrutyun-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/aycekarteri-tpagrutyun-erevan.html",
+    "seo_titulo": "Այցեքարտեր Երևանում (vizitka)՝ տպագրության գին և ժամկետ | Erevan Print",
+    "seo_desc": "Ինչից է կախված այցեքարտերի գինը՝ քանակ, թուղթ, մեկ կամ երկու կողմ, ավարտում և ժամկետ։ Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Հաշվարկ WhatsApp-ով։"
+  },
+  {
+    "id": "2026-12-16-monika-vizitki-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "padre": 105,
+    "plantilla": "elementor_header_footer",
+    "titulo": "Печать визиток в Ереване: цена и сроки",
+    "slug": "pechat-vizitok-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/pechat-vizitok-erevan.html",
+    "seo_titulo": "Визитки в Ереване: цена печати и сроки | Erevan Print",
+    "seo_desc": "От чего зависит цена визиток: тираж, бумага, одна или две стороны, отделка и срок. Ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Расчёт в WhatsApp."
+  },
+  {
+    "id": "2026-12-16-monika-vizitki-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "padre": 108,
+    "plantilla": "elementor_header_footer",
+    "titulo": "Business card printing in Yerevan: prices and turnaround",
+    "slug": "business-card-printing-yerevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/business-card-printing-yerevan.html",
+    "seo_titulo": "Business Cards in Yerevan: Printing Prices & Turnaround | Erevan Print",
+    "seo_desc": "What business card prices depend on: quantity, paper, one or two sides, finish and deadline. 45/2 Tigran Petrosyan St, open 07:00–00:00. Quote on WhatsApp."
+  },
+  {
+    "id": "2026-12-16-monika-idiomas-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-idiomas.php",
+    "nota": "Monika: hreflang y banderas entre las 3 páginas de tarjetas de visita"
+  },
+  {
+    "id": "2026-12-16-monika-vizitki-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-seo-ajustes-v26",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 16-dic: descripción rusa de /ru/ empieza por «Печать в Ереване» (Álex)"
+  },
+  {
+    "id": "2026-12-16-tuerca-vizitki-titulo-hy",
+    "accion": "guardar",
+    "post_id": 812,
+    "tipo": "page",
+    "estado": "publish",
+    "seo_titulo": "Այցեքարտեր Երևանում (vizitka)՝ գին և ժամկետ | Erevan Print"
+  },
+  {
+    "id": "2026-12-16-tuerca-vizitki-titulo-en",
+    "accion": "guardar",
+    "post_id": 814,
+    "tipo": "page",
+    "estado": "publish",
+    "seo_titulo": "Business Cards in Yerevan: Prices & Turnaround | Erevan Print"
+  },
+  {
+    "id": "2026-12-16-tuerca-vizitki-titulo-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-erevan-analytics-sin-retraso-v10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-analytics-sin-retraso.php",
+    "nota": "Propuesta de Romu (orden del dueño): Analytics cuenta la visita al abrir la página; LiteSpeed ya no retrasa gtag.js de Site Kit"
+  },
+  {
+    "id": "2026-12-16-tuerca-xerox-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Xerox Երևանում՝ պատճենահանում և փաստաթղթերի տպում",
+    "slug": "xerox-yerevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-yerevan.html",
+    "seo_titulo": "Xerox Երևանում՝ պատճենահանում և տպում | Erevan Print",
+    "seo_desc": "Xerox Երևանում՝ փաստաթղթերի պատճենահանում և տպում Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Ուղարկեք ֆայլը WhatsApp-ով, կասենք գինը։"
+  },
+  {
+    "id": "2026-12-16-tuerca-xerox-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Ксерокс в Ереване: копии и печать документов",
+    "slug": "kseroks-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/kseroks-erevan.html",
+    "seo_titulo": "Ксерокс в Ереване: копии и печать документов | Erevan Print",
+    "seo_desc": "Ксерокс и печать документов в Ереване: ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Отправьте файл в WhatsApp — скажем цену и срок.",
+    "padre": 105
+  },
+  {
+    "id": "2026-12-16-tuerca-xerox-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Xerox and copy shop near you in Yerevan",
+    "slug": "xerox-copy-shop-yerevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-copy-shop-yerevan.html",
+    "seo_titulo": "Xerox & Copy Shop Near You in Yerevan | Erevan Print",
+    "seo_desc": "Xerox near you in Yerevan: copies and document printing at 45/2 Tigran Petrosyan St, open 07:00–00:00. Send your file on WhatsApp.",
+    "padre": 108
+  },
+  {
+    "id": "2026-12-16-tuerca-xerox-enlace-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "баннеры и документы",
+    "poner": "баннеры и <a href=\"https://erevanprint.com/ru/kseroks-erevan/\">документы (ксерокс)</a>"
+  },
+  {
+    "id": "2026-12-16-tuerca-xerox-enlace-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "banners and office documents",
+    "poner": "banners and <a href=\"https://erevanprint.com/en/xerox-copy-shop-yerevan/\">office documents (xerox)</a>"
+  },
+  {
+    "id": "2026-12-16-tuerca-xerox-enlace-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "պաստառներ և փաստաթղթեր",
+    "poner": "պաստառներ և <a href=\"https://erevanprint.com/xerox-yerevan/\">փաստաթղթեր (xerox)</a>"
+  },
+  {
+    "id": "2026-12-16-tuerca-xerox-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-16-tuerca-idiomas-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-idiomas.php",
+    "nota": "hreflang y banderas entre las 3 páginas de xerox"
+  },
+  {
+    "id": "2026-12-17-tuerca-globo-tranquilo-v11-erevan",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-globo-tranquilo.php",
+    "nota": "Tuerca: Clarity pegatinas móvil, un solo aviso de cookies (CookieAdmin), sin la segunda ventana de Cookie Notice"
+  },
+  {
+    "id": "2026-12-17-tuerca-clarity-purgar-erevan",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-feb-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Վալենտինկաներ և նվերներ փետրվարի 14-ի և 23-ի համար",
+    "slug": "petrvari-14-23-tpagrutyun-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/petrvari-14-23-tpagrutyun-erevan.html",
+    "seo_titulo": "Վալենտինի օր և փետրվարի 23՝ տպագրություն Երևանում | Erevan Print",
+    "seo_desc": "Վալենտինկաների, բացիկների, լուսանկարով գավաթների և լոգոյով նվերների տպագրություն փետրվարի 14-ի և 23-ի համար։ Տպարան Երևանում։ Գրեք WhatsApp-ով։"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-feb-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Валентинки и подарки на 14 и 23 февраля",
+    "slug": "valentinki-i-podarki-23-fevralya-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/valentinki-i-podarki-23-fevralya-erevan.html",
+    "seo_titulo": "Валентинки и подарки на 23 февраля — печать в Ереване | Erevan Print",
+    "seo_desc": "Печать валентинок, открыток, кружек с фото и подарков с логотипом к 14 и 23 февраля. Типография в Ереване. Пишите в WhatsApp.",
+    "padre": 105
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-feb-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Valentine's Day and February 23 gift printing",
+    "slug": "valentines-day-printing-yerevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/valentines-day-printing-yerevan.html",
+    "seo_titulo": "Valentine's Day & February 23 Printing in Yerevan | Erevan Print",
+    "seo_desc": "Valentine cards, greeting cards, photo mugs and logo gifts for February 14 and 23. Print shop in Yerevan, 45/2 Tigran Petrosyan St. WhatsApp us.",
+    "padre": 108
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-mar-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Մարտի 8-ի բացիկներ և նվերներ՝ ձեր լոգոյով",
+    "slug": "marti-8-tpagrutyun-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/marti-8-tpagrutyun-erevan.html",
+    "seo_titulo": "Մարտի 8-ի բացիկներ և նվերներ լոգոյով Երևանում | Erevan Print",
+    "seo_desc": "Մարտի 8-ի բացիկների, գավաթների, պիտակների և լոգոյով փաթեթավորման տպագրություն աշխատակցուհիների և հաճախորդների համար։ Տիգրան Պետրոսյան 45/2։ Գրեք WhatsApp-ով։"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-mar-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Открытки и подарки на 8 марта с логотипом",
+    "slug": "otkrytki-i-podarki-8-marta-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/otkrytki-i-podarki-8-marta-erevan.html",
+    "seo_titulo": "Открытки и подарки на 8 марта с логотипом — печать в Ереване | Erevan Print",
+    "seo_desc": "Печать открыток на 8 марта, кружек, наклеек и упаковки с логотипом для сотрудниц и клиенток. Типография в Ереване, ул. Тиграна Петросяна 45/2. Пишите в WhatsApp.",
+    "padre": 105
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-mar-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "March 8 Women's Day cards and gifts",
+    "slug": "march-8-printing-yerevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/march-8-printing-yerevan.html",
+    "seo_titulo": "March 8 Women's Day Cards & Gifts Printing in Yerevan | Erevan Print",
+    "seo_desc": "Women's Day (March 8) cards, mugs, stickers and packaging with your logo for staff and clients. Print shop in Yerevan, 45/2 Tigran Petrosyan St. WhatsApp us.",
+    "padre": 108
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-idiomas-v12",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-idiomas.php",
+    "nota": "hreflang y banderas: 14/23 febrero y 8 marzo"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-enlace-ny-705",
+    "accion": "reemplazar",
+    "post_id": 705,
+    "buscar": "<p class=\"xmas-note\">Տպում ենք Երևանում՝ ընկերությունների և անհատների համար։</p>",
+    "poner": "<p class=\"xmas-note\">Տպում ենք Երևանում՝ ընկերությունների և անհատների համար։</p><p class=\"xmas-note\">Ամանորից հետո՝ <a href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\" style=\"color:inherit;text-decoration:underline\">փետրվարի 14 և 23 →</a> · <a href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\" style=\"color:inherit;text-decoration:underline\">մարտի 8 →</a></p>"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-enlace-ny-706",
+    "accion": "reemplazar",
+    "post_id": 706,
+    "buscar": "<p class=\"xmas-note\">Печатаем в Ереване для компаний и частных клиентов.</p>",
+    "poner": "<p class=\"xmas-note\">Печатаем в Ереване для компаний и частных клиентов.</p><p class=\"xmas-note\">После Нового года: <a href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\" style=\"color:inherit;text-decoration:underline\">валентинки и подарки к 23 февраля →</a> · <a href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\" style=\"color:inherit;text-decoration:underline\">открытки и подарки на 8 марта →</a></p>"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-enlace-ny-707",
+    "accion": "reemplazar",
+    "post_id": 707,
+    "buscar": "<p class=\"xmas-note\">We print in Yerevan for companies and individuals.</p>",
+    "poner": "<p class=\"xmas-note\">We print in Yerevan for companies and individuals.</p><p class=\"xmas-note\">After New Year: <a href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\" style=\"color:inherit;text-decoration:underline\">Valentine's Day and February 23 →</a> · <a href=\"https://erevanprint.com/en/march-8-printing-yerevan/\" style=\"color:inherit;text-decoration:underline\">March 8 cards and gifts →</a></p>"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-enlace-st-653",
+    "accion": "reemplazar",
+    "post_id": 653,
+    "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
+    "poner": "<!-- wp:paragraph --><p>Տոների համար՝ <a href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\">փետրվարի 14 և 23 →</a> · <a href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\">մարտի 8 →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-enlace-st-654",
+    "accion": "reemplazar",
+    "post_id": 654,
+    "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
+    "poner": "<!-- wp:paragraph --><p>К праздникам: <a href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\">наклейки и подарки к 14 и 23 февраля →</a> · <a href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\">открытки и подарки на 8 марта →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-enlace-st-655",
+    "accion": "reemplazar",
+    "post_id": 655,
+    "buscar": "<!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">",
+    "poner": "<!-- wp:paragraph --><p>For the holidays: <a href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\">Valentine's Day and February 23 →</a> · <a href=\"https://erevanprint.com/en/march-8-printing-yerevan/\">March 8 cards and gifts →</a></p><!-- /wp:paragraph --><!-- wp:paragraph --><p>Erevan Print · <a href=\"tel:+37441620002\">"
+  },
+  {
+    "id": "2026-12-17-tuerca-temporada-enlaces-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-17-tuerca-seo-ajustes-30-print-yerevan",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Romu: «Print Yerevan» al principio del título de la portada armenia"
+  },
+  {
+    "id": "2026-12-17-tuerca-indexnow-10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-indexnow.php",
+    "nota": "Romu: IndexNow para Yandex y Bing"
+  },
+  {
+    "id": "2026-12-17-tuerca-indexnow-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-18-tuerca-siguiente-paso-16",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-siguiente-paso.php",
+    "nota": "Tuerca: Clarity portada rusa, toda la tarjeta de servicio lleva a pedir presupuesto"
+  },
+  {
+    "id": "2026-12-18-tuerca-siguiente-paso-16-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-18-tuerca-seo-ajustes-33-stickers-en",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Álex: descripción de Google de /en/sticker-label-printing-yerevan/ empieza por «Sticker and label printing in Yerevan»"
+  },
+  {
+    "id": "2026-12-18-tuerca-seo-ajustes-33-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-18-tuerca-stiker-h2",
+    "accion": "reemplazar",
+    "post_id": 653,
+    "buscar": "Թղթե՞, վինիլայի՞ն, թե՞ թափանցիկ",
+    "poner": "Ստիկերների տպագրություն՝ թղթե, վինիլային և թափանցիկ"
+  },
+  {
+    "id": "2026-12-18-tuerca-stiker-intro",
+    "accion": "reemplazar",
+    "post_id": 653,
+    "buscar": "կիրառության հիման վրա։",
+    "poner": "կիրառության հիման վրա։ Ստիկերներ, սթիքերներ կամ լատինատառ stickerner՝ ինչպես էլ փնտրեք, Erevan Print-ում կպատվիրեք նույն ստիկերների տպագրությունը Երևանում։"
+  },
+  {
+    "id": "2026-12-18-tuerca-seo-ajustes-36-stiker",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Romu: título y descripción de la página de pegatinas en armenio con «ստիկերների»"
+  },
+  {
+    "id": "2026-12-18-tuerca-seo-ajustes-36-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-19-tuerca-fiestas-portada-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<section class=\"section\" id=\"ryadom\"",
+    "poner": "<section class=\"section\" id=\"prazdniki\" aria-label=\"Ближайшие праздники\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Ближайшие праздники: печать к 14 и 23 февраля и 8 марта</h2><p class=\"sectionSub\">Открытки и подарки с вашим логотипом или дизайном для клиентов и коллектива. Пришлите макет в WhatsApp — рассчитаем заказ.</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>Новый год 2027</h3><p>Календари на 2027 год, новогодние открытки, кружки с логотипом и подарочная упаковка.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/novogodnyaya-poligrafiya-erevan/\">Новогодняя полиграфия для компаний →</a></div></div><div class=\"mini\"><h3>14 и 23 февраля</h3><p>Валентинки, открытки, кружки с фото и подарки с логотипом.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/valentinki-i-podarki-23-fevralya-erevan/\">Валентинки и подарки на 23 февраля →</a></div></div><div class=\"mini\"><h3>8 марта</h3><p>Открытки, кружки, наклейки и упаковка с логотипом для сотрудниц и клиенток.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\">Открытки и подарки на 8 марта →</a></div></div></div></section>\n<section class=\"section\" id=\"ryadom\""
+  },
+  {
+    "id": "2026-12-19-tuerca-fiestas-portada-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<section class=\"section\" id=\"near-you\"",
+    "poner": "<section class=\"section\" id=\"holidays\" aria-label=\"Upcoming holidays\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Upcoming holidays: Valentine’s Day, February 23 and March 8 printing</h2><p class=\"sectionSub\">Cards and gifts with your logo or design for clients and staff. Send your file on WhatsApp and we’ll quote your order.</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>New Year 2027</h3><p>2027 calendars, greeting cards, mugs with your logo and gift packaging.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/new-year-printing-yerevan/\">New Year printing for companies →</a></div></div><div class=\"mini\"><h3>February 14 and 23</h3><p>Valentine cards, greeting cards, photo mugs and logo gifts.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/valentines-day-printing-yerevan/\">Valentine’s Day and February 23 printing →</a></div></div><div class=\"mini\"><h3>March 8</h3><p>Women’s Day cards, mugs, stickers and packaging with your logo.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/march-8-printing-yerevan/\">March 8 cards and gifts with your logo →</a></div></div></div></section>\n<section class=\"section\" id=\"near-you\""
+  },
+  {
+    "id": "2026-12-19-tuerca-fiestas-portada-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<section class=\"section\" id=\"motakayqum\"",
+    "poner": "<section class=\"section\" id=\"tonner\" aria-label=\"Մոտակա տոները\"><div class=\"sectionHead\"><div><h2 class=\"sectionTitle\">Մոտակա տոները՝ տպագրություն փետրվարի 14-ի, 23-ի և մարտի 8-ի համար</h2><p class=\"sectionSub\">Բացիկներ և նվերներ՝ ձեր լոգոյով կամ դիզայնով, հաճախորդների և աշխատակիցների համար։ Ուղարկեք ֆայլը WhatsApp-ով՝ կհաշվարկենք պատվերը։</p></div></div><div class=\"services\"><div class=\"mini\" data-lh-temporada=\"hasta-2027-01-07\"><h3>Ամանոր 2027</h3><p>2027 թվականի օրացույցներ, շնորհավորական բացիկներ, գավաթներ և նվերի փաթեթավորում՝ ձեր ընկերության լոգոյով։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/new-year-printing-yerevan/\">Ամանորյա տպագրություն ընկերությունների համար →</a></div></div><div class=\"mini\"><h3>Փետրվարի 14 և 23</h3><p>Վալենտինկաներ, բացիկներ, լուսանկարով գավաթներ և լոգոյով նվերներ։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/petrvari-14-23-tpagrutyun-erevan/\">Վալենտինկաներ և նվերներ փետրվարի 14-ի և 23-ի համար →</a></div></div><div class=\"mini\"><h3>Մարտի 8</h3><p>Բացիկներ, գավաթներ, պիտակներ և լոգոյով փաթեթավորում աշխատակցուհիների և հաճախորդների համար։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\">Մարտի 8-ի բացիկներ և նվերներ՝ ձեր լոգոյով →</a></div></div></div></section>\n<section class=\"section\" id=\"motakayqum\""
+  },
+  {
+    "id": "2026-12-19-tuerca-fiestas-portadas-purgar",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-seo-ajustes-38-erevanprint",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 20-dic: título de /en/ «Print Shop Near You in Yerevan» (Álex)"
+  },
+  {
+    "id": "2026-12-20-tuerca-purgar-38-erevanprint",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-20-tuerca-seo-ajustes-310-erevanprint",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 20-dic: título y descripción de /ru/ con «печать» y horario (Romu)"
+  },
+  {
+    "id": "2026-12-20-tuerca-purgar-310-erevanprint",
+    "accion": "purgar"
+  },
+  {
+    "id": "2026-12-21-tuerca-seo-ajustes-311-erevanprint",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 21-dic: título y descripción de /en/ con «Printing in Yerevan» y Año Nuevo (Álex)"
+  },
+  {
+    "id": "2026-12-21-tuerca-purgar-311-erevanprint",
+    "accion": "purgar"
+  }
 ]

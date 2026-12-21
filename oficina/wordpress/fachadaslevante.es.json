@@ -928,5 +928,29 @@
   {
     "id": "2026-12-21-monika-impermeabilizacion-fachadas-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-21-tuerca-seo-ajustes-311-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 21-dic: título y descripción de la guía ITE (Romu)"
+  },
+  {
+    "id": "2026-12-21-tuerca-ite-respuesta-rapida",
+    "accion": "reemplazar",
+    "post_id": 2299,
+    "buscar": "<p><strong>Respuesta rápida.</strong> En la Comunitat Valenciana, todo edificio de viviendas con más de 50 años debe tener el IEEV.CV (lo que mucha gente llama «ITE») hecho por un arquitecto",
+    "poner": "<p><strong>Respuesta rápida.</strong> La ITE (inspección técnica de edificios) en Valencia se llama oficialmente informe de evaluación del edificio de viviendas, IEEV.CV. En la Comunitat Valenciana, todo edificio de viviendas con más de 50 años debe tenerlo hecho por un arquitecto"
+  },
+  {
+    "id": "2026-12-21-tuerca-ite-enlace-administradores",
+    "accion": "reemplazar",
+    "post_id": 1990,
+    "buscar": "<p>Recuperar una fachada empieza por conocer su estado.</p>",
+    "poner": "<p>Recuperar una fachada empieza por conocer su estado. Si el edificio tiene más de 50 años, mira antes la <a href=\"https://fachadaslevante.es/ite-valencia-informe-evaluacion-edificio/\">ITE en Valencia (informe de evaluación del edificio)</a>.</p>"
+  },
+  {
+    "id": "2026-12-21-tuerca-ite-purgar",
+    "accion": "purgar"
   }
 ]
