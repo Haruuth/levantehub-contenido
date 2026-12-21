@@ -1205,7 +1205,7 @@
       "fecha": "2026-12-24",
       "tipo": "mejora",
       "accion": "mejorar https://aluacatering.es/catering-para-empresas-en-valencia/",
-      "tema": "Mejorar catering para empresas: comidas, reuniones y formaciones en Valencia (los desayunos de empresa van a su página propia, propuesta de Romu 17-dic: enlazar a /desayunos-de-empresa-valencia/)",
+      "tema": "Mejorar catering para empresas → PASA A PROPUESTA DESTACADA (Romu 21-dic): catering corporativo y comida para oficinas; los desayunos van a coffee break (decisión del dueño 8-dic; /desayunos-de-empresa-valencia/ no existe)",
       "keyword_principal": "catering empresas valencia",
       "intencion": "compra",
       "competencia": "Directorios (Trustlocal, Fixando) y cartas en PDF; ninguna página local clara de «desayunos de empresa» con ejemplos y precio.",
@@ -1219,7 +1219,8 @@
       ],
       "busqueda": "empresas de catering valencia",
       "nota_romu_10dic": "Inauguraciones, presentaciones, networking y cócteles van en /eventos-corporativos-valencia/ (ya existe): aquí solo desayunos, coffee break, reuniones y formaciones, con un enlace «eventos corporativos e inauguraciones» a esa página. No duplicar.",
-      "nota_lumen_16dic": "Corregido por Lumen: «desayunos de empresa» es la búsqueda de /coffee-break-valencia/ (decisión del dueño, 8-dic; esa página ya lo lleva en el título). Aquí no se usa «desayunos» en título, H1 ni descripción para que las dos páginas no se pisen: solo un enlace «desayunos de empresa y coffee break» a /coffee-break-valencia/. Búsquedas de esta página: «catering empresas valencia» 50/mes y «empresas de catering valencia» 90/mes (Keyword Planner), «comida para oficinas valencia» (Search Console 52 impr., pos. 39)."
+      "nota_lumen_16dic": "Corregido por Lumen: «desayunos de empresa» es la búsqueda de /coffee-break-valencia/ (decisión del dueño, 8-dic; esa página ya lo lleva en el título). Aquí no se usa «desayunos» en título, H1 ni descripción para que las dos páginas no se pisen: solo un enlace «desayunos de empresa y coffee break» a /coffee-break-valencia/. Búsquedas de esta página: «catering empresas valencia» 50/mes y «empresas de catering valencia» 90/mes (Keyword Planner), «comida para oficinas valencia» (Search Console 52 impr., pos. 39).",
+      "estado": "pasa a propuesta destacada (Romu 21-dic)"
     },
     {
       "web": "levantehub",
@@ -1916,12 +1917,12 @@
       "fecha_objetivo": "2027-01-14",
       "fecha": "2027-01-14",
       "tipo": "mejora",
-      "tema": "Mejorar la página de coffee break: qué incluye, para cuántos y precio orientativo",
+      "tema": "Mejorar la página de coffee break: para cuántos y precio orientativo (los desayunos de empresa ya van en la propuesta destacada de Romu 21-dic)",
       "keyword_principal": "catering coffee break",
       "volumen": "20/mes (pico 110 en noviembre); «coffee break precio por persona» 10 (España)",
       "intencion": "compra",
       "competencia": "Leído 6-dic: para desayunos y coffee break en Valencia salen directorios (Trustlocal, Fixando) y PDF de cartas; casi nadie da precio. Nuestra página tampoco da precio (su pregunta «¿Cuánto cuesta?» no da cifra).",
-      "por_que": "Volumen pequeño y la página está en el puesto 51 (229 impresiones, 2 clics). Se mejora en enero, cuando vuelven los eventos de empresa; antes va comida casera, que tiene 1.900 búsquedas.",
+      "por_que": "Volumen pequeño y la página está en el puesto 51 (229 impresiones, 2 clics). Se mejora en enero, cuando vuelven los eventos de empresa; antes va comida casera, que tiene 1.900 búsquedas. · 21-dic: el H1 y el apartado «desayunos de empresa» pasan a propuesta destacada; aquí queda solo «para cuántos» y precio orientativo (⚠️ dato del dueño: precio desde y mínimo de personas).",
       "fuentes": [
         "Google Ads Keyword Planner (API), 7-dic-2026, Valencia y España",
         "Search Console 7-nov a 4-dic-2026 (recolector)",
@@ -2161,7 +2162,7 @@
       "volumen": "«catering bodas valencia» 40/mes (Valencia, 30-50 todo el año) · «candy bar boda» 140 Valencia / 1.300 España (pico 1.600 abr-may y sep) · «menu boda» 90 Valencia · «preboda» 70 Valencia (pico 140 en sep) · «boda civil valencia» 50 · «menu de boda precio» 50 Valencia / 390 España · «catering boda» 260 España · «boda tipo coctel» 210 España · «boda pequeña» 140 España · «recena boda» 110 España · «boda intima» 90 España · «aperitivos boda» 90 España · «catering boda 50 invitados», «catering boda civil», «catering coctel boda»: 0",
       "intencion": "compra",
       "competencia": "Google lo llenan bodas.net (fichas y listados de Valencia) y Celebrents (precios contradictorios: «media 155 €» y a la vez «máximo 70 €»). Webs propias: Velama (sin precios ni formatos), La Cuina de Gemma (bodas y comuniones juntas), Bardana, Noray (masías en exclusiva). Nadie explica bien la boda pequeña o tipo cóctel con catering ni la recena.",
-      "por_que": "La portada ya sale 33 veces en 28 días para «catering bodas valencia» (puesto 37) sin tener página: es la consulta n.º 16 de toda la web. Hueco: bodas pequeñas, civiles y tipo cóctel (210/mes en España) con catering, candy bar (140 Valencia) y recena (110 España). Las grandes bodas de banquete se las llevan fincas y masías («masias para bodas valencia» 110): ALUA no debe competir ahí. Se contrata en invierno para primavera-verano: publicar en enero.",
+      "por_que": "La portada ya sale 33 veces en 28 días para «catering bodas valencia» (puesto 37) sin tener página: es la consulta n.º 16 de toda la web. Hueco: bodas pequeñas, civiles y tipo cóctel (210/mes en España) con catering, candy bar (140 Valencia) y recena (110 España). Las grandes bodas de banquete se las llevan fincas y masías («masias para bodas valencia» 110): ALUA no debe competir ahí. Se contrata en invierno para primavera-verano: publicar en enero. · 21-dic: KP «catering bodas valencia» 40/mes (50 en enero); boda civil, pequeña, preboda y en casa = 0 en Valencia y España. SC 28 d: 56 impr. en la portada, pos. 35,8. Solo si el dueño confirma que ALUA hace bodas.",
       "titulo_sugerido": "Catering para bodas en Valencia: cóctel, bodas pequeñas y civiles",
       "descripcion_sugerida": "Catering para bodas en Valencia: boda tipo cóctel, bodas pequeñas y civiles, candy bar y recena, con camareros. Pide presupuesto con fecha e invitados.",
       "enlaces_internos": [
@@ -3122,7 +3123,8 @@
         "https://aluacatering.es/coffee-break-valencia/",
         "https://aluacatering.es/catering-canapes-valencia/"
       ],
-      "nota": "No inventar precios ni clientes: solo lo que ya dice la web (camareros y barra, montaje, factura, presupuesto en 24 h, caso de 55 asistentes). Cortador de jamón o showcooking solo si el dueño confirma que ALUA lo ofrece."
+      "nota": "No inventar precios ni clientes: solo lo que ya dice la web (camareros y barra, montaje, factura, presupuesto en 24 h, caso de 55 asistentes). Cortador de jamón o showcooking solo si el dueño confirma que ALUA lo ofrece.",
+      "estado": "adelantado al 24-dic (Romu 21-dic)"
     },
     {
       "web": "fachadaslevante",
@@ -4292,6 +4294,46 @@
         "desde /catering-para-bautizos-en-valencia/ (ya enlaza)",
         "hacia /canapes-para-eventos-valencia/, /paella-a-domicilio-valencia/ y /precio-catering-valencia/"
       ],
+      "quien": "Monika"
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "fecha": "2026-12-24",
+      "fecha_objetivo": "2026-12-24",
+      "tipo": "mejora",
+      "accion": "mejorar https://aluacatering.es/eventos-corporativos-valencia/ (ya existe: no crear página nueva)",
+      "tema": "Mejorar eventos corporativos en Valencia: vino español y vino de honor, inauguraciones, presentaciones y jubilaciones (antes del pico de febrero)",
+      "busqueda": "vino de honor",
+      "keyword_principal": "catering eventos valencia",
+      "volumen": "«vino de honor» 40/mes en Valencia (70 en diciembre) y 70 en España; «vino español» 390/mes en España (590 en diciembre); «catering vino español» 40 en España; «catering eventos valencia» 110 y «catering para eventos» 110 en Valencia; «catering inauguracion», «catering para congresos» y «catering para 50 personas» 10 en Valencia. Sin dato (0) en Valencia: catering inauguracion valencia, catering congresos valencia, catering presentacion de producto, catering networking, team building. · 21-dic (KP): «catering eventos valencia» 110/mes y 140 en febrero; «catering para 50 personas» 50 en España (90 en marzo); «catering jubilacion» 10; inauguración, presentación de producto, aniversario de empresa y graduación = 0 en Valencia.",
+      "intencion": "compra (empresas que organizan un acto) e informativa (qué es y qué incluye un vino español)",
+      "competencia": "Para eventos de empresa salen directorios (bodas.net, eventoplus) y caterings grandes (Gourmet Catering). Para «vino español» y «vino de honor» no hay ningún catering de Valencia con página que explique qué incluye, para cuántos y cuánto dura.",
+      "por_que": "Search Console 21-nov a 18-dic: /eventos-corporativos-valencia/ sigue con 0 impresiones aunque la enlazan la portada y empresas; ninguna página de ALUA dice «vino español» ni «vino de honor». «catering eventos valencia» tiene su pico en febrero (140, KP 21-dic): hay que mejorarla ahora (8 semanas antes). NO quitar «catering para eventos en Valencia» a la portada (H1 de la portada, pos. 23): esta página trabaja «eventos de empresa», «vino español», «vino de honor», inauguraciones y jubilaciones.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API), pedido de Romu 10-dic-2026 (Valencia y España)",
+        "Search Console 10-nov a 7-dic-2026 (recolector)",
+        "Lectura de aluacatering.es 10-dic-2026",
+        "Google Ads Keyword Planner (API), pedido de Romu 21-dic-2026 (Valencia y España)",
+        "Search Console 21-nov a 18-dic-2026 (recolector)",
+        "Web leída 21-dic-2026"
+      ],
+      "titulo_sugerido": "Eventos de empresa en Valencia: vino español y catering | ALUA",
+      "descripcion_sugerida": "Catering para eventos de empresa en Valencia: vino español, vino de honor, inauguraciones, presentaciones y jubilaciones, con montaje y factura. Presupuesto en 24 h.",
+      "h2_sugeridos": [
+        "Vino español y vino de honor para empresas: qué incluye",
+        "Inauguraciones y presentaciones de producto",
+        "Networking y cócteles de empresa",
+        "¿Para cuántas personas y cuánto dura?",
+        "Preguntas frecuentes"
+      ],
+      "enlaces_internos": [
+        "desde /precio-catering-valencia/ (tarjeta «Empresas») con «eventos de empresa en Valencia»",
+        "desde /canapes-para-eventos-valencia/ con «vino español para empresas»",
+        "hacia /coffee-break-valencia/ y /catering-para-empresas-en-valencia/"
+      ],
+      "nota": "No inventar precios ni clientes: solo lo que ya dice la web (camareros y barra, montaje, factura, presupuesto en 24 h, caso de 55 asistentes). Cortador de jamón o showcooking solo si el dueño confirma que ALUA lo ofrece.",
+      "estado": null,
       "quien": "Monika"
     }
   ],
