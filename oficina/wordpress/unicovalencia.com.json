@@ -700,5 +700,16 @@
   {
     "id": "2026-12-21-tuerca-grupos-enlace-sala-eventos-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-21-tuerca-grupos-enlace-sala-eventos-2",
+    "accion": "reemplazar",
+    "post_id": 19987,
+    "buscar": "¿Buscas un local para un evento privado?",
+    "poner": "A mediodía también puedes alquilar ÚNICO en exclusiva como <a class=\"uv-link\" href=\"https://unicovalencia.com/local-para-eventos-valencia/#exclusiva\">espacio para eventos en Valencia</a> (12:00 a 17:30, hasta 70 personas). ¿Buscas un local para un evento privado?"
+  },
+  {
+    "id": "2026-12-21-tuerca-grupos-enlace-sala-eventos-purgar-2",
+    "accion": "purgar"
   }
 ]
