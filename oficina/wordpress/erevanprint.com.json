@@ -879,5 +879,15 @@
   {
     "id": "2026-12-22-claude-pegatinas-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-tuerca-erevan-enlaces-10",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-enlaces.php",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): tarjetas de visita y xerox en cabecera y pie, enlace en «pedidos más populares» y apartado «Самые востребованные услуги» en las 3 portadas"
+  },
+  {
+    "id": "2026-12-22-tuerca-erevan-enlaces-purgar",
+    "accion": "purgar"
   }
 ]
