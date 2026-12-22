@@ -981,6 +981,38 @@
       ],
       "prioridad": 4,
       "estado": null
+    },
+    {
+      "tema": "Fichas de producto propias (una página por producto) en hy, ru y en, con precio, datos Product/Offer y enlace desde categorías y marcas — PROPUESTA DESTACADA 22-dic (tareas/2026-12-22_propuesta_toby-fichas-producto)",
+      "idioma": "hy, ru y en",
+      "busqueda": "nombres de línea y producto: brit care mini, brit care sterilised, carnilove kitten, ontario cat, fidog, брит премиум, онтарио корм для кошек…",
+      "volumen": "≈270/mes: 27 nombres con 10 cada uno; con peso o «цена» 0 (Keyword Planner, Armenia, 22-dic-2026)",
+      "fuente": "Google Ads Keyword Planner (API); joli.am/ru/p/… leído con leer-web 22-dic",
+      "intencion": "comprar un producto concreto",
+      "competencia": "Joli, Petmall y ZooVet tienen ficha por producto (Joli: datos Product, «Суточная норма», «Часто покупают вместе»); Toby.am 0 fichas",
+      "titulo_sugerido": "ru: «<Producto> <peso> — цена в Ереване | Toby.am»",
+      "descripcion_sugerida": "ru: «<Producto>: для кого и главное в составе. <precio> ֏, доставка по Еревану в день заказа, бесплатно от 15 000 ֏.»",
+      "slug_sugerido": "/p/<slug>/, /ru/p/<slug>/, /en/p/<slug>/",
+      "h2": [
+        "Для кого",
+        "Состав",
+        "Сколько давать",
+        "Доставка и оплата",
+        "Toby Box",
+        "С этим берут"
+      ],
+      "enlaces_internos": [
+        "categoría del animal",
+        "página de la marca",
+        "guía relacionada (esterilizadas, cachorros, gatitos, sin cereales)"
+      ],
+      "faqs": [
+        "Есть ли в наличии?",
+        "Когда привезут?",
+        "Можно ли получать каждый месяц (Toby Box)?"
+      ],
+      "prioridad": 1,
+      "estado": "propuesta"
     }
   ]
 }
