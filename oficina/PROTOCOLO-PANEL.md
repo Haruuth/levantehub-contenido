@@ -147,3 +147,11 @@ cd levantehub-web && ./scripts/leer-web.sh https://unicovalencia.com/ https://ot
 
 Devuelve, por página: estado, dirección final, título, descripción, canonical, robots, H1-H3, enlaces y texto. WebSearch se sigue usando igual. Si una página no se puede leer, se apunta «sin dato» y se sigue: nunca se para la tarea esperando al dueño.
 
+
+## Sugerencias de Romu aparte (dueño, 22-dic-2026)
+Todas las propuestas (`tipo:"propuesta"`) salen SOLO en el recuadro «🔎 Sugerencias de Romu · todas las webs» del panel, no en «Te necesitan» ni en «Te toca a ti». Romu sigue investigando y proponiendo; el dueño elige en cada una:
+- **Aplicar** → orden normal en `ordenes`.
+- **Posponer 7 días** → la tarjeta lleva `pospuesta_hasta: "AAAA-MM-DD"`. Hasta esa fecha nadie la aplica ni la recuerda; después vuelve a salir sola.
+- **Ignorar** → orden `accion:"ignorar"` en `hecho` (como antes).
+- **Eliminar** → la tarjeta lleva `archivado` (fecha) y `eliminada_por_dueno: true`. No se aplica nunca ni se vuelve a proponer igual. Se puede recuperar en «Apartadas» (el panel quita esos campos y pone `recuperada`).
+Tuerca y Romu: una propuesta con `archivado` o con `pospuesta_hasta` mayor que hoy NO se aplica sola ni se avisa por ella.
