@@ -1197,5 +1197,33 @@
   {
     "id": "2026-12-22-claude-sin-titulo-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-claude-h1-domicilio",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "<h2 class=\"alua-h1\">",
+    "poner": "<h1 class=\"alua-h1\">",
+    "nota": "Sin título de plantilla, el titular grande pasa a ser el H1 de la página"
+  },
+  {
+    "id": "2026-12-22-claude-h1-coffee-break",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "<h2 class=\"alua-h1\">",
+    "poner": "<h1 class=\"alua-h1\">",
+    "nota": "Sin título de plantilla, el titular grande pasa a ser el H1 de la página"
+  },
+  {
+    "id": "2026-12-22-claude-h1-empresas",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "<h2 id=\"alua-hero-title\">",
+    "poner": "<h1 id=\"alua-hero-title\">",
+    "nota": "Sin título de plantilla, el titular grande pasa a ser el H1 de la página"
+  },
+  {
+    "id": "2026-12-22-claude-h1-purgar",
+    "accion": "purgar"
   }
 ]
