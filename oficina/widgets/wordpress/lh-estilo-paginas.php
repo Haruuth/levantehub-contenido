@@ -51,7 +51,7 @@ body.page-id-705,body.page-id-706,body.page-id-707{background:#0b1224!important}
 .elementor-2454 .elementor-element-a861862>.elementor-widget-wrap,.elementor-2454 .elementor-element-474e5a0>.elementor-widget-wrap{padding:0!important}
 .elementor-2454 .elementor-element-e9e3854{margin:0!important;width:auto!important}
 .elementor-2454 .elementor-element-e9e3854 .hfe-site-logo-set,.elementor-2454 .elementor-element-e9e3854 .hfe-site-logo-container{text-align:left!important;justify-content:flex-start!important;padding:0!important;margin:0!important}
-.elementor-2454 .elementor-element-e9e3854 .hfe-site-logo-img{margin:0!important}
+.elementor-2454 .elementor-element-e9e3854 .hfe-site-logo-img{margin:0 0 0 -18px!important;width:150px!important;max-width:150px!important;height:auto!important}
 .elementor-2454 .elementor-element-a6ed74d{margin:0!important;width:100%!important}
 .elementor-2454 .elementor-element-a6ed74d .hfe-nav-menu__toggle{margin-left:auto!important;margin-right:-8px!important}
 }
