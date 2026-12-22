@@ -25,7 +25,14 @@ html,body{overflow-x:clip}
 .ud summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:1.05rem}
 .ud details p{margin:.7em 0 0}
 .ud a{color:var(--amber)}
+.ud-answer{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:14px;padding:16px 20px;margin:18px 0 0}
+.ud-answer p{margin:0;color:var(--ink)}
+.ud-two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.ud-two .ud-card p{margin:.3em 0 0}
+.ud-nights{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 16px}
+.ud-nights span{background:var(--bg3);border:1px solid var(--line);border-radius:99px;padding:.45em 1em;color:var(--ink);font-weight:700}
 @media (max-width:860px){.ud-hero,.ud-cards{grid-template-columns:1fr}}
+@media (max-width:1100px){.ud-two{grid-template-columns:1fr}}
 </style>
 <div class="ud">
 <section class="ud-in ud-hero">
@@ -34,6 +41,7 @@ html,body{overflow-x:clip}
 <h1>Bar con <span>dardos</span> en Valencia</h1>
 <p>¿Buscas un <strong>bar con dardos cerca</strong> del centro de Valencia? En <strong>ÚNICO</strong> tienes <strong>diana de dardos</strong> para jugar con tu grupo entre ronda y ronda, además de cócteles, más de 70 sabores de cachimba y terraza.</p>
 <p><strong>Calle Joan Llorenç (Juan Llorens) 55, Extramurs</strong> · de martes a domingo, de 18:00 a 02:00.</p>
+<div class="ud-answer"><p>En ÚNICO (Calle Joan Llorenç 55, Extramurs) tienes <strong>diana de dardos todos los días que abrimos</strong>, de martes a domingo de 18:00 a 02:00, y <strong>noches de dardos y futbolín los martes, miércoles y domingos</strong>. Se paga por partida y puedes reservar mesa para tu grupo por WhatsApp.</p></div>
 <div class="ud-btns">
 <a class="ud-btn ud-btn--wa" href="https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20jugar%20a%20los%20dardos" target="_blank" rel="noopener">💬 Reservar por WhatsApp</a>
 <a class="ud-btn ud-btn--line" href="https://unicovalencia.com/">Ver ÚNICO</a>
@@ -50,11 +58,27 @@ html,body{overflow-x:clip}
 </div>
 </div></section>
 <section class="ud-in">
+<div class="ud-two">
+<div class="ud-card"><h2>Noches de dardos: martes, miércoles y domingo</h2>
+<div class="ud-nights"><span>🎯 Martes</span><span>🎯 Miércoles</span><span>🎯 Domingo</span></div>
+<p>Los martes, miércoles y domingos son nuestras noches de dardos y futbolín, de 18:00 a 02:00: dos futbolines y diana (se paga por partida), cañas, cócteles y cachimbas. El que pierde la partida paga la ronda. Mira qué hay cada día en la <a href="https://unicovalencia.com/agenda/">agenda de ÚNICO</a>.</p></div>
+<div class="ud-card"><h2>Dardos con tu grupo o en tu cumpleaños</h2>
+<p>¿Venís varios? Te guardamos sitio: mira las <a href="https://unicovalencia.com/reservas-para-grupos-valencia/">reservas para grupos en Valencia</a> o, si es una celebración, cómo <a href="https://unicovalencia.com/cumpleanos-en-valencia/">celebrar tu cumpleaños en Valencia</a> con zona para tu grupo, dardos y futbolín.</p>
+<div class="ud-btns"><a class="ud-btn ud-btn--wa" href="https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO%20para%20jugar%20a%20los%20dardos" target="_blank" rel="noopener">💬 Reservar mesa</a></div></div>
+<div class="ud-card"><h2>Cómo llegar al bar con dardos</h2>
+<p><strong>Calle Joan Llorenç (Juan Llorens) 55, Extramurs</strong>, a pocos minutos a pie del centro de Valencia. Abrimos de martes a domingo de 18:00 a 02:00; los lunes cerramos. Justo enfrente, en el 56, está ICONIC Club.</p>
+<div class="ud-btns"><a class="ud-btn ud-btn--line" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%9ANICO%20Valencia%20Joan%20Lloren%C3%A7%2055" target="_blank" rel="noopener">📍 Abrir en Google Maps</a></div></div>
+</div>
+</section>
+<section class="ud-in ud-band">
 <h2>Preguntas frecuentes</h2>
 <details><summary>¿Dónde hay un bar con dardos cerca del centro de Valencia?</summary><p>ÚNICO está en la Calle Joan Llorenç (Juan Llorens) 55, en Extramurs, a pocos minutos a pie del centro. Justo enfrente, en el 56, está ICONIC Club, que también tiene dardos.</p></details>
 <details><summary>¿Qué horario tenéis?</summary><p>De martes a domingo, de 18:00 a 02:00. Los lunes cerramos.</p></details>
+<details><summary>¿Cuándo hay noches de dardos?</summary><p>Los martes, miércoles y domingos, de 18:00 a 02:00, son nuestras noches de dardos y futbolín. La diana está disponible todos los días que abrimos.</p></details>
+<details><summary>¿Hay que pagar para jugar a los dardos?</summary><p>Sí, se paga por partida. Pregúntanos en la barra o por WhatsApp al 637 030 809.</p></details>
 <details><summary>¿Puedo reservar mesa para jugar con mi grupo?</summary><p>Sí, por WhatsApp al 637 030 809. Dinos el día y cuántos sois y te confirmamos la disponibilidad. Si es un cumpleaños, reservamos una zona para tu grupo.</p></details>
 <div class="ud-btns"><a class="ud-btn ud-btn--wa" href="https://wa.me/34637030809?text=Hola%2C%20quiero%20reservar%20mesa%20en%20%C3%9ANICO" target="_blank" rel="noopener">💬 WhatsApp 637 030 809</a></div>
 </section>
 </div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BarOrPub", "@id": "https://unicovalencia.com/#unico", "name": "ÚNICO Valencia", "url": "https://unicovalencia.com/", "telephone": "+34637030809", "image": "https://unicovalencia.com/img/u-dardos-960.webp", "priceRange": "€€", "address": {"@type": "PostalAddress", "streetAddress": "Carrer de Joan Llorenç, 55", "addressLocality": "Valencia", "postalCode": "46008", "addressRegion": "Valencia", "addressCountry": "ES"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "18:00", "closes": "02:00"}], "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Dardos", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Futbolín", "value": true}]}, {"@type": "FAQPage", "@id": "https://unicovalencia.com/dardos-en-valencia/#faq", "mainEntity": [{"@type": "Question", "name": "¿Dónde hay un bar con dardos cerca del centro de Valencia?", "acceptedAnswer": {"@type": "Answer", "text": "ÚNICO está en la Calle Joan Llorenç (Juan Llorens) 55, en Extramurs, a pocos minutos a pie del centro. Justo enfrente, en el 56, está ICONIC Club, que también tiene dardos."}}, {"@type": "Question", "name": "¿Qué horario tenéis?", "acceptedAnswer": {"@type": "Answer", "text": "De martes a domingo, de 18:00 a 02:00. Los lunes cerramos."}}, {"@type": "Question", "name": "¿Cuándo hay noches de dardos?", "acceptedAnswer": {"@type": "Answer", "text": "Los martes, miércoles y domingos, de 18:00 a 02:00, son nuestras noches de dardos y futbolín. La diana está disponible todos los días que abrimos."}}, {"@type": "Question", "name": "¿Hay que pagar para jugar a los dardos?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, se paga por partida. Pregúntanos en la barra o por WhatsApp al 637 030 809."}}, {"@type": "Question", "name": "¿Puedo reservar mesa para jugar con mi grupo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, por WhatsApp al 637 030 809. Dinos el día y cuántos sois y te confirmamos la disponibilidad. Si es un cumpleaños, reservamos una zona para tu grupo."}}]}]}</script>
 <!-- /wp:html -->
