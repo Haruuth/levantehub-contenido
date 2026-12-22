@@ -155,3 +155,9 @@ Todas las propuestas (`tipo:"propuesta"`) salen SOLO en el recuadro «🔎 Suger
 - **Ignorar** → orden `accion:"ignorar"` en `hecho` (como antes).
 - **Eliminar** → la tarjeta lleva `archivado` (fecha) y `eliminada_por_dueno: true`. No se aplica nunca ni se vuelve a proponer igual. Se puede recuperar en «Apartadas» (el panel quita esos campos y pone `recuperada`).
 Tuerca y Romu: una propuesta con `archivado` o con `pospuesta_hasta` mayor que hoy NO se aplica sola ni se avisa por ella.
+
+## Chat de órdenes (decisión del dueño, 22-dic-2026)
+
+En el panel, cada tarjeta abierta (en «Te necesitan» y en «Lo que has pulsado Aplicar») tiene un botón **💬 Chat**, y abajo a la izquierda hay un chat general.
+Cada mensaje del dueño es una orden en `ordenes` con `origen:"chat"`, `accion:"otra"` y `tarjeta:<id de la tarjeta>` (en el chat general, `tarjeta:"chat"`). La orden es el campo `texto`: es una corrección o instrucción concreta sobre ESA tarjeta, y manda sobre lo que se hubiera hecho antes en ella.
+Quien la procese (Tuerca o el agente de la tarjeta) contesta SIEMPRE en esa misma orden: `prevision_texto` al empezar, `resultado` al terminar (con enlace si lo hay), `que_falta` si necesita al dueño, y `estado` (`trabajando`, `hecho`, `tu-ok` o `error`). El dueño lo lee como respuesta en el chat. Cuando la última orden de una tarjeta queda en `hecho`, la tarjeta y su chat desaparecen del panel; el historial queda en `ordenes`.
