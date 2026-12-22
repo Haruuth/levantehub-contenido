@@ -1051,5 +1051,72 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-og-tarjetas.php",
     "nota": "Tuerca 20-dic: lh-og-tarjetas 1.2, tarjetas para compartir también en Charlie Brownie y La Pizca de Sal (OK del dueño en el chat, 20-dic 20:12)"
+  },
+  {
+    "id": "2026-12-22-tuerca-cb-titulo",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 2768,
+    "titulo": "Coffee break y desayunos de empresa en Valencia",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): coffee break = página de desayunos de empresa"
+  },
+  {
+    "id": "2026-12-22-tuerca-cb-desayunos",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "<section class=\"alua alua-section alua-cb-intro\">",
+    "poner": "<section class=\"alua alua-section alua-cb-desayunos\" id=\"desayunos-de-empresa\">\n<style>\n.alua-cb-desayunos .alua-cb-use-grid{grid-template-columns:1fr;}\n.alua-cb-desayunos .alua-cb-use{min-height:0;padding-top:64px;}\n.alua-cb-desayunos .alua-cb-use a{color:#F1CBA4;text-decoration:underline;}\n@media (min-width:922px){.alua-cb-desayunos .alua-cb-use-grid{grid-template-columns:repeat(3,1fr);}}\n</style>\n  <div class=\"alua-wrap\">\n    <div style=\"max-width:75ch;\">\n      <span class=\"alua-kicker\">Desayunos de empresa</span>\n      <h2 class=\"alua-h2\">Desayunos de empresa en Valencia</h2>\n      <p class=\"alua-lead\">Preparamos desayunos de empresa en Valencia para reuniones, formaciones, congresos y oficinas: café, zumos, bollería, opciones saladas y healthy, servidos a la hora acordada y con montaje si lo necesitas. Te enviamos la propuesta en menos de 24 h y facturamos a tu empresa.</p>\n    </div>\n    <div class=\"alua-cb-use-grid\">\n      <article class=\"alua-cb-use\">\n        <span class=\"alua-cb-use-number\">01</span>\n        <h3>Reunión de equipo</h3>\n        <p>Para empezar la mañana con el equipo, el Coffee Break Clásico: café e infusiones, agua y bebidas, selección dulce y opciones saladas. O el Desayuno Ejecutivo de nuestro <a href=\"https://aluacatering.es/catering-para-empresas-en-valencia/\">catering para empresas</a>: bollería y fruta, opciones saladas, café, té y zumos.</p>\n      </article>\n      <article class=\"alua-cb-use\">\n        <span class=\"alua-cb-use-number\">02</span>\n        <h3>Formación o jornada</h3>\n        <p>Para cursos y jornadas de varias horas, el formato Dulce + Salado: mini sándwiches y focaccias, bocados salados, mini repostería, café, infusiones y bebidas, con las reposiciones calculadas para toda la jornada.</p>\n      </article>\n      <article class=\"alua-cb-use\">\n        <span class=\"alua-cb-use-number\">03</span>\n        <h3>Visita de clientes</h3>\n        <p>Si vienen clientes, directivos o invitados, el Healthy &amp; Premium: fruta y opciones ligeras, selección dulce y salada y una presentación más cuidada. Ya lo hicimos en un encuentro corporativo de 55 asistentes con bebidas, coffee break y aperitivos: mira nuestros <a href=\"https://aluacatering.es/eventos-corporativos-valencia/\">eventos corporativos</a>.</p>\n      </article>\n    </div>\n    <div class=\"alua-btns\">\n      <a class=\"alua-btn\" href=\"https://wa.me/34653058456?text=Hola%20ALUA%20Catering,%20quiero%20presupuesto%20para%20un%20desayuno%20de%20empresa.%20Fecha:%20%20Hora:%20%20Personas:%20%20Lugar:%20\">Pedir presupuesto de desayuno</a>\n      <a class=\"alua-btn light\" href=\"#opciones-coffee-break\">Ver los formatos</a>\n    </div>\n  </div>\n</section>\n\n<section class=\"alua alua-section alua-cb-intro\">",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): coffee break = página de desayunos de empresa"
+  },
+  {
+    "id": "2026-12-22-tuerca-cb-faq-zonas",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "Podemos estudiar servicios en Valencia y alrededores. Indícanos la ubicación exacta al pedir presupuesto para confirmar disponibilidad y logística.",
+    "poner": "Sí: trabajamos en Valencia y área metropolitana, en oficinas, salas de reuniones, coworkings y centros de formación. Indícanos la dirección exacta al pedir presupuesto para confirmar disponibilidad y logística.\n        </p>\n      </details>\n\n      <details>\n        <summary>¿Qué lleva un desayuno de empresa?</summary>\n        <p>\n          Café, té o infusiones y zumos, con bollería y fruta y opciones saladas. Si buscáis algo más ligero, el formato Healthy &amp; Premium añade fruta y opciones ligeras. Adaptamos la composición al horario y al número de asistentes.\n        </p>\n      </details>\n\n      <details>\n        <summary>¿Hacéis factura a la empresa?</summary>\n        <p>\n          Sí. Emitimos la factura con los datos fiscales que nos facilite la empresa.",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): coffee break = página de desayunos de empresa"
+  },
+  {
+    "id": "2026-12-22-tuerca-cb-faq-antelacion",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "Recomendamos contactar cuanto antes, especialmente en eventos con muchos asistentes, fechas de alta demanda o cuando se necesite montaje y personal.",
+    "poner": "Para servicios pequeños, al menos 48-72 horas. Los eventos con más asistentes, fechas de alta demanda o con montaje y personal necesitan más margen.",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): coffee break = página de desayunos de empresa"
+  },
+  {
+    "id": "2026-12-22-tuerca-cb-faqpage",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "\"text\": \"Se pueden estudiar alternativas dependiendo del menú y las necesidades comunicadas previamente. Las alergias e intolerancias deben informarse con antelación.\"\n      }\n    }",
+    "poner": "\"text\": \"Se pueden estudiar alternativas dependiendo del menú y las necesidades comunicadas previamente. Las alergias e intolerancias deben informarse con antelación.\"\n      }\n    },\n    {\"@type\": \"Question\", \"name\": \"¿Coffee break dulce, salado o mixto?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del horario y duración de la jornada. Para muchas reuniones corporativas recomendamos combinar dulce y salado porque ofrece mayor variedad a los asistentes.\"}},\n    {\"@type\": \"Question\", \"name\": \"¿Con cuánta antelación tengo que reservar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Para servicios pequeños, al menos 48-72 horas. Los eventos con más asistentes, fechas de alta demanda o con montaje y personal necesitan más margen.\"}},\n    {\"@type\": \"Question\", \"name\": \"¿Trabajáis fuera de Valencia ciudad?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí: trabajamos en Valencia y área metropolitana, en oficinas, salas de reuniones, coworkings y centros de formación. Indícanos la dirección exacta al pedir presupuesto para confirmar disponibilidad y logística.\"}},\n    {\"@type\": \"Question\", \"name\": \"¿Qué lleva un desayuno de empresa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Café, té o infusiones y zumos, con bollería y fruta y opciones saladas. Si buscáis algo más ligero, el formato Healthy & Premium añade fruta y opciones ligeras. Adaptamos la composición al horario y al número de asistentes.\"}},\n    {\"@type\": \"Question\", \"name\": \"¿Hacéis factura a la empresa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí. Emitimos la factura con los datos fiscales que nos facilite la empresa.\"}}",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): coffee break = página de desayunos de empresa"
+  },
+  {
+    "id": "2026-12-22-tuerca-empresas-enlace-desayunos",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "Opciones ligeras o completas para recibir al equipo o clientes.",
+    "poner": "Opciones ligeras o completas para recibir al equipo o clientes: <a href=\"https://aluacatering.es/coffee-break-valencia/#desayunos-de-empresa\">desayunos de empresa en Valencia</a>.",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): coffee break = página de desayunos de empresa"
+  },
+  {
+    "id": "2026-12-22-tuerca-precio-enlace-desayunos",
+    "accion": "reemplazar",
+    "post_id": 3005,
+    "buscar": "<p class=\"alua-p\">Pausas dulces, saladas o mixtas para reuniones, cursos y congresos.</p>",
+    "poner": "<p class=\"alua-p\">Pausas dulces, saladas o mixtas para reuniones, cursos y congresos, y <a href=\"https://aluacatering.es/coffee-break-valencia/#desayunos-de-empresa\">desayunos de empresa</a>.</p>",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): coffee break = página de desayunos de empresa"
+  },
+  {
+    "id": "2026-12-22-tuerca-seo-ajustes-312-alua",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 22-dic: descripción de coffee break con desayunos de empresa"
+  },
+  {
+    "id": "2026-12-22-tuerca-cb-purgar",
+    "accion": "purgar"
   }
 ]

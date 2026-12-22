@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.11 (21-dic-2026)
+ * Version: 3.12 (22-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -67,7 +67,8 @@ function lh_seo_ajuste() {
             // 8-dic (orden del dueño): coffee break es la página de «desayunos de empresa en Valencia»; catering para empresas deja de pisarla.
             '/coffee-break-valencia/' => [
                 't' => 'Coffee break y desayunos de empresa en Valencia | ALUA',
-                'd' => 'Coffee break y desayunos de empresa en Valencia para reuniones, cursos y congresos: opciones dulces, saladas y saludables. Pide presupuesto por WhatsApp.',
+                // 22-dic (Tuerca, orden del dueño: propuesta de Romu, ~190 impresiones de desayunos de empresa caen en la página de empresas y coffee break sale en el puesto 62-66; Search Console 21-nov a 18-dic).
+                'd' => 'Coffee break y desayunos de empresa en Valencia para reuniones, formaciones y congresos: dulce, salado y healthy, con montaje y factura. Propuesta en 24 h.',
             ],
             // 17-dic (Tuerca, recomendación 2 de Álex): la página salió 386 veces en el puesto 48,7 con 1 clic; «comida para oficinas valencia» 29 en el 72,2 (Search Console 16-nov a 13-dic).
             '/catering-para-empresas-en-valencia/' => [
