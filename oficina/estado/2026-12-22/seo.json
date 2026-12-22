@@ -1,0 +1,114 @@
+{
+ "_nota": "db_write no disponible en esta ejecución (herramienta mcp__claude-artifacts__db_write ausente). Tarjetas de Romu para volcar al artefacto e329682e-9a42-4a74-8d51-b71a934fbac9.",
+ "ops": [
+  {
+   "op": "set",
+   "path": "tareas/2026-12-22_seo_oportunidades-unicovalencia",
+   "data": {
+    "fecha": "2026-12-22",
+    "hora": "09:36",
+    "depto": "seo",
+    "agente": "marta",
+    "web": "unicovalencia",
+    "tipo": "informe",
+    "estado": "hecho",
+    "tarea": "Romu · SEO a fondo · ÚNICO + ICONIC",
+    "resumen": "«pub valencia» + «pubs valencia» suman 3.800 búsquedas/mes (2.900 cada una en diciembre) y arriba solo hay listas: ÚNICO sale en el mapa pero no en la guía de Visit València.",
+    "texto": "Clústeres más grandes del nicho: «cerca de mí» 126.730/mes (se gana con la ficha; nuevo: «pub cerca de mi» 12.100), turistas en inglés 71.340 (ya hay /pub-in-valencia/), qué hacer hoy 18.060, karaoke 13.510 (espera tu sí) y la portada «pub/pubs valencia», que pasa de 2.620 a 4.630 al mes porque faltaba «pubs valencia» (1.900, 2.900 en diciembre).\n\nNosotros vs competencia:\n- Visit València, guía de pubs: primera lista en «pub valencia»; 13 locales; dominio oficial. ÚNICO no sale. Cómo superarles: entrar como socio (propuesta 3, cuota).\n- Wanderlog, 50 mejores pubs: junta lo que repiten 18 blogs. Cómo: menciones en blogs y guías (Schlouk Map ya nos tiene).\n- El Hachazo (dardos interactivos en Fever, Authority Score 68 de Fever): cómo superarles: página de dardos completa antes de enero (propuesta 2).\n- ÚNICO: mapa puesto 2-3 en «pub valencia» (333 vistas, 1 clic a la web); resultados normales puesto 9,5-14 detrás de listas.\n\nBúsquedas (volumen Keyword Planner 22-dic · temporada · intención · qué hacer):\n- pub valencia 1.900 · dic 2.900 · ir hoy · ficha + propuesta 3\n- pubs valencia 1.900 · dic 2.900 · elegir · igual\n- pub cerca de mi 12.100 · ago 18.100 · ir ahora · ficha (Artak)\n- bar de copas cerca de mi 880 · ago 1.300 · ficha\n- dardos cerca de mi 320 · ene 480 · ir ahora · propuesta 2\n- futbolin cerca de mi 210 · mar 260 · página del torneo\n- fiesta valencia 720 · ene 1.000 · fiestas de la ciudad · no es nuestro\n- bars in valencia 5.400 · nightlife 590 · sports bar 590 · turistas · /pub-in-valencia/\n- 0 búsquedas: bares abiertos ahora/hasta tarde, Extramurs, Juan Llorens, shisha/hookah bar, 2x1 copas\n\nPlan: 1) ficha para el mapa (ideas para Artak); 2) propuestas 1 y 2 hoy; 3) Visit València cuando digas; 4) medir lo de los días 19-21 cuando Search Console traiga días nuevos (sigue en el 19-dic).\n\nPropuestas de hoy: enlaces de la portada a eventos, San Valentín y Fallas · dardos antes de enero · Visit València (espera tu sí).\nCola de Monika: sin cambios (hay temas hasta el 2-feb). Para ALUA: «coctel para matrimonio precios» llega a cócteles de ÚNICO (81 vistas).",
+    "enlaces": [
+     {
+      "t": "Informe completo",
+      "u": "https://github.com/Haruuth/levantehub-web/blob/main/seguimiento/oportunidades/unicovalencia/2026-12-22.md"
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "tareas/2026-12-22_propuesta_unicovalencia-enlaces-portada-eventos",
+   "data": {
+    "fecha": "2026-12-22",
+    "hora": "09:36",
+    "depto": "seo",
+    "agente": "marta",
+    "web": "unicovalencia",
+    "tipo": "propuesta",
+    "estado": "tu-ok",
+    "tarea": "Romu propone · ÚNICO · Enlazar eventos, San Valentín y Fallas desde portada",
+    "resumen": "La portada, la página más vista, no enlaza el local para eventos ni San Valentín ni Fallas: con un enlace Google las ve antes y más gente llega a reservar.",
+    "propuesta": {
+     "que": "Añadir en la portada enlaces a /local-para-eventos-valencia/ (ya) y a /san-valentin-en-valencia/ y /fallas-en-valencia/ (desde el 1-ene, en lugar del de Nochevieja), sin cambiar título, H1 ni textos que ya posicionan.",
+     "por_que": "Search Console 22-nov a 19-dic: la portada suma 12.623 vistas (7.112 con www y 5.511 sin www) y es la más fuerte de la web; /local-para-eventos-valencia/ solo 102 vistas y 1 clic, y San Valentín y Agua de Valencia aún 0. El clúster de locales y fiestas privadas suma ≈850 búsquedas/mes (Keyword Planner: «local para eventos valencia» 140, «locales para eventos valencia» 140, «locales para fiestas privadas en valencia» 110…), «san valentin valencia» 880 en febrero y Fallas ≈11.170 en marzo. Leída la portada con el lector (22-dic): no hay ningún enlace a esas tres páginas.",
+     "donde": "https://unicovalencia.com/ → https://unicovalencia.com/local-para-eventos-valencia/, https://unicovalencia.com/san-valentin-en-valencia/, https://unicovalencia.com/fallas-en-valencia/",
+     "impacto": "Que Google rastree y valore antes la página de eventos (más vistas en «local/sala para eventos valencia» en 2-4 semanas) y llegar a febrero y marzo con San Valentín y Fallas ya enlazadas. Sin prometer cifras: es un empujón, no un salto.",
+     "como": "1) En la rejilla «¿Qué te apetece esta noche?», añadir una tarjeta «Alquila ÚNICO para tu evento» con el texto «En exclusiva a mediodía (12:00-17:30, hasta 70) o zona con el pub abierto» y enlace a /local-para-eventos-valencia/ (texto del enlace: «local para eventos en Valencia»). 2) En preguntas frecuentes, una nueva: «¿Se puede alquilar ÚNICO para un evento privado?» → «Sí. A mediodía lo alquilamos en exclusiva de 12:00 a 17:30, hasta 70 personas, con nuestro personal; por la noche reservamos zona con el pub abierto. Pide precio por WhatsApp.» con enlace a la misma página (añadirla también al FAQPage). 3) Desde el 1-ene, cambiar «Para fin de año, mira Nochevieja en Valencia» por «En febrero, mira San Valentín en Valencia y, en marzo, Fallas cerca del centro» enlazando a las dos páginas. 4) No tocar título, descripción, H1 ni H2 de la portada ni nada de ICONIC. Datos: solo los ya publicados en /local-para-eventos-valencia/ (confirmados por el dueño el 20-dic); sin precios.",
+     "tipo_trabajo": "enlaces"
+    },
+    "enlaces": [
+     {
+      "t": "Informe de Romu",
+      "u": "https://github.com/Haruuth/levantehub-web/blob/main/seguimiento/oportunidades/unicovalencia/2026-12-22.md"
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "tareas/2026-12-22_propuesta_unicovalencia-dardos-enero",
+   "data": {
+    "fecha": "2026-12-22",
+    "hora": "09:36",
+    "depto": "seo",
+    "agente": "marta",
+    "web": "unicovalencia",
+    "tipo": "propuesta",
+    "estado": "tu-ok",
+    "tarea": "Romu propone · ÚNICO · Página de dardos completa antes de enero",
+    "resumen": "«dardos cerca de mi» tiene 320 búsquedas al mes y 480 en enero; nuestra página es corta, sale en el puesto 23-35 y no dice qué noches hay dardos.",
+    "propuesta": {
+     "que": "Ampliar /dardos-en-valencia/ (unas 200 palabras hoy) para «dardos cerca de mí» y «bar con dardos en Valencia», con las noches de dardos, cómo llegar y datos de local.",
+     "por_que": "Keyword Planner 22-dic (Valencia): «dardos cerca de mi» 320/mes con pico en enero (480), «dardos valencia» 50 (90 en enero), «bar con dardos cerca de mi» 30, «bar con dardos» 10, «bar con diana cerca de mi» 10. Search Console 28 d: la página sale por «bar con dardos cerca de mi» (18 vistas, puesto 27,2), «bar con dardos» (13, 35,4), «bares con dardos cerca de mi» (11, 22,9) sin clics. Arriba: el mapa y El Hachazo (dardos interactivos con entrada en Fever). La página no menciona las noches de dardos de martes, miércoles y domingo que publica la agenda (confirmadas por el dueño el 20-dic) y sus datos estructurados no tienen la dirección del bar (solo WebPage y Organization).",
+     "donde": "https://unicovalencia.com/dardos-en-valencia/",
+     "impacto": "Entrar en la primera página para «bar con dardos» y «dardos valencia» y subir en «dardos cerca de mi» durante el pico de enero; algunos clics a WhatsApp desde la página. Si no sube en 4 semanas, el peso lo lleva la ficha.",
+     "como": "Búsqueda principal: «bar con dardos en Valencia»; secundarias: «dardos cerca de mí», «dardos valencia», «donde jugar a los dardos». Título: «Bar con dardos en Valencia (cerca del centro) | ÚNICO» (≤60). Descripción: «Bar con dardos en Valencia, en Joan Llorenç 55: noches de dardos martes, miércoles y domingo, cócteles y cachimbas. De 18:00 a 02:00. Reserva por WhatsApp.» H1 igual que hoy. Respuesta corta arriba (40-60 palabras): «En ÚNICO (Calle Joan Llorenç 55, Extramurs) tienes diana de dardos todos los días que abrimos, de martes a domingo de 18:00 a 02:00, y noches de dardos y futbolín los martes, miércoles y domingos. Se paga por partida y puedes reservar mesa para tu grupo por WhatsApp.» H2 nuevos: «Noches de dardos: martes, miércoles y domingo» (enlace a /agenda/), «Dardos con tu grupo o en tu cumpleaños» (enlace a /cumpleanos-en-valencia/ y a /reservas-para-grupos-valencia/), «Cómo llegar al bar con dardos» (dirección y enlace a Maps; ICONIC en el 56 también tiene dardos, sin enlazar como competencia de búsqueda). FAQ nuevas: «¿Cuándo hay noches de dardos?», «¿Hay que pagar para jugar a los dardos?» (solo «se paga por partida», como dice la agenda; ⚠️ Dato del dueño: precio por partida y si es diana electrónica o clásica, solo si quiere publicarlo), «¿Puedo jugar a los dardos sin reservar?». Datos estructurados: BarOrPub con dirección, horario, geo y teléfono (los de la portada), amenityFeature «Dardos» y «Futbolín», FAQPage y Breadcrumb. Enlaces hacia la página: desde /agenda/ en el texto «noches de dardos» (comprobar que ya está) y desde /torneo-futbolin-valencia/. Sin precios inventados.",
+     "tipo_trabajo": "mejorar"
+    },
+    "enlaces": [
+     {
+      "t": "Informe de Romu",
+      "u": "https://github.com/Haruuth/levantehub-web/blob/main/seguimiento/oportunidades/unicovalencia/2026-12-22.md"
+     }
+    ]
+   }
+  },
+  {
+   "op": "set",
+   "path": "tareas/2026-12-22_propuesta_unicovalencia-visit-valencia-guia-pubs",
+   "data": {
+    "fecha": "2026-12-22",
+    "hora": "09:36",
+    "depto": "seo",
+    "agente": "marta",
+    "web": "unicovalencia",
+    "tipo": "propuesta",
+    "estado": "tu-ok",
+    "tarea": "Romu propone · ÚNICO · Salir en la guía de pubs de Visit València",
+    "resumen": "La guía «Pubs en València» de Visit València es la primera lista en «pub valencia» y «pubs valencia» (3.800 búsquedas/mes). Se entra como socio: cuesta una cuota.",
+    "propuesta": {
+     "que": "Pedir a la Fundació Visit València (asociados@visitvalencia.com) las condiciones para que ÚNICO, y si se quiere también ICONIC, salgan en su guía de pubs como socios.",
+     "por_que": "Keyword Planner 22-dic (Valencia): «pub valencia» 1.900/mes y «pubs valencia» 1.900 (2.900 cada una en diciembre). Búsqueda web 22-dic: arriba salen listas, la primera visitvalencia.com/que-hacer-valencia/ocio/terrazas-discotecas-y-pubs con 13 locales (Mulligan's, Radio City, Maison Lupin, Jagger…) en 7 idiomas. ÚNICO solo sale en el mapa (puesto 2-3, 333 vistas y 1 clic a la web en 28 días) y en resultados normales en el 9,5-14. Requisitos que publica la Fundació: más de un año de actividad en la provincia (ÚNICO, desde 2019) y una cuota anual según la categoría, deducible por ser fundación sin ánimo de lucro. Importe: sin dato.",
+     "donde": "https://www.visitvalencia.com/que-hacer-valencia/ocio/terrazas-discotecas-y-pubs",
+     "impacto": "Aparecer dentro de la lista que Google pone arriba, en 7 idiomas (también para turistas), y un enlace de un dominio oficial que ayuda a toda la web. No garantiza el puesto de la portada.",
+     "como": "⚠️ Dato del dueño: si quiere asociarse y pagar la cuota. Si dice sí: escribir a asociados@visitvalencia.com pidiendo la cuota de la categoría de ocio nocturno y la documentación (fundacion.visitvalencia.com/en/professional/become-member). Ficha a enviar: nombre ÚNICO Valencia, Calle Joan Llorenç 55 (Extramurs), martes a domingo 18:00-02:00, cócteles, cachimbas, futbolín, dardos, terraza, fotos reales y enlace a https://unicovalencia.com/ (y, si se incluye, ICONIC Club en el 56). Sin cuota confirmada no se envía nada.",
+     "tipo_trabajo": "venta"
+    },
+    "enlaces": [
+     {
+      "t": "Informe de Romu",
+      "u": "https://github.com/Haruuth/levantehub-web/blob/main/seguimiento/oportunidades/unicovalencia/2026-12-22.md"
+     }
+    ]
+   }
+  }
+ ]
+}
