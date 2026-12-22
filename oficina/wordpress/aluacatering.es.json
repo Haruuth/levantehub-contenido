@@ -1255,5 +1255,17 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-wpcode-cache.php",
     "nota": "Que WPCode sirva el popup de Instagram corregido"
+  },
+  {
+    "id": "2026-12-22-claude-quitar-wa-fijo",
+    "accion": "reemplazar",
+    "post_id": 463,
+    "buscar": "<a class=\"alua-sticky-whatsapp\"",
+    "poner": "<a class=\"alua-sticky-whatsapp\" style=\"display:none!important\"",
+    "nota": "Orden del dueño 22-dic: quitar el botón de WhatsApp fijo de abajo; se queda el redondo que se mueve"
+  },
+  {
+    "id": "2026-12-22-claude-quitar-wa-fijo-purgar",
+    "accion": "purgar"
   }
 ]
