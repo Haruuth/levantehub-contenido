@@ -1366,5 +1366,41 @@
   {
     "id": "2026-12-22-tuerca-dom-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-tuerca-dom-precio-domicilio-2",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "No existe un único precio porque dos eventos con el mismo número de invitados pueden necesitar servicios completamente diferentes.",
+    "poner": "En ALUA, un <strong style=\"color:#fff\">catering a domicilio en Valencia cuesta desde 20 € por persona</strong>. El precio final depende del menú (picoteo, buffet o cóctel), de cuántos sois, de la zona y de si quieres solo la entrega o también montaje y camareros. Escríbenos por WhatsApp con la fecha, el lugar y los invitados y te damos el precio cerrado en menos de 24 h.</p><ul class=\"alua-dom-price-list\" style=\"list-style:none;margin:22px 0 6px;padding:0;display:grid;gap:9px;\"><li style=\"background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:13px 16px;color:#D8C9BC;\"><b style=\"color:#F2C18C;\">A domicilio y cumpleaños:</b> desde 20 €/persona</li><li style=\"background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:13px 16px;color:#D8C9BC;\"><b style=\"color:#F2C18C;\">Bautizos:</b> desde 25 €/persona</li><li style=\"background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:13px 16px;color:#D8C9BC;\"><b style=\"color:#F2C18C;\">Paella valenciana:</b> 15 €/ración; a domicilio, 8 € más por la entrega</li></ul><p class=\"alua-p\" style=\"margin:0 0 6px;\"><a href=\"https://aluacatering.es/precio-catering-valencia/\" style=\"color:#F1CBA4;text-decoration:underline;font-weight:700;\">Ver todos los precios de catering en Valencia</a>",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): catering a domicilio con precio desde 20 €/persona (reintento en una línea)"
+  },
+  {
+    "id": "2026-12-22-tuerca-dom-faqld-precio",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "\"text\":\"El precio depende del número de invitados, menú, ubicación, montaje y servicios adicionales. ALUA Catering prepara propuestas personalizadas según las características del evento.\"",
+    "poner": "\"text\":\"En ALUA, un catering a domicilio en Valencia cuesta desde 20 € por persona. El precio final depende del menú (picoteo, buffet o cóctel), de cuántos sois, de la zona y de si quieres solo la entrega o también montaje y camareros. Escríbenos por WhatsApp con la fecha, el lugar y los invitados y te damos el precio cerrado en menos de 24 h.\"",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): catering a domicilio con precio desde 20 €/persona (reintento en una línea)"
+  },
+  {
+    "id": "2026-12-22-tuerca-dom-faqld-mas",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "\"text\":\"Sí. Dependiendo del evento puede incorporarse personal para servicio, atención y reposición.\"",
+    "poner": "\"text\":\"Sí. Dependiendo del evento puede incorporarse personal para servicio, atención y reposición.\"}}, {\"@type\": \"Question\", \"name\": \"¿Se puede contratar solamente la comida?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí. Con la opción «Solo catering» preparamos el menú y lo entregamos en el lugar y horario acordados, sin camareros ni montaje. Si luego quieres montaje o personal, se puede añadir.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis fuera de Valencia ciudad?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Podemos estudiar servicios en Valencia y alrededores. Indícanos la ubicación exacta para confirmar disponibilidad y logística.\"}}, {\"@type\": \"Question\", \"name\": \"¿Con cuánta antelación debo reservar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Recomendamos contactar cuanto antes, especialmente para grupos grandes, fines de semana o servicios que necesiten montaje y personal.\"",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): catering a domicilio con precio desde 20 €/persona (reintento en una línea)"
+  },
+  {
+    "id": "2026-12-22-tuerca-dom-service-ld",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "<span class=\"alua-kicker\">Para particulares</span>",
+    "poner": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"Service\", \"name\": \"Catering a domicilio en Valencia\", \"serviceType\": \"Catering a domicilio\", \"url\": \"https://aluacatering.es/catering-a-domicilio-en-valencia/\", \"provider\": {\"@id\": \"https://aluacatering.es/#negocio-local\", \"@type\": \"FoodEstablishment\", \"name\": \"ALUA Catering\"}, \"areaServed\": {\"@type\": \"City\", \"name\": \"Valencia\"}, \"offers\": {\"@type\": \"Offer\", \"priceCurrency\": \"EUR\", \"price\": \"20\", \"description\": \"Desde 20 € por persona\", \"priceSpecification\": {\"@type\": \"UnitPriceSpecification\", \"price\": \"20\", \"priceCurrency\": \"EUR\", \"unitText\": \"por persona\"}}}</script>\n    <span class=\"alua-kicker\">Para particulares</span>",
+    "nota": "Tuerca 22-dic (orden del dueño, propuesta de Romu): catering a domicilio con precio desde 20 €/persona (reintento en una línea)"
+  },
+  {
+    "id": "2026-12-22-tuerca-dom-purgar-2",
+    "accion": "purgar"
   }
 ]
