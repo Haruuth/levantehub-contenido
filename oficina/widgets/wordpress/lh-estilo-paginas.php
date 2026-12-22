@@ -44,7 +44,7 @@ body.page-id-705,body.page-id-706,body.page-id-707{background:#0b1224!important}
 'aluacatering.es' => '
 /* LevanteHUB 22-dic: cabecera con el logo a la izquierda y el menú a la derecha, mismo margen a cada lado */
 @media (max-width:1024px){
-.elementor-2454>.elementor-section{padding-top:14px!important;padding-bottom:10px!important}
+.elementor-2454>.elementor-section{padding-top:10px!important;padding-bottom:10px!important}
 .elementor-2454>.elementor-section>.elementor-container{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;padding:0 18px!important;box-sizing:border-box!important}
 .elementor-2454 .elementor-element-a861862{flex:0 0 auto!important;width:auto!important}
 .elementor-2454 .elementor-element-474e5a0{flex:1 1 auto!important;width:auto!important;min-width:0!important}
