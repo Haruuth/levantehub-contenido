@@ -1402,5 +1402,17 @@
   {
     "id": "2026-12-22-tuerca-dom-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-tuerca-dom-tarjetas-sin-subrayado",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": ".alua-dom-part-card{display:block;",
+    "poner": "#catering-particulares a.alua-dom-part-card,#catering-particulares a.alua-dom-part-card:hover{text-decoration:none !important;}\n.alua-dom-part-card{display:block;",
+    "nota": "Tarjetas de particulares sin todo el texto subrayado"
+  },
+  {
+    "id": "2026-12-22-tuerca-dom-purgar-3",
+    "accion": "purgar"
   }
 ]
