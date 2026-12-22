@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Estilo de páginas nuevas y legales
  * Description: Ajustes de estilo, solo con CSS y página por página, para que las páginas nuevas y las legales sigan el diseño de cada web (contraste, fondos y tipografía). No toca la plantilla, el contenido ni Elementor. Revisión del 6-dic-2026.
- * Version: 1.3 (7-dic-2026)
+ * Version: 1.4 (22-dic-2026: cabecera de ALUA centrada)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -42,6 +42,19 @@ body.page-id-705,body.page-id-706,body.page-id-707{background:#0b1224!important}
 .ep-policy{max-width:1100px!important;margin-left:auto!important;margin-right:auto!important}
 ',
 'aluacatering.es' => '
+/* LevanteHUB 22-dic: logo y menú centrados en la cabecera */
+.elementor-2454 .elementor-element-a6ed74d ul.hfe-nav-menu{justify-content:center!important}
+@media (max-width:1024px){
+.elementor-2454>.elementor-section>.elementor-container{position:relative!important}
+.elementor-2454 .elementor-element-a861862,.elementor-2454 .elementor-element-a861862>.elementor-widget-wrap{position:static!important}
+.elementor-2454 .elementor-element-e9e3854{position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;width:auto!important;margin:0!important;z-index:2}
+.elementor-2454 .elementor-element-a6ed74d .hfe-nav-menu__toggle{margin-left:auto!important;margin-right:8px!important}
+}
+@media (min-width:1025px){
+.elementor-2454 .elementor-element-a6ed74d,.elementor-2454 .elementor-element-a6ed74d>.elementor-widget-container{width:100%!important}
+.elementor-2454 .elementor-element-a6ed74d .hfe-nav-menu{justify-content:center!important;display:flex!important}
+.elementor-2454 .elementor-element-a6ed74d nav{margin-left:auto!important;margin-right:auto!important;width:auto!important}
+}
 /* Aviso legal, cookies y privacidad con el estilo cálido de ALUA */
 body.page-id-2607,body.page-id-2599,body.page-id-3{background:linear-gradient(180deg,#fbf2e6 0%,#f5e5cf 100%) fixed!important}
 .page-id-2607 .site-content,.page-id-2599 .site-content,.page-id-3 .site-content,.page-id-2607 .ast-container,.page-id-2599 .ast-container,.page-id-3 .ast-container{background:transparent!important}

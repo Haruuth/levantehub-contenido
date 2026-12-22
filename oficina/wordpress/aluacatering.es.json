@@ -1267,5 +1267,15 @@
   {
     "id": "2026-12-22-claude-quitar-wa-fijo-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-claude-cabecera-centrada",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-estilo-paginas.php",
+    "nota": "Orden del dueño 22-dic: logo y menú centrados en toda la web"
+  },
+  {
+    "id": "2026-12-22-claude-cabecera-centrada-purgar",
+    "accion": "purgar"
   }
 ]
