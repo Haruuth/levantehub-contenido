@@ -204,3 +204,7 @@
 - Enero: publicación de cumpleaños y quedadas de grupo enlazando a /reservas-para-grupos-valencia/ (la de Navidad caduca el 26-dic).
 
 - 21-dic (Romu, ALUA): en enero, una publicación en la ficha de ALUA sobre «desayunos y coffee break para empresas en Valencia» (vuelta al trabajo; «working lunch» y «comedor de empresa» tienen su pico en enero, KP) y, a principios de febrero, otra de eventos de empresa («catering eventos valencia» 140 en febrero, KP 21-dic). Sin precios que el dueño no haya publicado.
+
+## Fachadas Levante · Romu 22-dic-2026
+- Canalones: ~1.010 búsquedas/mes en la zona de Valencia («canalones» 480, «canalones valencia» 210; pico octubre-diciembre con las lluvias; Keyword Planner 22-dic). Si el dueño confirma que cambian y reparan canalones, añadir «Cambio y reparación de canalones» a los servicios de la ficha y una publicación con foto real de un canalón cambiado (sin precios).
+- Goteras: «goteras» 70/mes en Valencia y 720 en España con pico en enero (1.000). En enero, una publicación en la ficha «¿Gotera en el último piso? Revisamos tejado, terraza y canalón» enlazando a /reparacion-de-tejados-valencia/.
