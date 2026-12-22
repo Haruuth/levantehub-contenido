@@ -4366,6 +4366,32 @@
       ],
       "quien": "Monika",
       "nota": "Dato del dueño (21-dic-2026): SÍ imprimen pósteres A3/A2 y plastificado. La página ofrece el PDF A4 gratis y, con botón de WhatsApp, «закажите плакат A3/A2 с ламинацией» (sin precio: no está publicado). Tarjetas con letras solo si el dueño lo confirma."
+    },
+    {
+      "web": "fachadaslevante",
+      "fecha": "2027-01-25",
+      "tema": "Goteras en el último piso o bajo la terraza de la comunidad: de dónde vienen (tejado, terraza, canalón, fachada), qué hacer el primer día y quién paga",
+      "tipo": "articulo",
+      "busqueda": "goteras / goteras en el techo / goteras valencia / goteras terraza",
+      "volumen": "Valencia: goteras 70, goteras en el techo 40, goteras valencia 30, goteras terraza 10 (~160/mes); España: goteras 720 (pico enero 1.000), goteras en el techo 390 (pico enero 720)",
+      "intencion": "informarse → contratar la reparación",
+      "competencia": "sin empresa local con guía propia; arriba directorios y bricolaje (ver informe 22-dic)",
+      "por_que": "Keyword Planner (API, 22-dic): ~160 búsquedas/mes en Valencia con pico en enero y en las lluvias de octubre; las páginas de tejados y terrazas ya cubren el servicio, falta la guía que responda «de dónde viene la gotera y quién la paga en una comunidad» y lleve a ellas",
+      "fuentes": [
+        "Google Ads Keyword Planner (API) 22-dic",
+        "seguimiento/oportunidades/fachadaslevante/2026-12-22.md"
+      ],
+      "titulo_sugerido": "Goteras en el techo: de dónde vienen y quién paga en una comunidad (Valencia)",
+      "descripcion_sugerida": "Gotera en el último piso o bajo la terraza: cómo saber si viene del tejado, la terraza, el canalón o la fachada, qué hacer el primer día y quién paga.",
+      "enlaces_internos": [
+        "https://fachadaslevante.es/reparacion-de-tejados-valencia/",
+        "https://fachadaslevante.es/impermeabilizacion-de-terrazas-valencia/",
+        "https://fachadaslevante.es/reparacion-de-bajantes-sin-obras-valencia/",
+        "https://fachadaslevante.es/presupuesto-fachadas-valencia/"
+      ],
+      "nota": "Sin precios (dueño 16-dic). No duplicar: tejados y terrazas son las páginas que venden; esta guía es informativa y las enlaza. Si Tuerca publica antes la página de canalones (propuesta 22-dic), enlazarla también.",
+      "quien": "Monika",
+      "creado_por": "Romu 22-dic"
     }
   ],
   "plan_semana_2026-12-07": {
