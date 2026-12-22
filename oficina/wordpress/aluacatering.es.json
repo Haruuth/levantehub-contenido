@@ -1237,5 +1237,17 @@
   {
     "id": "2026-12-22-claude-sin-poradmin-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-claude-popup-ig-banner",
+    "accion": "reemplazar",
+    "post_id": 2910,
+    "buscar": "var bannerOpen=b && b.offsetParent!==null;",
+    "poner": "var cs=b&&getComputedStyle(b); var bannerOpen=!!(b && cs.display!=='none' && cs.visibility!=='hidden' && b.getBoundingClientRect().height>0);",
+    "nota": "El popup de Instagram salía encima del aviso de cookies (el aviso es fijo y offsetParent da null): ahora espera a que se acepten o rechacen las cookies"
+  },
+  {
+    "id": "2026-12-22-claude-popup-ig-purgar",
+    "accion": "purgar"
   }
 ]
