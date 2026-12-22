@@ -208,3 +208,8 @@
 ## Fachadas Levante · Romu 22-dic-2026
 - Canalones: ~1.010 búsquedas/mes en la zona de Valencia («canalones» 480, «canalones valencia» 210; pico octubre-diciembre con las lluvias; Keyword Planner 22-dic). Si el dueño confirma que cambian y reparan canalones, añadir «Cambio y reparación de canalones» a los servicios de la ficha y una publicación con foto real de un canalón cambiado (sin precios).
 - Goteras: «goteras» 70/mes en Valencia y 720 en España con pico en enero (1.000). En enero, una publicación en la ficha «¿Gotera en el último piso? Revisamos tejado, terraza y canalón» enlazando a /reparacion-de-tejados-valencia/.
+
+## ÚNICO · Romu 22-dic-2026
+- «pub valencia» (1.900/mes, 2.900 en diciembre) y «pubs valencia» (1.900/mes) se deciden en el mapa: la ficha de ÚNICO sale en el puesto 2-3 (333 y 191 vistas en 28 días) pero solo manda 1 y 2 clics a la web (Search Console). Ideas: categoría principal «Pub», fotos de noche recientes (barra, futbolín, dardos, cachimbas), una publicación por semana con lo de la agenda (tardeo con DJ vie-sáb 19-22; dardos y futbolín mar/mié/dom) y que el enlace de la web de la ficha vaya a https://unicovalencia.com/ (hoy apunta a la www).
+- «pub cerca de mi» 12.100/mes (18.100 en agosto) y «bar de copas cerca de mi» 880 (Keyword Planner 22-dic, Valencia): solo se ganan con la ficha (reseñas recientes y horario al día).
+- «dardos cerca de mi» 320/mes con pico en enero (480): en enero, una publicación «Noches de dardos en ÚNICO: martes, miércoles y domingo» enlazando a https://unicovalencia.com/dardos-en-valencia/ y, si la ficha lo permite, la diana y el futbolín como servicios/atributos.
