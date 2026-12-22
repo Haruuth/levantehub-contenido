@@ -1118,5 +1118,17 @@
   {
     "id": "2026-12-22-tuerca-cb-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-tuerca-cb-faqpage-2",
+    "accion": "reemplazar",
+    "post_id": 2768,
+    "buscar": "\"text\": \"Se pueden estudiar alternativas dependiendo del menú y las necesidades comunicadas previamente. Las alergias e intolerancias deben informarse con antelación.\"",
+    "poner": "\"text\": \"Se pueden estudiar alternativas dependiendo del menú y las necesidades comunicadas previamente. Las alergias e intolerancias deben informarse con antelación.\"}}, {\"@type\": \"Question\", \"name\": \"¿Coffee break dulce, salado o mixto?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Depende del horario y duración de la jornada. Para muchas reuniones corporativas recomendamos combinar dulce y salado porque ofrece mayor variedad a los asistentes.\"}}, {\"@type\": \"Question\", \"name\": \"¿Con cuánta antelación tengo que reservar?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Para servicios pequeños, al menos 48-72 horas. Los eventos con más asistentes, fechas de alta demanda o con montaje y personal necesitan más margen.\"}}, {\"@type\": \"Question\", \"name\": \"¿Trabajáis fuera de Valencia ciudad?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí: trabajamos en Valencia y área metropolitana, en oficinas, salas de reuniones, coworkings y centros de formación. Indícanos la dirección exacta al pedir presupuesto para confirmar disponibilidad y logística.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué lleva un desayuno de empresa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Café, té o infusiones y zumos, con bollería y fruta y opciones saladas. Si buscáis algo más ligero, el formato Healthy & Premium añade fruta y opciones ligeras. Adaptamos la composición al horario y al número de asistentes.\"}}, {\"@type\": \"Question\", \"name\": \"¿Hacéis factura a la empresa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí. Emitimos la factura con los datos fiscales que nos facilite la empresa.\"",
+    "nota": "Tuerca 22-dic: FAQPage de coffee break con las mismas preguntas que se ven"
+  },
+  {
+    "id": "2026-12-22-tuerca-cb-purgar-2",
+    "accion": "purgar"
   }
 ]
