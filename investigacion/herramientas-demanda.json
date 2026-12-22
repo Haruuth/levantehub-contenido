@@ -698,11 +698,11 @@
  {
   "herramienta": "MEJORAR la herramienta que ya existe: QR para pedir reseñas de Google (https://levantehub.es/herramientas/qr-resenas-google)",
   "busqueda": "qr reseñas google / enlace para reseñas google / codigo qr para reseñas de google",
-  "volumen": "qr reseñas google 260/mes España (320 en feb-2026) y 30 en Valencia; enlace para reseñas google 30 España",
+  "volumen": "qr reseñas google 260/mes España (320 en feb-2026) y 30 en Valencia; enlace para reseñas google 30 España · 22-dic: tarjeta nfc reseñas google 1.300/mes España (6.600 en sep-2026) y 170 Valencia (880 en sep); conseguir reseñas google 50; comprar reseñas google 1.600 España (gente tentada de comprar: hay que explicar por qué no y dar la alternativa)",
   "fuente": "Google Ads Keyword Planner (API), consultado 15-dic-2026 00:19 (Valencia provincia y España); medias de 12 meses dic-2025 a nov-2026 · Search Console 14-nov a 11-dic: la página de la herramienta no aparece en Google; «qr reseñas google» sí sale en la guía /google-business/guias/pedir-resenas-google-enlace-qr-oficial-sin-incentivos (10 impresiones, puesto 63,4). Analytics 28 días: 1 visita a la herramienta.",
   "tendencia": "Estable (210-320 al mes)",
   "competencia": "Anuncios ALTA (puja 1,68 €): es buena señal de que lo buscan negocios.",
-  "huecos": "El título tiene 84 caracteres (Google corta a ~60) y no lleva datos estructurados de herramienta (solo FAQPage). La guía y la herramienta compiten por la misma búsqueda.",
+  "huecos": "El título tiene 84 caracteres (Google corta a ~60) y no lleva datos estructurados de herramienta (solo FAQPage). La guía y la herramienta compiten por la misma búsqueda. · 22-dic: añadir a la herramienta un apartado «¿QR o tarjeta NFC?»: el mismo enlace de reseñas sirve para grabar una tarjeta o pegatina NFC (se acerca el móvil y se abre la reseña). Arriba en «tarjeta nfc reseñas google» solo hay tiendas (Mercado Libre, Biicards, Taprocard) y EmbedSocial (1.200 palabras, sin herramienta): podemos ser la página que explica y da el enlace gratis. Enlazar con la guía conseguir-resenas-google (propuesta de Romu 22-dic).",
   "titulo_sugerido": "QR de reseñas de Google gratis, con cartel para imprimir",
   "descripcion_sugerida": "Pega el enlace de tu ficha y descarga gratis el QR para pedir reseñas de Google en PNG, SVG o cartel A4. Sin registro y no caduca.",
   "slug_sugerido": "qr-resenas-google (no cambiar)",
@@ -791,5 +791,73 @@
   ],
   "nota": "Prioridad baja (≈150 búsquedas/mes). Sobre el registro de jornada: solo lo que digan BOE o Ministerio de Trabajo; nada inventado.",
   "actualizado": "2026-12-20"
+ },
+ {
+  "herramienta": "Acortador de enlaces gratis (enlace corto para la ficha de Google, Instagram, WhatsApp y carteles, con contador de clics)",
+  "busqueda": "acortar url / acortador de enlaces",
+  "volumen": "acortar url 9.900/mes España (12.100 en feb-2026); acortador de enlaces 880 (1.000 en feb); competencia de anuncios BAJA",
+  "fuente": "Google Ads Keyword Planner (API), España, 22-dic-2026 00:20 (medias dic-2025 a nov-2026)",
+  "tendencia": "Estable todo el año con pico en febrero (vuelta de vacaciones y campañas).",
+  "competencia": "Arriba suelen salir Bitly, TinyURL, Short.io y Cutt.ly (sin dato de puestos exactos hoy: no leído). Todos en inglés o traducidos, con registro para ver clics.",
+  "huecos": "Uno en español, sin registro y pensado para el negocio local (enlace corto para la bio de Instagram, la ficha de Google, la carta y el cartel con QR). ⚠️ Técnico: necesita guardar las redirecciones (servidor), no es solo una página: Mher y Tuerca deciden si cabe en levantehub.es (p. ej. lhub.es/xxxx o levantehub.es/l/xxxx) y cómo evitar abusos (spam, phishing): solo enlaces revisados o con límite.",
+  "titulo_sugerido": "Acortador de enlaces gratis: URL corta y QR para tu negocio | LevanteHUB",
+  "descripcion_sugerida": "Acorta cualquier enlace gratis y sin registro, crea su QR y úsalo en Instagram, tu ficha de Google o un cartel. Hecho para negocios de Valencia.",
+  "slug_sugerido": "/herramientas/acortador-de-enlaces",
+  "enlaces_internos": [
+   "/herramientas/generador-codigo-qr",
+   "/herramientas/generador-enlace-whatsapp",
+   "/herramientas/qr-resenas-google",
+   "/google-business"
+  ],
+  "faqs": [
+   "¿Caduca el enlace corto?",
+   "¿Puedo ver cuántos clics tiene?",
+   "¿Es seguro usar un acortador?",
+   "¿Qué diferencia hay entre un enlace corto y un QR?"
+  ]
+ },
+ {
+  "herramienta": "Calculadora de ROI de una campaña o de tu web (cuánto te devuelve cada euro: anuncios, web, ficha de Google)",
+  "busqueda": "calculadora roi",
+  "volumen": "calculadora roi 390/mes España (590 en ene-2026); competencia de anuncios BAJA (hasta 2,50 €/clic)",
+  "fuente": "Google Ads Keyword Planner (API), España, 22-dic-2026 00:20 (medias dic-2025 a nov-2026)",
+  "tendencia": "Pico en enero (presupuestos del año).",
+  "competencia": "sin dato de puestos hoy (no leído).",
+  "huecos": "Versión sencilla para el autónomo: gasto, clientes que llegan, ticket medio y margen → cuánto gana por cada euro, con ejemplo de web (Plan Web 600 € + 99 €/mes + IVA) y de ficha (74,95 € + IVA al mes) solo como ejemplo editable.",
+  "titulo_sugerido": "Calculadora de ROI gratis: ¿te sale rentable tu web o tu publicidad?",
+  "descripcion_sugerida": "Mete lo que gastas, los clientes que te llegan y lo que ganas con cada uno y mira al momento el retorno de tu web, tu ficha de Google o tus anuncios.",
+  "slug_sugerido": "/herramientas/calculadora-roi",
+  "enlaces_internos": [
+   "/herramientas/calculadora-margen-precio-venta",
+   "/precio-pagina-web-valencia",
+   "/google-business"
+  ],
+  "faqs": [
+   "¿Qué es el ROI?",
+   "¿Qué ROI es bueno para un negocio pequeño?",
+   "¿Cómo calculo el ROI de mi página web?"
+  ]
+ },
+ {
+  "herramienta": "Generador de favicon (el iconito de tu web en la pestaña y en Google) desde tu logo",
+  "busqueda": "crear favicon / generador favicon",
+  "volumen": "crear favicon 260/mes España (390 en ene-2026); generador favicon 110 (170 en mar)",
+  "fuente": "Google Ads Keyword Planner (API), España, 22-dic-2026 00:20 (medias dic-2025 a nov-2026)",
+  "tendencia": "Estable, con pico en enero-marzo.",
+  "competencia": "sin dato de puestos hoy (no leído).",
+  "huecos": "En el navegador, sin subir el logo a ningún servidor, con todos los tamaños y el código para pegar en WordPress; explicar que Google enseña el favicon al lado del resultado.",
+  "titulo_sugerido": "Crear favicon gratis desde tu logo (todos los tamaños) | LevanteHUB",
+  "descripcion_sugerida": "Sube tu logo y descarga el favicon de tu web en todos los tamaños, listo para WordPress. Gratis, en el navegador y sin registro.",
+  "slug_sugerido": "/herramientas/crear-favicon",
+  "enlaces_internos": [
+   "/servicios-web",
+   "/servicios-web/que-debe-tener-la-web-de-un-negocio-local",
+   "/herramientas/generador-codigo-qr"
+  ],
+  "faqs": [
+   "¿Qué tamaño tiene un favicon?",
+   "¿Cómo pongo el favicon en WordPress?",
+   "¿Sale el favicon en Google?"
+  ]
  }
 ]
