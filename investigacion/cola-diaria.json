@@ -2952,7 +2952,8 @@
         "¿Con cuánta antelación hay que pedirlo?",
         "¿Podéis traer camareros a casa?"
       ],
-      "ojo": "Usar solo lo que confirme el dueño: mínimo de 10 personas (FAQ de la portada), opciones veganas y sin gluten (página de empresas). No inventar precios."
+      "ojo": "Usar solo lo que confirme el dueño: mínimo de 10 personas (FAQ de la portada), opciones veganas y sin gluten (página de empresas). No inventar precios.",
+      "nota_romu_22dic": "El 22-dic la página de domicilio recibe propuesta destacada con precio, particulares y preguntas: aquí solo formatos (finger food, picoteo, brunch) y vegano/sin gluten, sin repetir lo ya publicado. KP 22-dic España: «comida para fiestas en casa» 90 (110 en junio), «catering para 30 personas» 70, «catering para 20 personas» 40."
     },
     {
       "web": "levantehub",
@@ -4061,7 +4062,8 @@
         "hacia /precio-catering-valencia/"
       ],
       "quien": "Monika",
-      "nota_romu_19dic": "Ampliar con «casa de comidas para llevar» (Google ya nos enseña en el puesto 12,7; «casa de comidas valencia» 110/mes, 2.900 en España) y con la zona de reparto por pueblos: «comida para llevar» + pueblo suma 2.070/mes (Paterna 390, Manises 260, Mislata 210, Burjassot 210, Aldaia 170, Torrent 140, Xirivella 140, Quart 140, Alboraya 90; Keyword Planner 19-dic). Solo los pueblos que confirme el dueño (propuesta destacada 19-dic); si Tuerca ya ha puesto precio, menú y zonas, no repetir: escribir el menú semanal y la comida saludable de enero encima."
+      "nota_romu_19dic": "Ampliar con «casa de comidas para llevar» (Google ya nos enseña en el puesto 12,7; «casa de comidas valencia» 110/mes, 2.900 en España) y con la zona de reparto por pueblos: «comida para llevar» + pueblo suma 2.070/mes (Paterna 390, Manises 260, Mislata 210, Burjassot 210, Aldaia 170, Torrent 140, Xirivella 140, Quart 140, Alboraya 90; Keyword Planner 19-dic). Solo los pueblos que confirme el dueño (propuesta destacada 19-dic); si Tuerca ya ha puesto precio, menú y zonas, no repetir: escribir el menú semanal y la comida saludable de enero encima.",
+      "nota_romu_22dic": "La parte de «casa de comidas para llevar» pasa a propuesta destacada (22-dic: 370 búsquedas/mes en Valencia, pos. 12,7). Monika: no repetir ese apartado; solo menú semanal y comida saludable de enero."
     },
     {
       "web": "levantehub",
@@ -4277,7 +4279,7 @@
     {
       "web": "aluacatering",
       "fecha": "2026-12-31",
-      "tema": "Mejorar catering a domicilio en Valencia: catering para fiestas en casa (Reyes, cumpleaños, cenas), cómo funciona, para cuántos y qué incluye",
+      "tema": "Mejorar catering a domicilio → PASA A PROPUESTA DESTACADA (Romu 22-dic): precio «desde 20 €/persona», enlace a precios y apartado de particulares · Mejorar catering a domicilio en Valencia: catering para fiestas en casa (Reyes, cumpleaños, cenas), cómo funciona, para cuántos y qué incluye",
       "tipo": "mejorar https://aluacatering.es/catering-a-domicilio-en-valencia/",
       "busqueda": "catering a domicilio valencia",
       "volumen": "«catering a domicilio valencia» 110/mes (210 en diciembre), «catering valencia a domicilio» 70, «catering para eventos a domicilio» 30 (Valencia); «catering para fiestas en casa» 70 en España (170 en mayo)",
@@ -4295,7 +4297,8 @@
         "desde /catering-para-bautizos-en-valencia/ (ya enlaza)",
         "hacia /canapes-para-eventos-valencia/, /paella-a-domicilio-valencia/ y /precio-catering-valencia/"
       ],
-      "quien": "Monika"
+      "quien": "Monika",
+      "estado": "pasa a propuesta destacada (Romu 22-dic)"
     },
     {
       "web": "aluacatering",
