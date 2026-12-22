@@ -1249,5 +1249,11 @@
   {
     "id": "2026-12-22-claude-popup-ig-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-claude-wpcode-cache",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-wpcode-cache.php",
+    "nota": "Que WPCode sirva el popup de Instagram corregido"
   }
 ]
