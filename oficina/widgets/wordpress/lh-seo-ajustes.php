@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.12 (22-dic-2026)
+ * Version: 3.13 (22-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -44,8 +44,10 @@ function lh_seo_ajuste() {
                 't' => 'ITE en Valencia: informe de evaluación del edificio (IEEV)',
                 'd' => 'Qué es la ITE o inspección técnica de edificios en Valencia (IEEV.CV): qué edificios deben tenerla, plazos, multas y cómo reparar las deficiencias sin andamio.',
             ],
+            // 22-dic (Tuerca, recomendación 2 de Álex de las 05:28): la página salió 60 veces en el puesto 3,4 para «precio de restauración de fachadas sin andamios en alzira» sin clics; 2.525 impresiones en el puesto 35,2 con 2 clics (Search Console 22-nov a 19-dic). Antes: título 'Trabajos verticales en Valencia | Precio sin andamio' y descripción 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.' H1 sin tocar.
             '/servicios-de-trabajos-verticales-en-valencia/' => [
-                'd' => 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.',
+                't' => 'Trabajos verticales en Valencia: restauración sin andamios',
+                'd' => 'Restauración de fachadas sin andamios en Valencia: 55-85 €/m² con trabajos verticales y pintura desde unos 28 €/m². Pide precio: visita gratis en 24-48 h.',
             ],
         ],
         'aluacatering.es' => [

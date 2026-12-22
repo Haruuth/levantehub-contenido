@@ -999,5 +999,15 @@
   {
     "id": "2026-12-21-monika-impermeabilizacion-fachadas-purgar-4",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-tuerca-seo-ajustes-313-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 22-dic: título y descripción de trabajos verticales (recomendación 2 de Álex)"
+  },
+  {
+    "id": "2026-12-22-tuerca-purgar-313-fachadaslevante",
+    "accion": "purgar"
   }
 ]
