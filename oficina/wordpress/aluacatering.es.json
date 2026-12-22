@@ -1225,5 +1225,17 @@
   {
     "id": "2026-12-22-claude-h1-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-claude-sin-poradmin-empresas",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": ".alua-final h2{",
+    "poner": ".entry-header .entry-meta{display:none!important}\n.alua-final h2{",
+    "nota": "Quitar «Por admin / fecha» que Astra sigue poniendo en esta entrada"
+  },
+  {
+    "id": "2026-12-22-claude-sin-poradmin-purgar",
+    "accion": "purgar"
   }
 ]
