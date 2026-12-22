@@ -815,5 +815,69 @@
   {
     "id": "2026-12-22-claude-credito-idioma-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-22-claude-pegatinas-en",
+    "accion": "guardar",
+    "post_id": 655,
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Sticker and Label Printing in Yerevan",
+    "slug": "sticker-label-printing-yerevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/sticker-label-printing-yerevan-en.html",
+    "seo_titulo": "Sticker & Label Printing in Yerevan: Materials & Prices | Erevan Print",
+    "seo_desc": "Custom stickers and labels in Yerevan: paper, vinyl or transparent, round or cut to your shape. Send your design on WhatsApp and get your price. Open 07:00–00:00."
+  },
+  {
+    "id": "2026-12-22-claude-pegatinas-en-meta",
+    "accion": "meta",
+    "post_id": 655,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-22-claude-pegatinas-ru",
+    "accion": "guardar",
+    "post_id": 654,
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Печать наклеек и этикеток в Ереване",
+    "slug": "pechat-nakleek-etiketok-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/pechat-nakleek-etiketok-erevan.html",
+    "seo_titulo": "Печать наклеек и этикеток в Ереване: цена и материалы | Erevan Print",
+    "seo_desc": "Наклейки и этикетки в Ереване: бумага, винил или прозрачная плёнка, круглые или фигурные. Пришлите макет в WhatsApp — рассчитаем цену. Работаем с 07:00 до 00:00."
+  },
+  {
+    "id": "2026-12-22-claude-pegatinas-ru-meta",
+    "accion": "meta",
+    "post_id": 654,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-22-claude-pegatinas-hy",
+    "accion": "guardar",
+    "post_id": 653,
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Սթիքերների և պիտակների տպագրություն Երևանում",
+    "slug": "sticker-label-printing-yerevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/sticker-label-printing-yerevan-hy.html",
+    "seo_titulo": "Ստիկերների և պիտակների տպագրություն Երևանում՝ գին | Erevan Print",
+    "seo_desc": "Ստիկերներ և պիտակներ Երևանում՝ թուղթ, վինիլ կամ թափանցիկ, կլոր կամ ձեր ձևով։ Ուղարկեք դիզայնը WhatsApp-ով և իմացեք գինը։ Աշխատում ենք 07:00-00:00։"
+  },
+  {
+    "id": "2026-12-22-claude-pegatinas-hy-meta",
+    "accion": "meta",
+    "post_id": 653,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-22-claude-pegatinas-purgar",
+    "accion": "purgar"
   }
 ]
