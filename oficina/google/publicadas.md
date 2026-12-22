@@ -52,3 +52,6 @@ fecha | ficha | tema | enlace del botón
 2026-12-21 | LevanteHUB | Curso gratis: Kit Digital, qué pasa ahora y cómo digitalizar tu negocio sin esperar (6 lecciones, 1 h) | https://levantehub.es/cursos/kit-digital-que-hacer-ahora
 2026-12-21 | Reformanova SL | Reparación de tejados y goteras tras las lluvias de diciembre, con trabajos verticales sin andamio | Llamar 642 58 00 70
 2026-12-21 | Fachadas Levante | Impermeabilización de fachadas sin andamio (sellado + siloxano, pintura elástica o hidrofugante) y guía nueva en la web | https://fachadaslevante.es/presupuesto-fachadas-valencia/
+2026-12-22 | LevanteHUB | Guía actualizada: conseguir reseñas en Google (enlace y QR oficiales, QR o tarjeta NFC, ¿se pueden comprar reseñas?) | https://levantehub.es/google-business/guias/conseguir-resenas-google
+2026-12-22 | Pub UNICO Valencia | Los 3 cócteles de la semana 21-27 dic (Paloma, Tom Collins, Piña Colada) + 6 sin alcohol | https://unicovalencia.com/reserva-unico/?modo=mesa
+2026-12-22 | Pub ICONIC Club | Grupos: cumpleaños, reencuentros y afterwork (zona reservada, confirmación por WhatsApp) | https://unicovalencia.com/reserva-iconic/?modo=mesa
