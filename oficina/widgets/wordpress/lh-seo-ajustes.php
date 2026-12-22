@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.13 (22-dic-2026)
+ * Version: 3.14 (22-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -82,9 +82,10 @@ function lh_seo_ajuste() {
                 't' => 'Bandejas de canapés a domicilio en Valencia | ALUA',
                 'd' => 'Bandejas de canapés a domicilio en Valencia: fríos, calientes, dulces y opciones vegetarianas o sin gluten. Pide tu presupuesto por WhatsApp.',
             ],
+            // 22-dic (Tuerca, orden del dueño: propuesta de Romu): la página salió 396 veces con 1 clic en el puesto 47,3 (Search Console 22-nov a 19-dic) y no decía el precio; «desde 20 € por persona» ya publicado en /precio-catering-valencia/.
             '/catering-a-domicilio-en-valencia/' => [
-                't' => 'Catering a domicilio en Valencia: menús, montaje y camareros | ALUA',
-                'd' => 'Catering a domicilio en Valencia para cumpleaños, empresas y celebraciones: menús a medida, montaje y camareros. Pide presupuesto por WhatsApp.',
+                't' => 'Catering a domicilio en Valencia desde 20 €/persona | ALUA',
+                'd' => 'Catering a domicilio en Valencia desde 20 €/persona para fiestas en casa, cumpleaños y empresas: entrega, montaje o camareros. Presupuesto por WhatsApp.',
             ],
             // 18-dic (Tuerca, propuesta de Romu aplicada sola): «catering valencia» y «catering en valencia» 880 búsquedas/mes cada una (Keyword Planner 18-dic);
             // la portada sale en el puesto 37 para «catering valencia» y 39,5 para «catering en valencia» sin clics (Search Console 18-nov a 15-dic). Marca «alua catering» en el 1: se mantiene «ALUA».
