@@ -217,3 +217,7 @@
 ## ALUA Catering · Romu 22-dic-2026
 - «comida casera cerca de mi» 210 búsquedas/mes en Valencia (320 en agosto) y «catering cerca de mi» 170 (320 en septiembre) (Google Ads Keyword Planner, 22-dic). Se ganan en el mapa: en la ficha de ALUA, productos o servicios «Comida casera para llevar» y «Catering a domicilio desde 20 €/persona» (precio ya publicado en la web), y una publicación de enero «Comida casera para llevar o a domicilio en Valencia: menú del día y tuppers» con botón a WhatsApp. Nada inventado: solo lo que ya publica la web.
 - «casa de comidas para llevar valencia» 260/mes (390 en abril): si la categoría secundaria de la ficha lo permite, valorar «Comida para llevar» (solo si el dueño está de acuerdo).
+
+## ÚNICO · Romu 23-dic-2026
+- **Benidorm Fest 2027 (solo si el dueño dice que se pone en la pantalla):** semifinales martes 26 y jueves 28-ene, final sábado 30-ene. «benidorm fest» tiene 3.600 búsquedas/mes en Valencia y 22.200 el mes de la gala (Keyword Planner). Publicación de evento en la ficha de ÚNICO desde el 19-ene: «Final del Benidorm Fest en ÚNICO · sábado 30 de enero».
+- **Cachimbas:** «cachimba valencia» 390/mes todo el año y se decide mucho en el mapa. Los rivales (Hookah Base 370 opiniones, Nana Lounge 113, según GastroRanking) tienen reseñas que dicen «la mejor cachimba de Valencia». Idea: fotos de las cachimbas en la ficha y pedir a los clientes que, si les gustó, lo cuenten en su reseña (sin regalos a cambio).
