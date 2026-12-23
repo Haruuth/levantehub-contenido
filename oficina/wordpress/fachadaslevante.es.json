@@ -1009,5 +1009,25 @@
   {
     "id": "2026-12-22-tuerca-purgar-313-fachadaslevante",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-23-tuerca-portada-tarjetas-revestimiento-impermeabilizacion",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "<h3>Terrazas y cubiertas</h3><p>Impermeabilización y fin de las filtraciones.</p></div></a>",
+    "poner": "<h3>Terrazas y cubiertas</h3><p>Impermeabilización y fin de las filtraciones.</p></div></a> <a class=\"tile t-wide rv\" href=\"/revestimiento-de-fachadas-valencia/\"><img decoding=\"async\" src=\"/wp-content/uploads/2026/11/fachadas-levante-worker-google-original.jpg\" alt=\"Operario de Fachadas Levante trabajando en altura en una fachada de Valencia\" loading=\"lazy\"><span class=\"arr\">→</span><div><h3>Monocapa y revestimientos</h3><p>Reparamos el monocapa y el revestimiento por zonas y pintamos el paño, sin andamio. Ver <span style=\"text-decoration:underline;text-underline-offset:3px\">reparación de monocapa en Valencia</span>.</p></div></a> <a class=\"tile t-wide rv d1\" href=\"/impermeabilizacion-de-fachadas-valencia/\"><img decoding=\"async\" src=\"/wp-content/uploads/2026/11/fachadas-levante-patio-google-original.jpg\" alt=\"Paredes de un patio interior con humedad que necesitan mantenimiento\" loading=\"lazy\"><span class=\"arr\">→</span><div><h3>Impermeabilización de fachadas</h3><p>Cuando la humedad entra por la fachada: sellado e impermeabilización.</p></div></a>",
+    "nota": "Propuesta de Romu 23-dic: enlazar revestimiento e impermeabilización desde la portada"
+  },
+  {
+    "id": "2026-12-23-tuerca-portada-faq-ite",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "conviene revisarla antes. Si solo está sucia, hacemos <a href=\"/limpieza-de-fachadas-valencia/\">limpieza de fachadas</a> a presión.</p>",
+    "poner": "conviene revisarla antes. Si solo está sucia, hacemos <a href=\"/limpieza-de-fachadas-valencia/\">limpieza de fachadas</a> a presión. Si tu edificio tiene más de 50 años, mira antes la <a href=\"/ite-valencia-informe-evaluacion-edificio/\">ITE en Valencia</a> (informe de evaluación del edificio).</p>",
+    "nota": "Propuesta de Romu 23-dic: enlace a la ITE en la pregunta de cada cuánto pintar"
+  },
+  {
+    "id": "2026-12-23-tuerca-portada-purgar",
+    "accion": "purgar"
   }
 ]
