@@ -3265,7 +3265,7 @@
       "volumen": "«humedad por capilaridad» 210/mes en zona Valencia (pico 320 en ene-2026) y 2.400/mes en España (3.600 de enero a marzo), competencia alta, CPC 0,40-6,18 € (Keyword Planner 12-dic); «humedades en fachada» 20 Valencia / 170 España y subiendo (40 en dic-2025 → 320 en nov-2026; Keyword Planner 8-dic); «filtraciones por lluvia» 10 / 10 · 16-dic: «humedades valencia» 1.000/mes en zona Valencia (pico 3.600 en jul-2026; 720 en ene), «empresa humedades valencia» 30 (CPC hasta 6,47 €). Fuente: Keyword Planner 16-dic. Mucha es humedad interior: la guía se centra en la exterior (fachada, patio, terraza) y lo dice al principio.",
       "intencion": "informativa → compra (vecino o administrador con manchas o humedad en la fachada o en los bajos)",
       "competencia": "Arriba salen Habitissimo (humedades por filtración: media 120 €/m², 90-350 €/m²; reparar grietas y humedad en muro exterior 4.500 € para 50 m²), OCU y fabricantes o empresas de tratamientos. Todo de España en general: nadie lo explica para edificios de Valencia ni dice qué paga la comunidad.",
-      "por_que": "Es la búsqueda con más volumen de las 72 pedidas hoy (12-dic) que encaja con el negocio, su pico es de enero a marzo (época de lluvias) y no tenemos página. Lleva a rehabilitación, grietas, terrazas y al simulador. Si la empresa no hace tratamientos de capilaridad (inyecciones en muros), decirlo claro y centrarse en lo que sí hace. | 19-dic (Romu, KP Valencia): «humedades por filtracion» 40/mes (pico enero 90), «humedades en fachada» 20, «empresa de humedades» 30 (pico agosto 210); centrar la guía en la humedad que entra por fachada, patio y terraza (la nuestra), no en la capilaridad de bajos.",
+      "por_que": "Es la búsqueda con más volumen de las 72 pedidas hoy (12-dic) que encaja con el negocio, su pico es de enero a marzo (época de lluvias) y no tenemos página. Lleva a rehabilitación, grietas, terrazas y al simulador. Si la empresa no hace tratamientos de capilaridad (inyecciones en muros), decirlo claro y centrarse en lo que sí hace. | 19-dic (Romu, KP Valencia): «humedades por filtracion» 40/mes (pico enero 90), «humedades en fachada» 20, «empresa de humedades» 30 (pico agosto 210); centrar la guía en la humedad que entra por fachada, patio y terraza (la nuestra), no en la capilaridad de bajos. · Romu 23-dic: «humedades en fachada» 20/mes Valencia y 170/mes España (Keyword Planner API, 23-dic), pico sep-dic (España 260-320); enlazar /impermeabilizacion-de-fachadas-valencia/.",
       "fuentes": [
         "Keyword Planner (API) 12-dic y 8-dic",
         "https://www.habitissimo.es/presupuestos/humedades-filtracion",
@@ -4093,11 +4093,11 @@
       "fecha": "2027-01-18",
       "tema": "Balcones y frentes de forjado deteriorados en comunidades de Valencia: señales de peligro (óxido, desprendimientos), quién paga y cómo se reparan sin andamio",
       "tipo": "guia",
-      "busqueda": "frentes de forjado",
+      "busqueda": "frentes de forjado / reparacion de balcones",
       "volumen": "10/mes Valencia; España: frentes de forjado 70 (pico febrero 110), reparación de balcones 40 (pico febrero 50) (Google Ads Keyword Planner API, 19-dic-2026)",
       "intencion": "informarse → contratar (comunidades y administradores)",
       "competencia": "baja: sin páginas locales; responden fabricantes y directorios",
-      "por_que": "Pico en febrero en España; la página de grietas tiene un apartado de balcones y frentes de forjado y Search Console ya enseña «reparación de desprendimientos en fachadas» (23 impr., puesto 5,5) sin página que lo explique. Guía informativa que lleve a grietas y restauración.",
+      "por_que": "Pico en febrero en España; la página de grietas tiene un apartado de balcones y frentes de forjado y Search Console ya enseña «reparación de desprendimientos en fachadas» (23 impr., puesto 5,5) sin página que lo explique. Guía informativa que lleve a grietas y restauración. · Romu 23-dic: «frentes de forjado» 70/mes España (pico mar-abr 110) y 10 en Valencia; «reparacion de balcones» 40/mes España, 10 Valencia (Keyword Planner API 23-dic). Enlazar /reparacion-de-grietas-valencia/ y /rehabilitacion-de-edificios-valencia/.",
       "fuentes": [
         "Google Ads Keyword Planner (API) 19-dic-2026",
         "Search Console 19-nov a 16-dic-2026"
@@ -4261,7 +4261,7 @@
       "volumen": "10/mes Valencia y 140/mes España (pico 260 en febrero); «fondo de reserva comunidad de propietarios» 20 Valencia (pico 30 en enero); «derrama fachada comunidad» 10 Valencia / 40 España (pico 110 en marzo). Fuente: Google Ads Keyword Planner (API) 14 y 20-dic-2026",
       "intencion": "informarse → contratar (comunidades y administradores que ya han decidido hacer la obra)",
       "competencia": "responden bancos (préstamos a comunidades) y webs de administradores; ninguna empresa de fachadas lo explica junto a la obra",
-      "por_que": "El pico de estas búsquedas es enero-marzo, justo cuando las comunidades aprueban las obras del año. Quien busca cómo pagar la fachada ya ha decidido hacerla: la guía lleva a rehabilitación, al simulador y a la página para administradores. Volumen pequeño en Valencia pero muy cerca de la contratación. Sin prometer ayudas (la convocatoria europea de rehabilitación cerró el 27-feb-2026).",
+      "por_que": "El pico de estas búsquedas es enero-marzo, justo cuando las comunidades aprueban las obras del año. Quien busca cómo pagar la fachada ya ha decidido hacerla: la guía lleva a rehabilitación, al simulador y a la página para administradores. Volumen pequeño en Valencia pero muy cerca de la contratación. Sin prometer ayudas (la convocatoria europea de rehabilitación cerró el 27-feb-2026). · Romu 23-dic: añadir un apartado de ayudas con «ayudas rehabilitacion fachadas» (40/mes España, pico feb-mar 90; 10 en Valencia, Keyword Planner API 23-dic): explicar que salen por convocatoria con plazo y remitir a la convocatoria oficial vigente de la Generalitat o del Ayuntamiento; nunca prometer ayudas ni cifras.",
       "fuentes": [
         "Google Ads Keyword Planner (API) 14 y 20-dic-2026"
       ],
