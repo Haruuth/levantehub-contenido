@@ -1,0 +1,832 @@
+<!-- wp:html -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+:root{
+  --alua-bg:#FFF7EC;
+  --alua-soft:#F3DFC7;
+  --alua-card:#FFFFFF;
+  --alua-dark:#15110D;
+  --alua-text:#211812;
+  --alua-muted:#6C5A4C;
+  --alua-green:#566B49;
+  --alua-green-dark:#43543A;
+  --alua-orange:#C87445;
+  --alua-gold:#D6A15F;
+  --alua-line:rgba(33,24,18,.13);
+  --alua-shadow:0 24px 70px rgba(21,17,13,.12);
+}
+.alua,
+.alua *{
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif!important;
+}
+.alua{
+  color:var(--alua-text);
+}
+.alua-wrap{
+  width:calc(100% - clamp(28px,6vw,160px));
+  margin:auto;
+}
+.alua-section{
+  padding:72px 0;
+}
+.alua-kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  color:var(--alua-orange);
+  font-size:12px;
+  font-weight:700!important;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+  margin-bottom:14px;
+}
+.alua-kicker:before{
+  content:"";
+  width:32px;
+  height:1px;
+  background:var(--alua-orange);
+}
+.alua-h1{
+  font-size:clamp(44px,9vw,94px);
+  line-height:.91;
+  letter-spacing:-4px;
+  margin:0 0 22px;
+  font-weight:800!important;
+  color:var(--alua-text);
+}
+.alua-h2{
+  font-size:clamp(34px,6vw,68px);
+  line-height:.97;
+  letter-spacing:-2.5px;
+  margin:0 0 20px;
+  font-weight:800!important;
+  color:var(--alua-text);
+}
+.alua-h3{
+  font-size:clamp(23px,3vw,34px);
+  line-height:1.1;
+  margin:0 0 12px;
+  font-weight:700!important;
+  color:var(--alua-text);
+}
+.alua-p{
+  font-size:16px;
+  line-height:1.75;
+  color:var(--alua-muted);
+  margin:0;
+}
+.alua-lead{
+  font-size:clamp(17px,2vw,20px);
+  line-height:1.7;
+  color:var(--alua-muted);
+  margin:0;
+}
+.alua-btns{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:26px;
+}
+.alua-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:54px;
+  padding:15px 24px;
+  border-radius:999px;
+  background:var(--alua-green);
+  color:#fff!important;
+  text-decoration:none!important;
+  border:1px solid var(--alua-green);
+  box-shadow:0 16px 36px rgba(86,107,73,.22);
+  transition:.25s ease;
+  font-weight:700!important;
+}
+.alua-btn:hover{
+  transform:translateY(-4px);
+  background:var(--alua-green-dark);
+  box-shadow:0 24px 54px rgba(86,107,73,.30);
+}
+.alua-btn.light{
+  background:#fff;
+  color:var(--alua-text)!important;
+  border-color:var(--alua-line);
+  box-shadow:none;
+}
+.alua-btn.dark{
+  background:var(--alua-dark);
+  border-color:var(--alua-dark);
+}
+.alua-tag{
+  display:inline-flex;
+  align-items:center;
+  padding:8px 13px;
+  border-radius:999px;
+  background:#F7E7D5;
+  color:var(--alua-orange);
+  font-size:12px;
+  font-weight:700;
+}
+/* HERO */
+.alua-cb-hero{
+  min-height:92vh;
+  background:linear-gradient(135deg,#FFF7EC 0%,#F3DFC7 100%);
+  display:flex;
+  align-items:center;
+  overflow:hidden;
+}
+.alua-cb-hero-grid{
+  display:grid;
+  gap:30px;
+  align-items:center;
+}
+.alua-cb-hero-copy{
+  padding:70px 0 10px;
+}
+.alua-cb-hero-intro{
+  font-size:20px;
+  line-height:1.5;
+  font-weight:600;
+  max-width:660px;
+  margin-bottom:14px;
+}
+.alua-cb-hero-media{
+  position:relative;
+  min-height:500px;
+  border-radius:38px;
+  overflow:hidden;
+  box-shadow:var(--alua-shadow);
+  background:#111;
+}
+.alua-cb-hero-media img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.alua-cb-hero-media:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.63));
+}
+.alua-cb-hero-float{
+  position:absolute;
+  z-index:2;
+  left:20px;
+  right:20px;
+  bottom:20px;
+  padding:22px;
+  border-radius:28px;
+  background:rgba(255,247,236,.95);
+  backdrop-filter:blur(16px);
+}
+.alua-cb-hero-float strong{
+  display:block;
+  font-size:22px;
+  line-height:1.2;
+  margin-bottom:7px;
+}
+.alua-cb-mini-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  margin-top:16px;
+}
+.alua-cb-mini-grid div{
+  padding:13px 10px;
+  border-radius:17px;
+  background:#fff;
+  border:1px solid var(--alua-line);
+}
+.alua-cb-mini-grid b{
+  display:block;
+  color:var(--alua-orange);
+  font-size:15px;
+}
+.alua-cb-mini-grid span{
+  display:block;
+  color:var(--alua-muted);
+  font-size:11px;
+  margin-top:3px;
+}
+/* INTRO */
+.alua-cb-intro{
+  background:#fff;
+}
+.alua-cb-intro-grid{
+  display:grid;
+  gap:30px;
+  align-items:center;
+}
+.alua-cb-answer{
+  background:var(--alua-bg);
+  border:1px solid var(--alua-line);
+  border-radius:34px;
+  padding:28px;
+}
+.alua-cb-answer strong{
+  display:block;
+  font-size:22px;
+  margin-bottom:12px;
+}
+.alua-cb-points{
+  display:grid;
+  gap:10px;
+  margin-top:22px;
+}
+.alua-cb-point{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  padding:14px 0;
+  border-bottom:1px solid var(--alua-line);
+}
+.alua-cb-point:last-child{
+  border-bottom:0;
+}
+.alua-cb-point i{
+  flex:0 0 30px;
+  width:30px;
+  height:30px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:var(--alua-green);
+  color:#fff;
+  font-style:normal;
+  font-weight:700;
+}
+/* EVENTOS */
+.alua-cb-uses{
+  background:var(--alua-dark);
+}
+.alua-cb-uses .alua-h2{
+  color:#fff;
+}
+.alua-cb-uses .alua-lead{
+  color:#D8C8BA;
+}
+.alua-cb-uses .alua-kicker{
+  color:#F0BE87;
+}
+.alua-cb-uses .alua-kicker:before{
+  background:#F0BE87;
+}
+.alua-cb-use-grid{
+  display:grid;
+  gap:14px;
+  margin-top:38px;
+}
+.alua-cb-use{
+  min-height:260px;
+  padding:26px;
+  border-radius:30px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  position:relative;
+  overflow:hidden;
+  background:#261D17;
+  border:1px solid rgba(255,255,255,.08);
+  transition:.3s ease;
+}
+.alua-cb-use:hover{
+  transform:translateY(-6px);
+  background:#30241C;
+}
+.alua-cb-use-number{
+  position:absolute;
+  top:20px;
+  right:22px;
+  color:rgba(255,255,255,.14);
+  font-size:55px;
+  font-weight:800;
+}
+.alua-cb-use h3{
+  color:#F1CBA4;
+  font-size:26px;
+  margin:0 0 9px;
+}
+.alua-cb-use p{
+  color:#D9C9BA;
+  line-height:1.6;
+  margin:0;
+}
+/* FORMATOS / MENÚS */
+.alua-cb-formats{
+  background:var(--alua-bg);
+}
+.alua-cb-format-grid{
+  display:grid;
+  gap:18px;
+  margin-top:40px;
+}
+.alua-cb-format{
+  background:#fff;
+  border:1px solid var(--alua-line);
+  border-radius:34px;
+  overflow:hidden;
+  box-shadow:0 14px 45px rgba(21,17,13,.06);
+  transition:.3s ease;
+}
+.alua-cb-format:hover{
+  transform:translateY(-7px);
+  box-shadow:var(--alua-shadow);
+}
+.alua-cb-format-image{
+  height:230px;
+  overflow:hidden;
+}
+.alua-cb-format-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.5s ease;
+}
+.alua-cb-format:hover img{
+  transform:scale(1.05);
+}
+.alua-cb-format-body{
+  padding:25px;
+}
+.alua-cb-format-body h3{
+  font-size:28px;
+  margin:12px 0 11px;
+}
+.alua-cb-format-list{
+  display:grid;
+  gap:8px;
+  margin:20px 0 0;
+}
+.alua-cb-format-list span{
+  padding-top:8px;
+  border-top:1px solid var(--alua-line);
+  color:var(--alua-muted);
+  font-size:14px;
+}
+/* INCLUYE */
+.alua-cb-includes{
+  background:#fff;
+}
+.alua-cb-includes-grid{
+  display:grid;
+  gap:30px;
+  align-items:center;
+}
+.alua-cb-photo{
+  min-height:500px;
+  border-radius:40px;
+  overflow:hidden;
+  position:relative;
+  box-shadow:var(--alua-shadow);
+}
+.alua-cb-photo img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.alua-cb-checks{
+  display:grid;
+  gap:12px;
+  margin-top:26px;
+}
+.alua-cb-check{
+  padding:18px;
+  border-radius:22px;
+  background:var(--alua-bg);
+  border:1px solid var(--alua-line);
+}
+.alua-cb-check b{
+  display:block;
+  margin-bottom:5px;
+  color:var(--alua-text);
+}
+.alua-cb-check span{
+  color:var(--alua-muted);
+  font-size:14px;
+  line-height:1.55;
+}
+/* GUÍA */
+.alua-cb-guide{
+  background:var(--alua-soft);
+}
+.alua-cb-guide-box{
+  margin-top:36px;
+  display:grid;
+  overflow:hidden;
+  border-radius:36px;
+  background:#fff;
+  border:1px solid var(--alua-line);
+}
+.alua-cb-guide-row{
+  display:grid;
+  gap:7px;
+  padding:22px;
+  border-bottom:1px solid var(--alua-line);
+}
+.alua-cb-guide-row:last-child{
+  border-bottom:0;
+}
+.alua-cb-guide-row strong{
+  font-size:20px;
+}
+.alua-cb-guide-row span{
+  color:var(--alua-muted);
+  line-height:1.6;
+}
+/* PROCESO */
+.alua-cb-process{
+  background:var(--alua-bg);
+}
+.alua-cb-process-grid{
+  display:grid;
+  gap:15px;
+  margin-top:40px;
+}
+.alua-cb-step{
+  position:relative;
+  padding:27px;
+  border-radius:28px;
+  background:#fff;
+  border:1px solid var(--alua-line);
+}
+.alua-cb-step small{
+  color:var(--alua-orange);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.14em;
+}
+.alua-cb-step h3{
+  margin:15px 0 9px;
+  font-size:24px;
+}
+.alua-cb-step p{
+  margin:0;
+  color:var(--alua-muted);
+  line-height:1.65;
+}
+/* DIFERENCIAL */
+.alua-cb-why{
+  background:#fff;
+}
+.alua-cb-why-grid{
+  display:grid;
+  gap:15px;
+  margin-top:38px;
+}
+.alua-cb-why-card{
+  padding:28px;
+  border-radius:30px;
+  background:var(--alua-bg);
+  border:1px solid var(--alua-line);
+}
+.alua-cb-why-card b{
+  display:block;
+  color:var(--alua-orange);
+  margin-bottom:10px;
+}
+.alua-cb-why-card h3{
+  font-size:24px;
+}
+.alua-cb-why-card p{
+  color:var(--alua-muted);
+  line-height:1.65;
+}
+/* FAQ */
+.alua-cb-faq{
+  background:var(--alua-bg);
+}
+.alua-cb-faq-grid{
+  display:grid;
+  gap:10px;
+  margin-top:38px;
+}
+.alua-cb-faq details{
+  background:#fff;
+  border:1px solid var(--alua-line);
+  border-radius:22px;
+  padding:19px 20px;
+}
+.alua-cb-faq summary{
+  cursor:pointer;
+  list-style:none;
+  font-weight:700;
+  color:var(--alua-text);
+  padding-right:25px;
+  position:relative;
+}
+.alua-cb-faq summary::-webkit-details-marker{
+  display:none;
+}
+.alua-cb-faq summary:after{
+  content:"+";
+  position:absolute;
+  right:0;
+  top:-2px;
+  color:var(--alua-orange);
+  font-size:22px;
+}
+.alua-cb-faq details[open] summary:after{
+  content:"−";
+}
+.alua-cb-faq details p{
+  color:var(--alua-muted);
+  font-size:15px;
+  line-height:1.7;
+  margin:14px 0 0;
+}
+/* CTA */
+.alua-cb-cta{
+  background:var(--alua-bg);
+  padding:40px 0 90px;
+}
+.alua-cb-cta-card{
+  min-height:560px;
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:flex-end;
+  border-radius:42px;
+  padding:38px;
+  background:#15110D;
+  box-shadow:var(--alua-shadow);
+}
+.alua-cb-cta-card:before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(90deg,rgba(21,17,13,.92),rgba(21,17,13,.66),rgba(21,17,13,.20)),
+    url('https://aluacatering.es/wp-content/uploads/2026/11/buffet-catering-alua-valencia.jpeg') center/cover;
+}
+.alua-cb-cta-content{
+  position:relative;
+  z-index:2;
+  max-width:740px;
+}
+.alua-cb-cta .alua-kicker{
+  color:#F0BE87;
+}
+.alua-cb-cta .alua-kicker:before{
+  background:#F0BE87;
+}
+.alua-cb-cta h2{
+  color:#fff;
+}
+.alua-cb-cta p{
+  color:#EDDDCD;
+  max-width:620px;
+}
+/* RESPONSIVE */
+@media(min-width:900px){
+  .alua-section{
+    padding:100px 0;
+  }
+  .alua-cb-hero-grid{
+    grid-template-columns:.92fr 1.08fr;
+    gap:46px;
+  }
+  .alua-cb-hero-copy{
+    padding:90px 0;
+  }
+  .alua-cb-hero-media{
+    min-height:700px;
+    border-radius:56px;
+  }
+  .alua-cb-intro-grid,
+  .alua-cb-includes-grid{
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+  }
+  .alua-cb-use-grid{
+    grid-template-columns:repeat(4,1fr);
+  }
+  .alua-cb-format-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .alua-cb-guide-row{
+    grid-template-columns:220px 1fr;
+    align-items:center;
+    padding:24px 28px;
+  }
+  .alua-cb-process-grid{
+    grid-template-columns:repeat(4,1fr);
+  }
+  .alua-cb-why-grid{
+    grid-template-columns:repeat(3,1fr);
+  }
+  .alua-cb-faq-grid{
+    grid-template-columns:1fr 1fr;
+  }
+}
+@media(max-width:899px){
+  .alua-h1{
+    letter-spacing:-2.5px;
+  }
+  .alua-h2{
+    letter-spacing:-1.5px;
+  }
+  .alua-cb-mini-grid{
+    grid-template-columns:1fr;
+  }
+  .alua-cb-photo{
+    min-height:370px;
+  }
+  .alua-cb-cta-card{
+    min-height:650px;
+    padding:26px;
+    border-radius:30px;
+  }
+  .alua-cb-cta-card:before{
+    background:
+      linear-gradient(180deg,rgba(21,17,13,.40),rgba(21,17,13,.92)),
+      url('https://aluacatering.es/wp-content/uploads/2026/11/buffet-catering-alua-valencia.jpeg') center/cover;
+  }
+  .alua-btns{
+    display:grid;
+  }
+  .alua-btn{
+    width:100%;
+  }
+}
+html,body{overflow-x:clip}
+section.alua{width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+.alua-cb-use h3{padding-right:64px}
+.alua-cb-point p{margin:4px 0 0}
+.alua-cb-format-body a,.alua-cb-includes a{color:var(--alua-green);font-weight:600}
+
+
+/* PRECIOS (página propia) */
+.alua-cb-format-image{position:relative}
+.alua-pr .alua-cb-format-body .alua-btns{margin-top:20px}
+.alua-cb-format-body .alua-btn{color:#fff!important}
+.alua-pr-price{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;color:var(--alua-orange);line-height:1.1}
+.alua-pr-table .alua-cb-guide-row a{color:var(--alua-green);font-weight:600}
+.alua-pr-table .alua-cb-guide-row em{font-style:normal;color:var(--alua-text);font-weight:600}
+.alua-pr-short{background:#fff;border:1px solid var(--alua-line);border-radius:26px;padding:20px 22px;margin-top:18px}
+.alua-pr-short strong{display:block;margin-bottom:6px;color:var(--alua-text)}
+@media(min-width:900px){
+  .alua-pr-grid{grid-template-columns:repeat(3,1fr)!important}
+  .alua-pr-uses{grid-template-columns:repeat(3,1fr)!important}
+  .alua-pr-steps{grid-template-columns:repeat(3,1fr)!important}
+  .alua-pr-table .alua-cb-guide-row{grid-template-columns:minmax(220px,1fr) minmax(160px,.6fr) 2fr}
+}
+@media(min-width:2200px){
+  .alua-pr-grid{grid-template-columns:repeat(6,1fr)!important}
+}
+body:has(.alua-pr) .ast-single-post-featured-section{display:none!important}
+/* Ancho completo solo en esta página: sin el límite de 1200 px de Astra */
+#content .ast-container:has(.alua-pr){max-width:none!important;padding-left:0!important;padding-right:0!important}
+.entry-content[data-ast-blocks-layout]>.alua,.entry-content[data-ast-blocks-layout]>*:has(.alua-pr){max-width:none!important}
+</style>
+<section class="alua alua-cb-hero alua-pr">
+  <div class="alua-wrap alua-cb-hero-grid">
+    <div class="alua-cb-hero-copy">
+      <span class="alua-kicker">ALUA Catering · Precios · Valencia</span>
+      <h1 class="alua-h1">¿Cuánto cuesta un catering en Valencia?</h1>
+      <div class="alua-cb-hero-intro">Nuestros precios reales, por persona y por ración, y qué hace que el presupuesto suba o baje.</div>
+      <p class="alua-p">En ALUA los <strong>menús de catering en Valencia empiezan en 20 € por persona</strong>. El precio final depende del menú, del número de invitados, de si es solo entrega o con montaje y camareros, y de la zona. Escríbenos por WhatsApp la fecha y cuántos seréis y te damos el precio cerrado.</p>
+      <div class="alua-btns">
+        <a class="alua-btn" href="https://wa.me/34653058456?text=Hola%20ALUA%2C%20quiero%20saber%20el%20precio%20de%20un%20catering.%20Fecha%3A%20%20Invitados%3A%20%20Lugar%3A%20%20Tipo%20de%20evento%3A%20">Pedir mi precio por WhatsApp</a>
+        <a class="alua-btn light" href="#precios">Ver los precios</a>
+      </div>
+    </div>
+    <div class="alua-cb-hero-media">
+      <img src="https://aluacatering.es/wp-content/uploads/2026/11/buffet-catering-alua-valencia.jpeg" alt="Mesa de buffet de ALUA Catering con canapés, vasitos salados y tablas de quesos y embutidos">
+      <div class="alua-cb-hero-float">
+        <strong>Precio de un catering en Valencia</strong>
+        <p class="alua-p">Dinos fecha, invitados, lugar y tipo de evento: te respondemos con el menú y el precio.</p>
+        <div class="alua-cb-mini-grid">
+          <div><b>Desde 20 €</b><span>por persona</span></div>
+          <div><b>10+</b><span>servicio completo</span></div>
+          <div><b>24 h</b><span>presupuesto</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-guide alua-pr" id="precios">
+  <div class="alua-wrap">
+    <span class="alua-kicker">Nuestros precios publicados</span>
+    <h2 class="alua-h2">Precios de catering en Valencia</h2>
+    <p class="alua-lead">Estos son los precios que ya tenemos cerrados. Para empresas, coffee break y eventos a medida te preparamos un presupuesto con lo que necesites.</p>
+    <div class="alua-cb-guide-box alua-pr-table">
+      <div class="alua-cb-guide-row"><strong>Menús de catering</strong><em>Desde 20 € / persona</em><span>Para cumpleaños, eventos privados y de empresa. El precio final depende del menú y de los servicios que añadas. <a href="https://aluacatering.es/catering-a-domicilio-en-valencia/">Catering a domicilio</a></span></div>
+      <div class="alua-cb-guide-row"><strong>Cumpleaños</strong><em>Desde 20 € / persona</em><span>Menú ALÚA Young, canapés y picoteo, o servicio completo con barra y camareros. <a href="https://aluacatering.es/catering-cumpleanos-valencia/">Catering para cumpleaños</a></span></div>
+      <div class="alua-cb-guide-row"><strong>Bautizos</strong><em>Desde 25 € / persona</em><span>Canapés, buffet o mesa dulce después de la ceremonia, en casa, en una terraza o en un local. <a href="https://aluacatering.es/catering-para-bautizos-en-valencia/">Catering para bautizos</a></span></div>
+      <div class="alua-cb-guide-row"><strong>Menú de Navidad a domicilio</strong><em>35 € / persona</em><span>Con IVA y transporte incluidos, desde 4 personas: entrantes, un segundo a elegir por persona, guarniciones y postre. Hasta el 28 de diciembre de 2026. <a href="https://aluacatering.es/menu-navidad-a-domicilio-valencia/">Menú de Navidad</a></span></div>
+      <div class="alua-cb-guide-row"><strong>Paella valenciana</strong><em>15 € / ración</em><span>Mínimo 2 raciones. Para recoger en el local o a domicilio por 8 € más, encargando con 2 días. <a href="https://aluacatering.es/paella-a-domicilio-valencia/">Paella a domicilio</a></span></div>
+      <div class="alua-cb-guide-row"><strong>Arroz del señoret</strong><em>17 € / ración</em><span>Mínimo 2 raciones. Para recoger o a domicilio por 8 € más.</span></div>
+      <div class="alua-cb-guide-row"><strong>Empresas y coffee break</strong><em>Presupuesto a medida</em><span>Coffee break, desayuno ejecutivo, brunch corporativo, cóctel networking o comida para la oficina, según asistentes y horario. <a href="https://aluacatering.es/catering-para-empresas-en-valencia/">Catering para empresas</a> · <a href="https://aluacatering.es/coffee-break-valencia/">Coffee break</a></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-uses alua-pr">
+  <div class="alua-wrap">
+    <span class="alua-kicker">De qué depende</span>
+    <h2 class="alua-h2">Qué cambia el precio de un catering</h2>
+    <p class="alua-lead">Dos eventos con los mismos invitados pueden costar distinto. Esto es lo que miramos para darte el precio cerrado.</p>
+    <div class="alua-cb-use-grid alua-pr-uses">
+      <article class="alua-cb-use"><span class="alua-cb-use-number">01</span><h3>El menú</h3><p>Canapés y picoteo, buffet, menú de cumpleaños, coffee break o un menú más completo.</p></article>
+      <article class="alua-cb-use"><span class="alua-cb-use-number">02</span><h3>Los invitados</h3><p>El servicio completo es desde 10 personas. Para menos, entrega a domicilio o recogida.</p></article>
+      <article class="alua-cb-use"><span class="alua-cb-use-number">03</span><h3>Entrega o montaje</h3><p>Solo dejarte la comida, o también montaje, presentación y camareros.</p></article>
+      <article class="alua-cb-use"><span class="alua-cb-use-number">04</span><h3>Bebida y barra</h3><p>Podemos añadir bebidas, barra y camareros, y local colaborador con Grupo ÚNICO.</p></article>
+      <article class="alua-cb-use"><span class="alua-cb-use-number">05</span><h3>Menaje y personal</h3><p>Te decimos qué incluye la propuesta y qué es opcional, para que no haya sorpresas.</p></article>
+      <article class="alua-cb-use"><span class="alua-cb-use-number">06</span><h3>Zona y fecha</h3><p>Trabajamos en Valencia y área metropolitana: confírmanos la dirección y el día.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-formats alua-pr" id="por-evento">
+  <div class="alua-wrap">
+    <span class="alua-kicker">Precio por tipo de evento</span>
+    <h2 class="alua-h2">Mira el precio de tu evento</h2>
+    <p class="alua-lead">Cada servicio tiene su página con el menú, lo que incluye y cómo pedirlo.</p>
+    <div class="alua-cb-format-grid alua-pr-grid">
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/05/catering-reuniones-empresa.jpg" alt="Catering para reuniones de empresa en Valencia" loading="lazy"></div>
+        <div class="alua-cb-format-body"><span class="alua-tag">A medida</span><h3>Empresas</h3><p class="alua-p">Reuniones, formaciones, inauguraciones y eventos corporativos, con factura para empresas.</p><div class="alua-btns"><a class="alua-btn" href="https://aluacatering.es/catering-para-empresas-en-valencia/">Ver catering para empresas</a></div></div>
+      </article>
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/11/aperitivos-y-tabla-de-quesos-alua.webp" alt="Vasitos con brochetas de gambas, mini bocadillos y tabla de quesos y embutidos" loading="lazy"></div>
+        <div class="alua-cb-format-body"><span class="alua-tag">A medida</span><h3>Coffee break</h3><p class="alua-p">Pausas dulces, saladas o mixtas para reuniones, cursos y congresos, y <a href="https://aluacatering.es/coffee-break-valencia/#desayunos-de-empresa">desayunos de empresa</a>.</p><div class="alua-btns"><a class="alua-btn" href="https://aluacatering.es/coffee-break-valencia/">Ver coffee break</a></div></div>
+      </article>
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/04/imagen5.jpg" alt="Menú ALÚA Young para cumpleaños en Valencia" loading="lazy"></div>
+        <div class="alua-cb-format-body"><span class="alua-tag">Desde 20 € / persona</span><h3>Cumpleaños</h3><p class="alua-p">Para niños, jóvenes y adultos, en casa o en local colaborador.</p><div class="alua-btns"><a class="alua-btn" href="https://aluacatering.es/catering-cumpleanos-valencia/">Ver catering para cumpleaños</a></div></div>
+      </article>
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/04/dulce.jpg" alt="Selección de postres de ALUA Catering" loading="lazy"></div>
+        <div class="alua-cb-format-body"><span class="alua-tag">Desde 25 € / persona</span><h3>Bautizos</h3><p class="alua-p">Canapés, buffet o mesa dulce para celebrarlo con la familia.</p><div class="alua-btns"><a class="alua-btn" href="https://aluacatering.es/catering-para-bautizos-en-valencia/#precio-bautizo">Ver precio de bautizos</a></div></div>
+      </article>
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/04/image6.jpg" alt="Canapés de catering a domicilio en Valencia" loading="lazy"></div>
+        <div class="alua-cb-format-body"><span class="alua-tag">Desde 20 € / persona</span><h3>A domicilio</h3><p class="alua-p">Desde solo la entrega hasta un servicio completo con montaje y personal.</p><div class="alua-btns"><a class="alua-btn" href="https://aluacatering.es/catering-a-domicilio-en-valencia/">Ver catering a domicilio</a></div></div>
+      </article>
+      <article class="alua-cb-format">
+        <div class="alua-cb-format-image"><img src="https://aluacatering.es/wp-content/uploads/2026/12/paella-valenciana-ejemplo.jpg" alt="Paella valenciana por encargo en Valencia (foto de ejemplo)" loading="lazy"></div>
+        <div class="alua-cb-format-body"><span class="alua-tag">Desde 15 € / ración</span><h3>Paellas</h3><p class="alua-p">Paella valenciana y arroz del señoret por encargo, para recoger o a domicilio.</p><div class="alua-btns"><a class="alua-btn" href="https://aluacatering.es/paella-a-domicilio-valencia/">Ver paellas</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-process alua-pr">
+  <div class="alua-wrap">
+    <span class="alua-kicker">Cómo pedir presupuesto</span>
+    <h2 class="alua-h2">Tu precio cerrado en 3 pasos</h2>
+    <p class="alua-lead">Presupuesto sin compromiso. Te respondemos en menos de 24 h.</p>
+    <div class="alua-cb-process-grid alua-pr-steps">
+      <div class="alua-cb-step"><small>PASO 01</small><h3>Nos cuentas el evento</h3><p>Por WhatsApp al 653 058 456: fecha, lugar, número de invitados, horario y tipo de evento.</p></div>
+      <div class="alua-cb-step"><small>PASO 02</small><h3>Te proponemos el menú</h3><p>Con lo que incluye y lo que es opcional: entrega, montaje, bebida, menaje o camareros.</p></div>
+      <div class="alua-cb-step"><small>PASO 03</small><h3>Confirmas y lo preparamos</h3><p>Coordinamos la entrega o el montaje para el día y la hora que nos digas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-section alua-cb-faq alua-pr">
+  <div class="alua-wrap">
+    <div style="max-width:850px;">
+      <span class="alua-kicker">Preguntas frecuentes</span>
+      <h2 class="alua-h2">Dudas sobre el precio del catering</h2>
+      <p class="alua-lead">Lo que más se pregunta antes de pedir presupuesto.</p>
+    </div>
+    <div class="alua-cb-faq-grid">
+      <details><summary>¿Cuánto cuesta un catering por persona en Valencia?</summary><p>En ALUA los menús empiezan en 20 € por persona; los de bautizo, en 25 € por persona; y el menú de Navidad a domicilio cuesta 35 € por persona con IVA y transporte incluidos. El precio final depende del menú, los invitados y los servicios que añadas.</p></details>
+      <details><summary>¿Hay un mínimo de personas?</summary><p>El servicio completo es desde 10 personas. Para menos, hacemos entrega a domicilio o recogida. El menú de Navidad es desde 4 personas y las paellas, desde 2 raciones.</p></details>
+      <details><summary>¿El IVA está incluido?</summary><p>En el menú de Navidad sí: 35 € por persona con IVA y transporte incluidos. En el resto de servicios te lo indicamos claramente en el presupuesto.</p></details>
+      <details><summary>¿Cobráis el transporte?</summary><p>En el menú de Navidad el transporte está incluido y la paella a domicilio suma 8 € por la entrega. En el resto, confírmanos la dirección y te indicamos las condiciones en el presupuesto.</p></details>
+      <details><summary>¿Con cuánta antelación hay que pedirlo?</summary><p>Para servicios pequeños, al menos 48-72 horas; los eventos con más asistentes, personal o montaje necesitan más antelación. Las paellas se encargan con 2 días.</p></details>
+      <details><summary>¿Hacéis factura para empresas?</summary><p>Sí. Emitimos la factura con los datos fiscales que nos facilite la empresa.</p></details>
+      <details><summary>¿Cómo pido presupuesto?</summary><p>Por WhatsApp o llamando al 653 058 456, con la fecha, el lugar, el número de invitados, el horario y el tipo de evento. Te respondemos en menos de 24 h.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="alua alua-cb-cta alua-pr">
+  <div class="alua-wrap">
+    <div class="alua-cb-cta-card">
+      <div class="alua-cb-cta-content">
+        <span class="alua-kicker">Presupuesto sin compromiso</span>
+        <h2 class="alua-h2">Pide el precio de tu catering</h2>
+        <p class="alua-lead">Menús desde 20 € por persona en Valencia y área metropolitana. Dinos fecha, invitados y lugar y te damos el precio cerrado en menos de 24 h.</p>
+        <div class="alua-btns">
+          <a class="alua-btn" href="https://wa.me/34653058456?text=Hola%20ALUA%2C%20quiero%20saber%20el%20precio%20de%20un%20catering.%20Fecha%3A%20%20Invitados%3A%20%20Lugar%3A%20%20Tipo%20de%20evento%3A%20">Pedir presupuesto por WhatsApp</a>
+          <a class="alua-btn light" href="tel:+34653058456">Llamar al 653 058 456</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuánto cuesta un catering por persona en Valencia?", "acceptedAnswer": {"@type": "Answer", "text": "En ALUA los menús empiezan en 20 € por persona; los de bautizo, en 25 € por persona; y el menú de Navidad a domicilio cuesta 35 € por persona con IVA y transporte incluidos. El precio final depende del menú, los invitados y los servicios que añadas."}}, {"@type": "Question", "name": "¿Hay un mínimo de personas?", "acceptedAnswer": {"@type": "Answer", "text": "El servicio completo es desde 10 personas. Para menos, hacemos entrega a domicilio o recogida. El menú de Navidad es desde 4 personas y las paellas, desde 2 raciones."}}, {"@type": "Question", "name": "¿El IVA está incluido?", "acceptedAnswer": {"@type": "Answer", "text": "En el menú de Navidad sí: 35 € por persona con IVA y transporte incluidos. En el resto de servicios te lo indicamos claramente en el presupuesto."}}, {"@type": "Question", "name": "¿Cobráis el transporte?", "acceptedAnswer": {"@type": "Answer", "text": "En el menú de Navidad el transporte está incluido y la paella a domicilio suma 8 € por la entrega. En el resto, confírmanos la dirección y te indicamos las condiciones en el presupuesto."}}, {"@type": "Question", "name": "¿Con cuánta antelación hay que pedirlo?", "acceptedAnswer": {"@type": "Answer", "text": "Para servicios pequeños, al menos 48-72 horas; los eventos con más asistentes, personal o montaje necesitan más antelación. Las paellas se encargan con 2 días."}}, {"@type": "Question", "name": "¿Hacéis factura para empresas?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Emitimos la factura con los datos fiscales que nos facilite la empresa."}}, {"@type": "Question", "name": "¿Cómo pido presupuesto?", "acceptedAnswer": {"@type": "Answer", "text": "Por WhatsApp o llamando al 653 058 456, con la fecha, el lugar, el número de invitados, el horario y el tipo de evento. Te respondemos en menos de 24 h."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://aluacatering.es/"}, {"@type": "ListItem", "position": 2, "name": "Precio de un catering en Valencia", "item": "https://aluacatering.es/precio-catering-valencia/"}]}, {"@type": "Service", "name": "Catering en Valencia", "serviceType": "Catering", "url": "https://aluacatering.es/precio-catering-valencia/", "areaServed": {"@type": "City", "name": "Valencia"}, "provider": {"@type": "LocalBusiness", "name": "ALUA Catering", "url": "https://aluacatering.es/", "telephone": "+34653058456", "address": {"@type": "PostalAddress", "streetAddress": "Carrer de Calixt III, 35", "postalCode": "46008", "addressLocality": "Valencia", "addressCountry": "ES"}}, "offers": [{"@type": "Offer", "name": "Menús de catering", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "20", "priceCurrency": "EUR", "unitText": "por persona"}}, {"@type": "Offer", "name": "Catering para bautizos", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "minPrice": "25", "priceCurrency": "EUR", "unitText": "por persona"}}, {"@type": "Offer", "name": "Menú de Navidad a domicilio (IVA y transporte incluidos, desde 4 personas)", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "35", "priceCurrency": "EUR", "unitText": "por persona"}}, {"@type": "Offer", "name": "Paella valenciana (mínimo 2 raciones)", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "15", "priceCurrency": "EUR", "unitText": "ración"}}, {"@type": "Offer", "name": "Arroz del señoret (mínimo 2 raciones)", "priceCurrency": "EUR", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "17", "priceCurrency": "EUR", "unitText": "ración"}}]}]}</script>
+<!-- /wp:html -->
+

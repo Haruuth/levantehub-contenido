@@ -1,0 +1,1857 @@
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --alua-bg:#fff7ec;
+  --alua-soft:#f3dfc7;
+  --alua-card:#ffffff;
+  --alua-dark:#15110d;
+  --alua-text:#211812;
+  --alua-muted:#6c5a4c;
+  --alua-green:#566b49;
+  --alua-orange:#c87445;
+  --alua-gold:#d6a15f;
+  --alua-line:rgba(33,24,18,.14);
+  --alua-shadow:0 24px 70px rgba(21,17,13,.16);
+}
+html,
+body,
+.elementor-page{
+  overflow-x:clip;
+}
+.alua-full,
+.alua-full *{
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif!important;
+}
+.alua-full{
+  position:relative;
+  width:100vw!important;
+  max-width:none!important;
+  margin-left:calc(50% - 50vw)!important;
+  margin-right:calc(50% - 50vw)!important;
+  color:var(--alua-text);
+}
+/*
+ Fondo a pantalla completa.
+ Contenido interior amplio pero controlado.
+*/
+.alua-container{
+  width:min(1720px,calc(100% - 32px));
+  max-width:1720px;
+  margin:0 auto;
+}
+.alua-section{
+  padding:clamp(58px,6vw,105px) 0;
+}
+.alua-kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin:0 0 14px;
+  color:var(--alua-orange);
+  font-size:12px;
+  line-height:1.4;
+  font-weight:700!important;
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+.alua-kicker::before{
+  content:"";
+  flex:0 0 32px;
+  width:32px;
+  height:1px;
+  background:var(--alua-orange);
+}
+.alua-h1{
+  max-width:920px;
+  margin:0 0 20px;
+  color:var(--alua-text);
+  font-size:clamp(42px,6vw,88px);
+  line-height:.93;
+  letter-spacing:clamp(-4px,-.25vw,-1.5px);
+  font-weight:800!important;
+  overflow-wrap:break-word;
+}
+.alua-h2{
+  margin:0 0 18px;
+  color:var(--alua-text);
+  font-size:clamp(34px,4.7vw,70px);
+  line-height:.98;
+  letter-spacing:clamp(-3px,-.18vw,-1px);
+  font-weight:800!important;
+  overflow-wrap:break-word;
+}
+.alua-p{
+  max-width:72ch;
+  margin:0;
+  color:var(--alua-muted);
+  font-size:clamp(15px,1.1vw,18px);
+  line-height:1.75;
+}
+.alua-actions{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-top:26px;
+}
+.alua-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:54px;
+  padding:14px 24px;
+  border:1px solid var(--alua-green);
+  border-radius:999px;
+  background:var(--alua-green);
+  color:#fff!important;
+  font-size:15px;
+  line-height:1.2;
+  font-weight:700!important;
+  text-align:center;
+  text-decoration:none!important;
+  box-shadow:0 16px 36px rgba(86,107,73,.22);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.alua-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 22px 48px rgba(86,107,73,.32);
+}
+.alua-btn.light{
+  border-color:var(--alua-line);
+  background:#fff;
+  color:var(--alua-text)!important;
+  box-shadow:none;
+}
+.alua-full img,
+.alua-full video{
+  display:block;
+  max-width:100%;
+}
+@media(min-width:600px){
+  .alua-container{
+    width:min(1720px,calc(100% - 56px));
+  }
+  .alua-actions{
+    flex-direction:row;
+    flex-wrap:wrap;
+  }
+  .alua-btn{
+    width:auto;
+    min-width:155px;
+  }
+}
+@media(min-width:1200px){
+  .alua-container{
+    width:min(1720px,calc(100% - 96px));
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  .alua-full *,
+  .alua-full *::before,
+  .alua-full *::after{
+    scroll-behavior:auto!important;
+    transition:none!important;
+  }
+}
+</style>					<section id="inicio-alua">
+<style>
+.alua-hero{
+  display:flex;
+  align-items:center;
+  min-height:calc(100vh - 100px);
+  padding:clamp(42px,5vw,82px) 0;
+  background:linear-gradient(135deg,#fff7ec 0%,#f3dfc7 100%);
+}
+.alua-hero-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:34px;
+  align-items:center;
+}
+.alua-hero-copy strong{
+  display:block;
+  max-width:720px;
+  margin-bottom:14px;
+  color:var(--alua-text);
+  font-size:clamp(17px,1.25vw,21px);
+  line-height:1.4;
+}
+.alua-hero-media{
+  position:relative;
+  min-height:480px;
+  overflow:hidden;
+  border-radius:clamp(28px,3vw,54px);
+  background:#111;
+  box-shadow:var(--alua-shadow);
+}
+.alua-hero-media > img{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.alua-hero-media::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    180deg,
+    rgba(0,0,0,.04),
+    rgba(0,0,0,.64)
+  );
+}
+.alua-hero-card{
+  position:absolute;
+  z-index:2;
+  right:16px;
+  bottom:16px;
+  left:16px;
+  padding:18px;
+  border-radius:24px;
+  background:rgba(255,247,236,.96);
+  backdrop-filter:blur(14px);
+}
+.alua-hero-card > b{
+  display:block;
+  margin-bottom:7px;
+  color:var(--alua-orange);
+}
+.alua-hero-stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:8px;
+  margin-top:14px;
+}
+.alua-hero-stats div{
+  min-width:0;
+  padding:12px 10px;
+  border:1px solid var(--alua-line);
+  border-radius:16px;
+  background:#fff;
+}
+.alua-hero-stats strong{
+  display:block;
+  margin:0;
+  color:var(--alua-orange);
+  font-size:clamp(18px,2vw,24px);
+}
+.alua-hero-stats span{
+  display:block;
+  color:var(--alua-muted);
+  font-size:10px;
+  overflow-wrap:break-word;
+}
+@media(min-width:900px){
+  .alua-hero-grid{
+    grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    gap:clamp(40px,5vw,90px);
+  }
+  .alua-hero-media{
+    min-height:clamp(590px,48vw,720px);
+  }
+  .alua-hero-card{
+    right:28px;
+    bottom:28px;
+    left:28px;
+    padding:24px;
+  }
+}
+@media(max-width:420px){
+  .alua-hero{
+    min-height:auto;
+  }
+  .alua-hero-media{
+    min-height:470px;
+  }
+  .alua-hero-stats{
+    gap:5px;
+  }
+  .alua-hero-stats div{
+    padding:10px 6px;
+  }
+}
+</style>
+    ALÚA Catering · Valencia
+    <h1>Catering para eventos en Valencia</h1>
+    <strong>
+      Menús claros, montaje bonito y presupuesto rápido para empresas,
+      cumpleaños y eventos privados.
+    </strong>
+    <p>
+      Organizamos catering a domicilio en Valencia con menaje, montaje,
+      canapés, buffet, camareros, barra y opción de local colaborador.
+    </p>
+      <a
+         href="https://wa.me/34653058456?text=Hola%20ALUA%20Catering,%20quiero%20presupuesto%20para%20un%20evento%20en%20Valencia">
+        Pedir presupuesto para mi evento
+      </a>
+      <a href="#menus-alua">
+        Ver menús
+      </a>
+    <img
+      src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1800&q=85"
+      alt="Catering para eventos en Valencia con mesa montada y canapés">
+      <b>Presupuesto en 24h</b>
+      <p>
+        Dinos fecha, invitados, ubicación y tipo de evento.
+        Te recomendamos el menú ideal.
+      </p>
+          <strong>20€</strong>
+          desde/persona
+          <strong>10+</strong>
+          servicio completo
+          <strong>360º</strong>
+          catering + barra
+</section>					<section>
+<style>
+.alua-events-head{
+  max-width:760px;
+  margin-bottom:28px;
+}
+.alua-events{
+  display:grid;
+  gap:14px;
+}
+.alua-event{
+  position:relative;
+  min-height:260px;
+  border-radius:32px;
+  overflow:hidden;
+  background:#111;
+  text-decoration:none!important;
+  color:#fff!important;
+  box-shadow:var(--alua-shadow);
+}
+.alua-event img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  position:absolute;
+  inset:0;
+  opacity:.68;
+  transition:.45s ease;
+}
+.alua-event:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.78));
+}
+.alua-event:hover img{
+  transform:scale(1.08);
+  opacity:.45;
+}
+.alua-event-content{
+  position:absolute;
+  z-index:2;
+  left:22px;
+  right:22px;
+  bottom:22px;
+}
+.alua-event-content span{
+  color:#ffd59d;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.12em;
+}
+.alua-event-content h3{
+    color: #A49EFF;
+  font-size:30px;
+  line-height:1;
+  margin:10px 0;
+  font-weight:700!important;
+}
+.alua-event-content p{
+  color:#f4e4d3;
+  margin:0;
+  line-height:1.55;
+}
+@media(min-width:900px){
+  .alua-events{
+    grid-template-columns:repeat(4,1fr);
+  }
+  .alua-event{
+    min-height:430px;
+  }
+}
+</style>
+    Elige tu ocasión
+    <h2>¿Qué evento estás organizando?</h2>
+    <p>Catering para empresas en Valencia, cumpleaños, eventos privados, coffee breaks y servicio completo con barra.</p>
+    <a href="#menus-alua">
+      <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1400&q=80">
+      <source src="https://aluacatering.es/wp-content/uploads/2026/06/video-4.mp4">
+    </video>
+      Empresas<h3>Corporativo</h3><p>Reuniones, coffee breaks e inauguraciones.</p>
+    </a>
+    <a href="#menus-alua">
+      <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1400&q=80">
+      <source src="https://aluacatering.es/wp-content/uploads/2026/06/video-2.mp4">
+    </video>
+      Privado<h3>Cumpleaños</h3><p>Menus especiales para jóvenes.</p>
+    </a>
+    <a href="#menus-alua">
+       <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1400&q=80">
+      <source src="https://aluacatering.es/wp-content/uploads/2026/06/video-3.mp4">
+    </video>
+      Premium<h3>Eventos VIP</h3><p>Organnización de evento al completo.</p>
+    </a>
+    <a href="#contacto-alua">
+       <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1400&q=80">
+      <source src="https://aluacatering.es/wp-content/uploads/2026/06/video-coctel-2.mp4">
+    </video>
+      Completo<h3>Barra + local</h3><p>Bebidas, camareros y Grupo ÚNICO.</p>
+    </a>
+</section>
+<section id="menus-alua" aria-labelledby="menus-alua-titulo">
+  <style>
+    #menus-alua { scroll-margin-top: 100px; }
+    #menus-alua .alua-navidad-home { display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr); align-items:center; gap:clamp(20px,4vw,64px); padding:clamp(18px,5vw,64px); border:1px solid #a9704e; border-radius:clamp(20px,3vw,32px); background:radial-gradient(ellipse at 100% 0%,#3c5844,#223e2e 62%); color:#faf6ed; }
+    #menus-alua .alua-navidad-home h2 { margin:0 0 16px; color:#faf6ed; font-size:clamp(2rem,5.4vw,4.5rem); line-height:1.04; }
+    #menus-alua .alua-navidad-brand { color:#ffd1ac; font-weight:700; margin:0 0 12px; }
+    #menus-alua .alua-navidad-home p { margin:0 0 14px; }
+    #menus-alua .alua-navidad-home figure { margin:0; }
+    #menus-alua .alua-navidad-home img { display:block; width:min(100%,330px); height:auto; margin:auto; border-radius:12px; box-shadow:0 12px 28px #10221880; }
+    #menus-alua .alua-menu-actions { display:flex; align-items:center; flex-wrap:wrap; gap:8px 16px; margin-top:20px; }
+    #menus-alua .alua-menu-actions a { display:inline-flex; align-items:center; min-height:44px; color:#fff5e7; font-weight:700; text-decoration:underline; text-underline-offset:.18em; }
+    #menus-alua .alua-menu-actions a:first-child { padding:.55em 1em; border-radius:999px; background:#fff5e7; color:#223e2e; text-decoration:none; }
+    @media(max-width:700px) { #menus-alua .alua-navidad-home { grid-template-columns:minmax(0,1fr); } }
+  </style>
+        <p>ALUA Catering</p>
+        <h2 id="menus-alua-titulo">Menú de Navidad 2026</h2>
+        <p>Encarga tu comida de Navidad a domicilio en Valencia. Incluye entrantes, un segundo a elegir por persona, guarniciones y postre.</p>
+        <p><strong>35 € por persona</strong> · IVA y transporte incluidos · Mínimo 4 personas.</p>
+          <a href="/menu-navidad-a-domicilio-valencia/">Ver el menú de Navidad completo</a>
+          <a href="/wp-content/uploads/2026/11/menu-navidad-alua-catering-2026.pdf">Abrir PDF</a>
+          <a href="/wp-content/uploads/2026/11/menu-navidad-alua-catering-2026.pdf" download="menu-navidad-alua-catering-2026.pdf">Descargar PDF</a>
+      <figure><img src="/wp-content/uploads/2026/11/menu-navidad-2026-alua-catering-35-768x960.png" width="768" height="960" loading="lazy" alt="Cartel del menú de Navidad 2026 de ALUA Catering"></figure>
+</section>					<section id="cortador-de-jamon" aria-labelledby="alua-jamon-title">
+<style>
+.alua-jamon{padding:72px 20px;background:#faf3e8}
+.alua-jamon *{box-sizing:border-box}
+.alua-jamon__wrap{max-width:1280px;margin:0 auto}
+.alua-jamon__head{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:end;margin-bottom:36px}
+.alua-jamon__eyebrow{display:inline-flex;align-items:center;gap:10px;color:#8B492B;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.alua-jamon__eyebrow:before{content:"";width:28px;height:1px;background:#8B492B}
+.alua-jamon h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(34px,5vw,60px);line-height:1.02;letter-spacing:-.03em;color:#211812;margin:14px 0 0}
+.alua-jamon__text p{color:#5b4b3f;font-size:17px;line-height:1.6;margin:0 0 18px}
+.alua-jamon__btn{display:inline-flex;align-items:center;gap:8px;background:#2b3f2f;color:#faf6ed !important;text-decoration:none !important;font-weight:700;font-size:15px;padding:14px 24px;border-radius:999px;transition:transform .2s,background .2s}
+.alua-jamon__btn:hover{background:#1f2f22;transform:translateY(-2px)}
+.alua-jamon__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.alua-jamon__grid figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:3/4;background:#efe4d3}
+.alua-jamon__grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.alua-jamon__grid figure:hover img{transform:scale(1.04)}
+@media(max-width:900px){.alua-jamon{padding:52px 16px}.alua-jamon__head{grid-template-columns:1fr;gap:18px}.alua-jamon__grid{grid-template-columns:repeat(2,1fr);gap:10px}.alua-jamon__grid figure{border-radius:16px}}
+</style>
+      Servicio de cortador de jamón
+      <h2 id="alua-jamon-title">Jamón cortado al momento, delante de tus invitados.</h2>
+      <p>Llevamos a tu evento un cortador de jamón que lo corta a cuchillo en el momento y lo sirve en tablas junto a quesos, embutidos, fruta fresca, frutos secos, mermeladas y picos. Así quedan las tablas:</p>
+      <a href="https://api.whatsapp.com/send?phone=34653058456&amp;text=Hola%20ALUA%2C%20quiero%20informaci%C3%B3n%20del%20servicio%20de%20cortador%20de%20jam%C3%B3n" target="_blank" rel="noopener">Pedir presupuesto por WhatsApp →</a>
+    <figure><img src="https://aluacatering.es/wp-content/uploads/2026/11/cortador-jamon-tabla-ibericos-alua-catering-768x1024.jpg" alt="Tabla de jamón, embutidos ibéricos y quesos de ALUA Catering" width="768" height="1024" loading="lazy"></figure>
+    <figure><img src="https://aluacatering.es/wp-content/uploads/2026/11/tabla-quesos-cortador-alua-catering-768x1024.jpg" alt="Tabla de quesos con fruta, frutos secos y picos de ALUA Catering" width="768" height="1024" loading="lazy"></figure>
+    <figure><img src="https://aluacatering.es/wp-content/uploads/2026/11/tabla-quesos-frutos-rojos-alua-catering-768x1024.jpg" alt="Detalle de tabla de quesos, granada, arándanos y mermeladas" width="768" height="1024" loading="lazy"></figure>
+    <figure><img src="https://aluacatering.es/wp-content/uploads/2026/11/mesa-catering-evento-tablas-alua-catering-768x1024.jpg" alt="Mesa de catering de ALUA Catering con tablas, croquetas y brochetas en un evento" width="768" height="1024" loading="lazy"></figure>
+</section>
+					<style>
+/* =========================================
+   ANCHO DE EVENTOS Y CLIENTES
+   ========================================= */
+/* Permite extender las secciones sin scroll lateral */
+html,
+body {
+  overflow-x: clip;
+}
+/* Saca ambos bloques del ancho limitado del contenedor */
+.alua-eventos-ancho,
+.alua-clientes {
+  position: relative;
+  width: 100vw !important;
+  max-width: none !important;
+  margin-left: calc(50% - 50vw) !important;
+  margin-right: calc(50% - 50vw) !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box;
+}
+/* Mismo ancho interior para los dos bloques */
+.alua-eventos-ancho > .alua-wrap,
+.alua-clientes > .alua-clientes__interior {
+  width: calc(100% - 32px) !important;
+  max-width: 1720px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  box-sizing: border-box;
+}
+/* Evita que las tarjetas fuercen el ancho */
+.alua-eventos-ancho .alua-events,
+.alua-clientes .alua-clientes__rejilla {
+  min-width: 0;
+}
+.alua-eventos-ancho .alua-event,
+.alua-clientes .alua-clientes__tarjeta {
+  min-width: 0;
+}
+/* Los vídeos deben cubrir la tarjeta igual que las imágenes */
+.alua-eventos-ancho .alua-event > video,
+.alua-eventos-ancho .alua-event > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  opacity: .68;
+  transition: transform .45s ease, opacity .45s ease;
+}
+@media (hover: hover) {
+  .alua-eventos-ancho .alua-event:hover > video,
+  .alua-eventos-ancho .alua-event:hover > img {
+    transform: scale(1.04);
+    opacity: .5;
+  }
+}
+/* Márgenes laterales en tablet */
+@media (min-width: 600px) {
+  .alua-eventos-ancho > .alua-wrap,
+  .alua-clientes > .alua-clientes__interior {
+    width: calc(100% - 56px) !important;
+  }
+}
+/* Márgenes laterales en ordenador */
+@media (min-width: 1200px) {
+  .alua-eventos-ancho > .alua-wrap,
+  .alua-clientes > .alua-clientes__interior {
+    width: calc(100% - 96px) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .alua-eventos-ancho .alua-event > video,
+  .alua-eventos-ancho .alua-event > img {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+</style>					
+<style>
+/* ==========================================
+   ALUA · CLIENTES Y GALERÍA LIGHTBOX
+========================================== */
+.alua-clientes,
+.alua-clientes * {
+  box-sizing: border-box;
+}
+.alua-clientes {
+  padding: 85px 0;
+  background: #fff7ec;
+  font-family: 'Poppins', sans-serif;
+  color: #211812;
+}
+.alua-clientes__interior {
+  width: calc(100% - 40px);
+  max-width: 1400px;
+  margin: auto;
+}
+/* CABECERA */
+.alua-clientes__cabecera {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: end;
+  gap: 45px;
+  margin-bottom: 42px;
+}
+.alua-clientes__etiqueta {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #8b492b;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.alua-clientes .alua-clientes__titulo {
+  margin: 0;
+  color: #211812;
+  font-size: clamp(32px, 4vw, 58px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -.04em;
+}
+.alua-clientes__introduccion {
+  margin: 0;
+  color: #655347;
+  font-size: 15px;
+  line-height: 1.8;
+}
+/* TARJETAS */
+.alua-clientes__rejilla {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+.alua-clientes__tarjeta {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(33,24,18,.10);
+  border-radius: 26px;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.alua-clientes__tarjeta:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(33,24,18,.10);
+}
+/* LOGOTIPOS */
+.alua-clientes__identidad {
+  position: relative;
+  display: flex;
+  min-height: 160px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 30px 24px 22px;
+  text-align: center;
+}
+.alua-clientes__numero {
+  position: absolute;
+  top: 20px;
+  left: 22px;
+  color: #8b492b;
+  font-size: 12px;
+  font-weight: 700;
+}
+.alua-clientes .alua-clientes__marca {
+  display: flex;
+  width: 100%;
+  min-height: 85px;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+.alua-clientes .alua-clientes__logo {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 220px;
+  max-height: 100px;
+  object-fit: contain;
+}
+.alua-clientes .alua-clientes__logo--bbva {
+  max-width: 190px;
+}
+.alua-clientes .alua-clientes__logo--onu {
+  max-width: 220px;
+}
+.alua-clientes .alua-clientes__logo--actiu {
+  max-width: 170px;
+}
+.alua-clientes__descripcion {
+  color: #655347;
+  font-size: 12px;
+}
+/* FOTOGRAFÍAS */
+.alua-clientes__fotos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0 12px 12px;
+  margin-top: auto;
+}
+.alua-clientes a.alua-clientes__foto {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 290px;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: 17px;
+  background: #f3eee7;
+  cursor: zoom-in;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.alua-clientes .alua-clientes__foto img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: 0 !important;
+  transition: transform .4s ease;
+}
+@media (hover: hover) {
+  .alua-clientes__foto:hover img {
+    transform: scale(1.04);
+  }
+}
+.alua-clientes__foto:focus-visible {
+  outline: 3px solid #52613a;
+  outline-offset: 3px;
+}
+/* CTA */
+.alua-clientes__pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 38px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(33,24,18,.13);
+}
+.alua-clientes__pie p {
+  margin: 0;
+  color: #655347;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.alua-clientes__pie strong {
+  display: block;
+  color: #211812;
+}
+.alua-clientes a.alua-clientes__boton {
+  display: inline-flex;
+  min-height: 54px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 14px 27px;
+  border-radius: 999px;
+  background: #52613a;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .25s ease;
+}
+.alua-clientes a.alua-clientes__boton:hover {
+  background: #3d4a2b;
+  color: #fff;
+}
+/* ==========================================
+   VISOR AMPLIADO
+========================================== */
+.alua-clientes-lightbox {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483647 !important;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  padding: 65px 76px;
+  background: rgba(9, 11, 9, .96);
+  overscroll-behavior: contain;
+}
+.alua-clientes-lightbox.is-open {
+  display: flex !important;
+}
+/* Imagen completa, con márgenes */
+.alua-clientes-lightbox__img {
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: calc(100dvh - 150px) !important;
+  object-fit: contain !important;
+  border-radius: 8px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* Controles */
+.alua-clientes-lightbox button {
+  appearance: none;
+  -webkit-appearance: none;
+  position: absolute;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 50%;
+  background: rgba(255,255,255,.14);
+  color: #fff;
+  cursor: pointer;
+  transition: background .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.alua-clientes-lightbox button:hover {
+  background: rgba(255,255,255,.27);
+}
+/* X para cerrar */
+.alua-clientes-lightbox .alua-clientes-lightbox__close {
+  top: max(18px, env(safe-area-inset-top));
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  font: 27px Arial, sans-serif;
+  line-height: 1;
+}
+/* Flechas laterales */
+.alua-clientes-lightbox .alua-clientes-lightbox__prev,
+.alua-clientes-lightbox .alua-clientes-lightbox__next {
+  top: 50%;
+  width: 38px;
+  height: 38px;
+  transform: translateY(-50%);
+  font: 24px Arial, sans-serif;
+  line-height: 1;
+}
+.alua-clientes-lightbox .alua-clientes-lightbox__prev {
+  left: 18px;
+}
+.alua-clientes-lightbox .alua-clientes-lightbox__next {
+  right: 18px;
+}
+/* Contador */
+.alua-clientes-lightbox__counter {
+  position: absolute;
+  bottom: max(22px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  color: rgba(255,255,255,.85);
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  letter-spacing: .05em;
+}
+.alua-clientes-lightbox button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+/* TABLET */
+@media (max-width: 950px) {
+  .alua-clientes__cabecera {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .alua-clientes__rejilla {
+    grid-template-columns: 1fr;
+  }
+  .alua-clientes a.alua-clientes__foto {
+    height: 330px;
+  }
+}
+/* MÓVIL */
+@media (max-width: 600px) {
+  .alua-clientes {
+    padding: 60px 0;
+  }
+  .alua-clientes__interior {
+    width: calc(100% - 28px);
+  }
+  .alua-clientes__cabecera {
+    margin-bottom: 28px;
+  }
+  .alua-clientes__tarjeta {
+    border-radius: 20px;
+  }
+  .alua-clientes__identidad {
+    min-height: 145px;
+    padding: 28px 18px 20px;
+  }
+  .alua-clientes__fotos {
+    gap: 8px;
+    padding: 0 10px 10px;
+  }
+  .alua-clientes a.alua-clientes__foto {
+    height: 230px;
+    border-radius: 13px;
+  }
+  .alua-clientes__pie {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .alua-clientes a.alua-clientes__boton {
+    width: 100%;
+  }
+  /* Visor móvil con márgenes */
+  .alua-clientes-lightbox {
+    padding:
+      calc(70px + env(safe-area-inset-top))
+      38px
+      calc(65px + env(safe-area-inset-bottom));
+  }
+  .alua-clientes-lightbox__img {
+    max-width: 100% !important;
+    max-height: calc(
+      100dvh - 155px -
+      env(safe-area-inset-top) -
+      env(safe-area-inset-bottom)
+    ) !important;
+    border-radius: 6px;
+  }
+  .alua-clientes-lightbox .alua-clientes-lightbox__close {
+    top: calc(14px + env(safe-area-inset-top));
+    right: 14px;
+    width: 42px;
+    height: 42px;
+  }
+  .alua-clientes-lightbox .alua-clientes-lightbox__prev,
+  .alua-clientes-lightbox .alua-clientes-lightbox__next {
+    top: 50%;
+    width: 30px;
+    height: 36px;
+    transform: translateY(-50%);
+    font-size: 21px;
+    border-radius: 12px;
+  }
+  .alua-clientes-lightbox .alua-clientes-lightbox__prev {
+    left: 4px;
+  }
+  .alua-clientes-lightbox .alua-clientes-lightbox__next {
+    right: 4px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .alua-clientes *,
+  .alua-clientes-lightbox * {
+    transition: none !important;
+  }
+}
+</style>
+<section aria-labelledby="alua-clientes-titulo">
+    <!-- CABECERA -->
+          Nuestros clientes · Valencia
+        <h2 id="alua-clientes-titulo">
+          Cada evento empieza<br>
+          con una buena elección.
+        </h2>
+      <p>
+        Empresas y organizaciones que han elegido ALUA
+        para su catering en Valencia. Una propuesta
+        gastronómica cuidada y atención en cada detalle.
+      </p>
+    <!-- CLIENTES -->
+      <!-- BBVA -->
+      <article>
+          01
+          <h3>
+            <img
+              src="https://www.bbva.com/wp-content/themes/coronita-bbvacom/assets/images/logos/bbva-logo-900x269.png"
+              alt="BBVA"
+              loading="lazy"
+            >
+          </h3>
+          Banca
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/bbva.jpeg"
+             aria-label="Ampliar fotografía 1 de BBVA">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/bbva.jpeg"
+              alt="Catering de ALUA para BBVA en Valencia"
+              loading="lazy"
+              decoding="async">
+          </a>
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/bbva3.jpeg"
+             aria-label="Ampliar fotografía 2 de BBVA">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/bbva3.jpeg"
+              alt="Montaje de catering para BBVA"
+              loading="lazy"
+              decoding="async">
+          </a>
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/bbva4.jpeg"
+             aria-label="Ampliar fotografía 3 de BBVA">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/bbva4.jpeg"
+              alt="Montaje de catering para BBVA"
+              loading="lazy"
+              decoding="async">
+          </a>
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/bbva2.jpeg"
+             aria-label="Ampliar fotografía 4 de BBVA">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/bbva2.jpeg"
+              alt="Montaje de catering para BBVA"
+              loading="lazy"
+              decoding="async">
+          </a>
+      </article>
+      <!-- ONU -->
+      <article>
+          02
+          <h3>
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/un-logo.png"
+              alt="Naciones Unidas"
+              loading="lazy"
+            >
+          </h3>
+            Naciones Unidas
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/onu3.jpeg"
+             aria-label="Ampliar fotografía 1 de Naciones Unidas">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/onu3.jpeg"
+              alt="Catering para Naciones Unidas en Valencia"
+              loading="lazy"
+              decoding="async">
+          </a>
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/onu2.jpeg"
+             aria-label="Ampliar fotografía 2 de Naciones Unidas">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/onu2.jpeg"
+              alt="Servicio de catering para Naciones Unidas"
+              loading="lazy"
+              decoding="async">
+          </a>
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/onu.jpeg"
+             aria-label="Ampliar fotografía 3 de Naciones Unidas">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/onu.jpeg"
+              alt="Catering para Naciones Unidas en Valencia"
+              loading="lazy"
+              decoding="async">
+          </a>
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/onu4.jpeg"
+             aria-label="Ampliar fotografía 4 de Naciones Unidas">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/onu4.jpeg"
+              alt="Catering para Naciones Unidas en Valencia"
+              loading="lazy"
+              decoding="async">
+          </a>
+      </article>
+      <!-- ACTIU -->
+      <article>
+          03
+          <h3>
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/actiu.png"
+              alt="Actiu"
+              loading="lazy"
+            >
+          </h3>
+            Diseño y mobiliario
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/actiu1.jpeg"
+             aria-label="Ampliar fotografía 1 de Actiu">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/actiu1.jpeg"
+              alt="Catering de ALUA para Actiu en Valencia"
+              loading="lazy"
+              decoding="async">
+          </a>
+          <a
+             href="https://aluacatering.es/wp-content/uploads/2026/10/actiu.jpeg"
+             aria-label="Ampliar fotografía 2 de Actiu">
+            <img
+              src="https://aluacatering.es/wp-content/uploads/2026/10/actiu.jpeg"
+              alt="Servicio de catering de ALUA para Actiu"
+              loading="lazy"
+              decoding="async">
+          </a>
+      </article>
+    <!-- CTA FINAL -->
+      <p>
+        ¿Organizas un evento de empresa en Valencia?
+        <strong>Hablemos de vuestro próximo encuentro.</strong>
+      </p>
+      <a
+        href="https://wa.me/34653058456?text=Hola%2C%20queremos%20presupuesto%20para%20un%20catering%20de%20empresa%20en%20Valencia."
+        target="_blank"
+        rel="noopener">
+        Pedir presupuesto
+        &#x2197;
+      </a>
+</section>
+<!-- ==========================================
+     LIGHTBOX CON X Y FLECHAS LATERALES
+========================================== -->
+  <button
+    type="button"
+    aria-label="Cerrar fotografía">×</button>
+  <button
+    type="button"
+    aria-label="Fotografía anterior">‹</button>
+  <img
+    alt="Fotografía ampliada">
+  <button
+    type="button"
+    aria-label="Fotografía siguiente">›</button>
+					<section id="proceso-alua">
+<style>
+.alua-process{
+  padding:clamp(62px,6vw,105px) 0;
+  background:#fff8f0;
+}
+.alua-process-head{
+  max-width:920px;
+  margin:0 auto 46px;
+  text-align:center;
+}
+.alua-process-sub{
+  margin-bottom:12px;
+  color:var(--alua-orange);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+}
+.alua-process-head h2{
+  margin:0 0 18px;
+  color:var(--alua-dark);
+  font-size:clamp(36px,5vw,70px);
+  line-height:1;
+  font-weight:800;
+}
+.alua-process-head p{
+  margin:0;
+  color:var(--alua-muted);
+  font-size:clamp(15px,1.1vw,18px);
+  line-height:1.7;
+}
+.alua-steps-nav{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:10px;
+  margin-bottom:32px;
+}
+.alua-step-btn{
+  min-width:0;
+  padding:15px 10px;
+  border:1px solid #e7ddd1;
+  border-radius:18px;
+  background:#fff;
+  color:var(--alua-dark);
+  cursor:pointer;
+  text-align:center;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.alua-step-btn:hover{
+  transform:translateY(-3px);
+  box-shadow:0 14px 34px rgba(0,0,0,.08);
+}
+.alua-step-btn.active{
+  border-color:var(--alua-orange);
+  background:var(--alua-orange);
+  color:#fff;
+}
+.alua-step-number{
+  display:block;
+  margin-bottom:6px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.15em;
+}
+.alua-step-title{
+  display:block;
+  font-size:13px;
+  font-weight:600;
+  overflow-wrap:break-word;
+}
+.alua-process-content{
+  display:grid;
+  grid-template-columns:1fr;
+  overflow:hidden;
+  border-radius:clamp(26px,3vw,42px);
+  background:#fff;
+  box-shadow:0 25px 70px rgba(0,0,0,.08);
+}
+.alua-process-image{
+  height:320px;
+}
+.alua-process-image img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.alua-process-text{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(26px,4vw,68px);
+}
+.alua-process-text h3{
+  margin:0 0 15px;
+  color:var(--alua-dark);
+  font-size:clamp(30px,3vw,48px);
+  line-height:1.05;
+}
+.alua-process-text p{
+  max-width:620px;
+  margin:0;
+  color:var(--alua-muted);
+  font-size:clamp(15px,1.1vw,18px);
+  line-height:1.75;
+}
+@media(min-width:700px){
+  .alua-steps-nav{
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+}
+@media(min-width:1000px){
+  .alua-steps-nav{
+    grid-template-columns:repeat(6,minmax(0,1fr));
+    gap:12px;
+  }
+  .alua-step-btn{
+    padding:18px 10px;
+    border-radius:22px;
+  }
+  .alua-step-title{
+    font-size:14px;
+  }
+  .alua-process-content{
+    grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+  }
+  .alua-process-image{
+    height:560px;
+  }
+}
+</style>
+    Así trabajamos
+    <h2>Tu catering en 6 pasos</h2>
+    <p>
+      Desde el primer mensaje hasta el servicio del evento.
+      Todo claro, rápido y sin sorpresas.
+    </p>
+    <button type="button" data-step="1">
+      01
+      Contacto
+    </button>
+    <button type="button" data-step="2">
+      02
+      Menú
+    </button>
+    <button type="button" data-step="3">
+      03
+      Presupuesto
+    </button>
+    <button type="button" data-step="4">
+      04
+      Preparación
+    </button>
+    <button type="button" data-step="5">
+      05
+      Montaje
+    </button>
+    <button type="button" data-step="6">
+      06
+      Evento
+    </button>
+      <img
+        src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1800&q=85"
+        alt="Preparación de catering para eventos en Valencia"
+        loading="lazy">
+      <h3>Contacto inicial</h3>
+      <p>
+        Nos escribes por WhatsApp indicando fecha, invitados,
+        ubicación y tipo de evento.
+      </p>
+</section>					<section id="colaboradores-alua">
+<style>
+.alua-partners{
+  padding:clamp(62px,6vw,105px) 0;
+  background:#fff7ec;
+}
+.alua-partners-head{
+  max-width:980px;
+  margin:0 auto 42px;
+  text-align:center;
+}
+.alua-partners-head h2{
+  margin:0 0 18px;
+  color:var(--alua-dark);
+  font-size:clamp(36px,5vw,70px);
+  line-height:1;
+  font-weight:800;
+}
+.alua-partners-head p{
+  max-width:780px;
+  margin:0 auto;
+  color:var(--alua-muted);
+  font-size:clamp(15px,1.1vw,18px);
+  line-height:1.75;
+}
+.alua-partners-scroll{
+  display:flex;
+  gap:22px;
+  overflow-x:auto;
+  padding:8px 2px 30px;
+  scroll-snap-type:x mandatory;
+  scrollbar-width:none;
+}
+.alua-partners-scroll::-webkit-scrollbar{
+  display:none;
+}
+.alua-partner-card{
+  display:grid;
+  grid-template-columns:1fr;
+  flex:0 0 92%;
+  overflow:hidden;
+  border-radius:clamp(28px,3vw,42px);
+  background:#fff;
+  box-shadow:0 28px 75px rgba(0,0,0,.09);
+  scroll-snap-align:center;
+}
+.alua-partner-image{
+  position:relative;
+  height:340px;
+  overflow:hidden;
+}
+.alua-partner-image > img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .5s ease;
+}
+.alua-partner-card:hover .alua-partner-image > img{
+  transform:scale(1.04);
+}
+.alua-partner-logo{
+  position:absolute;
+  right:18px;
+  bottom:18px;
+  left:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:100px;
+  padding:18px;
+  border-radius:22px;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(12px);
+}
+.alua-partner-logo img{
+  width:auto;
+  max-width:80%;
+  max-height:90px;
+  object-fit:contain;
+}
+.alua-partner-content{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:clamp(26px,4vw,62px);
+}
+.alua-partner-content > span{
+  margin-bottom:14px;
+  color:var(--alua-orange);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+}
+.alua-partner-content h3{
+  margin:0 0 18px;
+  color:var(--alua-dark);
+  font-size:clamp(34px,4vw,58px);
+  line-height:.98;
+  font-weight:800;
+}
+.alua-partner-content p{
+  max-width:600px;
+  margin:0;
+  color:var(--alua-muted);
+  font-size:clamp(15px,1.1vw,18px);
+  line-height:1.75;
+}
+.alua-partner-content a{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  align-self:flex-start;
+  min-height:50px;
+  margin-top:25px;
+  padding:13px 22px;
+  border-radius:999px;
+  background:var(--alua-dark);
+  color:#fff!important;
+  font-weight:700;
+  text-decoration:none!important;
+  transition:transform .25s ease;
+}
+.alua-partner-content a:hover{
+  transform:translateY(-3px);
+}
+@media(min-width:850px){
+  .alua-partner-card{
+    grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+    flex-basis:min(86%,1400px);
+  }
+  .alua-partner-image{
+    height:580px;
+  }
+}
+@media(min-width:1400px){
+  .alua-partner-card{
+    flex-basis:82%;
+  }
+}
+</style>
+    Nuestro equipo y colaboradores
+    <h2>Quién está detrás de ALÚA</h2>
+    <p>
+      Gastronomía, espacios y organización para ofrecer una experiencia
+      completa de catering para eventos en Valencia.
+    </p>
+    <article>
+        <img
+          src="https://aluacatering.es/wp-content/uploads/2026/06/charlie-brownie.webp"
+          alt="Charlie Brownie, colaborador gastronómico de ALÚA Catering"
+          loading="lazy">
+          <img
+            src="https://aluacatering.es/wp-content/uploads/2026/04/CHBRLOGO_page-0001-removebg-preview.png"
+            alt="Logotipo de Charlie Brownie"
+            loading="lazy">
+        Restaurante colaborador
+        <h3>Charlie Brownie</h3>
+        <p>
+          Experiencia gastronómica y producción culinaria para eventos
+          privados, celebraciones y servicios corporativos.
+        </p>
+        <a href="https://www.charliebrownie.es/" target="_blank" rel="noopener">
+          Visitar restaurante
+        </a>
+    </article>
+    <article>
+        <img
+          src="https://aluacatering.es/wp-content/uploads/2026/06/la-pizca-de-SAL-restaurante.jpg"
+          alt="La Pizca de Sal, restaurante colaborador para catering en Valencia"
+          loading="lazy">
+          <img
+            src="https://aluacatering.es/wp-content/uploads/2026/04/LA_PIZCA_DE_SAL-removebg-preview.png"
+            alt="Logotipo de La Pizca de Sal"
+            loading="lazy">
+        Cocina mediterránea
+        <h3>La Pizca de Sal</h3>
+        <p>
+          Apoyo gastronómico especializado en cocina mediterránea,
+          celebraciones y eventos especiales en Valencia.
+        </p>
+        <a href="https://lapizcadesal.es/" target="_blank" rel="noopener">
+          Visitar restaurante
+        </a>
+    </article>
+    <article>
+        <img
+          src="https://aluacatering.es/wp-content/uploads/2026/05/2K806776-scaled.jpg"
+          alt="Grupo ÚNICO, local colaborador para eventos en Valencia"
+          loading="lazy">
+          <img
+            src="https://aluacatering.es/wp-content/uploads/2021/12/logo-mas-grande-sin-fondo-letras-negras.png"
+            alt="Logotipo de Grupo ÚNICO"
+            loading="lazy">
+        Espacios y servicio de barra
+        <h3>Grupo ÚNICO</h3>
+        <p>
+          Locales colaboradores para cumpleaños, eventos privados,
+          barra libre y celebraciones completas en Valencia.
+        </p>
+        <a href="https://unicovalencia.com/" target="_blank" rel="noopener">
+          Ver espacios
+        </a>
+    </article>
+</section>					<section id="contacto-alua">
+<style>
+.alua-contact{
+  padding:clamp(62px,6vw,105px) 0;
+  background:#fff7ec;
+}
+.alua-contact-card{
+  position:relative;
+  display:grid;
+  align-items:end;
+  min-height:680px;
+  overflow:hidden;
+  border-radius:clamp(28px,3vw,44px);
+  background:var(--alua-dark);
+  box-shadow:0 28px 80px rgba(21,17,13,.20);
+}
+.alua-contact-card::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(21,17,13,.94) 0%,
+      rgba(21,17,13,.78) 42%,
+      rgba(21,17,13,.30) 100%
+    ),
+    url("https://aluacatering.es/wp-content/uploads/2026/04/image6.jpg") center/cover;
+  transition:transform .6s ease;
+}
+.alua-contact-card:hover::before{
+  transform:scale(1.035);
+}
+.alua-contact-content{
+  position:relative;
+  z-index:2;
+  max-width:820px;
+  padding:clamp(28px,4.5vw,76px);
+}
+.alua-contact-label{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:16px;
+  color:#f0be87;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+.alua-contact-label::before{
+  content:"";
+  width:34px;
+  height:1px;
+  background:#f0be87;
+}
+.alua-contact h2{
+  max-width:760px;
+  margin:0 0 20px;
+  color:#fff;
+  font-size:clamp(42px,5.5vw,82px);
+  line-height:.94;
+  letter-spacing:clamp(-4px,-.2vw,-2px);
+  font-weight:800;
+}
+.alua-contact-content > p{
+  max-width:650px;
+  margin:0;
+  color:#f1e1d0;
+  font-size:clamp(15px,1.1vw,18px);
+  line-height:1.7;
+}
+.alua-contact-actions{
+  display:flex;
+  flex-direction:column;
+  gap:11px;
+  margin-top:28px;
+}
+.alua-contact-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:54px;
+  padding:15px 24px;
+  border-radius:999px;
+  font-weight:800;
+  text-align:center;
+  text-decoration:none!important;
+  transition:transform .25s ease;
+}
+.alua-contact-btn:hover{
+  transform:translateY(-3px);
+}
+.alua-contact-btn.main{
+  background:var(--alua-green);
+  color:#fff!important;
+  box-shadow:0 18px 44px rgba(86,107,73,.35);
+}
+.alua-contact-btn.light{
+  background:#fff;
+  color:var(--alua-dark)!important;
+}
+.alua-contact-mini{
+  position:relative;
+  z-index:3;
+  margin:0 18px 18px;
+  padding:20px;
+  border-radius:23px;
+  background:rgba(255,247,236,.95);
+  backdrop-filter:blur(16px);
+  box-shadow:0 20px 60px rgba(0,0,0,.22);
+}
+.alua-contact-mini b{
+  display:block;
+  margin-bottom:8px;
+  color:var(--alua-orange);
+  font-size:12px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+.alua-contact-mini span{
+  display:block;
+  color:var(--alua-dark);
+  font-size:clamp(18px,1.5vw,23px);
+  font-weight:800;
+  line-height:1.25;
+}
+.alua-contact-faq{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:12px;
+  margin-top:22px;
+}
+.alua-contact-faq details{
+  padding:18px;
+  border:1px solid rgba(23,18,13,.10);
+  border-radius:20px;
+  background:#fff;
+  box-shadow:0 12px 34px rgba(21,17,13,.07);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.alua-contact-faq details:hover{
+  transform:translateY(-3px);
+  box-shadow:0 18px 44px rgba(21,17,13,.12);
+}
+.alua-contact-faq summary{
+  position:relative;
+  padding-right:26px;
+  color:var(--alua-dark);
+  font-size:15px;
+  font-weight:800;
+  line-height:1.35;
+  list-style:none;
+  cursor:pointer;
+}
+.alua-contact-faq summary::-webkit-details-marker{
+  display:none;
+}
+.alua-contact-faq summary::after{
+  content:"+";
+  position:absolute;
+  top:0;
+  right:0;
+  color:var(--alua-orange);
+  font-size:20px;
+}
+.alua-contact-faq details[open] summary::after{
+  content:"−";
+}
+.alua-contact-faq p{
+  margin:12px 0 0;
+  color:var(--alua-muted);
+  font-size:14px;
+  line-height:1.6;
+}
+@media(min-width:600px){
+  .alua-contact-actions{
+    flex-direction:row;
+    flex-wrap:wrap;
+  }
+  .alua-contact-faq{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+@media(min-width:950px){
+  .alua-contact-card{
+    min-height:680px;
+  }
+  .alua-contact-content{
+    width:68%;
+  }
+  .alua-contact-mini{
+    position:absolute;
+    right:32px;
+    bottom:32px;
+    width:min(370px,31%);
+    margin:0;
+    padding:24px;
+    border-radius:28px;
+  }
+}
+@media(min-width:1200px){
+  .alua-contact-faq{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+  }
+}
+</style>
+      Presupuesto rápido
+      <h2>Tu catering en Valencia empieza aquí</h2>
+      <p>
+        Dinos fecha, invitados, ubicación y tipo de evento.
+        Te recomendaremos el menú ideal para empresas, cumpleaños,
+        eventos privados o servicios completos con barra.
+      </p>
+        <a
+           href="https://wa.me/34653058456?text=Hola%20ALUA%20Catering,%20quiero%20presupuesto%20para%20un%20evento%20en%20Valencia">
+          Pedir presupuesto por WhatsApp
+        </a>
+        <a href="tel:+34653058456">
+          Llamar al 653 058 456
+        </a>
+      <b>Respuesta rápida</b>
+      Envíanos cuatro datos y te orientamos con el menú.
+    <details open>
+      <summary>¿Cuál es el mínimo?</summary>
+      <p>
+        Servicio completo desde 10 personas. Para grupos menores,
+        ofrecemos entrega a domicilio o recogida. Para el día a día, tienes nuestra <a href="https://aluacatering.es/comida-casera-para-llevar-en-valencia/">comida casera para llevar en Valencia</a>.
+      </p>
+    </details>
+    <details>
+      <summary>¿Hacéis catering para empresas?</summary>
+      <p>
+        Sí. Organizamos reuniones, coffee breaks, inauguraciones,
+        presentaciones y eventos corporativos.
+      </p>
+    </details>
+    <details>
+      <summary>¿Podéis incluir barra?</summary>
+      <p>
+        Sí. Podemos añadir barra, bebidas, camareros y un local
+        colaborador de Grupo ÚNICO.
+      </p>
+    </details>
+    <details>
+      <summary>¿Hacéis catering a domicilio?</summary>
+      <p>
+        Sí. Trabajamos en Valencia y alrededores con entrega,
+        montaje y servicio completo.
+      </p>
+    </details>
+</section>					<section>
+Historia
+<h2>
+Más de una década creando experiencias gastronómicas para eventos en Valencia
+</h2>
+<p>
+En <strong>ALUA Catering</strong> llevamos años organizando y gestionando
+<strong>catering para eventos en Valencia</strong>, ofreciendo soluciones
+personalizadas para empresas, celebraciones privadas, cumpleaños, bodas,
+inauguraciones y eventos corporativos.
+Nuestro equipo se encarga de todo el proceso: planificación, selección del
+menú, elaboración gastronómica, transporte, montaje, servicio y coordinación
+del evento. Gracias a nuestra experiencia y colaboración con restaurantes de
+referencia en Valencia, podemos garantizar calidad, profesionalidad y una
+atención cercana desde el primer contacto hasta el último detalle.
+</p>
+by Andrés Salamanca
+</section>
+<style>
+.alua-history{
+padding:120px 20px;
+background:#FDFBF8;
+}
+.alua-history-wrap{
+max-width:1050px;
+margin:auto;
+text-align:center;
+}
+.alua-history-kicker{
+display:block;
+font-family:'Poppins',sans-serif;
+font-size:15px;
+font-weight:600;
+letter-spacing:.15em;
+text-transform:uppercase;
+color:#C87445;
+margin-bottom:22px;
+}
+.alua-history-title{
+font-family:'Poppins',sans-serif;
+font-size:clamp(42px,5vw,50px);
+font-weight:300;
+line-height:1.15;
+letter-spacing:-2px;
+color:#15110D;
+margin:0;
+}
+.alua-history-divider{
+width:90px;
+height:3px;
+background:#C87445;
+margin:42px auto;
+border-radius:50px;
+}
+.alua-history-text{
+font-family:'Poppins',sans-serif;
+font-size:15px;
+font-weight:300;
+line-height:1.9;
+color:#66564A;
+max-width:950px;
+margin:auto;
+}
+.alua-history-text strong{
+font-weight:600;
+color:#15110D;
+}
+.alua-history-signature{
+margin-top:90px;
+font-family:
+'Allura',
+'Alex Brush',
+'Great Vibes',
+cursive;
+font-size:72px;
+font-weight:400;
+color:#7A7168;
+line-height:1;
+}
+@media(max-width:768px){
+.alua-history{
+padding:80px 25px;
+}
+.alua-history-title{
+font-size:50px;
+line-height:1.15;
+}
+.alua-history-text{
+font-size:18px;
+line-height:1.8;
+}
+.alua-history-signature{
+font-size:52px;
+margin-top:60px;
+}
+}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Allura&display=swap" rel="stylesheet">					<h2>Historia</h2>					<h2>Amplia experiencia en caterings para eventos por toda Valencia</h2>							
+				<p>Catering para eventos en Valencia. Diseñamos experiencias gastronómicas a medida para eventos privados y corporativos, con un servicio completo que incluye organización, montaje y atención personalizada. Nos encargamos de todo para que tú solo disfrutes del evento. Tenemos dos restaurantes que avalan nuestro trabajo, sacrificio y experiencia.</p><p>by: Andrés Salamanca</p>			<style>
+.alua-sticky-whatsapp{
+  position:fixed;
+  right:12px;
+  bottom:12px;
+  left:12px;
+  z-index:99999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:54px;
+  padding:13px 20px;
+  border-radius:999px;
+  background:#566b49;
+  color:#fff!important;
+  font-family:'Poppins',sans-serif!important;
+  font-size:14px;
+  font-weight:700!important;
+  text-align:center;
+  text-decoration:none!important;
+  box-shadow:0 18px 45px rgba(0,0,0,.32);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.alua-sticky-whatsapp:hover{
+  transform:translateY(-3px);
+  box-shadow:0 22px 52px rgba(0,0,0,.38);
+}
+@media(min-width:900px){
+  .alua-sticky-whatsapp{
+    right:22px;
+    bottom:22px;
+    left:auto;
+    width:auto;
+    padding:0 25px;
+  }
+}
+</style>
+<a
+   href="https://wa.me/34653058456?text=Hola%20ALUA%20Catering,%20quiero%20presupuesto%20para%20un%20evento%20en%20Valencia"
+   aria-label="Solicitar presupuesto de catering por WhatsApp">
+  Pedir presupuesto por WhatsApp
+</a>

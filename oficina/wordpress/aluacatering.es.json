@@ -1414,5 +1414,89 @@
   {
     "id": "2026-12-22-tuerca-dom-purgar-3",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-navidad-hero",
+    "accion": "reemplazar",
+    "post_id": 2893,
+    "buscar": "Pide hasta el 28 de diciembre</p>",
+    "poner": "Encárgalo hasta el 26 de diciembre</p>",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): navidad-hero"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-navidad-texto",
+    "accion": "reemplazar",
+    "post_id": 2893,
+    "buscar": "Disponible hasta el 28 de diciembre de 2026: consúltanos la fecha por WhatsApp.",
+    "poner": "Se puede encargar solo hasta el 26 de diciembre de 2026; después ya no se admiten más pedidos. Consúltanos la fecha por WhatsApp.",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): navidad-texto"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-navidad-faq",
+    "accion": "reemplazar",
+    "post_id": 2893,
+    "buscar": "está disponible hasta el 28 de diciembre de 2026. Escríbenos por WhatsApp con la fecha que quieras y te confirmamos la disponibilidad.",
+    "poner": "se puede encargar hasta el 26 de diciembre de 2026; pasada esa fecha ya no se admiten más pedidos. Escríbenos por WhatsApp con la fecha que quieras y te confirmamos la disponibilidad.",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): navidad-faq"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-navidad-cta",
+    "accion": "reemplazar",
+    "post_id": 2893,
+    "buscar": "35 € por persona, hasta el 28 de diciembre</p>",
+    "poner": "35 € por persona, solo hasta el 26 de diciembre</p>",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): navidad-cta"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-precio-navidad",
+    "accion": "reemplazar",
+    "post_id": 3005,
+    "buscar": "postre. Hasta el 28 de diciembre de 2026.",
+    "poner": "postre. Se encarga solo hasta el 26 de diciembre de 2026.",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): precio-navidad"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-portada-navidad",
+    "accion": "reemplazar",
+    "post_id": 463,
+    "buscar": "<p><strong>35 € por persona</strong> · IVA y transporte incluidos · Mínimo 4 personas.</p>",
+    "poner": "<p><strong>35 € por persona</strong> · IVA y transporte incluidos · Mínimo 4 personas · Se encarga solo hasta el 26 de diciembre.</p>",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): portada-navidad"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-comida-precio",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "<p>El precio depende del menú que elijas y de cuántas personas sois. Escríbenos",
+    "poner": "<p>El menú del día para llevar cuesta desde 10 €. El precio final depende del menú que elijas y de cuántas personas sois. Escríbenos",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): comida-precio"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-comida-precio-ld",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "\"text\":\"El precio depende del menú que elijas y de cuántas personas sois.",
+    "poner": "\"text\":\"El menú del día para llevar cuesta desde 10 €. El precio final depende del menú que elijas y de cuántas personas sois.",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): comida-precio-ld"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-comida-zonas",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "Sí, llevamos la comida casera a domicilio en Valencia, a casas y a centros de trabajo.",
+    "poner": "Sí, llevamos la comida casera a domicilio en Valencia y a los pueblos de alrededor, en un radio de unos 3-5 km de nuestra cocina, a casas y a centros de trabajo.",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): comida-zonas"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-comida-reparto",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": "Cocinamos en Valencia y llevamos la comida a domicilio o la preparamos para que la recojas.",
+    "poner": "Cocinamos en Valencia y llevamos la comida a domicilio, también a los pueblos que están a unos 3-5 km de nuestra cocina, o la preparamos para que la recojas. El menú del día para llevar es desde 10 €.",
+    "nota": "Tuerca 23-dic (orden del dueño por el chat): comida-reparto"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-purgar",
+    "accion": "purgar"
   }
 ]
