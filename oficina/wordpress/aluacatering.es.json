@@ -1498,5 +1498,15 @@
   {
     "id": "2026-12-23-tuerca-orden-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-23-tuerca-seo-ajustes-315-alua",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 23-dic (orden del dueño): descripción del menú de Navidad «hasta el 26 de diciembre»"
+  },
+  {
+    "id": "2026-12-23-tuerca-orden-purgar-2",
+    "accion": "purgar"
   }
 ]

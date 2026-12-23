@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.14 (22-dic-2026)
+ * Version: 3.15 (23-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -64,7 +64,7 @@ function lh_seo_ajuste() {
             '/menu-navidad-a-domicilio-valencia/' => [
                 't' => 'Menú de Navidad 2026 a domicilio en Valencia por 35 €/persona',
                 // 15-dic (Lumen, recomendación 1 de Álex): «menú navidad 2026 valencia» 36 impresiones en el puesto 5,4 sin clics; la página dice «hasta el 28 de diciembre».
-                'd' => 'Pide hasta el 28 de diciembre tu menú de Navidad a domicilio en Valencia: 35 € por persona con IVA y transporte, desde 4 personas. Fecha por WhatsApp.',
+                'd' => 'Encárgalo hasta el 26 de diciembre: menú de Navidad a domicilio en Valencia a 35 € por persona con IVA y transporte, desde 4 personas. Pide por WhatsApp.',
             ],
             // 8-dic (orden del dueño): coffee break es la página de «desayunos de empresa en Valencia»; catering para empresas deja de pisarla.
             '/coffee-break-valencia/' => [
