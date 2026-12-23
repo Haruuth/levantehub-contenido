@@ -55,3 +55,7 @@ fecha | ficha | tema | enlace del botón
 2026-12-22 | LevanteHUB | Guía actualizada: conseguir reseñas en Google (enlace y QR oficiales, QR o tarjeta NFC, ¿se pueden comprar reseñas?) | https://levantehub.es/google-business/guias/conseguir-resenas-google
 2026-12-22 | Pub UNICO Valencia | Los 3 cócteles de la semana 21-27 dic (Paloma, Tom Collins, Piña Colada) + 6 sin alcohol | https://unicovalencia.com/reserva-unico/?modo=mesa
 2026-12-22 | Pub ICONIC Club | Grupos: cumpleaños, reencuentros y afterwork (zona reservada, confirmación por WhatsApp) | https://unicovalencia.com/reserva-iconic/?modo=mesa
+2026-12-23 | LevanteHUB | Accesibilidad web: qué exige la ley (Ley 11/2023, microempresas de servicios exentas) + diagnóstico gratis | https://levantehub.es/servicios-web#accesibilidad-web
+2026-12-23 | Charlie Brownie | Postres caseros de la carta (brownie 80 %, strudel, torrijas de brioche, tarta de queso; 8 €) | https://charliebrownie.es/reservar/
+2026-12-23 | La Pizca de Sal | Menú del día 17 € (martes a viernes excepto festivos; platos que cambian cada día, ejemplo del 23-dic) | https://lapizcadesal.es/reserva-directa/
+2026-12-23 | ALUA Catering | Eventos premium: menú Canapés superior + opción de barra, camareros y local de Grupo ÚNICO | https://aluacatering.es/presupuesto-whatsapp/
