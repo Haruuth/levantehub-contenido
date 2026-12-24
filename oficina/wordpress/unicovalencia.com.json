@@ -746,5 +746,10 @@
   {
     "id": "2026-12-23-tuerca-purgar-fiestas-privadas",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-24-tamano-bd",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-tamano-bd.php"
   }
 ]
