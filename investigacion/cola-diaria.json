@@ -1704,7 +1704,7 @@
       "fecha": "2027-01-28",
       "tipo": "guia",
       "accion": "nuevo (comprobar antes en el sitemap que no exista página de comuniones)",
-      "tema": "Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
+      "tema": "Comuniones → PASA A PROPUESTA DESTACADA (Romu 24-dic, ⚠️ dato del dueño): Catering para comuniones en Valencia 2027: menú, cantidades por invitado y cómo reservar",
       "keyword_principal": "catering comunión valencia",
       "intencion": "compra",
       "competencia": "PDFs de hoteles (Only You, Silken), Parque Warner, fichas de bodas.net y Take a Chef. Ningún catering de Valencia con menú de comunión a domicilio claro. 11-dic: para «mesa dulce comunión Valencia» salen fichas de bodas.net (mesas dulces y candy bar), Cronoshare y Trustlocal; Take a Chef tiene una guía «menú para celebrar una comunión en casa» (actualizada abril 2026).",
@@ -1725,7 +1725,8 @@
         "¿Cuánto cuesta? (solo el «desde» que confirme ALUA)",
         "Preguntas frecuentes: niños, alergias, municipios, reserva"
       ],
-      "nota_romu_13dic": "Cambiada del 7-ene al 28-ene para dejar el 7-ene a cumpleaños (su pico es enero). El 28-ene sigue dando 6-8 semanas antes del pico de comuniones (marzo-mayo)."
+      "nota_romu_13dic": "Cambiada del 7-ene al 28-ene para dejar el 7-ene a cumpleaños (su pico es enero). El 28-ene sigue dando 6-8 semanas antes del pico de comuniones (marzo-mayo).",
+      "estado": "pasa a propuesta destacada (Romu 24-dic)"
     },
     {
       "web": "levantehub",
@@ -2157,7 +2158,7 @@
       "fecha_objetivo": "2027-01-21",
       "tipo": "guia",
       "accion": "nuevo (comprobado 12-dic: /catering-para-bodas-en-valencia/ y /catering-bodas-valencia/ dan 404; no hay página de bodas). Solo si el dueño confirma que ALUA hace bodas y qué formatos.",
-      "tema": "Catering para bodas en Valencia: boda tipo cóctel, bodas pequeñas y civiles, candy bar, recena y preboda",
+      "tema": "Catering para bodas → PASA A PROPUESTA DESTACADA (Romu 24-dic, ⚠️ dato del dueño): Catering para bodas en Valencia: boda tipo cóctel, bodas pequeñas y civiles, candy bar, recena y preboda",
       "keyword_principal": "catering bodas valencia",
       "volumen": "«catering bodas valencia» 40/mes (Valencia, 30-50 todo el año) · «candy bar boda» 140 Valencia / 1.300 España (pico 1.600 abr-may y sep) · «menu boda» 90 Valencia · «preboda» 70 Valencia (pico 140 en sep) · «boda civil valencia» 50 · «menu de boda precio» 50 Valencia / 390 España · «catering boda» 260 España · «boda tipo coctel» 210 España · «boda pequeña» 140 España · «recena boda» 110 España · «boda intima» 90 España · «aperitivos boda» 90 España · «catering boda 50 invitados», «catering boda civil», «catering coctel boda»: 0",
       "intencion": "compra",
@@ -2201,7 +2202,8 @@
         "¿Hacéis candy bar o mesa dulce?",
         "¿Con cuánta antelación hay que reservar?",
         "¿Servís en fincas, masías o en casa?"
-      ]
+      ],
+      "estado": "pasa a propuesta destacada (Romu 24-dic)"
     },
     {
       "web": "levantehub",
@@ -2912,8 +2914,8 @@
     {
       "web": "aluacatering",
       "department": "seo-romu",
-      "fecha": "2027-02-11",
-      "fecha_objetivo": "2027-02-11",
+      "fecha": "2027-01-28",
+      "fecha_objetivo": "2027-01-28",
       "tipo": "mejora",
       "accion": "mejorar https://aluacatering.es/catering-a-domicilio-en-valencia/ (ya tiene sección «En casa»: no crear página nueva)",
       "tema": "Catering en casa en Valencia: finger food, picoteo y menús veganos o sin gluten para fiestas privadas",
@@ -2953,7 +2955,8 @@
         "¿Podéis traer camareros a casa?"
       ],
       "ojo": "Usar solo lo que confirme el dueño: mínimo de 10 personas (FAQ de la portada), opciones veganas y sin gluten (página de empresas). No inventar precios.",
-      "nota_romu_22dic": "El 22-dic la página de domicilio recibe propuesta destacada con precio, particulares y preguntas: aquí solo formatos (finger food, picoteo, brunch) y vegano/sin gluten, sin repetir lo ya publicado. KP 22-dic España: «comida para fiestas en casa» 90 (110 en junio), «catering para 30 personas» 70, «catering para 20 personas» 40."
+      "nota_romu_22dic": "El 22-dic la página de domicilio recibe propuesta destacada con precio, particulares y preguntas: aquí solo formatos (finger food, picoteo, brunch) y vegano/sin gluten, sin repetir lo ya publicado. KP 22-dic España: «comida para fiestas en casa» 90 (110 en junio), «catering para 30 personas» 70, «catering para 20 personas» 40.",
+      "nota_24dic": "Adelantado del 11-feb al 28-ene por Romu (24-dic) para mantener la cola de jueves llena. Es un apartado de /catering-a-domicilio-en-valencia/ (mejorar, no página nueva)."
     },
     {
       "web": "levantehub",
@@ -3223,7 +3226,7 @@
       "fecha_objetivo": "2027-02-04",
       "tipo": "guia",
       "accion": "nuevo artículo (no es la página de comuniones: la enlaza)",
-      "tema": "Mesa dulce para comunión: qué poner, cantidades por invitado y cómo encargarla en Valencia",
+      "tema": "Mesa dulce → PASA A PROPUESTA DESTACADA (Romu 24-dic): Mesa dulce para comunión: qué poner, cantidades por invitado y cómo encargarla en Valencia",
       "busqueda": "mesa dulce comunion",
       "keyword_principal": "mesa dulce comunion",
       "volumen": "«mesa dulce comunion» 210/mes en Valencia (390 en marzo, 590 en abril, 480 en mayo) y 1.600 en España (2.900 en marzo, 4.400 en abril)",
@@ -3250,7 +3253,8 @@
         "/catering-a-domicilio-en-valencia/"
       ],
       "nota": "No inventar precios ni productos: solo lo que confirme ALUA. No mencionar ni enlazar otras webs del grupo.",
-      "nota_romu_16dic": "Adelantada del 25-feb al 4-feb (16-dic): el pico es en abril (590 en Valencia) y una página nueva necesita 8-12 semanas."
+      "nota_romu_16dic": "Adelantada del 25-feb al 4-feb (16-dic): el pico es en abril (590 en Valencia) y una página nueva necesita 8-12 semanas.",
+      "estado": "pasa a propuesta destacada (Romu 24-dic, dentro de comuniones)"
     },
     {
       "web": "fachadaslevante",
@@ -4395,6 +4399,57 @@
       "nota": "Sin precios (dueño 16-dic). No duplicar: tejados y terrazas son las páginas que venden; esta guía es informativa y las enlaza. Si Tuerca publica antes la página de canalones (propuesta 22-dic), enlazarla también.",
       "quien": "Monika",
       "creado_por": "Romu 22-dic"
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "intencion": "informativa que lleva a compra",
+      "fecha": "2026-12-31",
+      "fecha_objetivo": "2026-12-31",
+      "tipo": "mejorar",
+      "accion": "mejorar https://aluacatering.es/catering-cumpleanos-valencia/ (apartado nuevo #merienda; no crear página nueva)",
+      "tema": "Mejorar cumpleaños: merienda de cumpleaños infantil (qué poner y cantidades por niño) y picoteo para cumpleaños de 40 y 50",
+      "keyword_principal": "merienda cumpleaños infantil",
+      "volumen": "«merienda cumpleaños infantil» 50/mes Valencia (70 en marzo) y 390 España (480 en enero); «picoteo para cumpleaños» 390 España (480 en mayo); «catering cumpleaños infantil» 260 España (390 en enero); «fiesta 50 cumpleaños» 170 España (320 en enero); «fiesta 40 cumpleaños» 170 España (Keyword Planner API, 13 y 22-dic)",
+      "competencia": "Arriba salen blogs de fiestas infantiles y Trustlocal/Cronoshare; ningún catering de Valencia explica cantidades por niño con su menú.",
+      "por_que": "El pico de cumpleaños es en enero y la página de cumpleaños ya existe (puesto 12,7 de media, 75 impr. en 28 d). Un apartado útil con cantidades responde la pregunta y lleva al presupuesto por WhatsApp. Complementa la propuesta destacada del 24-dic (enlaces y menú), no la repite.",
+      "fuentes": [
+        "Google Ads Keyword Planner (API)",
+        "Search Console 28 d (24-nov a 21-dic)"
+      ],
+      "titulo_sugerido": "Merienda de cumpleaños infantil: qué poner y cuánto calcular por niño",
+      "descripcion_sugerida": "Ideas de merienda para cumpleaños infantiles y picoteo para fiestas de 40 y 50 en Valencia, con cantidades por invitado. Catering desde 20 €/persona.",
+      "enlaces_internos": [
+        "/catering-cumpleanos-valencia/",
+        "/precio-catering-valencia/",
+        "/catering-a-domicilio-en-valencia/"
+      ]
+    },
+    {
+      "web": "aluacatering",
+      "department": "seo-romu",
+      "intencion": "compra",
+      "fecha": "2027-01-21",
+      "fecha_objetivo": "2027-01-21",
+      "tipo": "mejorar",
+      "accion": "mejorar https://aluacatering.es/catering-canapes-valencia/ (la página antigua de canapés; no tocar /canapes-para-eventos-valencia/)",
+      "tema": "Mejorar bandejas de canapés a domicilio en Valencia: cuántos canapés por persona, tipos (fríos, calientes, dulces, vegetarianos o sin gluten) y cómo pedirlas",
+      "keyword_principal": "bandejas de canapés a domicilio",
+      "volumen": "«bandejas de canapes a domicilio» 320/mes España (1.900 en diciembre); «bandejas de canapes» 110 España (590 en diciembre); «canapes a domicilio» 110 España (390 en diciembre); «bandejas de canapes a domicilio valencia» 20 (90 en diciembre); «canapes valencia» 40 (Keyword Planner API)",
+      "competencia": "sin dato de quién sale arriba hoy (Romu lo mirará antes del 21-ene)",
+      "por_que": "Search Console 28 d: la página ya sale en el puesto 9,1 para «bandejas de canapés a domicilio valencia» y 14,3 de media (101 impr.), pero su texto habla de cumpleaños. Con un texto de verdad sobre bandejas puede subir al top 5 antes de las fiestas de primavera y quedar lista para Navidad 2027 (pico 1.900).",
+      "fuentes": [
+        "Google Ads Keyword Planner (API)",
+        "Search Console 28 d (24-nov a 21-dic)"
+      ],
+      "titulo_sugerido": "Bandejas de canapés a domicilio en Valencia | ALUA",
+      "descripcion_sugerida": "Bandejas de canapés a domicilio en Valencia: fríos, calientes, dulces y opciones vegetarianas o sin gluten. Cuántos pedir por persona y presupuesto por WhatsApp.",
+      "enlaces_internos": [
+        "/canapes-para-eventos-valencia/",
+        "/catering-cumpleanos-valencia/",
+        "/catering-a-domicilio-en-valencia/",
+        "/precio-catering-valencia/"
+      ]
     }
   ],
   "plan_semana_2026-12-07": {
