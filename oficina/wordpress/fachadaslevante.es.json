@@ -1029,5 +1029,15 @@
   {
     "id": "2026-12-23-tuerca-portada-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-24-tuerca-seo-ajustes-316-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 24-dic: títulos más cortos de terrazas y limpieza de fachadas"
+  },
+  {
+    "id": "2026-12-24-tuerca-purgar-316-fachadaslevante",
+    "accion": "purgar"
   }
 ]

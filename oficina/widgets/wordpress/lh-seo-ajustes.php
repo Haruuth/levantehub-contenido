@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.15 (23-dic-2026)
+ * Version: 3.16 (24-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -17,8 +17,9 @@ function lh_seo_ajuste() {
             // 14-dic (Lumen, recomendación 3 de Álex): «precio de restauración de fachadas sin andamios en valencia» 60 impresiones sin clics (Search Console 14-nov a 11-dic); precios que ya publica la página.
             // 16-dic (Tuerca, propuesta de Romu aplicada sola): «impermeabilizaciones valencia» 110/mes y subiendo; la página salía en el puesto 44,8 con 249 impresiones y 0 clics (Search Console 28 d hasta el 12-dic). Título sin tocar.
             // 18-dic (Tuerca, recomendación 3 de Álex): «reparación de filtraciones en terrazas» 50 impresiones sin clics (la saca la ficha de Google en el puesto 3,6) y «reparación de terrazas con filtraciones» 5 en el 8,8 con esta página (Search Console 18-nov a 15-dic). Lo que ya publica la página.
+            // 24-dic (Tuerca, propuesta de la supervisión aplicada sola): el título tenía 71 letras y Google cortaba «Valencia»; «impermeabilizacion de terrazas valencia» 125 impresiones en el 45,4 sin clics (Search Console 28 d hasta el 23-dic). Antes: 'Impermeabilización y reparación de filtraciones en terrazas en Valencia'.
             '/impermeabilizacion-de-terrazas-valencia/' => [
-                't' => 'Impermeabilización y reparación de filtraciones en terrazas en Valencia',
+                't' => 'Impermeabilización de terrazas y filtraciones en Valencia',
                 'd' => 'Reparación de filtraciones en terrazas en Valencia: localizamos la filtración y la impermeabilizamos con lámina o membrana líquida. Visita gratis en 24-48 h.',
             ],
             // 16-dic (Tuerca, recomendación 2 de Álex): «pintura de edificios valencia» 53 impresiones sin clics; la página de pintura en el puesto 36,7 (Search Console 16-nov a 13-dic).
@@ -45,6 +46,10 @@ function lh_seo_ajuste() {
                 'd' => 'Qué es la ITE o inspección técnica de edificios en Valencia (IEEV.CV): qué edificios deben tenerla, plazos, multas y cómo reparar las deficiencias sin andamio.',
             ],
             // 22-dic (Tuerca, recomendación 2 de Álex de las 05:28): la página salió 60 veces en el puesto 3,4 para «precio de restauración de fachadas sin andamios en alzira» sin clics; 2.525 impresiones en el puesto 35,2 con 2 clics (Search Console 22-nov a 19-dic). Antes: título 'Trabajos verticales en Valencia | Precio sin andamio' y descripción 'Precio de restauración de fachadas sin andamios en Valencia: de 55 a 85 €/m² con trabajos verticales y pintura desde unos 28 €/m², sin licencia de vía pública.' H1 sin tocar.
+            // 24-dic (Tuerca, propuesta de la supervisión aplicada sola): el título tenía 67 letras y Google cortaba la marca; «limpieza de fachadas valencia» 26 impresiones en el 9,7 sin clics (Search Console 28 d hasta el 23-dic). Antes: 'Limpieza y mantenimiento de fachadas en Valencia | Fachadas Levante'. Descripción y página sin tocar.
+            '/limpieza-de-fachadas-valencia/' => [
+                't' => 'Limpieza de fachadas en Valencia | Fachadas Levante',
+            ],
             '/servicios-de-trabajos-verticales-en-valencia/' => [
                 't' => 'Trabajos verticales en Valencia: restauración sin andamios',
                 'd' => 'Restauración de fachadas sin andamios en Valencia: 55-85 €/m² con trabajos verticales y pintura desde unos 28 €/m². Pide precio: visita gratis en 24-48 h.',
