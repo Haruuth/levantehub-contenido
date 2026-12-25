@@ -751,5 +751,15 @@
     "id": "2026-12-24-tamano-bd",
     "accion": "actualizar_archivo",
     "archivo": "lh-tamano-bd.php"
+  },
+  {
+    "id": "2026-12-26-tuerca-unico-seo-ajustes-v317",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca (orden del dueño, propuesta de Romu 21-dic): título y descripción de grupos sin Navidad"
+  },
+  {
+    "id": "2026-12-26-tuerca-unico-grupos-purgar",
+    "accion": "purgar"
   }
 ]

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.16 (24-dic-2026)
+ * Version: 3.17 (26-dic-2026)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -108,9 +108,10 @@ function lh_seo_ajuste() {
                 'd' => 'Celebrar tu cumpleaños en Valencia en ÚNICO (Juan Llorens 55): zona reservada para tu grupo, catering, cócteles, futbolín y dardos. Reserva por WhatsApp.',
             ],
             // 13-dic (Lumen, recomendación 2 de Álex): grupos en el puesto 18,9 con 627 impresiones y 3 clics (Search Console 13-nov a 10-dic); temporada de Navidad.
+            // 26-dic (Tuerca, orden del dueño sobre la propuesta de Romu del 21-dic): acabada la Navidad, título y descripción de cumpleaños y quedadas de enero; 888 impresiones en el puesto 22,6 con 7 clics (Search Console 28 d hasta el 22-dic). Antes: 'Reservas para grupos y Navidad en Valencia | ÚNICO e ICONIC'.
             '/reservas-para-grupos-valencia/' => [
-                't' => 'Reservas para grupos y Navidad en Valencia | ÚNICO e ICONIC',
-                'd' => 'Reserva para tu grupo en ÚNICO o ICONIC Club (Juan Llorens): copas de Navidad con amigos o de empresa, cumpleaños de adultos, quedadas y afterworks. Por WhatsApp.',
+                't' => 'Reservas para grupos en Valencia: cumpleaños y quedadas | ÚNICO',
+                'd' => 'Reserva para tu grupo en ÚNICO o ICONIC Club (Juan Llorens): cumpleaños de adultos, quedadas, afterwork o ÚNICO en exclusiva a mediodía. Por WhatsApp.',
             ],
             // 8-dic (orden del dueño, artículo de Monika): «nochevieja valencia» (2.900 búsquedas en diciembre).
             '/navidad-y-nochevieja-en-valencia/' => [
