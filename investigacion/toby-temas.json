@@ -1,6 +1,6 @@
 {
   "descripcion": "Temas SEO propuestos por Romu para toby.am. No van en la cola de Monika: los aplica Tuerca (ejecutor) solo, sin esperar al dueño, y los marca como hechos (decisión del dueño, 16-dic-2026). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
-  "actualizado": "2026-12-21 17:55 (Romu)",
+  "actualizado": "2026-12-25",
   "temas": [
     {
       "tema": "Diferenciar Toby.am de la tienda «Toby» de la avenida Gai (portada y datos estructurados, 3 idiomas)",
@@ -716,7 +716,7 @@
       "propuesto_por": "Romu (marta)"
     },
     {
-      "tema": "Mejorar el artículo de entrega con un apartado de entrega a Gyumri, Vanadzor y otras ciudades (1-3 días laborables)",
+      "tema": "Mejorar el artículo de entrega con un apartado de entrega a Gyumri, Vanadzor y otras ciudades (1-3 días laborables) — PASA A PROPUESTA DESTACADA 25-dic (tareas/2026-12-25_propuesta_toby-entrega-armenia), espera dato del dueño",
       "idioma": "ru (después hy y en)",
       "busqueda": "зоомагазин гюмри",
       "volumen": "30/mes, estable 20-50 los 12 meses (Keyword Planner, Armenia, 14-dic). Las demás ciudades y barrios de Ereván (ванадзор, абовян, эчмиадзин, арабкир, нор норк…), en ruso, armenio y latino: 0. «приют для собак ереван» 30/mes (no es compra: no trabajar).",
@@ -743,7 +743,8 @@
       ],
       "prioridad": 4,
       "por_que": "Es la única búsqueda de ciudad con volumen (30/mes, todo el año) y Toby ya entrega allí. Un apartado en el artículo que ya existe es poco trabajo; si en 4-6 semanas salen impresiones de Gyumri, se valora una página propia.",
-      "fecha": "2026-12-14"
+      "fecha": "2026-12-14",
+      "estado": "propuesta"
     },
     {
       "tema": "Separar las dos páginas de cachorro para que no compitan entre sí (en: /en/blog/puppy-food/ y /en/blog/what-to-feed-a-puppy/; ru: /ru/blog/korm-dlya-shchenkov/ y /ru/blog/chem-kormit-shchenka/)",
@@ -838,7 +839,7 @@
       "hecho": "2026-12-17 Tuerca: https://toby.am/ru/veterinarnye-diety/ (+ /bujakan-ker/ y /en/veterinary-diets/)"
     },
     {
-      "tema": "Guía comparativa: Felix, Whiskas, Pedigree o premium (Brit, Carnilove, Vincent): чем отличается состав и сколько стоит кормить в месяц",
+      "tema": "Guía comparativa: Felix, Whiskas, Pedigree o premium (Brit, Carnilove, Vincent): чем отличается состав и сколько стоит кормить в месяц — PROPUESTA DESTACADA 25-dic (tareas/2026-12-25_propuesta_toby-comparativa-marcas-baratas)",
       "idioma": "ru (después hy y en)",
       "busqueda": "felix / whiskas / pedigree / чем заменить felix / влажный корм для кошек",
       "volumen": "felix 390/mes (260-590 todo el año), whiskas 70, pedigree 70, chappi 20, kitekat 10, влажный корм для кошек 10 (Keyword Planner, Armenia, 18-dic-2026)",
@@ -868,7 +869,8 @@
       ],
       "prioridad": "media",
       "nota": "No inventar precios de Felix/Whiskas: solo los de Toby (products.js) y composición de las etiquetas públicas de cada marca; si no se pueden leer, sin cifras de la competencia.",
-      "fecha": "2026-12-18"
+      "fecha": "2026-12-18",
+      "estado": "propuesta"
     },
     {
       "tema": "Página de compra y guía: Корм для котят (gatitos hasta 12 meses) — qué elegir, cuánto y cada cuánto, Brit Care Kitten y Carnilove Kitten con entrega",
@@ -1013,6 +1015,44 @@
       ],
       "prioridad": 1,
       "estado": "propuesta"
+    },
+    {
+      "tema": "Página «Чем заменить Royal Canin»: alternativas Brit y Carnilove para el mismo uso, línea por línea — PROPUESTA DESTACADA 25-dic (tareas/2026-12-25_propuesta_toby-alternativas-royal-canin)",
+      "idioma": "ru, hy y en",
+      "busqueda": "royal canin, royal canin mini starter, royal canin puppy, royal canin kitten, royal canin sterilised, royal canin gastrointestinal; pedidas «аналог royal canin», «чем заменить royal canin» (llegan el 26-dic)",
+      "volumen": "4.050/mes: 369 búsquedas con «royal canin» («royal canin» 260; veterinarias 1.180) (Keyword Planner API, Armenia, 24-dic-2026)",
+      "fuente": "Google Ads Keyword Planner (API); zoovet.am/ru leído con leer-web el 25-dic",
+      "intencion": "marca que no vendemos; una parte busca sustituto o precio",
+      "competencia": "ZooVet lo vende y lo destaca en su buscador; nadie en Armenia explica alternativas",
+      "titulo_sugerido": "Аналог Royal Canin: чем заменить — Brit и Carnilove | Toby.am",
+      "descripcion_sugerida": "Royal Canin в Toby.am нет. Подберите Brit или Carnilove для той же задачи: щенок, котёнок, стерилизованная кошка. Доставка по Еревану.",
+      "slug_sugerido": "/ru/blog/analog-royal-canin/ · /blog/royal-canin-analog/ · /en/blog/royal-canin-alternative/",
+      "h2": [
+        "Royal Canin в Toby.am",
+        "Чем заменить: таблица по задачам",
+        "Ветеринарные диеты — только с ветеринаром",
+        "Как перевести на новый корм за 7–10 дней",
+        "Доставка и Toby Box",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/brit/",
+        "/ru/carnilove/",
+        "/ru/veterinarnye-diety/",
+        "/ru/korm-dlya-sobak/",
+        "/ru/korm-dlya-koshek/",
+        "/ru/blog/korm-dlya-shchenkov/",
+        "/ru/blog/korm-dlya-kotyat/"
+      ],
+      "faqs": [
+        "Royal Canin и Brit — это одно и то же?",
+        "У вас есть Royal Canin?",
+        "Чем заменить Royal Canin Mini Starter?",
+        "Можно ли самому сменить ветеринарную диету?"
+      ],
+      "prioridad": 1,
+      "estado": "propuesta",
+      "fecha": "2026-12-25"
     }
   ]
 }
