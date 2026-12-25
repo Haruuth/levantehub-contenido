@@ -169,7 +169,7 @@
 ## ÚNICO · Romu 17-dic-2026 (09:17)
 - San Valentín: publicación en la ficha de ÚNICO el 1-feb enlazando a https://unicovalencia.com/san-valentin-en-valencia/ («san valentin valencia» 880 en febrero, «cena san valentin valencia» 720, Keyword Planner).
 - Fallas: publicación el 20-feb enlazando a https://unicovalencia.com/fallas-en-valencia/ («fallas valencia» 6.600/mes, 40.500 en marzo en el grupo de Fallas).
-- Si el dueño monta bingo musical o monólogos (propuestas de hoy), cada noche como publicación de evento con fecha y hora; y «bingo musical» / «monólogos» en la descripción de la ficha.
+- ~~Bingo musical y monólogos~~ CANCELADO por el dueño (25-dic-2026): en ÚNICO no se hacen ni bingos ni monólogos. Artak: no publicar nada de eso en la ficha ni ponerlo en la descripción.
 - Turistas: «bars in valencia» 5.400/mes y «pubs in valencia» 1.900 (Valencia). Si la ficha permite descripción en inglés, una frase: «Pub in Valencia (Extramurs) with cocktails, shisha and table football.»
 
 ## ÚNICO · Romu 18-dic-2026 (09:17)
