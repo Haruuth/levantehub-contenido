@@ -1050,5 +1050,15 @@
   {
     "id": "2026-12-26-tuerca-portada-whatsapp-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-26-tuerca-seo-ajustes-318-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 26-dic: título de Google más corto (supervisión): portada de Fachadas y Actualidad de ÚNICO"
+  },
+  {
+    "id": "2026-12-26-tuerca-seo-ajustes-318-fachadaslevante-purgar",
+    "accion": "purgar"
   }
 ]

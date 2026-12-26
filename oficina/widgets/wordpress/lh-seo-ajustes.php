@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.17 (26-dic-2026)
+ * Version: 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -13,7 +13,8 @@ function lh_seo_ajuste() {
     $path = strtok($_SERVER['REQUEST_URI'] ?? '/', '?');
     $mapa = [
         'fachadaslevante.es' => [
-            '/' => ['t' => 'Fachadas en Valencia: rehabilitación, pintura y trabajos verticales'],
+            // 26-dic (Tuerca, propuesta de la supervisión aplicada sola): el título tenía 67 letras y Google lo cortaba; la portada sale en el puesto 38 con 7.873 apariciones y 18 clics (28 d hasta el 23-dic). «Sin andamio» ya lo dice la portada. Antes: 'Fachadas en Valencia: rehabilitación, pintura y trabajos verticales'.
+            '/' => ['t' => 'Fachadas en Valencia: rehabilitación y pintura sin andamio'],
             // 14-dic (Lumen, recomendación 3 de Álex): «precio de restauración de fachadas sin andamios en valencia» 60 impresiones sin clics (Search Console 14-nov a 11-dic); precios que ya publica la página.
             // 16-dic (Tuerca, propuesta de Romu aplicada sola): «impermeabilizaciones valencia» 110/mes y subiendo; la página salía en el puesto 44,8 con 249 impresiones y 0 clics (Search Console 28 d hasta el 12-dic). Título sin tocar.
             // 18-dic (Tuerca, recomendación 3 de Álex): «reparación de filtraciones en terrazas» 50 impresiones sin clics (la saca la ficha de Google en el puesto 3,6) y «reparación de terrazas con filtraciones» 5 en el 8,8 con esta página (Search Console 18-nov a 15-dic). Lo que ya publica la página.
@@ -101,6 +102,8 @@ function lh_seo_ajuste() {
             ],
         ],
         'unicovalencia.com' => [
+            // 26-dic (Tuerca, propuesta de la supervisión aplicada sola): el título tenía 69 letras y Google cortaba la marca (además sin tilde). Antes: 'Actualidad en Valencia: hostelería, ocio y normativa - UNICO Valencia'.
+            '/actualidad-valencia/' => ['t' => 'Actualidad en Valencia: hostelería, ocio y normativa | ÚNICO'],
             // 8-dic (Lumen, recomendación de Álex): «celebrar cumpleaños valencia» 260 búsquedas/mes; la página sale en el puesto 13,3.
             '/cumpleanos-en-valencia/' => [
                 // 15-dic (Lumen, recomendación 3 de Álex): «bares para festejar cumpleaños valencia» 47 impresiones sin clics y «donde celebrar cumpleaños en valencia para adultos» 17 en el puesto 19,2.
