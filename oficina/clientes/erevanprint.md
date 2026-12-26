@@ -10,3 +10,4 @@
 - **Contenido de redes:** antes/después de impresiones, procesos de máquina, ideas para empresas. Textos en armenio y ruso.
 - **Pendiente de confirmar con el dueño:** Instagram/Facebook de la imprenta, ficha de Google y Yandex, fotos de trabajos reales.
 - **Confirmado por el dueño (21-dic-2026):** imprimen pósteres en A3 y A2 y hacen plastificado.
+- **Confirmado por el dueño (26-dic-2026):** Erevan Print NO hace impresión 3D. No proponer páginas ni textos de 3D.

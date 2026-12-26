@@ -12,3 +12,4 @@
 ## Correo (7-dic-2026)
 - hello@toby.am es un reenvío: todo lo que llega va a secretaria@levantehub.es, así que Laurik lo ve con el resto del correo de la oficina (pedidos, preguntas de clientes). No es un buzón aparte.
 - Pedidos mientras no haya vPOS: por WhatsApp +374 41 620002 (número de Erevan Print).
+- **Confirmado por el dueño (26-dic-2026):** de momento Toby.am entrega SOLO en Ereván; no hay precios de envío a otras ciudades. No proponer ni publicar entregas a Gyumri, Vanadzor ni «toda Armenia» hasta que el dueño diga lo contrario.
