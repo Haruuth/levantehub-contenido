@@ -1508,5 +1508,57 @@
   {
     "id": "2026-12-23-tuerca-orden-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-fin-navidad-pagina",
+    "accion": "guardar",
+    "tipo": "post",
+    "estado": "publish",
+    "post_id": 2893,
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/menu-navidad-a-domicilio-valencia.html",
+    "extracto": "El menú de Navidad 2026 de ALUA Catering (35 € por persona) ya no se puede encargar: los pedidos se cerraron el 26 de diciembre.",
+    "seo_titulo": "Menú de Navidad 2026 en Valencia: encargos cerrados | ALUA",
+    "seo_desc": "El menú de Navidad 2026 de ALUA Catering ya no se puede encargar: los pedidos se cerraron el 26 de diciembre. Mira nuestra comida casera para llevar en Valencia."
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-fin-navidad-pagina-meta",
+    "accion": "meta",
+    "post_id": 2893,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-fin-navidad-precios",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 3005,
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/precio-catering-valencia.html",
+    "extracto": "Cuánto cuesta un catering en Valencia: menús desde 20 € por persona, bautizos desde 25 € y paellas desde 15 € la ración, y qué cambia el precio."
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-fin-navidad-precios-meta",
+    "accion": "meta",
+    "post_id": 3005,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-seo-ajustes-319",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 27-dic (orden del dueño): fin del menú de Navidad de ALUA (título/descripción, datos de negocio, enlace de portada y bloque de empresas)"
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-aviso-navidad-13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-aviso-navidad.php",
+    "nota": "Tuerca 27-dic (orden del dueño): sin franja del menú de Navidad en ALUA desde el 27-dic"
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-fin-navidad-purgar",
+    "accion": "purgar"
   }
 ]
