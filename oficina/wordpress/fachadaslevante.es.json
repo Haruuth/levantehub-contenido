@@ -1039,5 +1039,16 @@
   {
     "id": "2026-12-24-tuerca-purgar-316-fachadaslevante",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-26-tuerca-portada-whatsapp-hero",
+    "accion": "reemplazar",
+    "post_id": 308,
+    "buscar": "Llamar al 746 069 546</a>\n    <a class=\"btn btn-l\" href=\"/presupuesto-fachadas-valencia/\">Calcular precio online →</a>",
+    "poner": "Llamar al 746 069 546</a>\n    <a class=\"btn btn-g\" href=\"https://wa.me/34746069546?text=Hola%2C%20quiero%20presupuesto%20para%20mi%20fachada%20en%20Valencia.\" target=\"_blank\" rel=\"noopener\" data-flsl=\"whatsapp\">Presupuesto por WhatsApp</a>\n    <a class=\"btn btn-l\" href=\"/presupuesto-fachadas-valencia/\">Calcular precio online →</a>"
+  },
+  {
+    "id": "2026-12-26-tuerca-portada-whatsapp-purgar",
+    "accion": "purgar"
   }
 ]
