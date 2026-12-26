@@ -1560,5 +1560,16 @@
   {
     "id": "2026-12-27-tuerca-alua-fin-navidad-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-fin-navidad-comida-casera",
+    "accion": "reemplazar",
+    "post_id": 2472,
+    "buscar": ", y en estas fechas el <a href=\"https://aluacatering.es/menu-navidad-a-domicilio-valencia/\">menú de Navidad a domicilio</a>.",
+    "poner": "."
+  },
+  {
+    "id": "2026-12-27-tuerca-alua-fin-navidad-purgar-2",
+    "accion": "purgar"
   }
 ]
