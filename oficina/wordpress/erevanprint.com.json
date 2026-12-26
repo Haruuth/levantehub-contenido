@@ -889,5 +889,134 @@
   {
     "id": "2026-12-22-tuerca-erevan-enlaces-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-26-tuerca-foto-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Печать фото в Ереване",
+    "slug": "pechat-foto-erevan",
+    "padre": 105,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/pechat-foto-erevan.html",
+    "seo_titulo": "Печать фото в Ереване — до 00:00 | Erevan Print",
+    "seo_desc": "Печать фотографий в Ереване: разные размеры, фотобумага, ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Отправьте фото в WhatsApp.",
+    "imagen_id": 26
+  },
+  {
+    "id": "2026-12-26-tuerca-foto-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Photo printing in Yerevan",
+    "slug": "photo-printing-yerevan",
+    "padre": 108,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/photo-printing-yerevan.html",
+    "seo_titulo": "Photo Printing in Yerevan, Open till Midnight | Erevan Print",
+    "seo_desc": "Photo printing in Yerevan near you: multiple sizes on photo paper at 45/2 Tigran Petrosyan St, open 07:00–00:00. Send your photos on WhatsApp.",
+    "imagen_id": 26
+  },
+  {
+    "id": "2026-12-26-tuerca-foto-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Լուսանկարների տպագրություն Երևանում",
+    "slug": "lusankarneri-tpagrutyun-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/lusankarneri-tpagrutyun-erevan.html",
+    "seo_titulo": "Լուսանկարների տպագրություն Երևանում | Erevan Print",
+    "seo_desc": "Լուսանկարների տպագրություն Երևանում (lusankarneri tpagrutyun)՝ տարբեր չափսեր, ֆոտոթուղթ։ Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Գրեք WhatsApp-ով։",
+    "imagen_id": 26
+  },
+  {
+    "id": "2026-12-26-tuerca-kseroks-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 818,
+    "titulo": "Ксерокс и распечатка документов в Ереване",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/kseroks-erevan.html",
+    "seo_titulo": "Ксерокс и распечатка документов в Ереване | Erevan Print",
+    "seo_desc": "Распечатать документы и сделать ксерокопию в Ереване: ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Отправьте файл в WhatsApp — скажем цену и срок."
+  },
+  {
+    "id": "2026-12-26-tuerca-xerox-hy-foto",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 817,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-yerevan.html"
+  },
+  {
+    "id": "2026-12-26-tuerca-xerox-en-foto",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 819,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-copy-shop-yerevan.html"
+  },
+  {
+    "id": "2026-12-26-tuerca-meta-818",
+    "accion": "meta",
+    "post_id": 818,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-26-tuerca-meta-817",
+    "accion": "meta",
+    "post_id": 817,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-26-tuerca-meta-819",
+    "accion": "meta",
+    "post_id": 819,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2026-12-26-tuerca-foto-portada-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<a class=\"svcLink\" href=\"#subir\">Загрузить фото →</a>",
+    "poner": "<a class=\"svcLink\" href=\"https://erevanprint.com/ru/pechat-foto-erevan/\">Печать фото в Ереване →</a>\n              <a class=\"svcLink\" href=\"#subir\">Загрузить фото →</a>"
+  },
+  {
+    "id": "2026-12-26-tuerca-foto-portada-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<a class=\"svcLink\" href=\"#subir\">Upload your photo →</a>",
+    "poner": "<a class=\"svcLink\" href=\"https://erevanprint.com/en/photo-printing-yerevan/\">Photo printing in Yerevan →</a>\n              <a class=\"svcLink\" href=\"#subir\">Upload your photo →</a>"
+  },
+  {
+    "id": "2026-12-26-tuerca-foto-portada-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<a class=\"svcLink\" href=\"#subir\">Վերբեռնել լուսանկարը →</a>",
+    "poner": "<a class=\"svcLink\" href=\"https://erevanprint.com/lusankarneri-tpagrutyun-erevan/\">Լուսանկարների տպագրություն →</a>\n              <a class=\"svcLink\" href=\"#subir\">Վերբեռնել լուսանկարը →</a>"
+  },
+  {
+    "id": "2026-12-26-tuerca-idiomas-13",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-idiomas.php",
+    "nota": "Tuerca 26-dic (orden del dueño): hreflang y banderas entre las 3 páginas de impresión de fotos"
+  },
+  {
+    "id": "2026-12-26-tuerca-enlaces-11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-enlaces.php",
+    "nota": "Tuerca 26-dic (orden del dueño, propuesta de Romu): tarjeta de ksérox de la portada rusa con «Распечатать документы»"
+  },
+  {
+    "id": "2026-12-26-tuerca-purgar",
+    "accion": "purgar"
   }
 ]

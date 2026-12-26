@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Erevan Print: idiomas de las páginas nuevas
  * Description: Para las páginas nuevas de erevanprint.com que el complemento de la web (erevan-print-growth) aún no conoce: pone las etiquetas hreflang entre sus versiones en armenio, ruso e inglés y hace que las banderas de la cabecera y el pie lleven a la misma página en el otro idioma (en vez de a la portada). Un grupo por página; para deshacer, borra su línea o este archivo de mu-plugins. No toca la plantilla, la cabecera, el pie ni Elementor.
- * Version: 1.2 (17-dic-2026: + 14/23 febrero y 8 marzo)
+ * Version: 1.3 (26-dic-2026: + impresión de fotos)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -21,6 +21,8 @@ function lh_erevan_idiomas_grupo() {
 		// 17-dic-2026 (Tuerca): temporada 14/23 febrero y 8 marzo
 		['hy' => '/petrvari-14-23-tpagrutyun-erevan/', 'ru' => '/ru/valentinki-i-podarki-23-fevralya-erevan/', 'en' => '/en/valentines-day-printing-yerevan/'],
 		['hy' => '/marti-8-tpagrutyun-erevan/', 'ru' => '/ru/otkrytki-i-podarki-8-marta-erevan/', 'en' => '/en/march-8-printing-yerevan/'],
+		// 26-dic-2026 (Tuerca, orden del dueño): impresión de fotos
+		['hy' => '/lusankarneri-tpagrutyun-erevan/', 'ru' => '/ru/pechat-foto-erevan/', 'en' => '/en/photo-printing-yerevan/'],
 	];
 	$path = '/' . trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/') . '/';
 	foreach ($grupos as $gr) {

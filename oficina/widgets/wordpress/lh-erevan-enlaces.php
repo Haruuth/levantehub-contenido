@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Erevan Print: enlaces a las páginas de servicios
  * Description: Orden del dueño (22-dic-2026, propuesta de Romu): las páginas de tarjetas de visita no las enlazaba ninguna portada ni el menú. Añade en la cabecera (ordenador y móvil) y en el pie los enlaces «Визитки / Այցեքարտեր / Business cards» y «Ксерокс / Xerox» junto a «Наклейки», enlaza «Печать визиток» del bloque de pedidos más populares de cada portada y pone en las 3 portadas el apartado «Самое востребованное» con las 3 páginas de servicios. Solo cambia el HTML que se envía (no toca la base de datos): para deshacerlo, borra este archivo de mu-plugins.
- * Version: 1.0 (22-dic-2026)
+ * Version: 1.1 (26-dic-2026: tarjeta de ksérox rusa con «Распечатать документы», orden del dueño)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -33,7 +33,7 @@ function lh_erevan_enlaces_datos() {
 			'tarjetas' => [
 				['Визитки', 'Цена зависит от тиража, бумаги, одной или двух сторон, отделки и срока.', '/ru/pechat-vizitok-erevan/', 'Печать визиток в Ереване: цена и сроки'],
 				['Наклейки и этикетки', 'Для товаров и упаковки: подбор материала, формы и тиража.', '/ru/pechat-nakleek-etiketok-erevan/', 'Печать наклеек и этикеток в Ереване'],
-				['Ксерокс и документы', 'Копии и печать документов в Ереване.', '/ru/kseroks-erevan/', 'Ксерокс в Ереване: копии и печать документов'],
+				['Ксерокс и документы', 'Копии и печать документов в Ереване.', '/ru/kseroks-erevan/', 'Распечатать документы и ксерокс в Ереване'],
 			],
 		],
 		'en' => [
