@@ -221,3 +221,8 @@
 ## ÚNICO · Romu 23-dic-2026
 - **Benidorm Fest 2027 (solo si el dueño dice que se pone en la pantalla):** semifinales martes 26 y jueves 28-ene, final sábado 30-ene. «benidorm fest» tiene 3.600 búsquedas/mes en Valencia y 22.200 el mes de la gala (Keyword Planner). Publicación de evento en la ficha de ÚNICO desde el 19-ene: «Final del Benidorm Fest en ÚNICO · sábado 30 de enero».
 - **Cachimbas:** «cachimba valencia» 390/mes todo el año y se decide mucho en el mapa. Los rivales (Hookah Base 370 opiniones, Nana Lounge 113, según GastroRanking) tienen reseñas que dicen «la mejor cachimba de Valencia». Idea: fotos de las cachimbas en la ficha y pedir a los clientes que, si les gustó, lo cuenten en su reseña (sin regalos a cambio).
+
+## ÚNICO · Romu 27-dic-2026
+- **Fallas 2027 en la ficha (desde el lunes 1-feb):** «fiesta fallas valencia» 6.600 búsquedas/mes en Valencia y 40.500 en marzo (Keyword Planner, 26-dic). Publicación de evento en la ficha de ÚNICO «Fallas en ÚNICO: de martes a domingo 18:00-02:00, a un paseo del centro» (horario ya publicado en /fallas-en-valencia/) con botón a esa página. Nada de fiestas especiales salvo que el dueño las confirme.
+- **Cumpleaños en enero:** «celebrar cumpleaños valencia» 390 en enero (KP). Una publicación en la primera semana de enero «Celebra tu cumpleaños en ÚNICO: zona para tu grupo, 100 € todo el día» (precio ya publicado en /cumpleanos-en-valencia/) con botón a esa página.
+- Sigue pendiente lo del 22-dic: el enlace web de la ficha apunta a la www (Google cuenta 7.159 apariciones en https://www.unicovalencia.com/, que redirige a https://unicovalencia.com/).
