@@ -1060,5 +1060,15 @@
   {
     "id": "2026-12-26-tuerca-seo-ajustes-318-fachadaslevante-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-27-tuerca-seo-ajustes-321-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 27-dic: título y descripción de administradores de fincas y descripción de patios de luces (supervisión)"
+  },
+  {
+    "id": "2026-12-27-tuerca-seo-ajustes-321-fachadaslevante-purgar",
+    "accion": "purgar"
   }
 ]
