@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.19 (27-dic-2026: fin del menú de Navidad de ALUA) · 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
+ * Version: 3.20 (27-dic-2026: «quiénes somos» de ÚNICO) · 3.19 (27-dic-2026: fin del menú de Navidad de ALUA) · 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -103,6 +103,11 @@ function lh_seo_ajuste() {
             ],
         ],
         'unicovalencia.com' => [
+            // 27-dic (Tuerca, recomendación 2 de Álex): /unico-valencia/ salía 628 veces en el puesto 7,5 sin ningún clic (Search Console 26-nov a 23-dic); el título solo decía «quiénes somos». Horario y servicios ya publicados en la web. Antes: 'ÚNICO Valencia: quiénes somos | Pub desde 2019'.
+            '/unico-valencia/' => [
+                't' => 'ÚNICO Valencia: pub con futbolín y dardos en Juan Llorens',
+                'd' => 'Pub en Juan Llorens 55 desde 2019: cócteles al momento, cachimbas, dos futbolines y dardos. De martes a domingo de 18:00 a 02:00. Reserva por WhatsApp.',
+            ],
             // 26-dic (Tuerca, propuesta de la supervisión aplicada sola): el título tenía 69 letras y Google cortaba la marca (además sin tilde). Antes: 'Actualidad en Valencia: hostelería, ocio y normativa - UNICO Valencia'.
             '/actualidad-valencia/' => ['t' => 'Actualidad en Valencia: hostelería, ocio y normativa | ÚNICO'],
             // 8-dic (Lumen, recomendación de Álex): «celebrar cumpleaños valencia» 260 búsquedas/mes; la página sale en el puesto 13,3.

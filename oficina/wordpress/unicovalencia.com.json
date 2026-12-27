@@ -771,5 +771,15 @@
   {
     "id": "2026-12-26-tuerca-seo-ajustes-318-unico-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-27-tuerca-seo-ajustes-320-unico",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 27-dic: título y descripción de /unico-valencia/ (recomendación 2 de Álex)"
+  },
+  {
+    "id": "2026-12-27-tuerca-seo-ajustes-320-unico-purgar",
+    "accion": "purgar"
   }
 ]
