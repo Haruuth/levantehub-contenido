@@ -792,5 +792,15 @@
  {
   "id": "2026-12-27-tuerca-grupos-bares-cumple-purgar",
   "accion": "purgar"
+ },
+ {
+  "id": "2026-12-27-tuerca-redir-terraza-benimaclet",
+  "accion": "redireccion",
+  "de": "/pub-con-terraza-en-benimaclet-valencia/",
+  "a": "/"
+ },
+ {
+  "id": "2026-12-27-tuerca-redir-terraza-benimaclet-purgar",
+  "accion": "purgar"
  }
 ]
