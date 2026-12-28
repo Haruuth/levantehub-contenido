@@ -122,7 +122,8 @@
     "prioridad": 1,
     "dia_mher": "2026-12-12 (sábado)",
     "por_que_ahora": "Es la mayor oportunidad de toda la web: ~100.000 búsquedas al mes entre las dos frases y ya estamos en la página 3 (pos. 29). Pasar a la primera página antes del pico de enero puede traer más visitas que todas las guías juntas.",
-    "actualizado_romu": "2026-12-07 01:17"
+    "actualizado_romu": "2026-12-07 01:17",
+    "uso_28dic": "La más usada: 4 usuarios en 28 días (Analytics); Search Console: «quitar iva a una cantidad» puesto 16, «calcular iva» 32,5, «calculadora iva» 33, «calcular el 21 de iva» 44. Mejora: responder arriba «cómo quitar el IVA a una cantidad» con la fórmula y un ejemplo."
   },
   {
     "herramienta": "Calculadora de porcentajes y descuentos",
@@ -147,7 +148,8 @@
     "prioridad": 2,
     "dia_mher": "2026-12-16 (miércoles)",
     "por_que_ahora": "40.500 búsquedas/mes y ya salimos (pos. 40). Rebajas de enero: tenerla mejorada antes del 7 de enero.",
-    "actualizado_romu": "2026-12-07 01:17"
+    "actualizado_romu": "2026-12-07 01:17",
+    "uso_28dic": "«calculadora porcentaje y descuentos» puesto 8,3; «calculadora de descuento» 49; «calculadora porcentajes» 71 (Search Console, 28 d)."
   },
   {
     "herramienta": "Calculadora de cuota de autónomos",
@@ -199,7 +201,8 @@
     "prioridad": 4,
     "dia_mher": "2026-12-19 (sábado)",
     "por_que_ahora": "Movido del 12 al 19-dic: el sábado 12 va la calculadora de IVA, que tiene 50 veces más búsquedas. Para Google, la página tiene que decir «plantilla» y «modelo de factura» (es como lo busca la gente), además de «generador».",
-    "actualizado_romu": "2026-12-08 01:17"
+    "actualizado_romu": "2026-12-08 01:17",
+    "uso_28dic": "3 usuarios en 28 días (Analytics); «albaranes gratis» puesto 32,7 (Search Console)."
   },
   {
     "herramienta": "Calculadora de IRPF y sueldo neto",
@@ -665,7 +668,8 @@
     "prioridad": 22,
     "dia_mher": "2027-02-06 (sábado) — o integrarla en la página de precios del 24-dic si Claude la construye antes",
     "por_que_ahora": "Quien pide un presupuesto de web está a punto de contratar: es la herramienta más cercana a una venta de LevanteHUB.",
-    "actualizado_romu": "2026-12-13 01:17"
+    "actualizado_romu": "2026-12-13 01:17",
+    "idea_28dic": "Añadir una tabla de precios orientativos por tipo de web (citando la fuente, como Consumoteca 2027: web sencilla 500-2.000 €, con reservas 2.000-6.000 €, tienda básica 1.500-4.000 €) y enlazar a https://levantehub.es/precio-pagina-web-valencia; las búsquedas de precio de diseño web en Valencia suman ≈120 apariciones en 28 días en Search Console."
   },
   {
     "herramienta": "Comprobar quién es el dueño de un dominio (WHOIS) y si está libre",

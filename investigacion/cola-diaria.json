@@ -4452,6 +4452,30 @@
         "/catering-a-domicilio-en-valencia/",
         "/precio-catering-valencia/"
       ]
+    },
+    {
+      "web": "levantehub",
+      "fecha": "2027-01-07",
+      "tema": "mejorar https://levantehub.es/seo-alicante para «agencia seo alicante» y «seo local alicante»",
+      "tipo": "pagina-que-vende",
+      "quien": "Claude (chat del dueño) — no Monika",
+      "estado": "pendiente",
+      "busqueda": "agencia seo alicante",
+      "volumen": "sin dato en Keyword Planner (pedido el 28-dic; llega cuando vuelva GitHub Actions); Search Console: 300 apariciones en 28 días (agencia seo alicante 76, seo local alicante 44, seo alicante 37, posicionamiento seo alicante 19)",
+      "intencion": "contratar",
+      "competencia": "sin dato (mirar las 3-5 primeras con ./scripts/leer-web.sh antes de mejorarla)",
+      "por_que": "Es la página que vende con más apariciones de LevanteHUB (300 en 28 días hasta el 23-dic) pero en el puesto 95: publicada el 20-dic, se mide el 3-ene y el 7-ene se mejora con lo que diga Search Console y la competencia.",
+      "fuentes": [
+        "Search Console levantehub.es (26-nov a 23-dic)",
+        "seguimiento/oportunidades/levantehub/2026-12-28.md"
+      ],
+      "titulo_sugerido": "Agencia SEO en Alicante para negocios locales | LevanteHUB (mantener si ya lo es)",
+      "descripcion_sugerida": "SEO local en Alicante: web, ficha de Google y Maps para que te llamen. Precio publicado y trabajo a distancia desde Valencia.",
+      "enlaces_internos": [
+        "/seo-valencia → /seo-alicante («SEO en Alicante»)",
+        "/precio-seo-valencia → /seo-alicante"
+      ],
+      "creado_por": "Romu 28-dic"
     }
   ],
   "plan_semana_2026-12-07": {
