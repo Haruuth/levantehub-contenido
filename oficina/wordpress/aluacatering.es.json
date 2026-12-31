@@ -1571,5 +1571,14 @@
   {
     "id": "2026-12-27-tuerca-alua-fin-navidad-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-31-globo-sin-navidad",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-novedades-temporada.php"
+  },
+  {
+    "id": "2026-12-31-globo-sin-navidad-purgar",
+    "accion": "purgar"
   }
 ]
