@@ -927,5 +927,194 @@
   {
     "id": "2026-12-31-cabecera-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-31-retiradas-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-unico-retiradas.php"
+  },
+  {
+    "id": "2026-12-31-limpieza-5695",
+    "accion": "papelera",
+    "post_id": 5695,
+    "nota": "portfolio (demo del tema)"
+  },
+  {
+    "id": "2026-12-31-limpieza-5697",
+    "accion": "papelera",
+    "post_id": 5697,
+    "nota": "portfolio (demo del tema)"
+  },
+  {
+    "id": "2026-12-31-limpieza-5703",
+    "accion": "papelera",
+    "post_id": 5703,
+    "nota": "portfolio (demo del tema)"
+  },
+  {
+    "id": "2026-12-31-limpieza-5705",
+    "accion": "papelera",
+    "post_id": 5705,
+    "nota": "portfolio (demo del tema)"
+  },
+  {
+    "id": "2026-12-31-limpieza-5709",
+    "accion": "papelera",
+    "post_id": 5709,
+    "nota": "portfolio (demo del tema)"
+  },
+  {
+    "id": "2026-12-31-limpieza-5711",
+    "accion": "papelera",
+    "post_id": 5711,
+    "nota": "portfolio (demo del tema)"
+  },
+  {
+    "id": "2026-12-31-limpieza-5746",
+    "accion": "papelera",
+    "post_id": 5746,
+    "nota": "portfolio (demo del tema)"
+  },
+  {
+    "id": "2026-12-31-limpieza-5770",
+    "accion": "papelera",
+    "post_id": 5770,
+    "nota": "portfolio (demo del tema)"
+  },
+  {
+    "id": "2026-12-31-limpieza-10733",
+    "accion": "papelera",
+    "post_id": 10733,
+    "nota": "sportspress liga antigua"
+  },
+  {
+    "id": "2026-12-31-limpieza-10734",
+    "accion": "papelera",
+    "post_id": 10734,
+    "nota": "sportspress liga antigua"
+  },
+  {
+    "id": "2026-12-31-limpieza-10735",
+    "accion": "papelera",
+    "post_id": 10735,
+    "nota": "sportspress liga antigua"
+  },
+  {
+    "id": "2026-12-31-limpieza-10738",
+    "accion": "papelera",
+    "post_id": 10738,
+    "nota": "sportspress liga antigua"
+  },
+  {
+    "id": "2026-12-31-limpieza-10815",
+    "accion": "papelera",
+    "post_id": 10815,
+    "nota": "sportspress liga antigua"
+  },
+  {
+    "id": "2026-12-31-limpieza-10816",
+    "accion": "papelera",
+    "post_id": 10816,
+    "nota": "sportspress liga antigua"
+  },
+  {
+    "id": "2026-12-31-limpieza-10817",
+    "accion": "papelera",
+    "post_id": 10817,
+    "nota": "sportspress liga antigua"
+  },
+  {
+    "id": "2026-12-31-limpieza-10818",
+    "accion": "papelera",
+    "post_id": 10818,
+    "nota": "sportspress liga antigua"
+  },
+  {
+    "id": "2026-12-31-limpieza-10258",
+    "accion": "papelera",
+    "post_id": 10258,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-12022",
+    "accion": "papelera",
+    "post_id": 12022,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-12035",
+    "accion": "papelera",
+    "post_id": 12035,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-12051",
+    "accion": "papelera",
+    "post_id": 12051,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-12479",
+    "accion": "papelera",
+    "post_id": 12479,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-12483",
+    "accion": "papelera",
+    "post_id": 12483,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-14096",
+    "accion": "papelera",
+    "post_id": 14096,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-14248",
+    "accion": "papelera",
+    "post_id": 14248,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-14373",
+    "accion": "papelera",
+    "post_id": 14373,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-14682",
+    "accion": "papelera",
+    "post_id": 14682,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-14776",
+    "accion": "papelera",
+    "post_id": 14776,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-15122",
+    "accion": "papelera",
+    "post_id": 15122,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-15192",
+    "accion": "papelera",
+    "post_id": 15192,
+    "nota": "plantillas elementor sin usar"
+  },
+  {
+    "id": "2026-12-31-limpieza-16569",
+    "accion": "papelera",
+    "post_id": 16569,
+    "nota": "plantilla tienda afiliados"
+  },
+  {
+    "id": "2026-12-31-limpieza-purgar",
+    "accion": "purgar"
   }
 ]

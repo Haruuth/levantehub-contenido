@@ -2,11 +2,12 @@
 /**
  * Plugin Name: LevanteHUB · ÚNICO: páginas retiradas = 410
  * Description: Orden del dueño (31-dic-2026): ÚNICO deja de publicar guías de normativa para hosteleros, el portal de «Actualidad», el juego online y la página de Instagram, porque no traen clientes que vayan al pub. Esas direcciones responden «410 Ya no existe» para que Google las olvide antes. Solo actúa si la página ya no existe (está en la papelera). Para deshacer: borrar este archivo y restaurar las entradas de la papelera.
- * Version: 1.0 (31-dic-2026)
+ * Version: 1.1 (31-dic-2026): también las categorías vacías de normativa y actualidad, que seguían respondiendo con una página en blanco.
  */
 if (!defined('ABSPATH')) exit;
 add_action('template_redirect', function () {
-	if (!is_404()) return;
+	$cat_vacia = is_category(['normativa-licencias', 'actualidad']) && !have_posts();
+	if (!is_404() && !$cat_vacia) return;
 	$host = preg_replace('/^www\./', '', (string) parse_url(home_url(), PHP_URL_HOST));
 	if ($host !== 'unicovalencia.com') return;
 	$p = trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH), '/');
