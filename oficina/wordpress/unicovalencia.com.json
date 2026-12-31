@@ -1116,5 +1116,19 @@
   {
     "id": "2026-12-31-limpieza-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-31-horarios-solo-ocio-nocturno",
+    "accion": "guardar",
+    "post_id": 19896,
+    "tipo": "post",
+    "estado": "publish",
+    "categorias": [
+      196
+    ]
+  },
+  {
+    "id": "2026-12-31-horarios-categoria-purgar",
+    "accion": "purgar"
   }
 ]
