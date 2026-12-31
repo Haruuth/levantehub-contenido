@@ -1580,5 +1580,14 @@
   {
     "id": "2026-12-31-globo-sin-navidad-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-31-globo-sin-navidad-v11",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-novedades-temporada.php"
+  },
+  {
+    "id": "2026-12-31-globo-sin-navidad-v11-purgar",
+    "accion": "purgar"
   }
 ]
