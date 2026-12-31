@@ -909,5 +909,23 @@
   {
     "id": "2026-12-31-cabecera-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-31-cabecera-elementor-enlace-tardeo",
+    "accion": "reemplazar",
+    "post_id": 18261,
+    "buscar": "unicovalencia.com/actualidad-valencia/",
+    "poner": "unicovalencia.com/tardeo-en-valencia/"
+  },
+  {
+    "id": "2026-12-31-cabecera-elementor-texto-tardeo",
+    "accion": "reemplazar",
+    "post_id": 18261,
+    "buscar": ">Actualidad<",
+    "poner": ">Tardeo<"
+  },
+  {
+    "id": "2026-12-31-cabecera-purgar-2",
+    "accion": "purgar"
   }
 ]
