@@ -899,5 +899,15 @@
   {
     "id": "2026-12-31-retiradas-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2026-12-31-cabecera-uh-actualidad-a-tardeo",
+    "accion": "reemplazar",
+    "buscar": "<a class=\"uh-actualidad\" href=\"https://unicovalencia.com/actualidad-valencia/\">Actualidad</a>",
+    "poner": "<a class=\"uh-actualidad\" href=\"https://unicovalencia.com/tardeo-en-valencia/\">Tardeo</a>"
+  },
+  {
+    "id": "2026-12-31-cabecera-purgar",
+    "accion": "purgar"
   }
 ]
