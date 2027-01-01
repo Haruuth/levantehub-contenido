@@ -1088,8 +1088,10 @@
         "С какого возраста можно подкармливать щенков?"
       ],
       "prioridad": "alta",
-      "estado": "propuesta",
-      "fecha": "2027-01-01"
+      "estado": "hecho",
+      "fecha": "2027-01-01",
+      "hecho": "2027-01-01",
+      "nota_tuerca": "Publicado el 1-ene 08:20 (Tuerca)."
     },
     {
       "tema": "Que «корм для собак» y «корм для кошек» lleven a las categorías: enlaces en el primer párrafo del artículo de entrega y de las guías, y menú con esas palabras — PROPUESTA DESTACADA 1-ene (tareas/2027-01-01_propuesta_toby-enlaces-a-categorias)",
@@ -1110,8 +1112,10 @@
       ],
       "faqs": [],
       "prioridad": "alta",
-      "estado": "propuesta",
-      "fecha": "2027-01-01"
+      "estado": "hecho",
+      "fecha": "2027-01-01",
+      "hecho": "2027-01-01",
+      "nota_tuerca": "Publicado el 1-ene 08:20 (Tuerca). Sin el cambio del menú «Собакам/Кошкам»: cabecera de toda la web, espera al dueño."
     },
     {
       "tema": "Letras latinas en las categorías armenias: «shan ker», «katvi ker», «shneri ker» en descripción y primer párrafo de /shan-ker/ y /katvi-ker/ — PROPUESTA DESTACADA 1-ene (tareas/2027-01-01_propuesta_toby-letras-latinas-categorias)",
@@ -1130,8 +1134,10 @@
       ],
       "faqs": [],
       "prioridad": "media",
-      "estado": "propuesta",
-      "fecha": "2027-01-01"
+      "estado": "hecho",
+      "fecha": "2027-01-01",
+      "hecho": "2027-01-01",
+      "nota_tuerca": "Publicado el 1-ene 08:20 (Tuerca)."
     },
     {
       "tema": "Título y descripción nuevos para la guía armenia de gatos /blog/inch-tal-katvin/ (primera página sin clics) — PROPUESTA DESTACADA 1-ene (tareas/2027-01-01_propuesta_toby-titulo-gato-armenio)",
@@ -1150,8 +1156,10 @@
       ],
       "faqs": [],
       "prioridad": "media",
-      "estado": "propuesta",
-      "fecha": "2027-01-01"
+      "estado": "hecho",
+      "fecha": "2027-01-01",
+      "hecho": "2027-01-01",
+      "nota_tuerca": "Publicado el 1-ene 08:20 (Tuerca)."
     }
   ]
 }
