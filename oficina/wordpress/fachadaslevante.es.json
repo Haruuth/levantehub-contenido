@@ -1080,5 +1080,50 @@
   {
     "id": "2027-01-01-tuerca-seo-ajustes-322-fachadaslevante-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-01-administradores-de-fincas-valencia-rehecha",
+    "accion": "guardar",
+    "post_id": 1990,
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Trabajos verticales para administradores de fincas en Valencia",
+    "slug": "administradores-de-fincas-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/administradores-de-fincas-valencia.html"
+  },
+  {
+    "id": "2027-01-01-administradores-de-fincas-valencia-sin-titulo",
+    "accion": "meta",
+    "post_id": 1990,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-01-arquitectos-rehabilitacion-valencia-rehecha",
+    "accion": "guardar",
+    "post_id": 1991,
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Empresa de rehabilitación para arquitectos en Valencia",
+    "slug": "arquitectos-rehabilitacion-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/arquitectos-rehabilitacion-valencia.html"
+  },
+  {
+    "id": "2027-01-01-arquitectos-rehabilitacion-valencia-sin-titulo",
+    "accion": "meta",
+    "post_id": 1991,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-01-seo-ajustes-323",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php"
+  },
+  {
+    "id": "2027-01-01-fachadas-purgar",
+    "accion": "purgar"
   }
 ]

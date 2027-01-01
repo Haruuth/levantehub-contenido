@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.22 (1-ene-2027: descripción de rehabilitación de edificios de Fachadas) · 3.21 (27-dic-2026: administradores de fincas y patios de luces de Fachadas) · 3.20 (27-dic-2026: «quiénes somos» de ÚNICO) · 3.19 (27-dic-2026: fin del menú de Navidad de ALUA) · 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
+ * Version: 3.23 (1-ene-2027: trabajos verticales, administradores y arquitectos de Fachadas apuntan a su búsqueda principal) · 3.22 (1-ene-2027: descripción de rehabilitación de edificios de Fachadas) · 3.21 (27-dic-2026: administradores de fincas y patios de luces de Fachadas) · 3.20 (27-dic-2026: «quiénes somos» de ÚNICO) · 3.19 (27-dic-2026: fin del menú de Navidad de ALUA) · 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -52,9 +52,15 @@ function lh_seo_ajuste() {
                 't' => 'Limpieza de fachadas en Valencia | Fachadas Levante',
             ],
             // 27-dic (Tuerca, propuesta de la supervisión aplicada sola): título de 65 letras y descripción de 199; Google cortaba el teléfono. 16 impresiones en el puesto 21,3 sin clics (Search Console 28 d hasta el 23-dic). Antes: 'Fachadas para comunidades y administradores de fincas en Valencia' y 'Rehabilitación y mantenimiento de fachadas para comunidades de propietarios y administradores de fincas en Valencia: presupuesto por partidas, informe con fotos y visita gratis. Llama al 746 069 546.'
+            // 1-ene-2027 (orden del dueño): página rehecha para administradores de fincas.
             '/administradores-de-fincas-valencia/' => [
-                't' => 'Administradores de fincas en Valencia: fachadas sin andamio',
-                'd' => 'Fachadas para comunidades y administradores de fincas en Valencia: presupuesto por partidas, informe con fotos y visita gratis. Tel. 746 069 546.',
+                't' => 'Trabajos verticales para administradores de fincas | Valencia',
+                'd' => 'Reparamos fachadas, balcones, patios, cubiertas y bajantes de comunidades en Valencia sin andamio. Visita gratis en 24-48 h y presupuesto por partidas.',
+            ],
+            // 1-ene-2027 (orden del dueño): página rehecha para arquitectos y técnicos.
+            '/arquitectos-rehabilitacion-valencia/' => [
+                't' => 'Empresa de rehabilitación para arquitectos en Valencia',
+                'd' => 'Ejecutamos la rehabilitación de fachadas, patios y cubiertas de tu proyecto en Valencia, con trabajos verticales si el edificio lo permite. Presupuesto por partidas.',
             ],
             // 27-dic (Tuerca, propuesta de la supervisión aplicada sola): descripción de 174 letras; Google cortaba «en 1 minuto». 86 impresiones en el puesto 31,2 sin clics (Search Console 28 d hasta el 23-dic). Antes: 'Reparación y pintura de patios de luces en Valencia con trabajos verticales: grietas, bajantes y revestimientos, sin andamio. Calcula el precio para tu comunidad en 1 minuto.' Título sin tocar.
             // 1-ene (Tuerca, propuesta de la supervisión aplicada sola): descripción de 166 letras; Google cortaba «en 1 minuto». 1.407 impresiones en el puesto 60,9 con 1 clic (Search Console 2 al 29-dic). Antes: 'Empresa de rehabilitación de fachadas y edificios en Valencia para comunidades: balcones, grietas, patios y pintura sin andamio. Calcula tu precio gratis en 1 minuto.' Título sin tocar.
@@ -64,9 +70,11 @@ function lh_seo_ajuste() {
             '/rehabilitacion-patios-de-luces-valencia/' => [
                 'd' => 'Reparación y pintura de patios de luces en Valencia sin andamio: grietas, bajantes y revestimientos. Calcula el precio para tu comunidad en 1 minuto.',
             ],
+            // 1-ene-2027 (orden del dueño): el título perseguía una búsqueda pequeña («restauración sin andamios»); vuelve a la principal,
+            // «empresas de trabajos verticales en valencia», que hoy solo saca la ficha de Google. Antes: 'Trabajos verticales en Valencia: restauración sin andamios'.
             '/servicios-de-trabajos-verticales-en-valencia/' => [
-                't' => 'Trabajos verticales en Valencia: restauración sin andamios',
-                'd' => 'Restauración de fachadas sin andamios en Valencia: 55-85 €/m² con trabajos verticales y pintura desde unos 28 €/m². Pide precio: visita gratis en 24-48 h.',
+                't' => 'Empresa de trabajos verticales en Valencia | Fachadas Levante',
+                'd' => 'Empresa de trabajos verticales en Valencia: fachadas, balcones, patios, bajantes y cubiertas sin andamio. Pintura desde 28 €/m². Visita gratis en 24-48 h.',
             ],
         ],
         'aluacatering.es' => [
