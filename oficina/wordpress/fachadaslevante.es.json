@@ -1125,5 +1125,19 @@
   {
     "id": "2027-01-01-fachadas-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-01-administradores-sin-doble-numero",
+    "accion": "guardar",
+    "post_id": 1990,
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Trabajos verticales para administradores de fincas en Valencia",
+    "slug": "administradores-de-fincas-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/administradores-de-fincas-valencia.html"
+  },
+  {
+    "id": "2027-01-01-fachadas-purgar-2",
+    "accion": "purgar"
   }
 ]
