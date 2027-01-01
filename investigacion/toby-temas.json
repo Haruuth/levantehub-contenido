@@ -1,6 +1,6 @@
 {
   "descripcion": "Temas SEO propuestos por Romu para toby.am. No van en la cola de Monika: los aplica Tuerca (ejecutor) solo, sin esperar al dueño, y los marca como hechos (decisión del dueño, 16-dic-2026). Volúmenes reales de Google Ads Keyword Planner (API) para toda Armenia; «sin dato» cuando no hay fuente.",
-  "actualizado": "2026-12-25",
+  "actualizado": "2027-01-01",
   "temas": [
     {
       "tema": "Diferenciar Toby.am de la tienda «Toby» de la avenida Gai (portada y datos estructurados, 3 idiomas)",
@@ -1021,7 +1021,7 @@
       "tema": "Página «Чем заменить Royal Canin»: alternativas Brit y Carnilove para el mismo uso, línea por línea — PROPUESTA DESTACADA 25-dic (tareas/2026-12-25_propuesta_toby-alternativas-royal-canin)",
       "idioma": "ru, hy y en",
       "busqueda": "royal canin, royal canin mini starter, royal canin puppy, royal canin kitten, royal canin sterilised, royal canin gastrointestinal; pedidas «аналог royal canin», «чем заменить royal canin» (llegan el 26-dic)",
-      "volumen": "4.050/mes: 369 búsquedas con «royal canin» («royal canin» 260; veterinarias 1.180) (Keyword Planner API, Armenia, 24-dic-2026)",
+      "volumen": "4.050/mes: 369 búsquedas con «royal canin» («royal canin» 260; veterinarias 1.180) (Keyword Planner API, Armenia, 24-dic-2026) · 1-ene: «royal kanin» 260/mes y «royal canin yerevan» 110/mes (sube de 50 a 140 en un año); «аналог/чем заменить royal canin» 0 (Keyword Planner API, pedidas 25-dic)",
       "fuente": "Google Ads Keyword Planner (API); zoovet.am/ru leído con leer-web el 25-dic",
       "intencion": "marca que no vendemos; una parte busca sustituto o precio",
       "competencia": "ZooVet lo vende y lo destaca en su buscador; nadie en Armenia explica alternativas",
@@ -1054,6 +1054,104 @@
       "prioridad": 1,
       "estado": "propuesta",
       "fecha": "2026-12-25"
+    },
+    {
+      "tema": "Guía de cachorro: tabla «сколько раз кормить щенка» por meses y ceder «корм для щенков» a la página de compra (ru y en) — PROPUESTA DESTACADA 1-ene (tareas/2027-01-01_propuesta_toby-cachorro-tabla-meses)",
+      "idioma": "ru y en",
+      "busqueda": "сколько раз кормить щенка в 2/3/4/5 месяцев, с какого возраста подкармливать щенков, корм для щенков до какого возраста давать; what to feed a puppy, how many times a day to feed a puppy",
+      "volumen": "sin dato exacto (pedido el 1-ene); Search Console: la guía rusa 264 apariciones en 28 días, 0 clics, puesto 10,9; la inglesa 130, 0 clics",
+      "fuente": "Search Console 2-29 dic (cuenta Recolector); Google Ads Keyword Planner (API, Armenia, 26-dic); leer-web 1-ene",
+      "intencion": "informarse → comprar comida de cachorro",
+      "competencia": "sin dato de Google Armenia (el buscador disponible no enseña resultados de Armenia)",
+      "titulo_sugerido": "Чем кормить щенка и сколько раз в день: таблица по месяцам | Toby.am",
+      "descripcion_sugerida": "Сколько раз в день кормить щенка в 1, 2, 3, 4, 6 и 12 месяцев: таблица, что давать и что нельзя. Простые советы от Toby.am.",
+      "slug_sugerido": "sin cambio: /ru/blog/chem-kormit-shchenka/ y /en/blog/what-to-feed-a-puppy/",
+      "h2": [
+        "Сколько раз в день кормить щенка: таблица",
+        "3–8 недель",
+        "2–6 месяцев",
+        "6–12 месяцев и старше",
+        "Когда переходить на корм для взрослых",
+        "Что нельзя давать щенку",
+        "Частые вопросы"
+      ],
+      "enlaces_internos": [
+        "/ru/blog/korm-dlya-shchenkov/ (texto «корм для щенков»)",
+        "/ru/korm-dlya-sobak/",
+        "/ru/blog/korm-dlya-melkih-porod/",
+        "/ru/blog/korm-dlya-gampra-i-alabaya/"
+      ],
+      "faqs": [
+        "Сколько раз в день кормить щенка в 2 месяца?",
+        "Сколько раз кормить щенка в 4 месяца?",
+        "До какого возраста давать корм для щенков?",
+        "С какого возраста можно подкармливать щенков?"
+      ],
+      "prioridad": "alta",
+      "estado": "propuesta",
+      "fecha": "2027-01-01"
+    },
+    {
+      "tema": "Que «корм для собак» y «корм для кошек» lleven a las categorías: enlaces en el primer párrafo del artículo de entrega y de las guías, y menú con esas palabras — PROPUESTA DESTACADA 1-ene (tareas/2027-01-01_propuesta_toby-enlaces-a-categorias)",
+      "idioma": "ru, hy y en",
+      "busqueda": "корм для собак, корм для кошек, сухой корм для собак, корм для кошек ереван",
+      "volumen": "корм для собак 70/mes, корм для кошек 40/mes (Keyword Planner API, Armenia); Search Console: 16 de 18 apariciones de «корм для собак» van a /ru/blog/dostavka-korma-erevan/ (puesto 12,4) y 26 de 29 de «корм для кошек» a /ru/blog/chem-kormit-koshku/ (12,9)",
+      "fuente": "Search Console 2-29 dic (cuenta Recolector); Google Ads Keyword Planner (API, Armenia, 26-dic); leer-web 1-ene",
+      "intencion": "comprar",
+      "competencia": "zoovet.am, joli.am y petmall.am con catálogos grandes",
+      "titulo_sugerido": "sin cambio en las categorías",
+      "descripcion_sugerida": "sin cambio en las categorías; en las guías quitar «Корм для кошек с доставкой по Еревану» de la descripción",
+      "slug_sugerido": "sin cambio",
+      "h2": [],
+      "enlaces_internos": [
+        "/ru/blog/dostavka-korma-erevan/ → /ru/korm-dlya-sobak/ y /ru/korm-dlya-koshek/",
+        "/ru/blog/chem-kormit-koshku/ → /ru/korm-dlya-koshek/",
+        "menú «Собакам / Кошкам» → «Корм для собак / Корм для кошек»"
+      ],
+      "faqs": [],
+      "prioridad": "alta",
+      "estado": "propuesta",
+      "fecha": "2027-01-01"
+    },
+    {
+      "tema": "Letras latinas en las categorías armenias: «shan ker», «katvi ker», «shneri ker» en descripción y primer párrafo de /shan-ker/ y /katvi-ker/ — PROPUESTA DESTACADA 1-ene (tareas/2027-01-01_propuesta_toby-letras-latinas-categorias)",
+      "idioma": "hy",
+      "busqueda": "shan ker, shneri xanut, katvi ker, shneri ker gnel, katuneri ker",
+      "volumen": "shan ker 90/mes, shneri xanut 30/mes, katvi ker 20/mes (Keyword Planner API, Armenia)",
+      "fuente": "Search Console 2-29 dic (cuenta Recolector); Google Ads Keyword Planner (API, Armenia, 26-dic); leer-web 1-ene",
+      "intencion": "comprar",
+      "competencia": "zoomarket.am y nemo.am ponen estas palabras en título y descripción",
+      "titulo_sugerido": "Շան կեր (shan ker) Երևանում՝ 190+ տեսակ, 600 ֏-ից | Toby.am",
+      "descripcion_sugerida": "Շան կեր (shan ker)՝ 190+ չոր և թաց կեր Brit, Carnilove, Ontario, Vincent՝ 600 ֏-ից։ Առաքում Երևանում պատվերի օրը, անվճար՝ 15 000 ֏-ից։",
+      "slug_sugerido": "sin cambio",
+      "h2": [],
+      "enlaces_internos": [
+        "portada armenia → /shan-ker/ y /katvi-ker/"
+      ],
+      "faqs": [],
+      "prioridad": "media",
+      "estado": "propuesta",
+      "fecha": "2027-01-01"
+    },
+    {
+      "tema": "Título y descripción nuevos para la guía armenia de gatos /blog/inch-tal-katvin/ (primera página sin clics) — PROPUESTA DESTACADA 1-ene (tareas/2027-01-01_propuesta_toby-titulo-gato-armenio)",
+      "idioma": "hy",
+      "busqueda": "ինչ տալ կատվին, ինչով կերակրել կատվին, կատվի կեր",
+      "volumen": "sin dato en Keyword Planner (letras armenias); Search Console: 83 apariciones en 28 días, puesto 6,2, 0 clics",
+      "fuente": "Search Console 2-29 dic (cuenta Recolector); Google Ads Keyword Planner (API, Armenia, 26-dic); leer-web 1-ene",
+      "intencion": "informarse → comprar",
+      "competencia": "sin dato",
+      "titulo_sugerido": "Ինչով կերակրել կատվին․ չոր և թաց կեր, օրական քանի անգամ | Toby.am",
+      "descripcion_sugerida": "Ինչ տալ կատվին ամեն տարիքում՝ չոր թե թաց կեր, օրական քանի անգամ, որքան ջուր և ինչ չի կարելի։ Պարզ աղյուսակ Toby.am-ից։",
+      "slug_sugerido": "sin cambio",
+      "h2": [],
+      "enlaces_internos": [
+        "/katvi-ker/ (texto «կատվի կեր»)"
+      ],
+      "faqs": [],
+      "prioridad": "media",
+      "estado": "propuesta",
+      "fecha": "2027-01-01"
     }
   ]
 }
