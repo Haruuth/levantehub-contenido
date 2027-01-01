@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.21 (27-dic-2026: administradores de fincas y patios de luces de Fachadas) · 3.20 (27-dic-2026: «quiénes somos» de ÚNICO) · 3.19 (27-dic-2026: fin del menú de Navidad de ALUA) · 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
+ * Version: 3.22 (1-ene-2027: descripción de rehabilitación de edificios de Fachadas) · 3.21 (27-dic-2026: administradores de fincas y patios de luces de Fachadas) · 3.20 (27-dic-2026: «quiénes somos» de ÚNICO) · 3.19 (27-dic-2026: fin del menú de Navidad de ALUA) · 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -57,6 +57,10 @@ function lh_seo_ajuste() {
                 'd' => 'Fachadas para comunidades y administradores de fincas en Valencia: presupuesto por partidas, informe con fotos y visita gratis. Tel. 746 069 546.',
             ],
             // 27-dic (Tuerca, propuesta de la supervisión aplicada sola): descripción de 174 letras; Google cortaba «en 1 minuto». 86 impresiones en el puesto 31,2 sin clics (Search Console 28 d hasta el 23-dic). Antes: 'Reparación y pintura de patios de luces en Valencia con trabajos verticales: grietas, bajantes y revestimientos, sin andamio. Calcula el precio para tu comunidad en 1 minuto.' Título sin tocar.
+            // 1-ene (Tuerca, propuesta de la supervisión aplicada sola): descripción de 166 letras; Google cortaba «en 1 minuto». 1.407 impresiones en el puesto 60,9 con 1 clic (Search Console 2 al 29-dic). Antes: 'Empresa de rehabilitación de fachadas y edificios en Valencia para comunidades: balcones, grietas, patios y pintura sin andamio. Calcula tu precio gratis en 1 minuto.' Título sin tocar.
+            '/rehabilitacion-de-edificios-valencia/' => [
+                'd' => 'Rehabilitación de fachadas y edificios en Valencia para comunidades: balcones, grietas, patios y pintura sin andamio. Calcula tu precio gratis en 1 minuto.',
+            ],
             '/rehabilitacion-patios-de-luces-valencia/' => [
                 'd' => 'Reparación y pintura de patios de luces en Valencia sin andamio: grietas, bajantes y revestimientos. Calcula el precio para tu comunidad en 1 minuto.',
             ],

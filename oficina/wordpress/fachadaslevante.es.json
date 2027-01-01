@@ -1070,5 +1070,15 @@
   {
     "id": "2026-12-27-tuerca-seo-ajustes-321-fachadaslevante-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-01-tuerca-seo-ajustes-322-fachadaslevante",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php",
+    "nota": "Tuerca 1-ene: descripción de rehabilitación de edificios (supervisión)"
+  },
+  {
+    "id": "2027-01-01-tuerca-seo-ajustes-322-fachadaslevante-purgar",
+    "accion": "purgar"
   }
 ]
