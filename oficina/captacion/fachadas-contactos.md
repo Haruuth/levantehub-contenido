@@ -243,3 +243,18 @@ Reserva: Geseco (L'Eliana, 961 352 235), Administraciones Gabaldón (C/ Ramón A
 - Kariatidea · aparejadores (IEEV) · Ruzafa-Pla del Remei (Pº Ruzafa 11, 46002) · 687 491 413 · https://www.qdq.com/kariatidea-900101 (la web que da QDQ ya no existe) · 2026-12-28
 - Arquitectura i Tècnica Auxiliar S.A. · aparejadores (IEEV) · Extramurs (C/ Jesús 60, 46007) · 963 850 830 · https://www.qdq.com/arquitectura-i-tecnica-auxiliar-sa-1116894 · 2026-12-28
 - Reserva/descartes del 28-dic: Servicios Inmobiliarios J. Seser (Burjassot) sigue descartado (mismo teléfono que SPS). Cysnergy S.L. (Paterna, Parc Científic, 963 218 006) en reserva: sale como aparejadores en QDQ pero parece empresa de energía. Milagro San Juan Llácer (abogada en Alcàsser que gestiona comunidades; sin teléfono propio leído) en reserva. Cronoshare sigue en mantenimiento (503); categorías de QDQ, Páginas Amarillas y Certicalia dan 403; Habitissimo oculta los teléfonos.
+- Grupo Oddo · administrador de fincas · Manises (C/ Balmes 2, 46940); lleva comunidades en Manises y Quart de Poblet · 960 432 515 / 613 013 712 · info@grupooddo.es · https://grupooddo.es/ y https://www.qdq.com/grupo-oddo-1203960 · 2027-01-01
+- Fincas Pardo · administrador de fincas · Quart de Poblet (C/ Jesús Morante Borrás 25, bajo, 46930) · 961 298 077 · https://www.qdq.com/fincas-pardo-362313 (su web fincaspardo.es está vacía) · 2027-01-01
+- Pedrón y Rodrigo Asociados Administración de Fincas S.L. · administrador de fincas · Alfafar (Av. Albufera 1, pta. 7, 46910) · 961 433 545 · https://www.qdq.com/pedron-y-rodrigo-asociados-administracion-de-fincas-sl-672811 · 2027-01-01
+- Sanz Administraciones S.L. · administrador de fincas · Quart de Poblet (C/ Joanot Martorell 4, 46930) · 961 524 825 · https://www.qdq.com/sanz-administraciones-sl-1062831 · 2027-01-01
+- Finques Manises · administrador de fincas · Manises (C/ Ribarroja 40, bajo izq., 46940) · 961 525 555 · https://www.qdq.com/finques-manises-364464 · 2027-01-01
+- Mónica Lorente Tórtola · administradora de fincas · Manises (C/ Luis Sancenón 77, bajo, 46940) · 961 521 999 · https://www.qdq.com/monica-lorente-tortola-1114835 · 2027-01-01
+- DIN A-2 Estudio de Arquitectura · arquitectos (rehabilitación) · Patraix (C/ Chiva 49, 46018) · 963 226 670 · http://www.estudiodina2.com y https://www.qdq.com/din-a-2-estudio-de-arquitectura-954132 · 2027-01-01
+- Albert Alcina, F. · aparejador (IEEV) · Patraix (C/ María Jordán 7, 46018) · 659 867 860 · https://www.qdq.com/albert-alcina-f-937575 · 2027-01-01
+- Ricardo García Candel · aparejador (IEEV) · Patraix (C/ Virgen de la Cabeza 59, 46014) · 963 573 184 · https://www.qdq.com/ricardo-garcia-candel-1158330 · 2027-01-01
+- Julián Burgos · aparejador (IEEV) · Patraix-Safranar (C/ Profesor Blanco 16, 46014) · 628 536 929 · https://www.qdq.com/julian-burgos-404051 · 2027-01-01
+- Boix Fajardo, J. · aparejador (IEEV) · Orriols (C/ Padre Viñas 35, 46019) · 963 653 908 · https://www.qdq.com/boix-fajardo-j-914841 · 2027-01-01
+- JDG Arquitectura Técnica · aparejadores (IEEV) · Algirós (C/ Pintor Ferrer Calatayud 9, 46022) · 616 251 745 · https://www.qdq.com/jdg-arquitectura-tecnica-863422 · 2027-01-01
+- Arquiq · aparejadores (IEEV) · Alboraya (Partida Calvet 45, 46120) · 963 126 474 · http://www.arquiq.es y https://www.qdq.com/arquiq-361310 · 2027-01-01
+- Rozalén Martínez, F. · aparejador (IEEV) · Ciutat Vella (C/ Convento Santa Clara 7, 46002) · 963 926 334 · https://www.qdq.com/rozalen-martinez-f-884401 · 2027-01-01
+- Reserva del 1-ene: Juana del Pilar Iniesta Maestro (L'Olivereta, C/ Sureres 4) y Luis Blesa Reyes (Jesús, C/ Tomás de Villarroya 1), aparejadores vistos en QDQ sin ficha leída. Cronoshare sigue en mantenimiento (503); categorías de QDQ y Páginas Amarillas dan 403.
