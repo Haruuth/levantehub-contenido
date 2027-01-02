@@ -1769,5 +1769,23 @@
   {
     "id": "2027-01-02-tuerca-alua-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-empresas-faq-corporativo",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "<details><summary>¿Emitís factura para empresas?</summary>",
+    "poner": "<details><summary>¿Qué es un catering corporativo?</summary><p>Es el servicio de comida y bebida para una empresa: comidas para la oficina, reuniones, formaciones, coffee break o eventos corporativos. En ALUA lo preparamos con montaje, personal si lo necesitas y factura a tu empresa, y te enviamos la propuesta en menos de 24 h.</p></details>\n      <details><summary>¿Emitís factura para empresas?</summary>"
+  },
+  {
+    "id": "2027-01-02-tuerca-empresas-faq-corporativo-ld",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "\"text\":\"Sí. Emitimos la factura correspondiente con los datos fiscales facilitados por la empresa.\"}",
+    "poner": "\"text\":\"Sí. Emitimos la factura correspondiente con los datos fiscales facilitados por la empresa.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué es un catering corporativo?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Es el servicio de comida y bebida para una empresa: comidas para la oficina, reuniones, formaciones, coffee break o eventos corporativos. En ALUA lo preparamos con montaje, personal si lo necesitas y factura a tu empresa, y te enviamos la propuesta en menos de 24 h.\"}"
+  },
+  {
+    "id": "2027-01-02-tuerca-alua-purgar-2",
+    "accion": "purgar"
   }
 ]
