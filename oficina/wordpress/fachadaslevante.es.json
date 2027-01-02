@@ -1139,5 +1139,43 @@
   {
     "id": "2027-01-01-fachadas-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-canalones-pagina",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Cambio y reparación de canalones en Valencia",
+    "slug": "cambio-de-canalones-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/fachadaslevante.es/cambio-de-canalones-valencia.html",
+    "extracto": "Cambiamos y reparamos canalones en Valencia: comunidades y casas, en altura y sin andamio.",
+    "seo_titulo": "Cambio y reparación de canalones en Valencia | Sin andamio",
+    "seo_desc": "Cambiamos y reparamos canalones en Valencia: comunidades y casas, en altura y sin andamio. Te decimos si basta con limpiar o hay que cambiar.",
+    "nota": "Tuerca 2-ene, orden del dueño (propuesta de Romu del 22-dic)"
+  },
+  {
+    "id": "2027-01-02-tuerca-bajantes-enlace-canalones",
+    "accion": "reemplazar",
+    "post_id": 1929,
+    "buscar": "Estas son las señales de que conviene cambiarla.</p>",
+    "poner": "Estas son las señales de que conviene cambiarla. ¿También gotea el canalón? Mira el <a href=\"https://fachadaslevante.es/cambio-de-canalones-valencia/\">cambio de canalones</a>.</p>"
+  },
+  {
+    "id": "2027-01-02-tuerca-tejados-enlace-canalones",
+    "accion": "reemplazar",
+    "post_id": 2361,
+    "buscar": "<p class=\"fl-lead\">Si te entra agua ahora mismo, lo primero es no correr riesgos.</p>",
+    "poner": "<p class=\"fl-lead\">Si te entra agua ahora mismo, lo primero es no correr riesgos. Si el agua cae por el alero, puede ser el canalón: mira el <a href=\"https://fachadaslevante.es/cambio-de-canalones-valencia/\">cambio y reparación de canalones</a>.</p>"
+  },
+  {
+    "id": "2027-01-02-tuerca-terrazas-enlace-canalones",
+    "accion": "reemplazar",
+    "post_id": 1651,
+    "buscar": "Una gotera es el síntoma; el punto de entrada puede estar en otro lugar.",
+    "poner": "Una gotera es el síntoma; el punto de entrada puede estar en otro lugar. A veces es un canalón que rebosa: mira el <a href=\"https://fachadaslevante.es/cambio-de-canalones-valencia/\">cambio de canalones en Valencia</a>."
+  },
+  {
+    "id": "2027-01-02-tuerca-fachadas-purgar",
+    "accion": "purgar"
   }
 ]
