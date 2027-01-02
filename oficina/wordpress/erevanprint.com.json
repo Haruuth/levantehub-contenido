@@ -1306,5 +1306,57 @@
   {
     "id": "2027-01-02-tuerca-11-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-foto-alto-852",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 852,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/shapikneri-tpagrutyun-erevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta2-852",
+    "accion": "meta",
+    "post_id": 852,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-foto-alto-853",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 853,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/pechat-na-futbolkah-erevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta2-853",
+    "accion": "meta",
+    "post_id": 853,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-foto-alto-854",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 854,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/t-shirt-printing-yerevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta2-854",
+    "accion": "meta",
+    "post_id": 854,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-purgar-2",
+    "accion": "purgar"
   }
 ]
