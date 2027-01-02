@@ -1,0 +1,70 @@
+<!-- wp:html -->
+<style>
+html,body{overflow-x:clip}
+.bc{--a:#0085FF;--a2:#e1151b;--ink:#f3f6fb;--mut:#c9d3e6;position:relative;width:100vw;max-width:none;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);color:var(--ink);background:radial-gradient(110% 70% at 80% 0%,#1d3a78 0%,#0e1734 42%,#070b1a 100%);font-family:inherit;isolation:isolate}
+.bc *{box-sizing:border-box}
+.bc-in{width:100%;max-width:none;margin:0;padding:clamp(40px,6vw,88px) 5vw clamp(48px,6vw,96px)}
+.bc-langs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.bc-langs a{color:var(--ink)!important;text-decoration:none!important;font-size:.88rem;padding:.35em .9em;border-radius:99px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06)}
+.bc-langs a[aria-current]{background:var(--a);border-color:var(--a);font-weight:700}
+.bc-kicker{display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);padding:.4em .9em;border-radius:99px}
+.bc h1{margin:.45em 0 .35em;font-size:clamp(2rem,4.6vw,4.2rem);line-height:1.06;font-weight:800;letter-spacing:-.01em;color:#fff}
+.bc h1 .acc{color:#7cc0ff}
+.bc h2{margin:0 0 .6em;font-size:clamp(1.5rem,2.4vw,2.2rem);line-height:1.2;color:#fff}
+.bc h3{margin:0 0 .45em;font-size:1.18rem;line-height:1.3;color:#fff}
+.bc p,.bc li{line-height:1.62;color:var(--mut)}
+.bc p{max-width:75ch;margin:.5em 0}
+.bc a{color:#8fcaff}
+.bc-lead{font-size:clamp(1.02rem,1.4vw,1.22rem)!important;color:var(--ink)!important}
+.bc-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,4vw,72px);align-items:end}
+.bc-chips{display:grid;gap:12px}
+.bc-chip{display:flex;align-items:center;gap:12px;padding:16px 20px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff;font-weight:600}
+.bc-chip b{font-size:1.4rem}
+.bc-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.bc-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none!important;color:#fff!important;background:#25a244;box-shadow:0 10px 28px rgba(0,0,0,.3);transition:transform .15s}
+.bc-btn.alt{background:transparent;border:1px solid rgba(255,255,255,.4);box-shadow:none}
+.bc-btn:hover{transform:translateY(-2px)}
+.bc-sec{margin-top:clamp(44px,5vw,80px);padding-top:clamp(28px,3vw,44px);border-top:1px solid rgba(255,255,255,.1)}
+.bc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+.bc-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:22px 24px;transition:transform .2s,box-shadow .2s}
+.bc-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.bc-card p{margin:.2em 0}
+.bc-ico{font-size:1.6rem;display:block;margin-bottom:8px}
+.bc-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:clamp(18px,3vw,48px)}
+.bc-steps{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;counter-reset:s}
+.bc-steps li{counter-increment:s;position:relative;padding:22px 24px 22px 74px;border-radius:18px;background:rgba(0,133,255,.12);border:1px solid rgba(0,133,255,.35);color:var(--ink)}
+.bc-steps li::before{content:counter(s);position:absolute;left:22px;top:20px;width:36px;height:36px;border-radius:50%;background:var(--a);color:#fff;font-weight:800;display:grid;place-items:center}
+.bc-faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px;margin-top:22px}
+.bc-faq details{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:16px 20px}
+.bc-faq summary{cursor:pointer;font-weight:700;color:#fff;line-height:1.4}
+.bc-faq details p{margin:.7em 0 .2em}
+.bc-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.bc-links a{text-decoration:none!important;padding:12px 18px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#fff!important}
+.bc-final{margin-top:clamp(44px,5vw,80px);padding:clamp(26px,4vw,56px) 5vw;border-radius:24px;background:linear-gradient(135deg,#0061c2,#1b2a55 60%,#7a1020);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.bc-final h2{margin:0}
+@media (max-width:900px){.bc-hero{grid-template-columns:1fr}}
+@media (max-width:640px){.bc-in{padding-left:18px;padding-right:18px}.bc-faq,.bc-two{grid-template-columns:1fr}.bc-steps li{padding-left:66px}.bc-btn{width:100%;justify-content:center}.bc-final{padding:24px 18px}}
+.bc-season{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.bc h1 .acc{color:#ffd27a}
+.bc-img{display:block;width:100%;height:auto;border-radius:18px;margin:0 0 12px;border:1px solid rgba(255,255,255,.16)}
+</style>
+<section class="bc" lang="ru"><div class="bc-in">
+<nav class="bc-langs" aria-label="Язык"><a href="https://erevanprint.com/zatik-tpagrutyun-erevan/" lang="hy" hreflang="hy">Հայերեն</a><a href="https://erevanprint.com/ru/otkrytki-na-pashu-i-7-aprelya-erevan/" lang="ru" hreflang="ru" aria-current="page">Русский</a><a href="https://erevanprint.com/en/easter-printing-yerevan/" lang="en" hreflang="en">English</a></nav>
+<div class="bc-hero"><div>
+<span class="bc-kicker">Пасха и 7 апреля · Ереван</span>
+<h1>Открытки на <span class="acc">Пасху</span> и 7 апреля в Ереване</h1>
+<p class="bc-lead">Когда Пасха в 2027 году? Армянская Апостольская церковь отмечает Пасху (Սուրբ Զատիկ) 28 марта 2027 года, а 7 апреля в Армении — День материнства и красоты. Открытки, наклейки, упаковку и подарки с логотипом к обоим праздникам можно заказать в Erevan Print: ул. Тиграна Петросяна 45/2, с 07:00 до 00:00. Пришлите макет в WhatsApp.</p>
+<div class="bc-btns"><a class="bc-btn" href="https://wa.me/37441620002?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%20%D0%9F%D0%B0%D1%81%D1%85%D0%B5%20/%207%20%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F%3A%20__%2C%20%D1%82%D0%B8%D1%80%D0%B0%D0%B6%20__%2C%20%D0%BA%20__%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0." target="_blank" rel="noopener">💬 Написать в WhatsApp</a><a class="bc-btn alt" href="tel:+37441620002">📞 Позвонить +374 41 620002</a></div>
+</div><div class="bc-chips"><div class="bc-chip"><b aria-hidden="true">🥚</b>Пасха — 28 марта 2027</div><div class="bc-chip"><b aria-hidden="true">🌷</b>7 апреля — День материнства и красоты</div><div class="bc-chip"><b aria-hidden="true">📍</b>Тиграна Петросяна 45/2 · 07:00–00:00</div></div></div>
+<div class="bc-sec"><h2>Что печатаем к Пасхе</h2><p>Всё, что мы печатаем каждый день, — в праздничном оформлении к Пасхе.</p><div class="bc-grid"><div class="bc-card"><span class="bc-ico" aria-hidden="true">💌</span><h3>Открытки с логотипом</h3><p>Пасхальные открытки по вашему макету и с вашим текстом.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🏷️</span><h3>Наклейки и этикетки</h3><p>Наклейки для подарков, коробок и упаковки.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🎁</span><h3>Коробки и упаковка</h3><p>Коробки и бумажные пакеты с индивидуальным дизайном.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">☕</span><h3>Кружки с принтом</h3><p>Кружки с логотипом, надписью или фото.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🖼️</span><h3>Печать фото</h3><p>Семейные фото к празднику — разные размеры.</p></div></div></div>
+<div class="bc-sec"><h2>Открытки к 7 апреля — День материнства и красоты</h2><p>7 апреля в Армении поздравляют мам и всех женщин. Напечатаем открытки с вашим текстом, кружки с фото и подарочную упаковку — для семьи, коллег и клиенток.</p><div class="bc-grid"><div class="bc-card"><span class="bc-ico" aria-hidden="true">🌷</span><h3>Открытки для мам</h3><p>Открытки с вашим текстом или фото.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">☕</span><h3>Кружки с фото</h3><p>Подарок с семейной фотографией или надписью.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🎀</span><h3>Подарочная упаковка</h3><p>Коробки, пакеты и наклейки с вашим дизайном.</p></div></div></div>
+<div class="bc-sec"><h2>Для компаний: поздравления клиентам и сотрудникам</h2><p>Открытки, упаковка и подарки в едином стиле с логотипом вашей компании.</p><div class="bc-grid"><div class="bc-card"><span class="bc-ico" aria-hidden="true">🏢</span><h3>Для коллектива</h3><p>Одинаковые открытки и подарки для всех сотрудников.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🤝</span><h3>Для клиентов</h3><p>Поздравительные открытки от имени вашего бренда.</p></div><div class="bc-card"><span class="bc-ico" aria-hidden="true">🛍️</span><h3>Для магазинов и кафе</h3><p>Праздничные наклейки, этикетки и пакеты для ваших товаров.</p></div></div></div>
+<div class="bc-sec bc-two"><div><h2>Сроки</h2><p>Срок зависит от тиража и отделки — напишите в WhatsApp, скажем срок. В 2027 году Пасха ранняя (28 марта), поэтому лучше прислать макет заранее.</p><div class="bc-btns"><a class="bc-btn" href="https://wa.me/37441620002?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%20%D0%9F%D0%B0%D1%81%D1%85%D0%B5%20/%207%20%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F%3A%20__%2C%20%D1%82%D0%B8%D1%80%D0%B0%D0%B6%20__%2C%20%D0%BA%20__%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0." target="_blank" rel="noopener">💬 Написать в WhatsApp</a></div></div><div><h2>Как заказать</h2><ol class="bc-steps"><li>Напишите в WhatsApp (+374 41 620002): что нужно, тираж и к какой дате.</li><li>Пришлите макет, логотип или идею.</li><li>Получите расчёт, подтвердите заказ и заберите его на ул. Тиграна Петросяна 45/2 (с 07:00 до 00:00).</li></ol></div></div>
+<div class="bc-sec"><h2>Смотрите также</h2><div class="bc-links"><a href="https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/">🌷 Открытки и подарки на 8 марта</a><a href="https://erevanprint.com/ru/pechat-nakleek-etiketok-erevan/">🏷️ Наклейки и этикетки</a><a href="https://erevanprint.com/ru/pechat-foto-erevan/">🖼️ Печать фото</a><a href="https://erevanprint.com/ru/">Все услуги</a></div></div>
+<div class="bc-sec"><h2>Частые вопросы</h2><div class="bc-faq"><details><summary>Когда Пасха в 2027 году?</summary><p>Армянская Апостольская церковь отмечает Пасху (Սուրբ Զատիկ) 28 марта 2027 года.</p></details><details><summary>Можно добавить логотип и текст компании?</summary><p>Да: открытки, наклейки, упаковка и кружки с вашим логотипом и текстом.</p></details><details><summary>Сколько стоят открытки?</summary><p>Цена зависит от тиража и бумаги. Пришлите макет в WhatsApp — рассчитаем.</p></details><details><summary>Где вы находитесь и когда работаете?</summary><p>Ул. Тиграна Петросяна 45/2, Ереван 0054. Работаем с 07:00 до 00:00.</p></details></div></div>
+<div class="bc-final"><h2>Готовите поздравления к Пасхе и 7 апреля? Напишите нам.</h2><a class="bc-btn" href="https://wa.me/37441620002?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%20%D0%9F%D0%B0%D1%81%D1%85%D0%B5%20/%207%20%D0%B0%D0%BF%D1%80%D0%B5%D0%BB%D1%8F%3A%20__%2C%20%D1%82%D0%B8%D1%80%D0%B0%D0%B6%20__%2C%20%D0%BA%20__%20%D1%87%D0%B8%D1%81%D0%BB%D0%B0." target="_blank" rel="noopener">💬 Написать в WhatsApp</a></div>
+</div></section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ru", "mainEntity": [{"@type": "Question", "name": "Когда Пасха в 2027 году?", "acceptedAnswer": {"@type": "Answer", "text": "Армянская Апостольская церковь отмечает Пасху (Սուրբ Զատիկ) 28 марта 2027 года."}}, {"@type": "Question", "name": "Можно добавить логотип и текст компании?", "acceptedAnswer": {"@type": "Answer", "text": "Да: открытки, наклейки, упаковка и кружки с вашим логотипом и текстом."}}, {"@type": "Question", "name": "Сколько стоят открытки?", "acceptedAnswer": {"@type": "Answer", "text": "Цена зависит от тиража и бумаги. Пришлите макет в WhatsApp — рассчитаем."}}, {"@type": "Question", "name": "Где вы находитесь и когда работаете?", "acceptedAnswer": {"@type": "Answer", "text": "Ул. Тиграна Петросяна 45/2, Ереван 0054. Работаем с 07:00 до 00:00."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Печать открыток и подарков к Пасхе и 7 апреля в Ереване", "serviceType": "Seasonal printing", "url": "https://erevanprint.com/ru/otkrytki-na-pashu-i-7-aprelya-erevan/", "inLanguage": "ru", "areaServed": {"@type": "City", "name": "Yerevan"}, "provider": {"@type": "LocalBusiness", "name": "Erevan Print", "url": "https://erevanprint.com/", "telephone": "+37441620002", "email": "erevanprint2026@gmail.com", "openingHours": "Mo-Su 07:00-24:00", "address": {"@type": "PostalAddress", "streetAddress": "45/2 Tigran Petrosyan St", "addressLocality": "Yerevan", "postalCode": "0054", "addressCountry": "AM"}}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://erevanprint.com/ru/"}, {"@type": "ListItem", "position": 2, "name": "Открытки на Пасху и 7 апреля в Ереване", "item": "https://erevanprint.com/ru/otkrytki-na-pashu-i-7-aprelya-erevan/"}]}</script>
+<!-- /wp:html -->

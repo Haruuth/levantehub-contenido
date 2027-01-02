@@ -1103,5 +1103,156 @@
   {
     "id": "2027-01-02-tuerca-erevan-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-camisetas-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Շապիկների տպագրություն Երևանում",
+    "slug": "shapikneri-tpagrutyun-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/shapikneri-tpagrutyun-erevan.html",
+    "seo_titulo": "Շապիկների տպագրություն Երևանում | Erevan Print",
+    "seo_desc": "Շապիկների, պոլոների, հուդիների և պայուսակների տպագրություն ձեր լոգոյով Երևանում՝ ընկերությունների և թիմերի համար։ Տիգրան Պետրոսյան 45/2, 07:00–00:00։",
+    "imagen_id": 21
+  },
+  {
+    "id": "2027-01-02-tuerca-11-camisetas-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Печать на футболках в Ереване",
+    "slug": "pechat-na-futbolkah-erevan",
+    "padre": 105,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/pechat-na-futbolkah-erevan.html",
+    "seo_titulo": "Печать на футболках в Ереване — с логотипом | Erevan Print",
+    "seo_desc": "Печать на футболках, поло, худи и сумках с логотипом в Ереване — для компаний, команд и мероприятий. Ул. Тиграна Петросяна 45/2, до 00:00. Макет — в WhatsApp.",
+    "imagen_id": 21
+  },
+  {
+    "id": "2027-01-02-tuerca-11-camisetas-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "T-shirt printing in Yerevan",
+    "slug": "t-shirt-printing-yerevan",
+    "padre": 108,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/t-shirt-printing-yerevan.html",
+    "seo_titulo": "T-Shirt Printing in Yerevan with Your Logo | Erevan Print",
+    "seo_desc": "T-shirts, polos, hoodies and tote bags printed with your logo in Yerevan, for companies, teams and events. 45/2 Tigran Petrosyan St, open till midnight.",
+    "imagen_id": 21
+  },
+  {
+    "id": "2027-01-02-tuerca-11-zatik-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Զատկի և ապրիլի 7-ի բացիկներ Երևանում",
+    "slug": "zatik-tpagrutyun-erevan",
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/zatik-tpagrutyun-erevan.html",
+    "seo_titulo": "Զատկի և ապրիլի 7-ի բացիկներ Երևանում | Erevan Print",
+    "seo_desc": "Բացիկներ, սթիքերներ և փաթեթավորում լոգոյով Զատկի (2027 թ. մարտի 28) և ապրիլի 7-ի համար։ Տիգրան Պետրոսյան 45/2, մինչև 00:00։ Դիզայնը՝ WhatsApp-ով։"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-zatik-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Открытки на Пасху и 7 апреля в Ереване",
+    "slug": "otkrytki-na-pashu-i-7-aprelya-erevan",
+    "padre": 105,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/otkrytki-na-pashu-i-7-aprelya-erevan.html",
+    "seo_titulo": "Открытки на Пасху и 7 апреля в Ереване | Erevan Print",
+    "seo_desc": "Открытки, наклейки и упаковка с логотипом к Пасхе (28 марта 2027) и 7 апреля. Ереван, ул. Тиграна Петросяна 45/2, до 00:00. Макет — в WhatsApp."
+  },
+  {
+    "id": "2027-01-02-tuerca-11-zatik-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "plantilla": "elementor_header_footer",
+    "titulo": "Easter and April 7 card printing in Yerevan",
+    "slug": "easter-printing-yerevan",
+    "padre": 108,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/easter-printing-yerevan.html",
+    "seo_titulo": "Easter & April 7 Card Printing in Yerevan | Erevan Print",
+    "seo_desc": "Cards, stickers and packaging with your logo for Easter (March 28, 2027) and April 7. 45/2 Tigran Petrosyan St, Yerevan, open till midnight. WhatsApp us."
+  },
+  {
+    "id": "2027-01-02-tuerca-11-marzo8-hy",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 826,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/marti-8-tpagrutyun-erevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-marzo8-ru",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 827,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/otkrytki-i-podarki-8-marta-erevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-marzo8-en",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 828,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/march-8-printing-yerevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-camisetas-portada-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<li>Չափերի խմբաքանակներով (B2B)</li>\n            </ul></details>\n            <div class=\"svcFoot\">\n              <a class=\"svcLink\" href=\"#subir\">Պատվիրել հաշվարկ →</a>",
+    "poner": "<li>Չափերի խմբաքանակներով (B2B)</li>\n            </ul></details>\n            <div class=\"svcFoot\">\n              <a class=\"svcLink\" href=\"https://erevanprint.com/shapikneri-tpagrutyun-erevan/\">Շապիկների տպագրություն →</a>\n              <a class=\"svcLink\" href=\"#subir\">Պատվիրել հաշվարկ →</a>"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-zatik-portada-hy",
+    "accion": "reemplazar",
+    "post_id": 8,
+    "buscar": "<div class=\"mini\"><h3>Մարտի 8</h3><p>Բացիկներ, գավաթներ, պիտակներ և լոգոյով փաթեթավորում աշխատակցուհիների և հաճախորդների համար։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\">Մարտի 8-ի բացիկներ և նվերներ՝ ձեր լոգոյով →</a></div></div>",
+    "poner": "<div class=\"mini\"><h3>Մարտի 8</h3><p>Բացիկներ, գավաթներ, պիտակներ և լոգոյով փաթեթավորում աշխատակցուհիների և հաճախորդների համար։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/marti-8-tpagrutyun-erevan/\">Մարտի 8-ի բացիկներ և նվերներ՝ ձեր լոգոյով →</a></div></div><div class=\"mini\"><h3>Զատիկ և ապրիլի 7</h3><p>Բացիկներ, սթիքերներ և փաթեթավորում ձեր լոգոյով Զատկի (մարտի 28) և Մայրության ու գեղեցկության տոնի համար։</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/zatik-tpagrutyun-erevan/\">Զատկի և ապրիլի 7-ի բացիկներ →</a></div></div>"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-camisetas-portada-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<li>Размерные сетки и партии (B2B)</li>\n            </ul></details>\n            <div class=\"svcFoot\">\n              <a class=\"svcLink\" href=\"#subir\">Запросить расчёт →</a>",
+    "poner": "<li>Размерные сетки и партии (B2B)</li>\n            </ul></details>\n            <div class=\"svcFoot\">\n              <a class=\"svcLink\" href=\"https://erevanprint.com/ru/pechat-na-futbolkah-erevan/\">Печать на футболках в Ереване →</a>\n              <a class=\"svcLink\" href=\"#subir\">Запросить расчёт →</a>"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-zatik-portada-ru",
+    "accion": "reemplazar",
+    "post_id": 105,
+    "buscar": "<div class=\"mini\"><h3>8 марта</h3><p>Открытки, кружки, наклейки и упаковка с логотипом для сотрудниц и клиенток.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\">Открытки и подарки на 8 марта →</a></div></div>",
+    "poner": "<div class=\"mini\"><h3>8 марта</h3><p>Открытки, кружки, наклейки и упаковка с логотипом для сотрудниц и клиенток.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/otkrytki-i-podarki-8-marta-erevan/\">Открытки и подарки на 8 марта →</a></div></div><div class=\"mini\"><h3>Пасха и 7 апреля</h3><p>Открытки, наклейки и упаковка с логотипом к Пасхе (28 марта) и Дню материнства и красоты.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/ru/otkrytki-na-pashu-i-7-aprelya-erevan/\">Открытки на Пасху и 7 апреля →</a></div></div>"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-camisetas-portada-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<li>Size batches (B2B)</li>\n            </ul></details>\n            <div class=\"svcFoot\">\n              <a class=\"svcLink\" href=\"#subir\">Request a quote →</a>",
+    "poner": "<li>Size batches (B2B)</li>\n            </ul></details>\n            <div class=\"svcFoot\">\n              <a class=\"svcLink\" href=\"https://erevanprint.com/en/t-shirt-printing-yerevan/\">T-shirt printing in Yerevan →</a>\n              <a class=\"svcLink\" href=\"#subir\">Request a quote →</a>"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-zatik-portada-en",
+    "accion": "reemplazar",
+    "post_id": 108,
+    "buscar": "<div class=\"mini\"><h3>March 8</h3><p>Women’s Day cards, mugs, stickers and packaging with your logo.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/march-8-printing-yerevan/\">March 8 cards and gifts with your logo →</a></div></div>",
+    "poner": "<div class=\"mini\"><h3>March 8</h3><p>Women’s Day cards, mugs, stickers and packaging with your logo.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/march-8-printing-yerevan/\">March 8 cards and gifts with your logo →</a></div></div><div class=\"mini\"><h3>Easter and April 7</h3><p>Cards, stickers and packaging with your logo for Easter (March 28) and Motherhood and Beauty Day.</p><div class=\"row\"><a class=\"btn\" href=\"https://erevanprint.com/en/easter-printing-yerevan/\">Easter and April 7 cards →</a></div></div>"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-idiomas-14",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-erevan-idiomas.php",
+    "nota": "Tuerca 2-ene (orden del dueño): hreflang y banderas de camisetas y Pascua/7 de abril"
   }
 ]
