@@ -1787,5 +1787,45 @@
   {
     "id": "2027-01-02-tuerca-alua-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-comuniones-pagina",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "titulo": "Catering para comuniones en Valencia",
+    "slug": "catering-comuniones-valencia",
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/catering-comuniones-valencia.html",
+    "extracto": "Catering para comuniones en Valencia: menú, canapés y mesa dulce, en casa o en local, con montaje y camareros.",
+    "seo_titulo": "Catering para comuniones en Valencia con mesa dulce | ALUA",
+    "seo_desc": "Catering para comuniones en Valencia: menú, canapés y mesa dulce, en casa o en local, con montaje y camareros. Presupuesto por WhatsApp en 24 h.",
+    "nota": "Tuerca 2-ene, orden del dueño (propuesta de Romu del 24-dic); sin precio hasta que el dueño lo dé"
+  },
+  {
+    "id": "2027-01-02-tuerca-precios-tarjeta-comuniones",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 3005,
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/precio-catering-valencia.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-precios-sin-titulo",
+    "accion": "meta",
+    "post_id": 3005,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-bautizos-enlace-comuniones",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "Cuéntanos si ya tienes tarta y qué parte del dulce quieres que preparemos.",
+    "poner": "Cuéntanos si ya tienes tarta y qué parte del dulce quieres que preparemos. ¿Tienes también una comunión? Mira el <a href=\"https://aluacatering.es/catering-comuniones-valencia/\">catering para comuniones en Valencia</a>."
+  },
+  {
+    "id": "2027-01-02-tuerca-alua-purgar-3",
+    "accion": "purgar"
   }
 ]
