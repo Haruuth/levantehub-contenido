@@ -1839,5 +1839,14 @@
   {
     "id": "2027-01-02-tuerca-alua-purgar-4",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-ancho-16",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-ancho-completo.php"
+  },
+  {
+    "id": "2027-01-02-tuerca-alua-purgar-5",
+    "accion": "purgar"
   }
 ]
