@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LevanteHUB · Ajustes de títulos y descripciones
  * Description: Títulos y descripciones de Google mejorados por LevanteHUB a partir de los datos de Search Console. Un mapa por web y página; para deshacer un cambio, borra su línea.
- * Version: 3.23 (1-ene-2027: trabajos verticales, administradores y arquitectos de Fachadas apuntan a su búsqueda principal) · 3.22 (1-ene-2027: descripción de rehabilitación de edificios de Fachadas) · 3.21 (27-dic-2026: administradores de fincas y patios de luces de Fachadas) · 3.20 (27-dic-2026: «quiénes somos» de ÚNICO) · 3.19 (27-dic-2026: fin del menú de Navidad de ALUA) · 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
+ * Version: 3.24 (2-ene-2027: órdenes del dueño: portada de Erevan, xerox near me, empresas, cumpleaños y eventos corporativos de ALUA) · 3.23 (1-ene-2027: trabajos verticales, administradores y arquitectos de Fachadas apuntan a su búsqueda principal) · 3.22 (1-ene-2027: descripción de rehabilitación de edificios de Fachadas) · 3.21 (27-dic-2026: administradores de fincas y patios de luces de Fachadas) · 3.20 (27-dic-2026: «quiénes somos» de ÚNICO) · 3.19 (27-dic-2026: fin del menú de Navidad de ALUA) · 3.18 (26-dic-2026: portada de Fachadas y Actualidad de ÚNICO)
  */
 if (!defined('ABSPATH')) exit;
 
@@ -101,8 +101,19 @@ function lh_seo_ajuste() {
                 'd' => 'Coffee break y desayunos de empresa en Valencia para reuniones, formaciones y congresos: dulce, salado y healthy, con montaje y factura. Propuesta en 24 h.',
             ],
             // 17-dic (Tuerca, recomendación 2 de Álex): la página salió 386 veces en el puesto 48,7 con 1 clic; «comida para oficinas valencia» 29 en el 72,2 (Search Console 16-nov a 13-dic).
+            // 2-ene (Tuerca, orden del dueño: propuesta de Romu del 21-dic): 423 impresiones, 0 clics, puesto 52,6 (Search Console 21-nov a 18-dic); «catering corporativo» 390/mes en España (Keyword Planner 21-dic). Antes: 'Catering para empresas en Valencia: comidas y reuniones | ALUA'.
             '/catering-para-empresas-en-valencia/' => [
-                't' => 'Catering para empresas en Valencia: comidas y reuniones | ALUA',
+                't' => 'Catering para empresas y corporativo en Valencia | ALUA',
+                'd' => 'Catering corporativo en Valencia: comidas para oficinas, reuniones, formaciones y eventos de empresa, con factura y presupuesto en 24 h. Pide por WhatsApp.',
+            ],
+            // 2-ene (Tuerca, orden del dueño: propuesta de Romu del 24-dic): «catering cumpleaños Valencia» 140/mes con pico en enero; Google la repartía entre 3 páginas. «Desde 20 € por persona» ya publicado en la página. Antes: 'Catering cumpleaños Valencia: infantil y adultos | ALUA'.
+            '/catering-cumpleanos-valencia/' => [
+                't' => 'Catering cumpleaños Valencia desde 20 €/persona | ALUA',
+                'd' => 'Catering para cumpleaños en Valencia desde 20 €/persona: merienda infantil, picoteo y canapés para adultos, a domicilio o en local. Presupuesto por WhatsApp.',
+            ],
+            // 2-ene (Tuerca, orden del dueño: propuesta de la supervisión del 27-dic): la descripción tenía 174 letras y Google cortaba «Factura para empresas y presupuesto en 24 h».
+            '/eventos-corporativos-valencia/' => [
+                'd' => 'Catering, personal, bebidas y montaje para eventos de empresa en Valencia: inauguraciones, presentaciones y networking. Factura y presupuesto en 24 h.',
             ],
             // 8-dic (Lumen, recomendaciones de Álex): canapés en puesto 12,1 sin clics y cumpleaños en puesto 6,2 con 1 clic (Search Console).
             // 16-dic (Tuerca, propuesta de Romu): cumpleaños vuelve a tener su página (/catering-cumpleanos-valencia/); canapés deja de pisarla y queda para «bandejas de canapés a domicilio valencia» (puesto 13).
@@ -173,7 +184,8 @@ function lh_seo_ajuste() {
         'erevanprint.com' => [
             '/' => [
                 // 17-dic (Tuerca, propuesta de Romu aplicada sola): «print yerevan» 127 impresiones en el puesto 3,46 con 8 clics (6,3 %), 210/mes (Keyword Planner). Antes: 'Տպարան Երևանում՝ այցեքարտեր, բուկլետներ, պիտակներ | Erevan Print'. Si «տպարան» baja más de 2 puestos a los 14-28 días, volver al anterior.
-                't' => 'Print Yerevan · Տպարան Երևանում՝ այցեքարտեր, պիտակներ | Erevan Print',
+                // 2-ene (Tuerca, orden del dueño: propuesta de la supervisión del 27-dic): 68 letras y Google cortaba «Erevan Print». Antes: 'Print Yerevan · Տպարան Երևանում՝ այցեքարտեր, պիտակներ | Erevan Print'.
+                't' => 'Տպարան Երևանում՝ այցեքարտեր, պիտակներ | Erevan Print',
                 // 16-dic (Tuerca, propuesta de Romu aplicada por el dueño): «tparan» 210/mes y «tpagrutyun» 210/mes (Keyword Planner Armenia, 15-dic); con «tparan» puesto 9,7 sin tener la palabra.
                 'd' => 'Տպարան Երևանում (tparan, tpagrutyun)՝ Տիգրան Պետրոսյան 45/2, 07:00–00:00։ Այցեքարտեր, պիտակներ, բուկլետներ։ Գրեք WhatsApp-ով։',
             ],
@@ -200,6 +212,11 @@ function lh_seo_ajuste() {
             // 18-dic (Tuerca, recomendación 2 de Álex): la página de pegatinas en inglés sale en el puesto 18,5 (163 impresiones, 6 clics) frente al 6,1 de la armenia y la rusa (Search Console 18-nov a 15-dic). Título sin tocar (ya empieza así). Antes: 'Custom sticker and label printing in Yerevan for products and packaging. Discuss materials, shapes and quantities and request a quote from Erevan Print.'
             '/en/sticker-label-printing-yerevan/' => [
                 'd' => 'Sticker and label printing in Yerevan for products, packaging and gifts: paper, vinyl or transparent labels, round or custom shapes. Request a quote on WhatsApp.',
+            ],
+            // 2-ene (Tuerca, orden del dueño: propuesta de Romu): «xerox near me» 590/mes (Keyword Planner Armenia); la página sale unas 90 veces en el puesto 3,7-5,2 con 0 clics por «xerox near me» y parecidas (Search Console 3-30 dic). Antes: 'Xerox & Copy Shop Near You in Yerevan | Erevan Print'.
+            '/en/xerox-copy-shop-yerevan/' => [
+                't' => 'Xerox Near Me in Yerevan · Open 07:00–00:00 | Erevan Print',
+                'd' => 'Xerox and document printing near you in Yerevan: 45/2 Tigran Petrosyan St, open 07:00–00:00. Send your file on WhatsApp and we tell you the price.',
             ],
         ],
     ];

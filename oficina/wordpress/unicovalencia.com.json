@@ -1130,5 +1130,16 @@
   {
     "id": "2026-12-31-horarios-categoria-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-menu-cachimbas",
+    "accion": "reemplazar",
+    "post_id": 18261,
+    "buscar": "sabores-de-cachimba-en-valencia/\">Shishas</a>",
+    "poner": "sabores-de-cachimba-en-valencia/\">Cachimbas</a>"
+  },
+  {
+    "id": "2027-01-02-tuerca-unico-purgar",
+    "accion": "purgar"
   }
 ]

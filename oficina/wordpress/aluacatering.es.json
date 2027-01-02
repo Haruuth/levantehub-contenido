@@ -1589,5 +1589,185 @@
   {
     "id": "2026-12-31-globo-sin-navidad-v11-purgar",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-seo-ajustes-324",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php"
+  },
+  {
+    "id": "2027-01-02-tuerca-paella-celebraciones",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 2996,
+    "contenido_archivo": "oficina/wordpress/contenido/aluacatering.es/paella-a-domicilio-valencia.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-paella-sin-titulo",
+    "accion": "meta",
+    "post_id": 2996,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-bautizos-enlace-paella",
+    "accion": "reemplazar",
+    "post_id": 2867,
+    "buscar": "Dinos si ya tienes tarta.</li></ul>",
+    "poner": "Dinos si ya tienes tarta.</li><li><strong>¿Preferís una comida con arroz?</strong> También preparamos paella valenciana por encargo desde 15 € la ración (mínimo 2): mira nuestra <a href=\"https://aluacatering.es/paella-a-domicilio-valencia/\">paella a domicilio en Valencia</a>.</li></ul>"
+  },
+  {
+    "id": "2027-01-02-tuerca-cumple-enlace-paella",
+    "accion": "reemplazar",
+    "post_id": 2991,
+    "buscar": "Y si la celebración es un bautizo, tenemos <a href=\"https://aluacatering.es/catering-para-bautizos-en-valencia/\">catering para bautizos en Valencia</a>.</p>",
+    "poner": "Y si la celebración es un bautizo, tenemos <a href=\"https://aluacatering.es/catering-para-bautizos-en-valencia/\">catering para bautizos en Valencia</a>. Para un cumpleaños en casa con comida de mesa, encarga <a href=\"https://aluacatering.es/paella-a-domicilio-valencia/\">paella para llevar en Valencia</a> desde 15 € la ración.</p>"
+  },
+  {
+    "id": "2027-01-02-tuerca-empresas-corporativo",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "Atendemos oficinas, coworkings, centros de formación, espacios de eventos y sedes corporativas.",
+    "poner": "<strong>Catering corporativo en Valencia:</strong> ALUA es una empresa de catering en Valencia para empresas: comidas para la oficina, reuniones, formaciones, coffee break y <a href=\"https://aluacatering.es/eventos-corporativos-valencia/\">eventos de empresa en Valencia</a>, con montaje, personal si lo necesitas y factura a tu empresa. Te enviamos la propuesta en menos de 24 h. Atendemos oficinas, coworkings, centros de formación, espacios de eventos y sedes corporativas."
+  },
+  {
+    "id": "2027-01-02-tuerca-empresas-enlace-paella",
+    "accion": "reemplazar",
+    "post_id": 2566,
+    "buscar": "comida casera para llevar en Valencia</a>.",
+    "poner": "comida casera para llevar en Valencia</a>. Para una comida de equipo también llevamos <a href=\"https://aluacatering.es/paella-a-domicilio-valencia/\">paella por encargo para la oficina</a> (+8 € la entrega)."
+  },
+  {
+    "id": "2027-01-02-tuerca-eventos-enlace-paella",
+    "accion": "reemplazar",
+    "post_id": 2932,
+    "buscar": "Adaptamos el catering al horario, al número de asistentes y al tipo de encuentro.",
+    "poner": "Adaptamos el catering al horario, al número de asistentes y al tipo de encuentro. Para una comida más informal, también hacemos <a href=\"https://aluacatering.es/paella-a-domicilio-valencia/\">paellas para eventos de empresa</a>."
+  },
+  {
+    "id": "2027-01-02-tuerca-menu-cumpleanos",
+    "accion": "menu_anadir",
+    "menu_con": "catering-para-bautizos-en-valencia",
+    "url": "https://aluacatering.es/catering-cumpleanos-valencia/",
+    "titulo": "Cumpleaños",
+    "despues_de": 4
+  },
+  {
+    "id": "2027-01-02-tuerca-portada-errata-1",
+    "accion": "reemplazar",
+    "post_id": 463,
+    "buscar": "Menus especiales para jóvenes",
+    "poner": "Menús especiales para cumpleaños y fiestas"
+  },
+  {
+    "id": "2027-01-02-tuerca-portada-errata-2",
+    "accion": "reemplazar",
+    "post_id": 463,
+    "buscar": "Organnización",
+    "poner": "Organización"
+  },
+  {
+    "id": "2027-01-02-tuerca-domicilio-enlace-cumple",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "Menús fáciles de compartir y adaptar al estilo y número de invitados.",
+    "poner": "Menús fáciles de compartir y adaptar al estilo y número de invitados: mira el <a href=\"https://aluacatering.es/catering-cumpleanos-valencia/\">catering para cumpleaños en Valencia</a>."
+  },
+  {
+    "id": "2027-01-02-tuerca-domicilio-faq-cumple",
+    "accion": "reemplazar",
+    "post_id": 2774,
+    "buscar": "Sí. Podemos adaptar la propuesta al número de invitados, horario y estilo de cumpleaños.",
+    "poner": "Sí. Podemos adaptar la propuesta al número de invitados, horario y estilo de cumpleaños. Mira nuestro <a href=\"https://aluacatering.es/catering-cumpleanos-valencia/\">catering para cumpleaños en Valencia</a>."
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-h2",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Catering para cumpleaños en casa o local",
+    "poner": "Bandejas de canapés para llevar a casa o a la oficina"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-p1",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Buffete con canapés para cumpleaños en Valencia. Este tipo de catering es adecuado tanto para cumpleaños en casa como en locales,",
+    "poner": "Bandejas de canapés para llevar en Valencia. Este formato es adecuado tanto para casa como para la oficina o un local,"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-h3a",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Catering para eventos con canapés",
+    "poner": "Canapés fríos y calientes"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-h3b",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Catering con canapés para eventos",
+    "poner": "Bandejas para compartir"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-p2",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Ofrecemos servicio de catering con canapés para cumpleaños en Valencia,",
+    "poner": "Preparamos bandejas de canapés en Valencia,"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-p3",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "El catering para cumpleaños es una opción práctica y cada vez más utilizada para celebraciones privadas.",
+    "poner": "Las bandejas de canapés son una opción práctica y cada vez más utilizada para celebraciones privadas y reuniones."
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-h3c",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Catering para cumpleaños en Valencia",
+    "poner": "¿Es para un cumpleaños? Mira nuestro catering para cumpleaños en Valencia"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-h4",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Un servicio de catering con canapés para cumpleaños. Cocina diferente en función de las necesidades del cliente.",
+    "poner": "Bandejas de canapés a domicilio, adaptadas a lo que necesitas."
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-p4",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "quienes buscan un catering para cumpleaños en Valencia con servicio sencillo",
+    "poner": "quienes buscan bandejas de canapés en Valencia con servicio sencillo"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-p5",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "El servicio de canapés para cumpleaños en Valencia es una opción habitual",
+    "poner": "El servicio de bandejas de canapés en Valencia es una opción habitual"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-p6",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "el catering tipo cóctel para cumpleaños en Valencia permite",
+    "poner": "el formato de bandejas de canapés permite"
+  },
+  {
+    "id": "2027-01-02-tuerca-canapes-p7",
+    "accion": "reemplazar",
+    "post_id": 2254,
+    "buscar": "Es una alternativa práctica dentro del catering para eventos en Valencia, especialmente en espacios privados donde se busca optimizar tiempos y simplificar la logística.",
+    "poner": "Si es para un evento más grande, mira nuestros <a href=\"https://aluacatering.es/canapes-para-eventos-valencia/\">canapés para eventos</a>."
+  },
+  {
+    "id": "2027-01-02-tuerca-alua-purgar",
+    "accion": "purgar"
   }
 ]

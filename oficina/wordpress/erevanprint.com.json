@@ -1046,5 +1046,62 @@
   {
     "id": "2026-12-26-tuerca-purgar-2",
     "accion": "purgar"
+  },
+  {
+    "id": "2027-01-02-tuerca-seo-ajustes-324",
+    "accion": "actualizar_archivo",
+    "archivo": "lh-seo-ajustes.php"
+  },
+  {
+    "id": "2027-01-02-tuerca-xerox-en-near-me",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 819,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-copy-shop-yerevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-xerox-ru-negocio",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 818,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/kseroks-erevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-xerox-hy-negocio",
+    "accion": "guardar",
+    "tipo": "page",
+    "estado": "publish",
+    "post_id": 817,
+    "contenido_archivo": "oficina/wordpress/contenido/erevanprint.com/xerox-yerevan.html"
+  },
+  {
+    "id": "2027-01-02-tuerca-meta-817",
+    "accion": "meta",
+    "post_id": 817,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-meta-818",
+    "accion": "meta",
+    "post_id": 818,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-meta-819",
+    "accion": "meta",
+    "post_id": 819,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-erevan-purgar",
+    "accion": "purgar"
   }
 ]
