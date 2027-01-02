@@ -1254,5 +1254,57 @@
     "accion": "actualizar_archivo",
     "archivo": "lh-erevan-idiomas.php",
     "nota": "Tuerca 2-ene (orden del dueño): hreflang y banderas de camisetas y Pascua/7 de abril"
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta-852",
+    "accion": "meta",
+    "post_id": 852,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta-853",
+    "accion": "meta",
+    "post_id": 853,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta-854",
+    "accion": "meta",
+    "post_id": 854,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta-855",
+    "accion": "meta",
+    "post_id": 855,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta-856",
+    "accion": "meta",
+    "post_id": 856,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-meta-857",
+    "accion": "meta",
+    "post_id": 857,
+    "meta": {
+      "site-post-title": "disabled"
+    }
+  },
+  {
+    "id": "2027-01-02-tuerca-11-purgar",
+    "accion": "purgar"
   }
 ]
